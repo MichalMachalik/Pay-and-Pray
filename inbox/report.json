@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "06. 12. 2026 00:00 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny WSJ.",
+  "updatedAtPrague": "06. 12. 2026 00:58 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,8 +17,34 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher uvádí 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI zatěžují sentiment. OpenAI a Anthropic urychlují přechod na postkvantové šifrování do první poloviny roku 2027; konkrétní finanční dopad není vyčíslen. Kontrola zpráv částečná.",
   "news": [
+    {
+      "eventKey": "openai-anthropic-pqc-migration-20261205",
+      "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
+      "publishedAtUtc": "2026-12-05T18:44:00Z",
+      "publishedAtPrague": "05. 12. 2026, 19:44",
+      "time": "05. 12. 2026, 19:44",
+      "importanceScore": 79,
+      "category": "corporate",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
+          "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
+        }
+      },
+      "kind": "new"
+    },
     {
       "eventKey": "foxconn-november-revenue-20261205",
       "title": "Foxconn | Podle Investing.com vzrostly listopadové tržby tchajwanského výrobce elektroniky o 49,3 % meziročně na přibližně 1,2 bil. TWD (38,2 mld. USD), meziměsíčně klesly o 3,4 %. Za prvních 11 měsíců dosáhly 10,24 bil. TWD (+41,4 % y/y). Nejlépe se dařilo cloudovým a síťovým produktům díky poptávce po infrastruktuře AI; firma očekává silný mezikvartální i meziroční růst tržeb ve Q4 v souladu s očekáváním trhu, bez číselného konsenzu. Relevantní jako indikátor poptávky v dodavatelském řetězci NVIDIA, nikoli přímý údaj o tržbách NVIDIA.",
@@ -269,26 +295,26 @@
   },
   "archive": [
     {
-      "time": "06. 12. 2026 00:00 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně, NQ 26 937,75 b. k 4. 12. potvrzeno pro prosincový kontrakt; kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+      "time": "06. 12. 2026 00:58 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. OpenAI a Anthropic urychlují migraci na postkvantovou kryptografii do první poloviny 2027. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně, Yahoo nedostupné, tržní kontroly zastaralé, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
       "sourceLinks": [
         {
-          "label": "WSJ NDX",
-          "url": "https://www.wsj.com/market-data/index/ndx"
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
           "label": "StockCurry breadth",
           "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
         },
         {
-          "label": "Investing.com VXN",
-          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně, NQ 26 937,75 b. k 4. 12. potvrzeno pro prosincový kontrakt; kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
-          "en": "Weekend: NDX at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. All six macro references and all three Treasury maturities verified, news partially verified, NQ at 26,937.75 points on 4 December confirmed for the December contract; futures check stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. OpenAI a Anthropic urychlují migraci na postkvantovou kryptografii do první poloviny 2027. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně, Yahoo nedostupné, tržní kontroly zastaralé, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+          "en": "Weekend: NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. OpenAI and Anthropic are accelerating migration to post-quantum cryptography to the first half of 2027. All six macro references and three Treasury maturities verified; news review partial, Yahoo unavailable, market checks stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
         }
       }
     }
@@ -2879,13 +2905,17 @@
     {
       "name": "Yahoo Finance NQ daily",
       "url": "https://finance.yahoo.com/quote/NQ%3DF/history/?p=NQ%3DF"
+    },
+    {
+      "name": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
     }
   ],
-  "reportAtUtc": "2026-12-05T23:00:10Z",
+  "reportAtUtc": "2026-12-05T23:58:33Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher uvádí 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry confirms MA50 breadth of 48.51% (49/101); the breadth updater failed and the publisher reports 47.52% from a different column. No additional major news with verified original publication time; news review partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI zatěžují sentiment. OpenAI a Anthropic urychlují přechod na postkvantové šifrování do první poloviny roku 2027; konkrétní finanční dopad není vyčíslen. Kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty over AI investment returns weigh on sentiment. OpenAI and Anthropic are accelerating the transition to post-quantum encryption to the first half of 2027; the specific financial impact is not quantified. News review partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
