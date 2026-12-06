@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 10:03 CET",
+  "updatedAtPrague": "06. 12. 2026 11:01 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % znovu ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. ověřena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. nezávisle potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná. Bitcoin 6. 12. v 08:53 CET podle Investing.com činil 43 903 USD (−2,14 %); přetrvává tlak na držitele kryptoměn, nejde o kotaci NDX.",
   "news": [
     {
       "eventKey": "meta-australia-under16-compliance-20261206",
@@ -76,6 +76,31 @@
       "kind": "new"
     },
     {
+      "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
+      "title": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+      "publishedAtUtc": "2026-12-05T12:33:00Z",
+      "publishedAtPrague": "05. 12. 2026, 13:33",
+      "time": "05. 12. 2026, 13:33",
+      "importanceScore": 73,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+          "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
+        }
+      }
+    },
+    {
       "eventKey": "foxconn-november-revenue-20261205",
       "title": "Foxconn | Podle Investing.com vzrostly listopadové tržby tchajwanského výrobce elektroniky o 49,3 % meziročně na přibližně 1,2 bil. TWD (38,2 mld. USD), meziměsíčně klesly o 3,4 %. Za prvních 11 měsíců dosáhly 10,24 bil. TWD (+41,4 % y/y). Nejlépe se dařilo cloudovým a síťovým produktům díky poptávce po infrastruktuře AI; firma očekává silný mezikvartální i meziroční růst tržeb ve Q4 v souladu s očekáváním trhu, bez číselného konsenzu. Relevantní jako indikátor poptávky v dodavatelském řetězci NVIDIA, nikoli přímý údaj o tržbách NVIDIA.",
       "publishedAtUtc": "2026-12-05T10:29:00Z",
@@ -106,33 +131,8 @@
       "kind": "new"
     },
     {
-      "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
-      "title": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
-      "publishedAtUtc": "2026-12-05T12:33:00Z",
-      "publishedAtPrague": "05. 12. 2026, 13:33",
-      "time": "05. 12. 2026, 13:33",
-      "importanceScore": 73,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
-          "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
-        }
-      }
-    },
-    {
       "eventKey": "bitcoin-weekend-selloff-20261205",
-      "title": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %).",
+      "title": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %). Podle Investing.com klesl Bitcoin v sobotu až na 40 782 USD a 6. 12. v 08:53 CET se obchodoval za 43 903 USD (−2,14 %); tlak na držitele kryptoměn a těžaře přetrvává. U společnosti Strategy (MSTR) médium odhaduje nerealizovanou ztrátu 26,8 mld. USD z držby 852 500 BTC; nejde o potvrzenou realizovanou ztrátu.",
       "publishedAtUtc": "2026-12-05T13:15:00Z",
       "publishedAtPrague": "05. 12. 2026, 14:15",
       "time": "05. 12. 2026, 14:15",
@@ -146,12 +146,12 @@
           "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/"
         },
         {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949"
-        },
-        {
           "label": "Investing.com – následná kotace / subsequent quote",
           "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
+        },
+        {
+          "label": "Investing.com – aktualizace 6. 12.",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451"
         }
       ],
       "publicationTimeVerified": true,
@@ -159,8 +159,8 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %).",
-          "en": "Bitcoin | Reuters reports a decline of approximately 13.8% to USD 41,399.77 on 5 December at 14:05 CET. Relevant to risk sentiment in technology and exposure of companies holding cryptocurrencies; this is neither an NDX quote nor evidence of an index move while the market is closed. According to Investing.com, Bitcoin subsequently recovered part of its losses and stood at USD 43,497 (−5.5%) on 5 December at 23:40 CET."
+          "cs": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %). Podle Investing.com klesl Bitcoin v sobotu až na 40 782 USD a 6. 12. v 08:53 CET se obchodoval za 43 903 USD (−2,14 %); tlak na držitele kryptoměn a těžaře přetrvává. U společnosti Strategy (MSTR) médium odhaduje nerealizovanou ztrátu 26,8 mld. USD z držby 852 500 BTC; nejde o potvrzenou realizovanou ztrátu.",
+          "en": "Bitcoin | Reuters reports a decline of approximately 13.8% to USD 41,399.77 on 5 December at 14:05 CET. Relevant to risk sentiment in technology and exposure of companies holding cryptocurrencies; this is neither an NDX quote nor evidence of an index move while the market is closed. According to Investing.com, Bitcoin subsequently recovered part of its losses and stood at USD 43,497 (−5.5%) on 5 December at 23:40 CET. According to Investing.com, Bitcoin fell as low as USD 40,782 on Saturday and traded at USD 43,903 (−2.14%) on 6 December at 08:53 CET; pressure on cryptocurrency holders and miners persists. The outlet estimates an unrealized loss of USD 26.8 billion on Strategy's (MSTR) holdings of 852,500 BTC; this is not a confirmed realized loss."
         }
       }
     }
@@ -2307,13 +2307,17 @@
     {
       "name": "Reuters / Investing.com – Meta",
       "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
+    },
+    {
+      "name": "Investing.com – Bitcoin 6. 12.",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451"
     }
   ],
-  "reportAtUtc": "2026-12-06T09:03:13.246000Z",
+  "reportAtUtc": "2026-12-06T10:01:40.937000Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%). NVIDIA's delayed 10-Q and material weaknesses in internal controls, together with uncertainty over AI investment returns, weigh on sentiment; NVIDIA says the weaknesses did not result in misstatements in previously issued financial statements. On 5 December Foxconn confirmed November revenue growth of 49.3% year on year, driven by demand for AI infrastructure, providing a counterweight to negative signals rather than evidence of an NDX reversal. On 6 December Meta reported blocking access to more than 1.5 million Australian accounts belonging to under-16s; the regulatory impact on revenue was not quantified. News review remains partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná. Bitcoin 6. 12. v 08:53 CET podle Investing.com činil 43 903 USD (−2,14 %); přetrvává tlak na držitele kryptoměn, nejde o kotaci NDX.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%). NVIDIA's delayed 10-Q and material weaknesses in internal controls, together with uncertainty over AI investment returns, weigh on sentiment; NVIDIA says the weaknesses did not result in misstatements in previously issued financial statements. On 5 December Foxconn confirmed November revenue growth of 49.3% year on year, driven by demand for AI infrastructure, providing a counterweight to negative signals rather than evidence of an NDX reversal. On 6 December Meta reported blocking access to more than 1.5 million Australian accounts belonging to under-16s; the regulatory impact on revenue was not quantified. News review remains partial. According to Investing.com, Bitcoin stood at USD 43,903 (−2.14%) on 6 December at 08:53 CET; pressure on cryptocurrency holders persists, and this is not an NDX quote."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

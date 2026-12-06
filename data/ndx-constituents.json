@@ -2,7 +2,7 @@
   "index": "NDX",
   "sourceUrl": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
   "sourceDate": "2026-12-04",
-  "checkedAtUtc": "2026-12-06T09:03:49.167284Z",
+  "checkedAtUtc": "2026-12-06T10:02:10.692639Z",
   "symbols": [
     "AAPL",
     "ABNB",
