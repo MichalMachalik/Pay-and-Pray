@@ -32,9 +32,38 @@
         }
       },
       "euRelevant": true
+    },
+    {
+      "eventKey": "ukraine-imf-eff-staff-agreement-20261206",
+      "title": "Ukrajina / MMF | Podle Investing.com dosáhla Ukrajina a MMF dohody na úrovni pracovníků o druhé a třetí revizi čtyřletého programu EFF v objemu 8,1 mld. USD. Případná výplata 1,6 mld. USD zvýší celkové čerpání na 3,9 mld. USD; vyžaduje souhlas výkonné rady MMF a dostatečné finanční záruky dárců. MMF odhaduje mezery ve financování na 32–34 mld. USD v roce 2027 a 17 mld. USD v roce 2028. EU podle článku zvažuje dalších 45 mld. EUR finanční pomoci pro rok 2027. Nejde o schválenou výplatu; relevantní pro rozpočtové závazky EU a financování evropské bezpečnosti.",
+      "publishedAtUtc": "2026-12-06T15:23:00Z",
+      "publishedAtPrague": "06. 12. 2026, 16:23",
+      "time": "06. 12. 2026, 16:23",
+      "importanceScore": 72,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/economy-news/ukraine-imf-reach-stafflevel-deal-to-unlock-16-bln-in-wartime-aid-5069666",
+      "sourceLinks": [
+        {
+          "label": "Investing.com US",
+          "url": "https://www.investing.com/news/economy-news/ukraine-imf-reach-stafflevel-deal-to-unlock-16-bln-in-wartime-aid-5069666"
+        },
+        {
+          "label": "Investing.com Nigeria (regional edition, one minute later)",
+          "url": "https://ng.investing.com/news/economy-news/ukraine-imf-reach-stafflevel-deal-to-unlock-16-bln-in-wartime-aid-2845839"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Ukrajina / MMF | Podle Investing.com dosáhla Ukrajina a MMF dohody na úrovni pracovníků o druhé a třetí revizi čtyřletého programu EFF v objemu 8,1 mld. USD. Případná výplata 1,6 mld. USD zvýší celkové čerpání na 3,9 mld. USD; vyžaduje souhlas výkonné rady MMF a dostatečné finanční záruky dárců. MMF odhaduje mezery ve financování na 32–34 mld. USD v roce 2027 a 17 mld. USD v roce 2028. EU podle článku zvažuje dalších 45 mld. EUR finanční pomoci pro rok 2027. Nejde o schválenou výplatu; relevantní pro rozpočtové závazky EU a financování evropské bezpečnosti.",
+          "en": "Ukraine / IMF | According to Investing.com, Ukraine and the IMF reached a staff-level agreement on the second and third reviews of the four-year USD 8.1 billion EFF programme. A possible USD 1.6 billion disbursement would raise total payouts to USD 3.9 billion; it requires IMF Executive Board approval and adequate donor financing assurances. The IMF estimates funding gaps of USD 32–34 billion in 2027 and USD 17 billion in 2028. According to the article, the EU is considering a further EUR 45 billion in financial assistance for 2027. This is not an approved disbursement; relevant to EU budget commitments and European security financing."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-06T21:21:33Z"
+  "lastAttemptAtUtc": "2026-12-06T21:57:47Z"
 }
