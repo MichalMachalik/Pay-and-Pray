@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "06. 12. 2026 19:00 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny v Nasdaq.",
+  "updatedAtPrague": "06. 12. 2026 19:58 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny v Nasdaq; žádná nová cash seance.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101), zatímco 47,52 % je RSI_D > 50; publisher breadth je v nesouladu. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Další zásadní nové události s ověřeným původním časem nebyly potvrzeny; kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nedělní odraz bitcoinu na 45 707,20 USD ve 13:30 CET podle Investing.com je dílčí zmírnění tlaku na riziková aktiva, nikoli potvrzený obrat NDX; kontrola zpráv zůstává částečná.",
   "news": [
     {
       "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
@@ -74,6 +74,36 @@
       }
     },
     {
+      "eventKey": "bitcoin-rebound-investing-20261206-1230",
+      "title": "Bitcoin | Podle Investing.com dosáhl bitcoin 6. 12. ve 13:30 CET ceny 45 707,20 USD, podle metodiky poskytovatele +10,44 % za den, ale −23,08 % za posledních sedm dní. Jde o časově omezenou kotaci, nikoli aktuální cenu. Odraz po prudkém výprodeji je relevantní pro hodnotu bitcoinových aktiv společnosti Strategy (MSTR, člen NDX) a ochotu investorů nést riziko; dopad na pondělní kurz akcií není potvrzen.",
+      "publishedAtUtc": "2026-12-06T12:31:00Z",
+      "publishedAtPrague": "06. 12. 2026, 13:31",
+      "time": "06. 12. 2026, 13:31",
+      "importanceScore": 60,
+      "category": "market",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
+        },
+        {
+          "label": "Nasdaq – členství MSTR",
+          "url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Bitcoin | Podle Investing.com dosáhl bitcoin 6. 12. ve 13:30 CET ceny 45 707,20 USD, podle metodiky poskytovatele +10,44 % za den, ale −23,08 % za posledních sedm dní. Jde o časově omezenou kotaci, nikoli aktuální cenu. Odraz po prudkém výprodeji je relevantní pro hodnotu bitcoinových aktiv společnosti Strategy (MSTR, člen NDX) a ochotu investorů nést riziko; dopad na pondělní kurz akcií není potvrzen.",
+          "en": "Bitcoin | According to Investing.com, Bitcoin reached USD 45,707.20 at 13:30 CET on 6 December, up 10.44% on the day under the provider’s methodology but down 23.08% over the previous seven days. This is a time-specific quote, not the current price. The rebound after a sharp sell-off is relevant to the value of the Bitcoin holdings of Strategy (MSTR, an NDX constituent) and investor risk appetite; the impact on Monday’s share price is unconfirmed."
+        }
+      }
+    },
+    {
       "eventKey": "meta-australia-under16-compliance-20261206",
       "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
       "publishedAtUtc": "2026-12-06T06:08:00Z",
@@ -95,36 +125,6 @@
         "title": {
           "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
           "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
-        }
-      },
-      "kind": "new"
-    },
-    {
-      "eventKey": "openai-anthropic-pqc-migration-20261205",
-      "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
-      "publishedAtUtc": "2026-12-05T18:44:00Z",
-      "publishedAtPrague": "05. 12. 2026, 19:44",
-      "time": "05. 12. 2026, 19:44",
-      "importanceScore": 79,
-      "category": "corporate",
-      "source": "Reuters / Investing.com",
-      "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com Canada",
-          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
-          "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
         }
       },
       "kind": "new"
@@ -236,6 +236,30 @@
     }
   },
   "archive": [
+    {
+      "time": "06. 12. 2026 19:58 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k 4. 12. ověřeny. Bitcoin v 13:30 CET 45 707,20 USD (+10,44 % dle Investing.com). Makro 6/6 a Treasury 3/3 ověřeny. MA50 breadth 48,51 % (49/101) potvrzen; publisher používá nesprávný sloupec RSI_D. Updatery breadth a TOP10 nadále selhávají, hodnoty kapitalizací TOP10 částečně potvrzeny. NQ a futures ATH, RSI, oversold, FX a komodity nezávisle nepotvrzeny, kontrola zpráv částečná. Pages nedostupné při pokusu o ověření.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k 4. 12. ověřeny. Bitcoin v 13:30 CET 45 707,20 USD (+10,44 % dle Investing.com). Makro 6/6 a Treasury 3/3 ověřeny. MA50 breadth 48,51 % (49/101) potvrzen; publisher používá nesprávný sloupec RSI_D. Updatery breadth a TOP10 nadále selhávají, hodnoty kapitalizací TOP10 částečně potvrzeny. NQ a futures ATH, RSI, oversold, FX a komodity nezávisle nepotvrzeny, kontrola zpráv částečná. Pages nedostupné při pokusu o ověření.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) for 4 December verified. Bitcoin at 13:30 CET was USD 45,707.20 (+10.44% according to Investing.com). Macro 6/6 and Treasury 3/3 verified. MA50 breadth of 48.51% (49/101) confirmed; publisher uses the incorrect RSI_D column. Breadth and TOP10 updaters continue to fail; TOP10 market capitalization values partially confirmed. NQ and futures ATH, RSI, oversold, FX and commodities not independently confirmed; news coverage partial. Pages inaccessible during the verification attempt."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "StockCurry",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
+        }
+      ]
+    },
     {
       "time": "06. 12. 2026 19:00 CET",
       "summary": "NDX cash 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k 4. 12. ověřeny. NQ 26 937,75 b. (−2,60 %, Yahoo, 4. 12. 22:59 CET) ověřen samostatně. Makro 6/6, Treasury 3/3 ověřeny. MA50 breadth 48,51 % (49/101) potvrzen; publisher zaměňuje hodnotu s RSI_D > 50. Updatery breadth a TOP10 selhaly. RSI, oversold, futures ATH, kompletní FX, komodity a TOP10 nezávisle nepotvrzeny. Kontroly tržních bloků zastaralé; kontrola zpráv částečná, Pages nepotvrzeny.",
@@ -569,30 +593,6 @@
         {
           "label": "Cboe VXN",
           "url": "https://www.cboe.com/data/quotes/vxn/metrics/"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 05:02 CET",
-      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) přímo potvrzena; dashboard má nesprávnou hodnotu 47,52 % a updater selhává. Oficiální makro 6/6 a Treasury 3/3 ověřeny; NQ závěr potvrzen z Yahoo historických dat, kontrola futures zastaralá. RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages se nepodařilo načíst.",
-      "translations": {
-        "summary": {
-          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) přímo potvrzena; dashboard má nesprávnou hodnotu 47,52 % a updater selhává. Oficiální makro 6/6 a Treasury 3/3 ověřeny; NQ závěr potvrzen z Yahoo historických dat, kontrola futures zastaralá. RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages se nepodařilo načíst.",
-          "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% (49/101) directly confirmed; the dashboard has an incorrect 47.52% value and its updater is failing. All six official macro and all three Treasury references verified; NQ close confirmed from Yahoo historical data, futures check stale. RSI not recalculated, five-day return percentile unverified. News, FX, commodities and Top 10 reviews partial; Pages could not be loaded."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "SEC NVIDIA NT 10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-        },
-        {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
         }
       ]
     }
@@ -1617,7 +1617,7 @@
       "url": "https://www.reuters.com/business/feds-jefferson-says-ai-boosting-inflation-productivity-impact-possible-in-future-2026-11-19/"
     },
     {
-      "name": "Nasdaq – NDX členství a ceny 19. 11.",
+      "name": "Nasdaq – constituents",
       "url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
     },
     {
@@ -3243,13 +3243,17 @@
     {
       "name": "MarketWatch 6. 12.",
       "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
+    },
+    {
+      "name": "Investing.com Bitcoin 6. 12. 13:30 CET",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
     }
   ],
-  "reportAtUtc": "2026-12-06T18:00:37Z",
+  "reportAtUtc": "2026-12-06T18:58:17Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Další zásadní nové události s ověřeným původním časem nebyly potvrzeny; kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA's delayed quarterly filing, uncertainty over returns on AI investment and the upcoming FOMC decision weigh on sentiment. No further major new events with verified original publication times were confirmed; news coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nedělní odraz bitcoinu na 45 707,20 USD ve 13:30 CET podle Investing.com je dílčí zmírnění tlaku na riziková aktiva, nikoli potvrzený obrat NDX; kontrola zpráv zůstává částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA’s delayed quarterly filing, uncertainty over returns on AI investment and the upcoming FOMC decision weigh on sentiment. Sunday’s Bitcoin rebound to USD 45,707.20 at 13:30 CET according to Investing.com represents partial relief in pressure on risky assets, not a confirmed NDX reversal; news coverage remains partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
