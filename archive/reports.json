@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 11:59 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. znovu ověřeny; NQ není cash NDX. Meta: přibližně 1,536 mil. australských účtů osob mladších 16 let zablokováno (Reuters, 6. 12.); další zásadní novinka s ověřeným původním časem nepotvrzena. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Breadth updater selhává a jeho hodnota 47,52 % odpovídá sloupci RSI_D > 50, nikoli SMA50. Kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překračují časové limity dle statusu z 11:26 CET; RSI a percentil oversold nezávisle nepřepočteny. Zprávy, TOP10, FX a komodity částečně ověřeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. znovu ověřeny; NQ není cash NDX. Meta: přibližně 1,536 mil. australských účtů osob mladších 16 let zablokováno (Reuters, 6. 12.); další zásadní novinka s ověřeným původním časem nepotvrzena. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Breadth updater selhává a jeho hodnota 47,52 % odpovídá sloupci RSI_D > 50, nikoli SMA50. Kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překračují časové limity dle statusu z 11:26 CET; RSI a percentil oversold nezávisle nepřepočteny. Zprávy, TOP10, FX a komodity částečně ověřeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth of 48.51% (49/101) and NQ at 26,937.75 points (−2.60%) for 4 December reverified; NQ is not cash NDX. Meta: approximately 1.536 million Australian under-16 accounts blocked (Reuters, 6 December); no additional major story with verified original publication time confirmed. All six official macro and three Treasury references verified. The breadth updater fails and its 47.52% value corresponds to the RSI_D > 50 column, not SMA50. Futures, Top 10, markets, futures-ath, oversold and risk-model checks exceed their time limits according to the 11:26 CET status; RSI and oversold percentile not independently recalculated. News, Top 10, FX and commodities partially verified. Pages cannot be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "StockCurry MA50 breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
+        }
+      ]
+    },
+    {
       "time": "06. 12. 2026 11:01 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny. Bitcoin 6. 12. v 08:53 CET na 43 903 USD (−2,14 %); odhad nerealizované ztráty Strategy 26,8 mld. USD. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Breadth updater selhává, NQ a RSI nelze nezávisle obnovit z Yahoo; kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překračují limity dle statusu z 10:24 CET. Zprávy, TOP10, FX a komodity ověřeny částečně; percentil oversold nepřepočten. Pages se nepodařilo načíst.",
       "translations": {

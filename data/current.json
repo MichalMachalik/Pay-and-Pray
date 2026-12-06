@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 11:01 CET",
+  "updatedAtPrague": "06. 12. 2026 11:59 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % znovu ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. nezávisle potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná. Bitcoin 6. 12. v 08:53 CET podle Investing.com činil 43 903 USD (−2,14 %); přetrvává tlak na držitele kryptoměn, nejde o kotaci NDX.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota ohledně návratnosti investic do AI nadále zatěžují sentiment. Meta podle Reuters 6. 12. oznámila zablokování přístupu k přibližně 1,536 mil. australských účtů osob mladších 16 let; dopad na tržby nebyl vyčíslen. Další zásadní zpráva s ověřeným původním časem v tomto běhu nepotvrzena; kontrola zůstává částečná.",
   "news": [
     {
       "eventKey": "meta-australia-under16-compliance-20261206",
@@ -71,36 +71,6 @@
         "title": {
           "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
           "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
-        }
-      },
-      "kind": "new"
-    },
-    {
-      "eventKey": "foxconn-november-revenue-20261205",
-      "title": "Foxconn | Podle Investing.com vzrostly listopadové tržby tchajwanského výrobce elektroniky o 49,3 % meziročně na přibližně 1,2 bil. TWD (38,2 mld. USD), meziměsíčně klesly o 3,4 %. Za prvních 11 měsíců dosáhly 10,24 bil. TWD (+41,4 % y/y). Nejlépe se dařilo cloudovým a síťovým produktům díky poptávce po infrastruktuře AI; firma očekává silný mezikvartální i meziroční růst tržeb ve Q4 v souladu s očekáváním trhu, bez číselného konsenzu. Relevantní jako indikátor poptávky v dodavatelském řetězci NVIDIA, nikoli přímý údaj o tržbách NVIDIA.",
-      "publishedAtUtc": "2026-12-05T10:29:00Z",
-      "publishedAtPrague": "05. 12. 2026, 11:29",
-      "time": "05. 12. 2026, 11:29",
-      "importanceScore": 77,
-      "category": "corporate",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802"
-        },
-        {
-          "label": "Investing.com – čas CET",
-          "url": "https://pl.investing.com/news/company-news/przychody-foxconn-w-listopadzie-wzrosly-o-49-dzieki-popytowi-na-ai-1677981"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Foxconn | Podle Investing.com vzrostly listopadové tržby tchajwanského výrobce elektroniky o 49,3 % meziročně na přibližně 1,2 bil. TWD (38,2 mld. USD), meziměsíčně klesly o 3,4 %. Za prvních 11 měsíců dosáhly 10,24 bil. TWD (+41,4 % y/y). Nejlépe se dařilo cloudovým a síťovým produktům díky poptávce po infrastruktuře AI; firma očekává silný mezikvartální i meziroční růst tržeb ve Q4 v souladu s očekáváním trhu, bez číselného konsenzu. Relevantní jako indikátor poptávky v dodavatelském řetězci NVIDIA, nikoli přímý údaj o tržbách NVIDIA.",
-          "en": "Foxconn | According to Investing.com, the Taiwanese electronics manufacturer's November revenue rose 49.3% year on year to approximately TWD 1.2 trillion (USD 38.2 billion), down 3.4% month on month. Revenue for the first 11 months reached TWD 10.24 trillion (+41.4% y/y). Cloud and networking products performed best on demand for AI infrastructure; the company expects strong sequential and annual revenue growth in Q4, in line with market expectations, with no numerical consensus cited. Relevant as an indicator of demand in NVIDIA's supply chain, not a direct measure of NVIDIA revenue."
         }
       },
       "kind": "new"
@@ -2313,11 +2283,11 @@
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451"
     }
   ],
-  "reportAtUtc": "2026-12-06T10:01:40.937000Z",
+  "reportAtUtc": "2026-12-06T10:59:38Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná. Bitcoin 6. 12. v 08:53 CET podle Investing.com činil 43 903 USD (−2,14 %); přetrvává tlak na držitele kryptoměn, nejde o kotaci NDX.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%). NVIDIA's delayed 10-Q and material weaknesses in internal controls, together with uncertainty over AI investment returns, weigh on sentiment; NVIDIA says the weaknesses did not result in misstatements in previously issued financial statements. On 5 December Foxconn confirmed November revenue growth of 49.3% year on year, driven by demand for AI infrastructure, providing a counterweight to negative signals rather than evidence of an NDX reversal. On 6 December Meta reported blocking access to more than 1.5 million Australian accounts belonging to under-16s; the regulatory impact on revenue was not quantified. News review remains partial. According to Investing.com, Bitcoin stood at USD 43,903 (−2.14%) on 6 December at 08:53 CET; pressure on cryptocurrency holders persists, and this is not an NDX quote."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota ohledně návratnosti investic do AI nadále zatěžují sentiment. Meta podle Reuters 6. 12. oznámila zablokování přístupu k přibližně 1,536 mil. australských účtů osob mladších 16 let; dopad na tržby nebyl vyčíslen. Další zásadní zpráva s ověřeným původním časem v tomto běhu nepotvrzena; kontrola zůstává částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA’s delayed quarterly filing and uncertainty over returns on AI investment continue to weigh on sentiment. According to Reuters, Meta reported on 6 December that access to approximately 1.536 million Australian accounts belonging to under-16s had been blocked; the revenue impact was not quantified. No additional major story with a verified original publication time was confirmed in this run; the review remains partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
