@@ -91,32 +91,6 @@
       }
     },
     {
-      "eventKey": "italy-encryption-migration-acn-20261205",
-      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-      "publishedAtUtc": "2026-12-05T08:57:00Z",
-      "publishedAtPrague": "05. 12. 2026, 09:57",
-      "time": "05. 12. 2026, 09:57",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
-        }
-      }
-    },
-    {
       "eventKey": "stellantis-shareholder-support-filosa-20261205",
       "title": "Stellantis | Podle Investing.com s odkazem na Bloomberg tři největší akcionáři (Exor s podílem 15,5 %, rodina Peugeot a francouzská státní investiční banka Bpifrance) znovu podpořili generálního ředitele Antonia Filosu a jeho strategii do roku 2030. Filosa ve čtvrtek potvrdil cíl kladného cash flow v roce 2027; analytici zpochybňují návrat ke kladnému průmyslovému volnému cash flow kvůli rostoucím nákladům na suroviny a čipy. Akcie v listopadu dosáhly historického minima 3,09 EUR. Podpora akcionářů neznamená dosažení finančního cíle; relevantní pro riziko restrukturalizace evropské automobilky.",
       "publishedAtUtc": "2026-12-05T09:59:00Z",
@@ -143,6 +117,32 @@
         "title": {
           "cs": "Stellantis | Podle Investing.com s odkazem na Bloomberg tři největší akcionáři (Exor s podílem 15,5 %, rodina Peugeot a francouzská státní investiční banka Bpifrance) znovu podpořili generálního ředitele Antonia Filosu a jeho strategii do roku 2030. Filosa ve čtvrtek potvrdil cíl kladného cash flow v roce 2027; analytici zpochybňují návrat ke kladnému průmyslovému volnému cash flow kvůli rostoucím nákladům na suroviny a čipy. Akcie v listopadu dosáhly historického minima 3,09 EUR. Podpora akcionářů neznamená dosažení finančního cíle; relevantní pro riziko restrukturalizace evropské automobilky.",
           "en": "Stellantis | According to Investing.com, citing Bloomberg, the three largest shareholders (Exor with a 15.5% stake, the Peugeot family and French state-owned investment bank Bpifrance) reaffirmed their support for CEO Antonio Filosa and his strategy through 2030. On Thursday Filosa reaffirmed the target of positive cash flow in 2027; analysts question the return to positive industrial free cash flow because of rising raw material and chip costs. Shares reached an all-time low of EUR 3.09 in November. Shareholder support does not mean the financial target has been achieved; relevant to the European carmaker's restructuring risk."
+        }
+      }
+    },
+    {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
         }
       }
     },
@@ -205,5 +205,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-06T08:05:14.271Z"
+  "lastAttemptAtUtc": "2026-12-06T08:17:01Z"
 }
