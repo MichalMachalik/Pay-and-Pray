@@ -7,8 +7,8 @@
     "currencies": "https://tradingeconomics.com/currencies"
   },
   "timestampKind": "retrieval timestamp is separate from trading day",
-  "fetchedAtUtc": "2026-12-06T01:59:04.936272Z",
-  "fetchedAtPrague": "06. 12. 2026 02:59",
+  "fetchedAtUtc": "2026-12-06T03:05:41.177758Z",
+  "fetchedAtPrague": "06. 12. 2026 04:05",
   "quotes": [
     {
       "id": "WTI",
@@ -18,7 +18,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/commodity/crude-oil",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "Brent",
@@ -28,7 +28,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/commodity/brent-crude-oil",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "Natural Gas",
@@ -38,7 +38,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/commodity/natural-gas",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "Gasoline",
@@ -48,7 +48,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/commodity/gasoline",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "EU Gas",
@@ -58,7 +58,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/commodity/eu-natural-gas",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "Gold",
@@ -68,7 +68,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/commodity/gold",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "EUR/USD",
@@ -78,7 +78,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/euro-area/currency",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "EUR/CZK",
@@ -88,7 +88,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/eurczk:cur",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     },
     {
       "id": "USD/CZK",
@@ -98,7 +98,7 @@
       "quoteDate": "Dec/04",
       "quoteDateISO": "2026-12-04",
       "sourceUrl": "https://tradingeconomics.com/czech-republic/currency",
-      "fetchedAtUtc": "2026-12-06T01:59:04.936272Z"
+      "fetchedAtUtc": "2026-12-06T03:05:41.177758Z"
     }
   ]
 }
