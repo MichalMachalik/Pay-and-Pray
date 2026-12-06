@@ -121,32 +121,6 @@
       }
     },
     {
-      "eventKey": "italy-encryption-migration-acn-20261205",
-      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-      "publishedAtUtc": "2026-12-05T08:57:00Z",
-      "publishedAtPrague": "05. 12. 2026, 09:57",
-      "time": "05. 12. 2026, 09:57",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
-        }
-      }
-    },
-    {
       "eventKey": "iqm-proqure-fabriq-contract-20261205",
       "title": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
       "publishedAtUtc": "2026-12-05T09:00:00Z",
@@ -169,6 +143,32 @@
         "title": {
           "cs": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
           "en": "IQM Quantum Computers | The Finnish company was selected to lead the nine-member FabriQ consortium in the first phase of the UK's ProQure programme. The two-year contract to develop a programmable superconducting quantum testbed for error correction is worth approximately GBP 14 million including VAT for the entire consortium, with funds allocated according to work performed. IQM will recognize its as-yet unquantified share as other operating income as project costs are incurred. Relevant to the European quantum sector and development funding."
+        }
+      }
+    },
+    {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
         }
       }
     },
@@ -205,5 +205,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T23:58:33Z"
+  "lastAttemptAtUtc": "2026-12-06T00:19:40Z"
 }

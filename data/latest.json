@@ -46,6 +46,31 @@
       "kind": "new"
     },
     {
+      "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
+      "title": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+      "publishedAtUtc": "2026-12-05T12:33:00Z",
+      "publishedAtPrague": "05. 12. 2026, 13:33",
+      "time": "05. 12. 2026, 13:33",
+      "importanceScore": 73,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+          "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
+        }
+      }
+    },
+    {
       "eventKey": "foxconn-november-revenue-20261205",
       "title": "Foxconn | Podle Investing.com vzrostly listopadové tržby tchajwanského výrobce elektroniky o 49,3 % meziročně na přibližně 1,2 bil. TWD (38,2 mld. USD), meziměsíčně klesly o 3,4 %. Za prvních 11 měsíců dosáhly 10,24 bil. TWD (+41,4 % y/y). Nejlépe se dařilo cloudovým a síťovým produktům díky poptávce po infrastruktuře AI; firma očekává silný mezikvartální i meziroční růst tržeb ve Q4 v souladu s očekáváním trhu, bez číselného konsenzu. Relevantní jako indikátor poptávky v dodavatelském řetězci NVIDIA, nikoli přímý údaj o tržbách NVIDIA.",
       "publishedAtUtc": "2026-12-05T10:29:00Z",
@@ -74,31 +99,6 @@
         }
       },
       "kind": "new"
-    },
-    {
-      "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
-      "title": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
-      "publishedAtUtc": "2026-12-05T12:33:00Z",
-      "publishedAtPrague": "05. 12. 2026, 13:33",
-      "time": "05. 12. 2026, 13:33",
-      "importanceScore": 73,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
-          "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
-        }
-      }
     },
     {
       "eventKey": "bitcoin-weekend-selloff-20261205",
@@ -157,32 +157,6 @@
         "title": {
           "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
           "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
-        }
-      }
-    },
-    {
-      "eventKey": "alphabet-mozilla-p256-migration-20261204",
-      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-      "publishedAtUtc": "2026-12-05T00:02:00Z",
-      "publishedAtPrague": "05. 12. 2026, 01:02",
-      "time": "05. 12. 2026, 01:02",
-      "importanceScore": 73,
-      "category": "sector",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
         }
       }
     },
