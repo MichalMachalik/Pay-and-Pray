@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "06. 12. 2026 15:01 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny v Nasdaq a WSJ.",
+  "updatedAtPrague": "06. 12. 2026 15:59 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % znovu ověřeny v Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,8 +17,62 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota ohledně návratnosti investic do AI nadále zatěžují sentiment. Podle analýzy UBS zveřejněné Investing.com by normalizace návratnosti peněžních toků zvýšila ekonomické P/E globálního technologického sektoru z 21,2 na 33,8; jde o scénář, nikoli skutečnou valuaci NDX. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota návratnosti investic do AI zatěžují sentiment. Nedělní analýza upozorňuje na možnost opravy výkazů kvůli obchodům s Megaspeed; oprava není potvrzena. Reuters/Kyodo informují o záměru BOJ zvýšit sazbu na 1,50 %, nikoli o přijatém rozhodnutí. Kontrola zpráv je částečná.",
   "news": [
+    {
+      "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
+      "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX.",
+      "publishedAtUtc": "2026-12-06T10:58:00Z",
+      "publishedAtPrague": "06. 12. 2026, 11:58",
+      "time": "06. 12. 2026, 11:58",
+      "importanceScore": 85,
+      "category": "corporate",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX.",
+          "en": "NVIDIA | According to Investing.com analysis, prior financial statements may need to be restated over possible non-disclosure of dealings with Singapore cloud provider Megaspeed as related-party transactions. The company acknowledged material weaknesses in its internal financial controls but maintains they did not cause material misstatements; auditor PwC has not withdrawn its prior audit reports. The board is also investigating a former senior executive’s connection to a Super Micro Computer executive. A potential restatement could reveal the value of the transactions and increase regulatory risk; no restatement has yet been announced. According to the article, NVIDIA has lost approximately USD 2.4 trillion in market capitalization since early October. Relevant to NVDA and NDX valuation and risk premiums."
+        }
+      }
+    },
+    {
+      "eventKey": "boj-kyodo-rate-hike-plan-20261206",
+      "title": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
+      "publishedAtUtc": "2026-12-06T08:03:00Z",
+      "publishedAtPrague": "06. 12. 2026, 09:03",
+      "time": "06. 12. 2026, 09:03",
+      "importanceScore": 75,
+      "category": "macro",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
+          "en": "Japan | Reuters, citing Kyodo, reports that the Bank of Japan informed the government of its intention to raise its policy rate from 1.25% to 1.50% at the 17–18 December 2026 meeting. Neither the central bank nor the prime minister’s office immediately confirmed the report; no decision has been adopted. Some market participants expect rates of 1.75–2.00% by June 2027. Relevant to global yields, yen funding and technology equity risk premiums."
+        }
+      }
+    },
     {
       "eventKey": "meta-australia-under16-compliance-20261206",
       "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
@@ -41,6 +95,36 @@
         "title": {
           "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
           "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
+        }
+      },
+      "kind": "new"
+    },
+    {
+      "eventKey": "openai-anthropic-pqc-migration-20261205",
+      "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
+      "publishedAtUtc": "2026-12-05T18:44:00Z",
+      "publishedAtPrague": "05. 12. 2026, 19:44",
+      "time": "05. 12. 2026, 19:44",
+      "importanceScore": 79,
+      "category": "corporate",
+      "source": "Reuters / Investing.com",
+      "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com Canada",
+          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
+          "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
         }
       },
       "kind": "new"
@@ -73,36 +157,6 @@
         }
       },
       "ndxRelevant": true
-    },
-    {
-      "eventKey": "openai-anthropic-pqc-migration-20261205",
-      "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
-      "publishedAtUtc": "2026-12-05T18:44:00Z",
-      "publishedAtPrague": "05. 12. 2026, 19:44",
-      "time": "05. 12. 2026, 19:44",
-      "importanceScore": 79,
-      "category": "corporate",
-      "source": "Reuters / Investing.com",
-      "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com Canada",
-          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
-          "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
-        }
-      },
-      "kind": "new"
     },
     {
       "eventKey": "ubs-tech-valuation-cfroi-20261206",
@@ -182,6 +236,30 @@
     }
   },
   "archive": [
+    {
+      "time": "06. 12. 2026 15:59 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth of 48.51% (49/101) and NQ at 26,937.75 points (−2.60%) for 4 December verified. New analysis of NVIDIA restatement risk and Reuters/Kyodo report of the BOJ’s intention to raise rates to 1.50%. All six macro and three Treasury references verified; news review partial. Status at 15:18 CET: breadth and Top 10 failed; futures and other market checks exceeded freshness limits. RSI and oversold percentile not recalculated; FX, commodities and complete Top 10 not verified, Pages inaccessible for verification."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com NVIDIA",
+          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
+        },
+        {
+          "label": "Reuters / Investing.com BOJ",
+          "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
+        }
+      ]
+    },
     {
       "time": "06. 12. 2026 15:01 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %) k 4. 12. ověřen v Nasdaq a WSJ, VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) potvrzeny. UBS upozorňuje na riziko normalizace ziskovosti technologického sektoru. Oficiální makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Dle statusu z 14:25 CET selhaly breadth a TOP10; futures, markets, futures-ath, oversold a risk-model mimo časový limit. Yahoo nedostupné; NQ a RSI nezávisle nepotvrzeny, percentil oversold nepřepočten. FX, komodity a TOP10 neúplně ověřeny, Pages nepotvrzeny.",
@@ -517,72 +595,80 @@
           "en": "Weekend: NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% verified; updater still failing. All six macro and all three Treasury references verified. News review partial, Yahoo unavailable, futures and other market checks stale, RSI not recalculated, five-day return percentile unverified, FX, commodities and Top 10 not fully independently verified. No further major verified news."
         }
       }
-    },
-    {
-      "time": "06. 12. 2026 00:58 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. OpenAI a Anthropic urychlují migraci na postkvantovou kryptografii do první poloviny 2027. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně, Yahoo nedostupné, tržní kontroly zastaralé, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. OpenAI a Anthropic urychlují migraci na postkvantovou kryptografii do první poloviny 2027. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně, Yahoo nedostupné, tržní kontroly zastaralé, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
-          "en": "Weekend: NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. OpenAI and Anthropic are accelerating migration to post-quantum cryptography to the first half of 2027. All six macro references and three Treasury maturities verified; news review partial, Yahoo unavailable, market checks stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
-        }
-      }
     }
   ],
   "history": [
     {
-      "time": "2026-11-09",
-      "ndx": 27907.63
+      "time": "01. 12. 2026 07:01 CET",
+      "ndx": 27065.43
     },
     {
-      "time": "2026-11-10",
-      "ndx": 27740.8
+      "time": "01. 12. 2026 09:03 CET",
+      "ndx": 27065.43
     },
     {
-      "time": "2026-11-11",
-      "ndx": 28374.25
+      "time": "01. 12. 2026 12:02 CET",
+      "ndx": 27065.43
     },
     {
-      "time": "2026-11-12",
-      "ndx": 28289.19
+      "time": "01. 12. 2026 16:04 CET",
+      "ndx": 27385.41
     },
     {
-      "time": "2026-11-13",
-      "ndx": 27943.74
+      "time": "01. 12. 2026 17:03 CET",
+      "ndx": 27407.31
     },
     {
-      "time": "2026-11-16",
-      "ndx": 27197.15
+      "time": "01. 12. 2026 17:38 CET",
+      "ndx": 27358.04
     },
     {
-      "time": "2026-11-17 19:38:16 CET (intradenní cash)",
-      "ndx": 26906.6
+      "time": "01. 12. 2026 19:03 CET",
+      "ndx": 27441.16
     },
     {
-      "time": "2026-11-17 20:47:50 CET (intradenní cash)",
-      "ndx": 26853.25
+      "time": "01. 12. 2026 19:58 CET",
+      "ndx": 27444.48
     },
     {
-      "time": "2026-11-17 21:34:55 CET (intradenní cash)",
-      "ndx": 26904.41
+      "time": "01. 12. 2026 21:00 CET",
+      "ndx": 27517.34
     },
     {
-      "time": "2026-11-17",
-      "ndx": 27001.78
+      "time": "01. 12. 2026 22:04 CET",
+      "ndx": 27514.92
+    },
+    {
+      "time": "01. 12. 2026 22:08 CET",
+      "ndx": 27523.77
+    },
+    {
+      "time": "02. 12. 2026 17:57 CET",
+      "ndx": 27309.37
+    },
+    {
+      "time": "02. 12. 2026 19:02 CET",
+      "ndx": 27451.78
+    },
+    {
+      "time": "02. 12. 2026 20:02 CET",
+      "ndx": 27444.51
+    },
+    {
+      "time": "02. 12. 2026 22:00 CET",
+      "ndx": 27454.54
+    },
+    {
+      "time": "04. 12. 2026 16:55 CET",
+      "ndx": 26909.54
+    },
+    {
+      "time": "05. 12. 2026 22:57 CET",
+      "ndx": 26895.39
+    },
+    {
+      "time": "06. 12. 2026 00:00 CET",
+      "ndx": 26895.39
     },
     {
       "time": "18. 11. 2026 13:59 CET",
@@ -666,10 +752,6 @@
     },
     {
       "time": "19. 11. 2026 10:05 CET",
-      "ndx": 27116.26
-    },
-    {
-      "time": "2026-11-18",
       "ndx": 27116.26
     },
     {
@@ -821,6 +903,58 @@
       "ndx": 25028.98
     },
     {
+      "time": "2026-11-09",
+      "ndx": 27907.63
+    },
+    {
+      "time": "2026-11-10",
+      "ndx": 27740.8
+    },
+    {
+      "time": "2026-11-11",
+      "ndx": 28374.25
+    },
+    {
+      "time": "2026-11-12",
+      "ndx": 28289.19
+    },
+    {
+      "time": "2026-11-13",
+      "ndx": 27943.74
+    },
+    {
+      "time": "2026-11-16",
+      "ndx": 27197.15
+    },
+    {
+      "time": "2026-11-17",
+      "ndx": 27001.78
+    },
+    {
+      "time": "2026-11-17 19:38:16 CET (intradenní cash)",
+      "ndx": 26906.6
+    },
+    {
+      "time": "2026-11-17 20:47:50 CET (intradenní cash)",
+      "ndx": 26853.25
+    },
+    {
+      "time": "2026-11-17 21:34:55 CET (intradenní cash)",
+      "ndx": 26904.41
+    },
+    {
+      "time": "2026-11-18",
+      "ndx": 27116.26
+    },
+    {
+      "time": "2026-11-25",
+      "ndx": 26046.9
+    },
+    {
+      "time": "2026-11-30",
+      "ndx": 27065.43
+    },
+    {
       "time": "21. 11. 2026 00:01 CET",
       "ndx": 25028.98
     },
@@ -941,10 +1075,6 @@
       "ndx": 26010.82
     },
     {
-      "time": "2026-11-25",
-      "ndx": 26046.9
-    },
-    {
       "time": "27. 11. 2026 17:02 CET",
       "ndx": 26508.74
     },
@@ -987,82 +1117,6 @@
     {
       "time": "30. 11. 2026 22:03 CET",
       "ndx": 27065.43
-    },
-    {
-      "time": "2026-11-30",
-      "ndx": 27065.43
-    },
-    {
-      "time": "01. 12. 2026 07:01 CET",
-      "ndx": 27065.43
-    },
-    {
-      "time": "01. 12. 2026 09:03 CET",
-      "ndx": 27065.43
-    },
-    {
-      "time": "01. 12. 2026 12:02 CET",
-      "ndx": 27065.43
-    },
-    {
-      "time": "01. 12. 2026 16:04 CET",
-      "ndx": 27385.41
-    },
-    {
-      "time": "01. 12. 2026 17:03 CET",
-      "ndx": 27407.31
-    },
-    {
-      "time": "01. 12. 2026 17:38 CET",
-      "ndx": 27358.04
-    },
-    {
-      "time": "01. 12. 2026 19:03 CET",
-      "ndx": 27441.16
-    },
-    {
-      "time": "01. 12. 2026 19:58 CET",
-      "ndx": 27444.48
-    },
-    {
-      "time": "01. 12. 2026 21:00 CET",
-      "ndx": 27517.34
-    },
-    {
-      "time": "01. 12. 2026 22:04 CET",
-      "ndx": 27514.92
-    },
-    {
-      "time": "01. 12. 2026 22:08 CET",
-      "ndx": 27523.77
-    },
-    {
-      "time": "02. 12. 2026 17:57 CET",
-      "ndx": 27309.37
-    },
-    {
-      "time": "02. 12. 2026 19:02 CET",
-      "ndx": 27451.78
-    },
-    {
-      "time": "02. 12. 2026 20:02 CET",
-      "ndx": 27444.51
-    },
-    {
-      "time": "02. 12. 2026 22:00 CET",
-      "ndx": 27454.54
-    },
-    {
-      "time": "04. 12. 2026 16:55 CET",
-      "ndx": 26909.54
-    },
-    {
-      "time": "05. 12. 2026 22:57 CET",
-      "ndx": 26895.39
-    },
-    {
-      "time": "06. 12. 2026 00:00 CET",
-      "ndx": 26895.39
     }
   ],
   "sources": [
@@ -3177,13 +3231,21 @@
     {
       "name": "Investing.com Canada – UBS",
       "url": "https://ca.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-4997895"
+    },
+    {
+      "name": "Investing.com NVIDIA",
+      "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
+    },
+    {
+      "name": "Reuters BOJ",
+      "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
     }
   ],
-  "reportAtUtc": "2026-12-06T14:01:23Z",
+  "reportAtUtc": "2026-12-06T14:59:32Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota ohledně návratnosti investic do AI nadále zatěžují sentiment. Podle analýzy UBS zveřejněné Investing.com by normalizace návratnosti peněžních toků zvýšila ekonomické P/E globálního technologického sektoru z 21,2 na 33,8; jde o scénář, nikoli skutečnou valuaci NDX. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA's delayed quarterly filing and uncertainty over returns on AI investment continue to weigh on sentiment. According to UBS analysis published by Investing.com, normalization of cash flow returns would raise the global technology sector's economic P/E from 21.2 to 33.8; this is a scenario, not an actual NDX valuation. News review is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota návratnosti investic do AI zatěžují sentiment. Nedělní analýza upozorňuje na možnost opravy výkazů kvůli obchodům s Megaspeed; oprava není potvrzena. Reuters/Kyodo informují o záměru BOJ zvýšit sazbu na 1,50 %, nikoli o přijatém rozhodnutí. Kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA’s delayed quarterly filing and uncertainty over AI investment returns weigh on sentiment. Sunday analysis highlights the possibility of restating financial reports over Megaspeed dealings; a restatement is not confirmed. Reuters/Kyodo report the BOJ’s intention to raise rates to 1.50%, not an adopted decision. News review is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

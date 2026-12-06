@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 15:59 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth of 48.51% (49/101) and NQ at 26,937.75 points (−2.60%) for 4 December verified. New analysis of NVIDIA restatement risk and Reuters/Kyodo report of the BOJ’s intention to raise rates to 1.50%. All six macro and three Treasury references verified; news review partial. Status at 15:18 CET: breadth and Top 10 failed; futures and other market checks exceeded freshness limits. RSI and oversold percentile not recalculated; FX, commodities and complete Top 10 not verified, Pages inaccessible for verification."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com NVIDIA",
+          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
+        },
+        {
+          "label": "Reuters / Investing.com BOJ",
+          "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
+        }
+      ]
+    },
+    {
       "time": "06. 12. 2026 15:01 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %) k 4. 12. ověřen v Nasdaq a WSJ, VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) potvrzeny. UBS upozorňuje na riziko normalizace ziskovosti technologického sektoru. Oficiální makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Dle statusu z 14:25 CET selhaly breadth a TOP10; futures, markets, futures-ath, oversold a risk-model mimo časový limit. Yahoo nedostupné; NQ a RSI nezávisle nepotvrzeny, percentil oversold nepřepočten. FX, komodity a TOP10 neúplně ověřeny, Pages nepotvrzeny.",
       "translations": {
