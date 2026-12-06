@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 06:04 CET",
+  "updatedAtPrague": "06. 12. 2026 06:59 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -213,12 +213,12 @@
   },
   "archive": [
     {
-      "time": "06. 12. 2026 06:04 CET",
-      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater breadth stále selhává a zveřejněná hodnota 47,52 % odpovídá jinému sloupci. Makro 6/6 a Treasury 3/3 ověřeny, NQ závěr potvrzen z Yahoo historických dat. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nezávisle nepřepočteny. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+      "time": "06. 12. 2026 06:59 CET",
+      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater nadále selhává a zveřejněných 47,52 % je z jiného sloupce. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nepřepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; Pages nedostupné pro ověření.",
       "translations": {
         "summary": {
-          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater breadth stále selhává a zveřejněná hodnota 47,52 % odpovídá jinému sloupci. Makro 6/6 a Treasury 3/3 ověřeny, NQ závěr potvrzen z Yahoo historických dat. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nezávisle nepřepočteny. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
-          "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% (49/101) confirmed; the breadth updater is still failing and the published 47.52% value corresponds to a different column. All six macro and all three Treasury references verified, NQ close confirmed from Yahoo historical data. Futures and other market block checks are stale according to status.json; RSI and five-day return percentile not independently recalculated. News, FX, commodities and Top 10 reviews partial; Pages unavailable for verification."
+          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater nadále selhává a zveřejněných 47,52 % je z jiného sloupce. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nepřepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; Pages nedostupné pro ověření.",
+          "en": "Weekend: cash NDX 26,895.39 points (−2.59%) and VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% (49/101) confirmed; the updater continues to fail and the published 47.52% comes from a different column. All six macro and all three Treasury references and the NQ close of 26,937.75 points (−2.60%) verified. Futures and other market block checks are stale according to status.json; RSI and five-day return percentile not recalculated. News, FX, commodities and Top 10 partially verified; Pages unavailable for verification."
         }
       },
       "sourceLinks": [
@@ -231,8 +231,8 @@
           "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
         },
         {
-          "label": "Cboe VXN",
-          "url": "https://www.cboe.com/data/quotes/vxn/metrics/"
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
         }
       ]
     }
@@ -2849,7 +2849,7 @@
       "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     }
   ],
-  "reportAtUtc": "2026-12-06T05:04:19Z",
+  "reportAtUtc": "2026-12-06T05:59:32Z",
   "translations": {
     "driver": {
       "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. V tomto běhu nebyla nalezena další zásadní zpráva s ověřeným původním časem; kontrola zpráv zůstává částečná.",
