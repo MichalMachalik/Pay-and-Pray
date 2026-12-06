@@ -34,9 +34,9 @@
     "citadelNasdaqForwardPE": 19.1,
     "citadelNasdaqForwardPEAsOf": "2026-11-04",
     "citadelSource": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/november-the-setup-improves/?series=global-market-intelligence",
-    "vxnCheckedAtUtc": "2026-12-05T23:59:45.419678Z",
-    "treasuryCheckedAtUtc": "2026-12-05T23:59:45.419678Z",
-    "vxnRetrievedAtUtc": "2026-12-05T23:59:45.419678Z",
+    "vxnCheckedAtUtc": "2026-12-06T00:58:02.012694Z",
+    "treasuryCheckedAtUtc": "2026-12-06T00:58:02.012694Z",
+    "vxnRetrievedAtUtc": "2026-12-06T00:58:02.012694Z",
     "treasuryRetrievedAtUtc": "2026-12-04T02:06:03.557216Z",
     "vxnChangePercent": 14.63,
     "vxnPreviousClose": 26.46,
@@ -160,5 +160,5 @@
     ],
     "stalePolicy": "If VXN update is unavailable or older than 7 calendar days, keep the report's last authored scenario and display a stale-data warning. Never relabel an old VXN figure as current."
   },
-  "checkedAtUtc": "2026-12-05T23:59:45.419678Z"
+  "checkedAtUtc": "2026-12-06T00:58:02.012694Z"
 }
