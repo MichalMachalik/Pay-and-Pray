@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 21:01 CET",
+  "updatedAtPrague": "06. 12. 2026 22:05 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny v Nasdaq; žádná nová cash seance.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101), zatímco 47,52 % je RSI_D > 50; publisher breadth je v nesouladu. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nebyla nalezena další zásadní událost s ověřeným původním časem publikace; kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nové analytické články bez jednoznačně ověřeného původního času publikace nebyly zařazeny; kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
@@ -236,6 +236,30 @@
     }
   },
   "archive": [
+    {
+      "time": "06. 12. 2026 22:05 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ=F 26 937,75 (−2,60 %, 22:59 CET) k 4. 12. ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové analytické články bez jednoznačně ověřeného časového pásma nezařazeny; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ=F 26 937,75 (−2,60 %, 22:59 CET) k 4. 12. ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové analytické články bez jednoznačně ověřeného časového pásma nezařazeny; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth at 48.51% (49/101) and NQ=F at 26,937.75 (−2.60%, 22:59 CET) for 4 December verified; all six macro and all three Treasury references verified. New analytical articles without an unambiguously verified time zone were excluded; news coverage is partial. Breadth and TOP10 updaters are failing; RSI, oversold, futures ATH and complete FX/commodities and TOP10 not independently confirmed. Pages unavailable for verification."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "StockCurry",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ]
+    },
     {
       "time": "06. 12. 2026 21:01 CET",
       "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ=F 26 937,75 (−2,60 %, 22:59 CET) k 4. 12. ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Bez nových zásadních událostí s ověřeným původním časem; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages při kontrole nedostupné.",
@@ -555,30 +579,6 @@
         "summary": {
           "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. potvrzeny nezávislými zdroji. Publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a updater breadth selhal. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly tržních bloků publisheru z 07:24 CET jsou v limitu 55 min, kromě futures s limitem 5 min; RSI a percentil oversold nebyly nezávisle přepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; veřejné Pages nelze ověřit.",
           "en": "Weekend: cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December confirmed by independent sources. The publisher still reports 47.52% from the RSI_D > 50 column and the breadth updater failed. All six macro and all three Treasury references and the NQ close of 26,937.75 points (−2.60%) verified. The publisher's market block checks at 07:24 CET are within the 55-minute limit, except futures with a five-minute limit; RSI and the oversold percentile were not independently recalculated. News, FX, commodities and Top 10 partially verified; public Pages could not be verified."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Investing.com VXN",
-          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 06:59 CET",
-      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater nadále selhává a zveřejněných 47,52 % je z jiného sloupce. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nepřepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; Pages nedostupné pro ověření.",
-      "translations": {
-        "summary": {
-          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater nadále selhává a zveřejněných 47,52 % je z jiného sloupce. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nepřepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; Pages nedostupné pro ověření.",
-          "en": "Weekend: cash NDX 26,895.39 points (−2.59%) and VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% (49/101) confirmed; the updater continues to fail and the published 47.52% comes from a different column. All six macro and all three Treasury references and the NQ close of 26,937.75 points (−2.60%) verified. Futures and other market block checks are stale according to status.json; RSI and five-day return percentile not recalculated. News, FX, commodities and Top 10 partially verified; Pages unavailable for verification."
         }
       },
       "sourceLinks": [
@@ -3249,11 +3249,11 @@
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
     }
   ],
-  "reportAtUtc": "2026-12-06T20:01:32Z",
+  "reportAtUtc": "2026-12-06T21:05:49Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nebyla nalezena další zásadní událost s ověřeným původním časem publikace; kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA’s delayed quarterly filing, uncertainty over returns on AI investment and the upcoming FOMC decision weigh on sentiment. No further major event with a verified original publication time was found; news coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nové analytické články bez jednoznačně ověřeného původního času publikace nebyly zařazeny; kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA’s delayed quarterly filing, uncertainty over returns on AI investment and the upcoming FOMC decision weigh on sentiment. New analytical articles without an unambiguously verified original publication time were excluded; news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

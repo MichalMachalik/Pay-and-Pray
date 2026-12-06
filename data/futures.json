@@ -6,11 +6,11 @@
   "sourceUrl": "https://finance.yahoo.com/quote/NQ=F/",
   "quoteField": "regularMarketPrice",
   "price": 26937.75,
-  "changePercent": -2.6,
+  "changePercent": 0.0,
   "quotedAtUtc": "2026-12-04T21:59:59Z",
   "quotedAtPrague": "04. 12. 2026 22:59",
-  "fetchedAtUtc": "2026-12-06T20:20:11.184961Z",
-  "checkedAtUtc": "2026-12-06T20:20:11.184961Z",
+  "fetchedAtUtc": "2026-12-06T21:07:04.674193Z",
+  "checkedAtUtc": "2026-12-06T21:07:04.674193Z",
   "quoteStatus": "stale",
   "delayed": true
 }
