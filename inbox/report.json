@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 02:58 CET",
+  "updatedAtPrague": "06. 12. 2026 04:05 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. ověřena ve sloupci > SMA50 StockCurry; publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a přezkum souladu vybraných dodávek regulovaných produktů na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a přezkum souladu vybraných dodávek regulovaných produktů na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Bitcoin po výprodeji část ztrát smazal; nejde o pohyb zavřeného NDX. Kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
@@ -106,7 +106,7 @@
     },
     {
       "eventKey": "bitcoin-weekend-selloff-20261205",
-      "title": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu.",
+      "title": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %).",
       "publishedAtUtc": "2026-12-05T13:15:00Z",
       "publishedAtPrague": "05. 12. 2026, 14:15",
       "time": "05. 12. 2026, 14:15",
@@ -124,8 +124,8 @@
           "url": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949"
         },
         {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/bitcoin-down-138-41399"
+          "label": "Investing.com – následná kotace / subsequent quote",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
         }
       ],
       "publicationTimeVerified": true,
@@ -133,8 +133,8 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu.",
-          "en": "Bitcoin | Reuters reports a decline of approximately 13.8% to USD 41,399.77 on 5 December at 14:05 CET. Relevant to risk sentiment in technology and exposure of companies holding cryptocurrencies; this is neither an NDX quote nor evidence of an index move while the market is closed."
+          "cs": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %).",
+          "en": "Bitcoin | Reuters reports a decline of approximately 13.8% to USD 41,399.77 on 5 December at 14:05 CET. Relevant to risk sentiment in technology and exposure of companies holding cryptocurrencies; this is neither an NDX quote nor evidence of an index move while the market is closed. According to Investing.com, Bitcoin subsequently recovered part of its losses and stood at USD 43,497 (−5.5%) on 5 December at 23:40 CET."
         }
       }
     },
@@ -213,28 +213,28 @@
   },
   "archive": [
     {
-      "time": "06. 12. 2026 02:58 CET",
-      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. SEC potvrzuje také přezkum vybraných dodávek NVIDIA na Tchaj-wanu. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+      "time": "06. 12. 2026 04:05 CET",
+      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. Bitcoin 43 497 USD (−5,5 %) dne 5. 12. ve 23:40 CET po částečném zotavení. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. Bitcoin 43 497 USD (−5,5 %) dne 5. 12. ve 23:40 CET po částečném zotavení. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+          "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. Bitcoin USD 43,497 (−5.5%) on 5 December at 23:40 CET after a partial recovery. MA50 breadth of 48.51% (49/101) verified; updater still failing. All six macro and all three Treasury references and NQ close verified; futures and other market checks stale, RSI not recalculated, five-day return percentile unverified. News, FX, commodities and Top 10 reviews partial; Pages unavailable for verification."
+        }
+      },
       "sourceLinks": [
         {
           "label": "Nasdaq NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "SEC NVIDIA 12b-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-        },
-        {
           "label": "StockCurry breadth",
           "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com – Bitcoin",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
         }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. SEC potvrzuje také přezkum vybraných dodávek NVIDIA na Tchaj-wanu. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
-          "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. The SEC filing also confirms a review of selected NVIDIA shipments in Taiwan. MA50 breadth of 48.51% (49/101) verified; updater still failing. All six macro and all three Treasury references and NQ close verified; futures and other market checks stale, RSI not recalculated, five-day return percentile unverified. News, FX, commodities and Top 10 reviews partial; Pages unavailable for verification."
-        }
-      }
+      ]
     }
   ],
   "history": [
@@ -2831,13 +2831,17 @@
     {
       "name": "Reuters / Investing.com Canada",
       "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
+    },
+    {
+      "name": "Investing.com – Bitcoin",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
     }
   ],
-  "reportAtUtc": "2026-12-06T01:58:06Z",
+  "reportAtUtc": "2026-12-06T03:05:11Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a přezkum souladu vybraných dodávek regulovaných produktů na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and review of selected shipments of controlled products in Taiwan for compliance with US regulations, together with uncertainty over AI investment returns, weigh on sentiment. No further major news with verified original publication time; news review partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a přezkum souladu vybraných dodávek regulovaných produktů na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Bitcoin po výprodeji část ztrát smazal; nejde o pohyb zavřeného NDX. Kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and review of selected shipments of controlled products in Taiwan for compliance with US regulations, together with uncertainty over AI investment returns, weigh on sentiment. Bitcoin recovered part of its losses after the sell-off; this is not a move in the closed NDX market. News review partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
