@@ -5,35 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
-      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-      "publishedAtUtc": "2026-12-06T03:44:00Z",
-      "publishedAtPrague": "06. 12. 2026, 04:44",
-      "time": "06. 12. 2026, 04:44",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
-      "sourceLinks": [
-        {
-          "label": "Investing.com UK",
-          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
-        }
-      },
-      "euRelevant": true
-    },
-    {
       "eventKey": "italy-energy-bill-relief-2-5bn-20261205",
       "title": "Itálie | Premiérka Giorgia Meloni 5. 12. oznámila přípravu nového opatření na snížení účtů za elektřinu v objemu přibližně 2,5 mld. EUR, které má pomoci domácnostem s vysokými náklady na energie a má být připraveno během několika týdnů. Jde o připravovaný dekret, nikoli schválené opatření. Meloni také očekává větší prostor pro výdaje po případném ukončení unijního postupu při nadměrném schodku v roce 2027. Relevantní pro italskou fiskální politiku, spotřebu domácností a energetický sektor.",
       "publishedAtUtc": "2026-12-05T21:13:00Z",
@@ -62,9 +33,38 @@
           "en": "Italy | On 5 December, Prime Minister Giorgia Meloni announced work on a new measure to reduce electricity bills worth approximately EUR 2.5 billion, intended to help households with high energy costs and expected to be ready within a few weeks. This is a draft decree, not an approved measure. Meloni also expects more fiscal room if the EU's excessive deficit procedure is ended in 2027. Relevant to Italian fiscal policy, household consumption and the energy sector."
         }
       }
+    },
+    {
+      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
+      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+      "publishedAtUtc": "2026-12-06T03:44:00Z",
+      "publishedAtPrague": "06. 12. 2026, 04:44",
+      "time": "06. 12. 2026, 04:44",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
+      "sourceLinks": [
+        {
+          "label": "Investing.com UK",
+          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
+        },
+        {
+          "label": "Investing.com Canada",
+          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
+        }
+      },
+      "euRelevant": true
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-06T20:18:29Z"
+  "lastAttemptAtUtc": "2026-12-06T21:05:49Z"
 }
