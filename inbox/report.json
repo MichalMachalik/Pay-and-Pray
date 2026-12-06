@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 00:58 CET",
+  "updatedAtPrague": "06. 12. 2026 01:55 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. ověřena ve sloupci > SMA50 StockCurry; publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI zatěžují sentiment. OpenAI a Anthropic urychlují přechod na postkvantové šifrování do první poloviny roku 2027; konkrétní finanční dopad není vyčíslen. Kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI zatěžují sentiment. Reuters 5. 12. potvrdil urychlení přechodu OpenAI a Anthropic na postkvantové šifrování do první poloviny roku 2027; konkrétní finanční dopad není vyčíslen. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
@@ -28,8 +28,12 @@
       "importanceScore": 79,
       "category": "corporate",
       "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
+      "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642",
       "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com Canada",
+          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
+        },
         {
           "label": "Reuters / Investing.com",
           "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
@@ -101,40 +105,6 @@
       }
     },
     {
-      "eventKey": "nvda-house-transcript-release-20261204",
-      "title": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
-      "publishedAtUtc": "2026-12-05T00:00:00Z",
-      "publishedAtPrague": "05. 12. 2026, 01:00",
-      "time": "05. 12. 2026, 01:00",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
-        },
-        {
-          "label": "US House Foreign Affairs Committee",
-          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
-        },
-        {
-          "label": "Reuters – takeaways",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
-          "en": "NVIDIA | On 4 December two US House committees released the transcript of the CEO's 1 December testimony. Huang acknowledged smuggling and evidence of chip diversion in a case involving Super Micro, but maintains that NVIDIA complied with export-control laws. The committee chairs called for export-control legislation to be passed by year-end. This is further evidence of regulatory risk to chip supply and company management, not a newly enacted restriction. In a follow-up analysis, Reuters added that Huang routinely deleted messages and could not recall whether he had deleted communications with the US president or commerce secretary; this adds uncertainty about oversight and recordkeeping, not evidence of a legal violation."
-        }
-      }
-    },
-    {
       "eventKey": "tsmc-arizona-investment-clarification-20261205",
       "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
       "publishedAtUtc": "2026-12-05T01:46:00Z",
@@ -191,32 +161,6 @@
         "title": {
           "cs": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu.",
           "en": "Bitcoin | Reuters reports a decline of approximately 13.8% to USD 41,399.77 on 5 December at 14:05 CET. Relevant to risk sentiment in technology and exposure of companies holding cryptocurrencies; this is neither an NDX quote nor evidence of an index move while the market is closed."
-        }
-      }
-    },
-    {
-      "eventKey": "alphabet-mozilla-p256-migration-20261204",
-      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-      "publishedAtUtc": "2026-12-05T00:02:00Z",
-      "publishedAtPrague": "05. 12. 2026, 01:02",
-      "time": "05. 12. 2026, 01:02",
-      "importanceScore": 73,
-      "category": "sector",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
         }
       }
     },
@@ -295,8 +239,8 @@
   },
   "archive": [
     {
-      "time": "06. 12. 2026 00:58 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. OpenAI a Anthropic urychlují migraci na postkvantovou kryptografii do první poloviny 2027. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně, Yahoo nedostupné, tržní kontroly zastaralé, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+      "time": "06. 12. 2026 01:55 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % ověřena, updater stále selhává. Makro 6/6 a Treasury 3/3 ověřeny. Zprávy částečně, Yahoo nedostupné, kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen, FX, komodity a TOP10 neúplně nezávisle ověřeny. Bez další zásadní ověřené novinky.",
       "sourceLinks": [
         {
           "label": "Nasdaq NDX",
@@ -307,14 +251,14 @@
           "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
         },
         {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+          "label": "Reuters / Investing.com Canada",
+          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. OpenAI a Anthropic urychlují migraci na postkvantovou kryptografii do první poloviny 2027. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně, Yahoo nedostupné, tržní kontroly zastaralé, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
-          "en": "Weekend: NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. OpenAI and Anthropic are accelerating migration to post-quantum cryptography to the first half of 2027. All six macro references and three Treasury maturities verified; news review partial, Yahoo unavailable, market checks stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % ověřena, updater stále selhává. Makro 6/6 a Treasury 3/3 ověřeny. Zprávy částečně, Yahoo nedostupné, kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen, FX, komodity a TOP10 neúplně nezávisle ověřeny. Bez další zásadní ověřené novinky.",
+          "en": "Weekend: NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% verified; updater still failing. All six macro and all three Treasury references verified. News review partial, Yahoo unavailable, futures and other market checks stale, RSI not recalculated, five-day return percentile unverified, FX, commodities and Top 10 not fully independently verified. No further major verified news."
         }
       }
     }
@@ -2909,13 +2853,17 @@
     {
       "name": "Reuters / Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+    },
+    {
+      "name": "Reuters / Investing.com Canada",
+      "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
     }
   ],
-  "reportAtUtc": "2026-12-05T23:58:33Z",
+  "reportAtUtc": "2026-12-06T00:55:51Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI zatěžují sentiment. OpenAI a Anthropic urychlují přechod na postkvantové šifrování do první poloviny roku 2027; konkrétní finanční dopad není vyčíslen. Kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty over AI investment returns weigh on sentiment. OpenAI and Anthropic are accelerating the transition to post-quantum encryption to the first half of 2027; the specific financial impact is not quantified. News review partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI zatěžují sentiment. Reuters 5. 12. potvrdil urychlení přechodu OpenAI a Anthropic na postkvantové šifrování do první poloviny roku 2027; konkrétní finanční dopad není vyčíslen. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty over AI investment returns weigh on sentiment. On 5 December Reuters confirmed that OpenAI and Anthropic are accelerating the transition to post-quantum encryption to the first half of 2027; the specific financial impact is not quantified. No further major news with verified original publication time; news review partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
