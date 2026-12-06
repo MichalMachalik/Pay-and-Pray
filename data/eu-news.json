@@ -65,32 +65,6 @@
       }
     },
     {
-      "eventKey": "belgium-budget-coalition-talks-20261205",
-      "title": "Belgie | Premiér svolal koaliční jednání o rozpočtu na 7. 12. ve 14:00 CET; dohodu chce do 31. 12. Podle Reuters požaduje úspory 10 mld. EUR, zatímco socialisté chtějí vyšší zdanění majetku místo části škrtů ve zdravotnictví a sociální oblasti. Evropská komise očekává deficit za rok 2026 ve výši 5,2 % HDP. Rozpočet není schválen; relevantní pro fiskální riziko a belgické státní dluhopisy.",
-      "publishedAtUtc": "2026-12-05T11:24:00Z",
-      "publishedAtPrague": "05. 12. 2026, 12:24",
-      "time": "05. 12. 2026, 12:24",
-      "importanceScore": 75,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Belgie | Premiér svolal koaliční jednání o rozpočtu na 7. 12. ve 14:00 CET; dohodu chce do 31. 12. Podle Reuters požaduje úspory 10 mld. EUR, zatímco socialisté chtějí vyšší zdanění majetku místo části škrtů ve zdravotnictví a sociální oblasti. Evropská komise očekává deficit za rok 2026 ve výši 5,2 % HDP. Rozpočet není schválen; relevantní pro fiskální riziko a belgické státní dluhopisy.",
-          "en": "Belgium | The prime minister called coalition budget talks for 7 December at 14:00 CET and seeks an agreement by 31 December. According to Reuters, he seeks EUR 10 billion in savings, while the socialists want higher wealth taxes instead of some healthcare and welfare cuts. The European Commission forecasts a 2026 deficit of 5.2% of GDP. The budget has not been approved; relevant to fiscal risk and Belgian government bonds."
-        }
-      }
-    },
-    {
       "eventKey": "france-china-economic-dialogue-20261205",
       "title": "Francie / Čína | Podle Investing.com s odkazem na agenturu Xinhua se čínský vicepremiér He Lifeng a francouzský ministr financí Roland Lescure při videohovoru 5. 12. na žádost Francie dohodli na prohloubení hospodářské a finanční spolupráce. Obě strany chtějí rozvíjet dialog a obchodní vztahy; Peking zdůraznil také vztahy Číny s EU. Nebyla oznámena konkrétní obchodní dohoda, celní změna ani investiční částka. Relevantní pro obchodní vztahy EU s Čínou a evropské exportéry.",
       "publishedAtUtc": "2026-12-05T12:22:00Z",
@@ -123,5 +97,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-06T11:19:07Z"
+  "lastAttemptAtUtc": "2026-12-06T11:56:33Z"
 }

@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 12:56 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. ověřeny ve WSJ, Investing.com a StockCurry. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Bez další zásadní novinky s potvrzeným původním časem; kontrola částečná. Breadth updater selhává a jeho hodnota 47,52 % odpovídá sloupci RSI_D > 50, nikoli SMA50. TOP10 updater selhal při načítání tabulky; podle statusu z 12:20 CET jsou futures, markets, futures-ath, oversold a risk-model mimo časový limit. Yahoo a Pages nebylo možné načíst; NQ, RSI, percentil oversold, FX, komodity a úplný TOP10 nebyly nezávisle znovu ověřeny.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. ověřeny ve WSJ, Investing.com a StockCurry. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Bez další zásadní novinky s potvrzeným původním časem; kontrola částečná. Breadth updater selhává a jeho hodnota 47,52 % odpovídá sloupci RSI_D > 50, nikoli SMA50. TOP10 updater selhal při načítání tabulky; podle statusu z 12:20 CET jsou futures, markets, futures-ath, oversold a risk-model mimo časový limit. Yahoo a Pages nebylo možné načíst; NQ, RSI, percentil oversold, FX, komodity a úplný TOP10 nebyly nezávisle znovu ověřeny.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December were verified through WSJ, Investing.com and StockCurry. All six official macro and three Treasury references verified. No additional major story with confirmed original publication time; review partial. The breadth updater fails and its 47.52% value corresponds to the RSI_D > 50 column, not SMA50. The Top 10 updater failed to load the table; according to the 12:20 CET status, futures, markets, futures-ath, oversold and risk-model checks exceed their time limits. Yahoo and Pages could not be loaded; NQ, RSI, oversold percentile, FX, commodities and the complete Top 10 were not independently reverified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "StockCurry MA50 breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ]
+    },
+    {
       "time": "06. 12. 2026 11:59 CET",
       "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. znovu ověřeny; NQ není cash NDX. Meta: přibližně 1,536 mil. australských účtů osob mladších 16 let zablokováno (Reuters, 6. 12.); další zásadní novinka s ověřeným původním časem nepotvrzena. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Breadth updater selhává a jeho hodnota 47,52 % odpovídá sloupci RSI_D > 50, nikoli SMA50. Kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překračují časové limity dle statusu z 11:26 CET; RSI a percentil oversold nezávisle nepřepočteny. Zprávy, TOP10, FX a komodity částečně ověřeny. Pages nelze načíst.",
       "translations": {
