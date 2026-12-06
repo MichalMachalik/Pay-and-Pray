@@ -46,36 +46,6 @@
       "kind": "new"
     },
     {
-      "eventKey": "openai-anthropic-pqc-migration-20261205",
-      "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
-      "publishedAtUtc": "2026-12-05T18:44:00Z",
-      "publishedAtPrague": "05. 12. 2026, 19:44",
-      "time": "05. 12. 2026, 19:44",
-      "importanceScore": 79,
-      "category": "corporate",
-      "source": "Reuters / Investing.com",
-      "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com Canada",
-          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
-          "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
-        }
-      },
-      "kind": "new"
-    },
-    {
       "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
       "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
       "publishedAtUtc": "2026-12-06T03:44:00Z",
@@ -105,38 +75,34 @@
       "ndxRelevant": true
     },
     {
-      "eventKey": "bitcoin-weekend-selloff-20261205",
-      "title": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %). Podle Investing.com klesl Bitcoin v sobotu až na 40 782 USD a 6. 12. v 08:53 CET se obchodoval za 43 903 USD (−2,14 %); tlak na držitele kryptoměn a těžaře přetrvává. U společnosti Strategy (MSTR) médium odhaduje nerealizovanou ztrátu 26,8 mld. USD z držby 852 500 BTC; nejde o potvrzenou realizovanou ztrátu.",
-      "publishedAtUtc": "2026-12-05T13:15:00Z",
-      "publishedAtPrague": "05. 12. 2026, 14:15",
-      "time": "05. 12. 2026, 14:15",
-      "importanceScore": 65,
-      "category": "market",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
+      "eventKey": "openai-anthropic-pqc-migration-20261205",
+      "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
+      "publishedAtUtc": "2026-12-05T18:44:00Z",
+      "publishedAtPrague": "05. 12. 2026, 19:44",
+      "time": "05. 12. 2026, 19:44",
+      "importanceScore": 79,
+      "category": "corporate",
+      "source": "Reuters / Investing.com",
+      "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/"
+          "label": "Reuters / Investing.com Canada",
+          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
         },
         {
-          "label": "Investing.com – následná kotace / subsequent quote",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
-        },
-        {
-          "label": "Investing.com – aktualizace 6. 12.",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451"
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
         }
       ],
-      "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new",
+      "publicationTimeVerified": true,
       "translations": {
         "title": {
-          "cs": "Bitcoin | Reuters uvádí pokles o přibližně 13,8 % na 41 399,77 USD dne 5. 12. ve 14:05 CET. Relevantní pro rizikovou náladu v technologickém sektoru a expozici společností držících kryptoměny; nejde o kotaci NDX ani důkaz pohybu indexu při zavřeném trhu. Podle Investing.com následně Bitcoin část ztrát smazal a 5. 12. ve 23:40 CET činil 43 497 USD (−5,5 %). Podle Investing.com klesl Bitcoin v sobotu až na 40 782 USD a 6. 12. v 08:53 CET se obchodoval za 43 903 USD (−2,14 %); tlak na držitele kryptoměn a těžaře přetrvává. U společnosti Strategy (MSTR) médium odhaduje nerealizovanou ztrátu 26,8 mld. USD z držby 852 500 BTC; nejde o potvrzenou realizovanou ztrátu.",
-          "en": "Bitcoin | Reuters reports a decline of approximately 13.8% to USD 41,399.77 on 5 December at 14:05 CET. Relevant to risk sentiment in technology and exposure of companies holding cryptocurrencies; this is neither an NDX quote nor evidence of an index move while the market is closed. According to Investing.com, Bitcoin subsequently recovered part of its losses and stood at USD 43,497 (−5.5%) on 5 December at 23:40 CET. According to Investing.com, Bitcoin fell as low as USD 40,782 on Saturday and traded at USD 43,903 (−2.14%) on 6 December at 08:53 CET; pressure on cryptocurrency holders and miners persists. The outlet estimates an unrealized loss of USD 26.8 billion on Strategy's (MSTR) holdings of 852,500 BTC; this is not a confirmed realized loss."
+          "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
+          "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
         }
-      }
+      },
+      "kind": "new"
     }
   ],
   "leaders": [
