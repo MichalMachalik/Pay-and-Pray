@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 09:05 CET",
+  "updatedAtPrague": "06. 12. 2026 10:03 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % znovu ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. ověřena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná.",
   "news": [
     {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
@@ -45,6 +45,32 @@
         "title": {
           "cs": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
           "en": "OpenAI / Anthropic | According to Reuters, after identifying weaknesses in some existing cryptographic systems while testing unreleased models, both companies will accelerate their own systems' migration to post-quantum standards to the first half of 2027, with critical systems migrating earlier. They are strengthening safeguards for internal and commercial models and restricting access to research findings. The companies say the findings pose no immediate threat to the public and do not affect NIST post-quantum standards. Relevant to security costs and demand for cybersecurity among technology companies; no documented financial impact on NDX."
+        }
+      },
+      "kind": "new"
+    },
+    {
+      "eventKey": "meta-australia-under16-compliance-20261206",
+      "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
+      "publishedAtUtc": "2026-12-06T06:08:00Z",
+      "publishedAtPrague": "06. 12. 2026, 07:08",
+      "time": "06. 12. 2026, 07:08",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
+          "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
         }
       },
       "kind": "new"
@@ -137,32 +163,6 @@
           "en": "Bitcoin | Reuters reports a decline of approximately 13.8% to USD 41,399.77 on 5 December at 14:05 CET. Relevant to risk sentiment in technology and exposure of companies holding cryptocurrencies; this is neither an NDX quote nor evidence of an index move while the market is closed. According to Investing.com, Bitcoin subsequently recovered part of its losses and stood at USD 43,497 (−5.5%) on 5 December at 23:40 CET."
         }
       }
-    },
-    {
-      "eventKey": "italy-encryption-migration-acn-20261205",
-      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
-      "publishedAtUtc": "2026-12-05T08:57:00Z",
-      "publishedAtPrague": "05. 12. 2026, 09:57",
-      "time": "05. 12. 2026, 09:57",
-      "importanceScore": 60,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
-          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions. For Nasdaq-100, this represents potential investment in security and cloud services."
-        }
-      }
     }
   ],
   "leaders": [
@@ -213,12 +213,12 @@
   },
   "archive": [
     {
-      "time": "06. 12. 2026 09:05 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny; soubor breadth nadále chybně uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. NQ závěr 26 937,75 b. (−2,60 %) ověřen samostatně. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Zprávy, TOP10, FX a komodity ověřeny částečně, RSI a percentil oversold nebyly nezávisle přepočteny. Kontroly publisheru nad limitem: futures, top10, markets, futures-ath, oversold, risk-model; veřejné Pages a nasazení nepotvrzeny.",
+      "time": "06. 12. 2026 10:03 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. ověřeny; breadth updater stále selhává a soubor uvádí 47,52 % ze sloupce RSI_D > 50. Meta oznámila zablokování více než 1,5 mil. australských účtů osob mladších 16 let. Oficiální makro 6/6 a Treasury 3/3 ověřeny. NQ zachován z posledního reportu, Yahoo nedostupné. Kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překročily limity dle posledního statusu; TOP10, FX, komodity a zprávy částečně ověřeny, RSI a percentil oversold nepřepočteny. Pages nedostupné pro ověření.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny; soubor breadth nadále chybně uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. NQ závěr 26 937,75 b. (−2,60 %) ověřen samostatně. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Zprávy, TOP10, FX a komodity ověřeny částečně, RSI a percentil oversold nebyly nezávisle přepočteny. Kontroly publisheru nad limitem: futures, top10, markets, futures-ath, oversold, risk-model; veřejné Pages a nasazení nepotvrzeny.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December reverified; the breadth file still incorrectly reports 47.52% from the RSI_D > 50 column and its updater failed. NQ close at 26,937.75 points (−2.60%) verified separately. All six official macro and all three Treasury references verified. News, Top 10, FX and commodities partially verified; RSI and the oversold percentile were not independently recalculated. Publisher checks exceeding freshness limits: futures, top10, markets, futures-ath, oversold, risk-model; public Pages and deployment unconfirmed."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. ověřeny; breadth updater stále selhává a soubor uvádí 47,52 % ze sloupce RSI_D > 50. Meta oznámila zablokování více než 1,5 mil. australských účtů osob mladších 16 let. Oficiální makro 6/6 a Treasury 3/3 ověřeny. NQ zachován z posledního reportu, Yahoo nedostupné. Kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překročily limity dle posledního statusu; TOP10, FX, komodity a zprávy částečně ověřeny, RSI a percentil oversold nepřepočteny. Pages nedostupné pro ověření.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December verified; the breadth updater still fails and the file reports 47.52% from the RSI_D > 50 column. Meta reported blocking more than 1.5 million Australian accounts belonging to under-16s. All six official macro and all three Treasury references verified. NQ retained from the previous report; Yahoo unavailable. Futures, Top 10, markets, futures-ath, oversold and risk-model checks exceeded their limits in the last status; Top 10, FX, commodities and news partially verified, RSI and oversold percentile not recalculated. Pages unavailable for verification."
         }
       },
       "sourceLinks": [
@@ -231,8 +231,8 @@
           "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
         },
         {
-          "label": "Investing.com VXN",
-          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
         }
       ]
     }
@@ -2851,13 +2851,17 @@
     {
       "name": "NQ futures close",
       "url": "https://finance.yahoo.com/quote/NQ%3DF/history/?frequency=1d"
+    },
+    {
+      "name": "Reuters / Investing.com – Meta",
+      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
     }
   ],
-  "reportAtUtc": "2026-12-06T08:05:14.271Z",
+  "reportAtUtc": "2026-12-06T09:03:13.246Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%). NVIDIA's delayed 10-Q and material weaknesses in internal controls, together with uncertainty over AI investment returns, weigh on sentiment; NVIDIA says the weaknesses did not result in misstatements in previously issued financial statements. On 5 December Foxconn confirmed November revenue growth of 49.3% year on year, driven by demand for AI infrastructure, providing a counterweight to negative signals rather than evidence of an NDX reversal. No additional major new event with a verified original publication time was confirmed; news review remains partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Meta 6. 12. oznámila zablokování přístupu k více než 1,5 mil. australských účtů osob mladších 16 let; regulatorní dopad na tržby nebyl vyčíslen. Kontrola zpráv zůstává částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%). NVIDIA's delayed 10-Q and material weaknesses in internal controls, together with uncertainty over AI investment returns, weigh on sentiment; NVIDIA says the weaknesses did not result in misstatements in previously issued financial statements. On 5 December Foxconn confirmed November revenue growth of 49.3% year on year, driven by demand for AI infrastructure, providing a counterweight to negative signals rather than evidence of an NDX reversal. On 6 December Meta reported blocking access to more than 1.5 million Australian accounts belonging to under-16s; the regulatory impact on revenue was not quantified. News review remains partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
