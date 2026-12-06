@@ -34,36 +34,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-ireland-auto-co2-local-content-draft-20261205",
-      "title": "EU | Irsko jako předsednická země EU navrhlo pro nové automobily cíl snížení emisí CO₂ o 90 % do roku 2035 bez povinného dorovnání zbylých 10 %, se zvláštními kredity za malé elektromobily a nízkouhlíkovou ocel či hliník. Vozidla výhradně na způsobilá obnovitelná paliva by mohla tvořit až 4 % nového vozového parku výrobce. Návrh pravidel pro veřejné nákupy a dotace uznává za evropské také elektromobily z Británie a zemí EFTA a díly z Japonska a Jižní Koreje za podmínek reciprocity a bezpečných dodavatelských vazeb. Hlasování členských států se očekává ve středu 9. 12.; nejde o schválenou legislativu. Relevantní pro náklady a konkurenceschopnost evropských automobilek.",
-      "publishedAtUtc": "2026-12-05T17:28:00Z",
-      "publishedAtPrague": "05. 12. 2026, 18:28",
-      "time": "05. 12. 2026, 18:28",
-      "importanceScore": 79,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/ireland-makes-new-proposals-car-co2-emissions-made-europe"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "EU | Irsko jako předsednická země EU navrhlo pro nové automobily cíl snížení emisí CO₂ o 90 % do roku 2035 bez povinného dorovnání zbylých 10 %, se zvláštními kredity za malé elektromobily a nízkouhlíkovou ocel či hliník. Vozidla výhradně na způsobilá obnovitelná paliva by mohla tvořit až 4 % nového vozového parku výrobce. Návrh pravidel pro veřejné nákupy a dotace uznává za evropské také elektromobily z Británie a zemí EFTA a díly z Japonska a Jižní Koreje za podmínek reciprocity a bezpečných dodavatelských vazeb. Hlasování členských států se očekává ve středu 9. 12.; nejde o schválenou legislativu. Relevantní pro náklady a konkurenceschopnost evropských automobilek.",
-          "en": "EU | Ireland, holding the EU presidency, proposed a 90% CO₂ reduction target for new cars by 2035 without mandatory compensation for the remaining 10%, with special credits for small EVs and low-carbon steel or aluminium. Vehicles running exclusively on eligible renewable fuels could account for up to 4% of a manufacturer's new fleet. Proposed public procurement and subsidy rules would recognise EVs from Britain and EFTA countries and components from Japan and South Korea as European, subject to reciprocity and secure supply relationships. A member-state vote is expected on Wednesday 9 December; this is not enacted legislation. Relevant to European automakers' costs and competitiveness."
-        }
-      }
-    },
-    {
       "eventKey": "italy-energy-bill-relief-2-5bn-20261205",
       "title": "Itálie | Premiérka Giorgia Meloni 5. 12. oznámila přípravu nového opatření na snížení účtů za elektřinu v objemu přibližně 2,5 mld. EUR, které má pomoci domácnostem s vysokými náklady na energie a má být připraveno během několika týdnů. Jde o připravovaný dekret, nikoli schválené opatření. Meloni také očekává větší prostor pro výdaje po případném ukončení unijního postupu při nadměrném schodku v roce 2027. Relevantní pro italskou fiskální politiku, spotřebu domácností a energetický sektor.",
       "publishedAtUtc": "2026-12-05T21:13:00Z",
@@ -95,6 +65,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-06T15:59:35Z",
-  "lastAttemptAtUtc": "2026-12-06T17:20:03Z"
+  "contentCommittedAtUtc": "2026-12-06T18:00:37Z",
+  "lastAttemptAtUtc": "2026-12-06T18:00:37Z"
 }
