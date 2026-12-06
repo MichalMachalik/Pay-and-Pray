@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 16:59 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a NQ 26 937,75 b. (−2,60 %) k 4. 12. potvrzeny. Přetrvávají rizika účetních kontrol NVIDIA a rozhodnutí Fedu; nové zásadní události s ověřeným původním časem nenalezeny, kontrola zpráv částečná. Makro 6/6 a Treasury 3/3 ověřeny. StockCurry uvádí rozporné hodnoty MA50 breadth 47,52–48,51 %; updatery breadth a TOP10 selhaly. Kontroly ostatních tržních bloků překročily časový limit; RSI a oversold nepřepočteny, FX, komodity, futures ATH a úplný TOP10 neověřeny. Pages nedostupné pro kontrolu.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a NQ 26 937,75 b. (−2,60 %) k 4. 12. potvrzeny. Přetrvávají rizika účetních kontrol NVIDIA a rozhodnutí Fedu; nové zásadní události s ověřeným původním časem nenalezeny, kontrola zpráv částečná. Makro 6/6 a Treasury 3/3 ověřeny. StockCurry uvádí rozporné hodnoty MA50 breadth 47,52–48,51 %; updatery breadth a TOP10 selhaly. Kontroly ostatních tržních bloků překročily časový limit; RSI a oversold nepřepočteny, FX, komodity, futures ATH a úplný TOP10 neověřeny. Pages nedostupné pro kontrolu.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and NQ at 26,937.75 points (−2.60%) for 4 December confirmed. Risks from NVIDIA's accounting controls and the Fed decision persist; no additional major events with verified original publication times were found, and news review is partial. All six macro and three Treasury references verified. StockCurry shows conflicting MA50 breadth values of 47.52–48.51%; the breadth and Top 10 updaters failed. Other market block checks exceeded their freshness limits; RSI and oversold were not recalculated, and FX, commodities, futures ATH and the complete Top 10 were not verified. Pages was inaccessible for verification."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters NVIDIA",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "label": "MarketWatch 6. 12.",
+          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
+        }
+      ]
+    },
+    {
       "time": "06. 12. 2026 15:59 CET",
       "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
       "translations": {

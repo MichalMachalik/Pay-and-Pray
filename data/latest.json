@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "06. 12. 2026 15:59 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % znovu ověřeny v Nasdaq a WSJ.",
+  "updatedAtPrague": "06. 12. 2026 16:59 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny v Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
+    "reason": "StockCurry k 4. 12. uvádí rozporné hodnoty MA50 breadth 47,52 % a 48,51 % v různých zobrazeních; poslední dříve potvrzená hodnota 48,51 % (49/101) zachována s výhradou, updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota návratnosti investic do AI zatěžují sentiment. Nedělní analýza upozorňuje na možnost opravy výkazů kvůli obchodům s Megaspeed; oprava není potvrzena. Reuters/Kyodo informují o záměru BOJ zvýšit sazbu na 1,50 %, nikoli o přijatém rozhodnutí. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se rozhodnutí FOMC zatěžují sentiment. Nedělní analýza MarketWatch v 15:00 CET rekapituluje tato rizika, nikoli novou firemní událost. Případná oprava výkazů NVIDIA není potvrzena. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
@@ -100,35 +100,6 @@
       "kind": "new"
     },
     {
-      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
-      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-      "publishedAtUtc": "2026-12-06T03:44:00Z",
-      "publishedAtPrague": "06. 12. 2026, 04:44",
-      "time": "06. 12. 2026, 04:44",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
-      "sourceLinks": [
-        {
-          "label": "Investing.com UK",
-          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
-        }
-      },
-      "ndxRelevant": true
-    },
-    {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
       "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
       "publishedAtUtc": "2026-12-05T18:44:00Z",
@@ -157,6 +128,35 @@
         }
       },
       "kind": "new"
+    },
+    {
+      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
+      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+      "publishedAtUtc": "2026-12-06T03:44:00Z",
+      "publishedAtPrague": "06. 12. 2026, 04:44",
+      "time": "06. 12. 2026, 04:44",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
+      "sourceLinks": [
+        {
+          "label": "Investing.com UK",
+          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
+        },
+        {
+          "label": "Investing.com Canada",
+          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
+        }
+      },
+      "ndxRelevant": true
     },
     {
       "eventKey": "ubs-tech-valuation-cfroi-20261206",
@@ -236,6 +236,30 @@
     }
   },
   "archive": [
+    {
+      "time": "06. 12. 2026 16:59 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a NQ 26 937,75 b. (−2,60 %) k 4. 12. potvrzeny. Přetrvávají rizika účetních kontrol NVIDIA a rozhodnutí Fedu; nové zásadní události s ověřeným původním časem nenalezeny, kontrola zpráv částečná. Makro 6/6 a Treasury 3/3 ověřeny. StockCurry uvádí rozporné hodnoty MA50 breadth 47,52–48,51 %; updatery breadth a TOP10 selhaly. Kontroly ostatních tržních bloků překročily časový limit; RSI a oversold nepřepočteny, FX, komodity, futures ATH a úplný TOP10 neověřeny. Pages nedostupné pro kontrolu.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a NQ 26 937,75 b. (−2,60 %) k 4. 12. potvrzeny. Přetrvávají rizika účetních kontrol NVIDIA a rozhodnutí Fedu; nové zásadní události s ověřeným původním časem nenalezeny, kontrola zpráv částečná. Makro 6/6 a Treasury 3/3 ověřeny. StockCurry uvádí rozporné hodnoty MA50 breadth 47,52–48,51 %; updatery breadth a TOP10 selhaly. Kontroly ostatních tržních bloků překročily časový limit; RSI a oversold nepřepočteny, FX, komodity, futures ATH a úplný TOP10 neověřeny. Pages nedostupné pro kontrolu.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and NQ at 26,937.75 points (−2.60%) for 4 December confirmed. Risks from NVIDIA's accounting controls and the Fed decision persist; no additional major events with verified original publication times were found, and news review is partial. All six macro and three Treasury references verified. StockCurry shows conflicting MA50 breadth values of 47.52–48.51%; the breadth and Top 10 updaters failed. Other market block checks exceeded their freshness limits; RSI and oversold were not recalculated, and FX, commodities, futures ATH and the complete Top 10 were not verified. Pages was inaccessible for verification."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters NVIDIA",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "label": "MarketWatch 6. 12.",
+          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
+        }
+      ]
+    },
     {
       "time": "06. 12. 2026 15:59 CET",
       "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
@@ -569,30 +593,6 @@
         "summary": {
           "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. SEC potvrzuje také přezkum vybraných dodávek NVIDIA na Tchaj-wanu. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
           "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. The SEC filing also confirms a review of selected NVIDIA shipments in Taiwan. MA50 breadth of 48.51% (49/101) verified; updater still failing. All six macro and all three Treasury references and NQ close verified; futures and other market checks stale, RSI not recalculated, five-day return percentile unverified. News, FX, commodities and Top 10 reviews partial; Pages unavailable for verification."
-        }
-      }
-    },
-    {
-      "time": "06. 12. 2026 01:55 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % ověřena, updater stále selhává. Makro 6/6 a Treasury 3/3 ověřeny. Zprávy částečně, Yahoo nedostupné, kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen, FX, komodity a TOP10 neúplně nezávisle ověřeny. Bez další zásadní ověřené novinky.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Reuters / Investing.com Canada",
-          "url": "https://ca.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4997642"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % ověřena, updater stále selhává. Makro 6/6 a Treasury 3/3 ověřeny. Zprávy částečně, Yahoo nedostupné, kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen, FX, komodity a TOP10 neúplně nezávisle ověřeny. Bez další zásadní ověřené novinky.",
-          "en": "Weekend: NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% verified; updater still failing. All six macro and all three Treasury references verified. News review partial, Yahoo unavailable, futures and other market checks stale, RSI not recalculated, five-day return percentile unverified, FX, commodities and Top 10 not fully independently verified. No further major verified news."
         }
       }
     }
@@ -3239,13 +3239,17 @@
     {
       "name": "Reuters BOJ",
       "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
+    },
+    {
+      "name": "MarketWatch 6. 12.",
+      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
     }
   ],
-  "reportAtUtc": "2026-12-06T14:59:32Z",
+  "reportAtUtc": "2026-12-06T15:59:35Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA a nejistota návratnosti investic do AI zatěžují sentiment. Nedělní analýza upozorňuje na možnost opravy výkazů kvůli obchodům s Megaspeed; oprava není potvrzena. Reuters/Kyodo informují o záměru BOJ zvýšit sazbu na 1,50 %, nikoli o přijatém rozhodnutí. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA’s delayed quarterly filing and uncertainty over AI investment returns weigh on sentiment. Sunday analysis highlights the possibility of restating financial reports over Megaspeed dealings; a restatement is not confirmed. Reuters/Kyodo report the BOJ’s intention to raise rates to 1.50%, not an adopted decision. News review is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se rozhodnutí FOMC zatěžují sentiment. Nedělní analýza MarketWatch v 15:00 CET rekapituluje tato rizika, nikoli novou firemní událost. Případná oprava výkazů NVIDIA není potvrzena. Kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA's delayed quarterly filing, uncertainty over AI investment returns and the upcoming FOMC decision weigh on sentiment. Sunday's MarketWatch analysis at 15:00 CET recaps these risks rather than reporting a new corporate event. A potential restatement of NVIDIA's accounts is not confirmed. News review is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
