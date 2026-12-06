@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-06T03:06:45.750701Z",
+  "generatedAtUtc": "2026-12-06T03:22:17.470280Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-06T03:05:36.825203Z",
-      "lastAttemptAtUtc": "2026-12-06T03:05:36.638724Z",
+      "lastSuccessAtUtc": "2026-12-06T03:22:15.093098Z",
+      "lastAttemptAtUtc": "2026-12-06T03:22:14.956178Z",
       "details": []
     },
     "top10": {
@@ -34,8 +34,8 @@
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-06T03:22:15.366484Z",
       "lastSuccessAtUtc": "2026-12-05T18:01:57.435062Z",
-      "lastAttemptAtUtc": "2026-12-06T03:05:44.169777Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
@@ -55,7 +55,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-06T03:05:11Z"
+      "lastAttemptAtUtc": "2026-12-06T03:20:18Z"
     },
     "economy": {
       "status": "ok",
