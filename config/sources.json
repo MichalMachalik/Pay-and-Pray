@@ -75,9 +75,11 @@
     "futures": "https://finance.yahoo.com/quote/NQ=F/",
     "ndx": "https://indexes.nasdaq.com/index/Overview/NDX",
     "members": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
-    "marketCap": "https://companiesmarketcap.com/",
+    "marketCap": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
+    "marketCapFallback": "https://companiesmarketcap.com/",
     "marketQuotes": "https://tradingeconomics.com/",
     "breadth": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent",
+    "breadthRevisionCount": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&page=1&range=1M&view=count",
     "vxn": "https://fred.stlouisfed.org/series/VXNCLS",
     "treasury": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
     "treasuryFallback": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2,DGS10,DGS30"

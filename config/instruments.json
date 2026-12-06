@@ -10,11 +10,18 @@
       "intervalMinutes": 5
     },
     {
+      "id": "ndx-constituents",
+      "script": "scripts/update_members.py",
+      "outputs": [
+        "data/ndx-constituents.json"
+      ],
+      "intervalMinutes": 55
+    },
+    {
       "id": "top10",
       "script": "scripts/update_top10.py",
       "outputs": [
-        "data/top10.json",
-        "data/ndx-constituents.json"
+        "data/top10.json"
       ],
       "intervalMinutes": 55
     },

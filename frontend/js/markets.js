@@ -177,6 +177,14 @@ async function loadTop10(replay=false) {
       tableRow.append(tdRank,tdName,cap,price,day);frag.append(tableRow);
     }
     body.replaceChildren(frag);
+    const src=$('top10-source');
+    if(src){
+      src.removeAttribute('data-i18n');
+      const official=data.source==='Nasdaq';
+      src.textContent=official?'Nasdaq':'CompaniesMarketCap';
+      src.href=official?'https://api.nasdaq.com/api/quote/list-type/nasdaq100':'https://companiesmarketcap.com/';
+      if(official&&/^\d{4}-\d{2}-\d{2}$/.test(data.rankingSourceDate||''))src.textContent+=' · '+data.rankingSourceDate;
+    }
     const checked=Date.parse(data.fetchedAtUtc||'');
     set('top10-time',data.fetchedAtPrague?tr('Načteno ')+data.fetchedAtPrague+tr(' Praha')+(Number.isFinite(checked)&&Date.now()-checked>65*60000?tr(' · starší údaje'):''):tr('Poslední ověřená data'));
   } catch(err) {
