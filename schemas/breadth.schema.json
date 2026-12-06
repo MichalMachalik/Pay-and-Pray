@@ -49,6 +49,122 @@
     "checkedAtUtc": {
       "type": "string",
       "format": "date-time"
+    },
+    "revisionHistory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asOf",
+          "verifiedAtUtc",
+          "previous",
+          "revised",
+          "percentSourceUrl",
+          "countSourceUrl"
+        ],
+        "properties": {
+          "asOf": {
+            "type": "string",
+            "format": "date"
+          },
+          "verifiedAtUtc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "previous": {
+            "type": "object",
+            "required": [
+              "aboveCount",
+              "eligibleSecurities",
+              "abovePct",
+              "sourceReportedPct",
+              "collectedAtUtc"
+            ],
+            "properties": {
+              "aboveCount": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "eligibleSecurities": {
+                "type": "integer",
+                "minimum": 95,
+                "maximum": 120
+              },
+              "abovePct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "sourceReportedPct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "collectedAtUtc": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "revised": {
+            "type": "object",
+            "required": [
+              "aboveCount",
+              "eligibleSecurities",
+              "abovePct",
+              "sourceReportedPct",
+              "collectedAtUtc"
+            ],
+            "properties": {
+              "aboveCount": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "eligibleSecurities": {
+                "type": "integer",
+                "minimum": 95,
+                "maximum": 120
+              },
+              "abovePct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "sourceReportedPct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "collectedAtUtc": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "percentSourceUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "countSourceUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
     }
   },
   "additionalProperties": true

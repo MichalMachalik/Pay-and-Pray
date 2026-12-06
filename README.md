@@ -185,7 +185,8 @@ Upřednostňovány jsou primární institucionální a firemní zdroje. Doplňko
 | :--- | :--- | ---: |
 | NQ futures | [Yahoo Finance](https://finance.yahoo.com/quote/NQ=F/), kontinuální řada NQ=F | 5 min |
 | NQ historické maximum | Yahoo Finance, týdenní high historické řady | 55 min |
-| Top 10 a členství NDX | [Nasdaq](https://indexes.nasdaq.com/index/Overview/NDX), [CompaniesMarketCap](https://companiesmarketcap.com/) | 55 min |
+| Členství NDX (nezávislá kontrola) | [Nasdaq](https://api.nasdaq.com/api/quote/list-type/nasdaq100) | 55 min |
+| Top 10 podle kapitalizace | [Nasdaq](https://api.nasdaq.com/api/quote/list-type/nasdaq100), záloha [CompaniesMarketCap](https://companiesmarketcap.com/) | 55 min |
 | Komodity a FX | [Trading Economics](https://tradingeconomics.com/) | 55 min |
 | RSI a klouzavé průměry | Yahoo Finance, denní cash NDX | 55 min |
 | MA50 breadth | [StockCurry](https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent), kontrola počtu vůči členství Nasdaq | 55 min |
@@ -194,6 +195,8 @@ Upřednostňovány jsou primární institucionální a firemní zdroje. Doplňko
 | Zprávy, analýza a oficiální makro | Primární instituce, IR, Reuters, Bloomberg, FT, WSJ a další povolené zdroje | 60 min |
 
 Komodity: WTI, Brent, Natural Gas, Gasoline, EU Gas, Gold. FX: EUR/USD, EUR/CZK, USD/CZK. Makro: oficiální sazby Fedu, ECB a ČNB a reálný kvartální HDP meziročně (y/y) pro USA, EU a ČR.
+
+Členství Nasdaq se ukládá a ověřuje samostatně; při výpadku žebříčku zůstává aktualizace členství dostupná pro MA50 breadth. Top 10 používá úplnou tabulku Nasdaq, případně ověřené globální pořadí CompaniesMarketCap, bez dvojího započtení Alphabetu. Pokud oba zdroje selžou, poslední ověřený žebříček zůstává beze změny. Opravu MA50 pro stejnou seanci přijímáme pouze při shodě procentní a početní tabulky StockCurry a oficiálního počtu členů; původní i opravená hodnota, čas a zdroje jsou veřejně v `data/breadth.json` pod `revisionHistory`.
 
 Intervaly představují politiku kontroly, nikoli garantované zpoždění kotací nebo SLA. GitHub Actions může plánovaný běh zpozdit či vynechat. Uzavřený trh ani nezměněná hodnota nejsou důvodem k přepsání historického času pozorování.
 

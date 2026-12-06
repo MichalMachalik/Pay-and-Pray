@@ -8,7 +8,7 @@ previous observation. No hidden stale-data substitution or 39/61 hardcoding.
 """
 import json
 import re
-from html.parser import HTMLParser
+from bs4 import BeautifulSoup
 from zoneinfo import ZoneInfo
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -16,38 +16,33 @@ from urllib.request import Request, urlopen
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from engine.calendar import last_completed_session
-from engine.core import atomic_json
+from engine.core import atomic_json, iso_utc
+from engine.providers import nasdaq
 
 OUT = Path("data/breadth.json")
 STOCKCURRY_URL = "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+COUNT_URL = "https://stockcurry.com/index_timeline.php?index=Nasdaq100&page=1&range=1M&view=count"
 NY = ZoneInfo("America/New_York")
 
-class TimelineParser(HTMLParser):
-    """Only use the named historical table columns, never a generic percentage."""
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.rows = []
-        self.row = None
-        self.cell = None
+def timeline_rows(html):
+    """Scope data rows to a table with the three unambiguous named columns."""
+    soup = BeautifulSoup(html, "html.parser")
+    for table in soup.find_all("table"):
+        header = None
+        for tr in table.find_all("tr"):
+            if tr.find_parent("table") != table:
+                continue
+            row = [cell.get_text(" ", strip=True) for cell in tr.find_all(["th", "td"], recursive=False)]
+            names = [re.sub(r"\s+", "", x).lower() for x in row]
+            keys = ("date", "totalstocks", ">sma50")
+            if all(k in names for k in keys):
+                if any(names.count(k) != 1 for k in keys):
+                    raise ValueError("StockCurry: ambiguous MA50 table columns")
+                header = tuple(names.index(k) for k in keys)
+                continue
+            if header is not None and len(row) > max(header):
+                yield tuple(row[i] for i in header)
 
-    def handle_starttag(self, tag, attrs):
-        if tag == "tr":
-            self.row = []
-        elif tag in ("td", "th") and self.row is not None:
-            self.cell = []
-
-    def handle_data(self, data):
-        if self.cell is not None:
-            self.cell.append(data)
-
-    def handle_endtag(self, tag):
-        if tag in ("td", "th") and self.row is not None and self.cell is not None:
-            self.row.append(" ".join("".join(self.cell).split()))
-            self.cell = None
-        elif tag == "tr" and self.row is not None:
-            self.rows.append(self.row)
-            self.row = None
-            self.cell = None
 
 def expected_cash_date(now):
     """Use only the validated completed cash session from the RSI updater."""
@@ -65,20 +60,10 @@ def expected_cash_date(now):
         pass
     return ""
 
-def stockcurry_snapshot(html, now, expected=""):
-    parser = TimelineParser()
-    parser.feed(html)
-    header = None
+def stockcurry_snapshot(html, now, expected="", count_view=False):
     candidates = []
     local = now.astimezone(NY)
-    for row in parser.rows:
-        names = [re.sub(r"\s+", "", x).lower() for x in row]
-        if all(k in names for k in ("date", "totalstocks", ">sma50")):
-            header = tuple(names.index(k) for k in ("date", "totalstocks", ">sma50"))
-            continue
-        if header is None or len(row) <= max(header):
-            continue
-        ds, count, percent = (row[i] for i in header)
+    for ds, count, percent in timeline_rows(html):
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", ds):
             continue
         try:
@@ -91,22 +76,35 @@ def stockcurry_snapshot(html, now, expected=""):
             continue
         if not expected and day == local.date() and local.hour < 16:
             continue
-        if not re.fullmatch(r"\d{2,3}", count) or not re.fullmatch(r"\d{1,3}(?:\.\d{1,4})?%", percent):
+        if not re.fullmatch(r"\d{2,3}", count):
             continue
         eligible = int(count)
-        pct = float(percent[:-1])
-        if not 95 <= eligible <= 120 or not 0 <= pct <= 100:
+        if not 95 <= eligible <= 120:
             continue
-        above = round(pct*eligible/100)
-        precision = len(percent.split(".")[-1][:-1]) if "." in percent else 0
-        tolerance = .5*10**(-precision)+1e-7
-        if abs(100*above/eligible-pct) > tolerance or sum(
-            abs(100*n/eligible-pct) <= tolerance for n in range(eligible+1)
-        ) != 1:
-            continue
+        if count_view:
+            match = re.fullmatch(r"(\d{1,3})\s*/\s*(\d{2,3})", percent)
+            if not match or int(match[2]) != eligible:
+                continue
+            above = int(match[1])
+            if not 0 <= above <= eligible:
+                continue
+            pct = round(100*above/eligible, 2)
+        else:
+            if not re.fullmatch(r"\d{1,3}(?:\.\d{1,4})?%", percent):
+                continue
+            pct = float(percent[:-1])
+            if not 0 <= pct <= 100:
+                continue
+            above = round(pct*eligible/100)
+            precision = len(percent.split(".")[-1][:-1]) if "." in percent else 0
+            tolerance = .5*10**(-precision)+1e-7
+            if abs(100*above/eligible-pct) > tolerance or sum(
+                abs(100*n/eligible-pct) <= tolerance for n in range(eligible+1)
+            ) != 1:
+                continue
         candidates.append((ds, eligible, above, pct))
     if not candidates:
-        raise ValueError("StockCurry: no verified dated MA50 table row")
+        raise ValueError(f"StockCurry: no verified {'count' if count_view else 'percentage'} MA50 row for {expected or 'recent cash date'}")
     ds, eligible, above, pct = max(candidates)
     if len({x for x in candidates if x[0] == ds}) != 1:
         raise ValueError("StockCurry: conflicting rows for same date")
@@ -124,10 +122,11 @@ def stockcurry_snapshot(html, now, expected=""):
         "feedStatus": "published",
     }
 
-def fetch_stockcurry():
-    req = Request(STOCKCURRY_URL, headers={
+def fetch_stockcurry(url=STOCKCURRY_URL):
+    req = Request(url, headers={
         "User-Agent": "Mozilla/5.0 (compatible; PayAndPray-Breadth/1.1)",
         "Accept": "text/html,application/xhtml+xml",
+        "Cache-Control": "no-cache", "Pragma": "no-cache",
     })
     with urlopen(req, timeout=25) as response:
         if response.status != 200:
@@ -136,6 +135,15 @@ def fetch_stockcurry():
         if len(raw) > 5_000_000:
             raise ValueError("StockCurry response too large")
         return raw.decode("utf-8")
+
+def counts(snapshot):
+    return snapshot["aboveCount"], snapshot["eligibleSecurities"]
+
+
+def revision_values(snapshot, collected_at):
+    return {key: snapshot[key] for key in
+            ("aboveCount", "eligibleSecurities", "sourceReportedPct", "abovePct")} | {"collectedAtUtc": collected_at}
+
 
 def main():
     now = datetime.now(timezone.utc)
@@ -153,39 +161,56 @@ def main():
             if attempt == 2:
                 raise
             time.sleep(3 * (attempt + 1))
-    # Validate the denominator against the official Nasdaq constituent list.
-    members = json.loads((OUT.parent / "ndx-constituents.json").read_text(encoding="utf-8"))
-    symbols = members.get("symbols", [])
-    if (members.get("index") != "NDX" or
-        members.get("sourceUrl") != "https://api.nasdaq.com/api/quote/list-type/nasdaq100" or
-        not isinstance(symbols, list) or len(set(symbols)) != len(symbols) or
-        not 95 <= len(symbols) <= 120 or snapshot["eligibleSecurities"] != len(symbols)):
-        raise ValueError("Breadth denominator conflicts with official Nasdaq membership")
-    checked_members = datetime.fromisoformat(members["checkedAtUtc"].replace("Z", "+00:00"))
-    if not 0 <= (now-checked_members).total_seconds() <= 7*86400:
-        raise ValueError("Official Nasdaq membership verification is stale")
+    # Validate the denominator against the separately refreshed official list.
+    members = nasdaq.load_members(OUT.parent / "ndx-constituents.json", datetime.now(timezone.utc))
+    if snapshot["eligibleSecurities"] != len(members["symbols"]):
+        raise ValueError(f'Breadth denominator conflicts with official Nasdaq membership: '
+                         f'{snapshot["eligibleSecurities"]} versus {len(members["symbols"])}')
     snapshot["constituentsSourceUrl"] = members["sourceUrl"]
     snapshot["constituentsCheckedAtUtc"] = members["checkedAtUtc"]
-    # Never replace a newer observation with an older one.
+    # Never replace a newer observation with an older one, or rewrite history
+    # based on a different provider's methodology.
     if snapshot["asOf"] < previous.get("asOf", ""):
         raise ValueError("Source predates the last published observation")
-    checked_at = now.isoformat().replace("+00:00", "Z")
-    if (previous.get("asOf", "") == snapshot["asOf"] and
-        previous.get("sourceUrl") == STOCKCURRY_URL):
-        # Do not silently revise a same-day count when providers disagree, and
-        # never overwrite a newer observation with an older fallback.
-        if (previous.get("aboveCount"), previous.get("eligibleSecurities")) != (snapshot["aboveCount"], snapshot["eligibleSecurities"]):
-            raise ValueError("Conflicting same-session breadth values; retain prior observation")
-        snapshot["collectedAtUtc"] = previous.get("collectedAtUtc", checked_at)
-        print("MA50 breadth unchanged", snapshot["asOf"])
+    same_session = previous.get("asOf") == snapshot["asOf"]
+    history = list(previous.get("revisionHistory", []))
+    if same_session:
+        if previous.get("sourceUrl") != STOCKCURRY_URL:
+            raise ValueError("Same-session breadth source differs; retain prior observation")
+        if counts(previous) != counts(snapshot):
+            # The provider exposes percent and exact count as two views of the
+            # same historical table. Require agreement before revising.
+            corroborated = stockcurry_snapshot(fetch_stockcurry(COUNT_URL),
+                                               datetime.now(timezone.utc), expected, count_view=True)
+            if counts(corroborated) != counts(snapshot):
+                raise ValueError(f"StockCurry same-session revision not confirmed: "
+                                 f"percentage view {counts(snapshot)}, count view {counts(corroborated)}")
+            checked_at = iso_utc(datetime.now(timezone.utc))
+            entry = {"asOf": snapshot["asOf"], "verifiedAtUtc": checked_at,
+                     "previous": revision_values(previous, previous.get("collectedAtUtc")),
+                     "revised": revision_values(snapshot, checked_at),
+                     "percentSourceUrl": STOCKCURRY_URL, "countSourceUrl": COUNT_URL}
+            history.append(entry)
+            snapshot["collectedAtUtc"] = checked_at
+            print("Confirmed StockCurry same-session revision:", snapshot["asOf"],
+                  counts(previous), "->", counts(snapshot))
+        else:
+            snapshot["collectedAtUtc"] = previous.get("collectedAtUtc") or iso_utc(datetime.now(timezone.utc))
+            print("MA50 breadth unchanged", snapshot["asOf"])
     else:
-        snapshot["collectedAtUtc"] = checked_at
-    snapshot["checkedAtUtc"] = checked_at
+        snapshot["collectedAtUtc"] = iso_utc(datetime.now(timezone.utc))
+    if history:
+        snapshot["revisionHistory"] = history
+    snapshot["checkedAtUtc"] = iso_utc(datetime.now(timezone.utc))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     atomic_json(OUT, snapshot)
     print("Published MA50 breadth", snapshot["abovePct"], "above,",
           snapshot["belowPct"], "not above; as of", snapshot["asOf"])
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:
+        print(f"MA50 breadth update FAILED; previous snapshot preserved: {type(exc).__name__}: {exc}", file=sys.stderr)
+        raise SystemExit(1)
 

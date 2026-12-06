@@ -55,35 +55,30 @@ class ConstituentsTests(unittest.TestCase):
     def test_current_nasdaq_response_can_include_a_time(self):
         now = datetime(2026, 11, 23, 20, 6, tzinfo=timezone.utc)
         rows = [{"symbol": f"TEST{i}"} for i in range(101)]
-        payload = {"data": {
-            "date": "Nov 23, 2026 3:05 PM",
-            "totalrecords": len(rows),
-            "data": {"rows": rows},
-        }}
-        with patch.object(ranking, "fetch", return_value=json.dumps(payload)):
-            symbols, source_date, refreshed = ranking.current_members(now)
-        self.assertEqual(symbols, {row["symbol"] for row in rows})
+        payload = {"data": {"date": "Nov 23, 2026 3:05 PM",
+                            "totalrecords": len(rows), "data": {"rows": rows}}}
+        _, symbols, source_date = ranking.nasdaq.parse_response(payload, now)
+        self.assertEqual(set(symbols), {row["symbol"] for row in rows})
         self.assertEqual(source_date, "2026-11-23")
-        self.assertTrue(refreshed)
 
     def test_only_recent_official_snapshot_can_substitute_for_unavailable_feed(self):
         now = datetime(2026, 4, 14, 16, tzinfo=timezone.utc)
         with tempfile.TemporaryDirectory() as tmp:
             members = Path(tmp) / "members.json"
-            with patch.object(ranking, "MEMBERS_OUT", members), patch.object(ranking, "fetch", side_effect=URLError("offline")):
-                for age, source, count, valid in [(7, ranking.MEMBERS_URL, 100, True),
-                                                  (8, ranking.MEMBERS_URL, 100, False),
-                                                  (1, "https://example.invalid/", 100, False),
-                                                  (1, ranking.MEMBERS_URL, 3, False)]:
-                    date = (now - timedelta(days=age)).date().isoformat()
-                    record = {"sourceDate": date, "sourceUrl": source, "index": "NDX",
-                              "symbols": [f"TEST{i}" for i in range(count)]}
-                    members.write_text(json.dumps(record))
-                    with self.subTest(age=age, source=source, count=count):
-                        if valid:
-                            symbols, actual, refreshed = ranking.current_members(now)
-                            self.assertEqual((len(symbols), actual, refreshed), (count, date, False))
-                        else:
-                            with self.assertRaises(ValueError):
-                                ranking.current_members(now)
-                    self.assertEqual(json.loads(members.read_text()), record)
+            for age, source, count, valid in [(7, ranking.MEMBERS_URL, 100, True),
+                                              (8, ranking.MEMBERS_URL, 100, False),
+                                              (1, "https://example.invalid/", 100, False),
+                                              (1, ranking.MEMBERS_URL, 3, False)]:
+                source_date = (now - timedelta(days=age)).date().isoformat()
+                record = {"sourceDate": source_date, "sourceUrl": source, "index": "NDX",
+                          "checkedAtUtc": now.isoformat(),
+                          "symbols": [f"TEST{i}" for i in range(count)]}
+                members.write_text(json.dumps(record))
+                with self.subTest(age=age, source=source, count=count):
+                    if valid:
+                        actual = ranking.nasdaq.load_members(members, now)
+                        self.assertEqual(actual, record)
+                    else:
+                        with self.assertRaises(ValueError):
+                            ranking.nasdaq.load_members(members, now)
+                self.assertEqual(json.loads(members.read_text()), record)

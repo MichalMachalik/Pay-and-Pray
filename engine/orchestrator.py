@@ -20,8 +20,6 @@ def check_times(name, rows):
     if name == "risk-model":
         m = d.get("market", {})
         return [m.get("vxnCheckedAtUtc"), m.get("treasuryCheckedAtUtc")]
-    if name == "top10":
-        return [d.get("fetchedAtUtc"), rows[1].get("checkedAtUtc")]
     return [d.get("checkedAtUtc") or d.get("fetchedAtUtc")]
 
 
@@ -38,11 +36,15 @@ def inspect(block, now, previous=None):
     if name == "markets" and d.get("partialRefresh"):
         details.append("Retained instruments: " + ", ".join(d.get("retainedIds", [])))
     if name == "top10" and d.get("membershipLookup") == "cached":
-        details.append("Cached Nasdaq membership")
+        details.append("Cached Nasdaq membership (last verified check is stale)")
+    if name == "top10" and d.get("fallbackReason"):
+        details.append("Ranking fallback: " + d["fallbackReason"])
     if name in ("oversold", "breadth"):
         expected = last_completed_session(now).isoformat()
         if d.get("asOf") != expected:
             details.append("Daily observation differs from last completed Nasdaq session " + expected)
+    if name == "breadth" and not -2 <= age_minutes(d.get("constituentsCheckedAtUtc"), now) <= RULES["freshness"]["sourceCheckMinutes"]:
+        details.append("Breadth uses an older independently verified Nasdaq membership snapshot")
     if name == "risk-model":
         m = d["market"]
         if not -2 <= age_minutes(m.get("treasuryCheckedAtUtc"), now) <= RULES["freshness"]["sourceCheckMinutes"]:
@@ -94,7 +96,8 @@ def refresh(block, now, previous, force=False, project_only=False):
         if run.stderr:
             print(run.stderr, end="", file=sys.stderr, flush=True)
         if run.returncode not in (0, 2):
-            raise RuntimeError("source updater exit " + str(run.returncode) + ": " + (run.stderr or run.stdout)[-260:])
+            message = (run.stderr or run.stdout).strip().splitlines()
+            raise RuntimeError("source updater exit " + str(run.returncode) + ": " + (message[-1] if message else "no diagnostic"))
         status, _ = inspect(block, utc_now(), previous)
         if run.returncode == 2:
             status["status"] = "partial"
