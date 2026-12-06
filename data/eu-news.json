@@ -5,6 +5,35 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
+      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+      "publishedAtUtc": "2026-12-06T03:44:00Z",
+      "publishedAtPrague": "06. 12. 2026, 04:44",
+      "time": "06. 12. 2026, 04:44",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
+      "sourceLinks": [
+        {
+          "label": "Investing.com UK",
+          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
+        },
+        {
+          "label": "Investing.com Canada",
+          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
+        }
+      },
+      "euRelevant": true
+    },
+    {
       "eventKey": "eu-ireland-auto-co2-local-content-draft-20261205",
       "title": "EU | Irsko jako předsednická země EU navrhlo pro nové automobily cíl snížení emisí CO₂ o 90 % do roku 2035 bez povinného dorovnání zbylých 10 %, se zvláštními kredity za malé elektromobily a nízkouhlíkovou ocel či hliník. Vozidla výhradně na způsobilá obnovitelná paliva by mohla tvořit až 4 % nového vozového parku výrobce. Návrh pravidel pro veřejné nákupy a dotace uznává za evropské také elektromobily z Británie a zemí EFTA a díly z Japonska a Jižní Koreje za podmínek reciprocity a bezpečných dodavatelských vazeb. Hlasování členských států se očekává ve středu 9. 12.; nejde o schválenou legislativu. Relevantní pro náklady a konkurenceschopnost evropských automobilek.",
       "publishedAtUtc": "2026-12-05T17:28:00Z",
@@ -93,39 +122,9 @@
           "en": "Mercedes-Benz | The carmaker and labour representatives agreed to preserve German sites and pledge more than EUR 7 billion in investment in exchange for 2.5 extra working hours per week without additional pay and further pay concessions until early next decade. Relevant to capital spending, costs and competitiveness in Germany's automotive industry."
         }
       }
-    },
-    {
-      "eventKey": "france-china-economic-dialogue-20261205",
-      "title": "Francie / Čína | Podle Investing.com s odkazem na agenturu Xinhua se čínský vicepremiér He Lifeng a francouzský ministr financí Roland Lescure při videohovoru 5. 12. na žádost Francie dohodli na prohloubení hospodářské a finanční spolupráce. Obě strany chtějí rozvíjet dialog a obchodní vztahy; Peking zdůraznil také vztahy Číny s EU. Nebyla oznámena konkrétní obchodní dohoda, celní změna ani investiční částka. Relevantní pro obchodní vztahy EU s Čínou a evropské exportéry.",
-      "publishedAtUtc": "2026-12-05T12:22:00Z",
-      "publishedAtPrague": "05. 12. 2026, 13:22",
-      "time": "05. 12. 2026, 13:22",
-      "importanceScore": 55,
-      "category": "macro",
-      "source": "Investing.com (Xinhua)",
-      "url": "https://uk.investing.com/news/economy-news/china-and-france-pledge-stronger-economic-ties-in-video-call--report-5020510",
-      "sourceLinks": [
-        {
-          "label": "Investing.com UK",
-          "url": "https://uk.investing.com/news/economy-news/china-and-france-pledge-stronger-economic-ties-in-video-call--report-5020510"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/economy-news/china-and-france-pledge-stronger-economic-ties-in-video-call--report-4997465"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Francie / Čína | Podle Investing.com s odkazem na agenturu Xinhua se čínský vicepremiér He Lifeng a francouzský ministr financí Roland Lescure při videohovoru 5. 12. na žádost Francie dohodli na prohloubení hospodářské a finanční spolupráce. Obě strany chtějí rozvíjet dialog a obchodní vztahy; Peking zdůraznil také vztahy Číny s EU. Nebyla oznámena konkrétní obchodní dohoda, celní změna ani investiční částka. Relevantní pro obchodní vztahy EU s Čínou a evropské exportéry.",
-          "en": "France / China | According to Investing.com, citing Xinhua, Chinese Vice Premier He Lifeng and French Finance Minister Roland Lescure agreed to deepen economic and financial cooperation during a video call on 5 December at France's request. Both sides want to develop dialogue and trade relations; Beijing also stressed China's relations with the EU. No specific trade agreement, tariff change or investment amount was announced. Relevant to EU-China trade relations and European exporters."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-06T12:19:04Z"
+  "lastAttemptAtUtc": "2026-12-06T12:55:38Z"
 }
