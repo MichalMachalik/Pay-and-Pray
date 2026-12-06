@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 22:05 CET",
+  "updatedAtPrague": "06. 12. 2026 22:57 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny v Nasdaq; žádná nová cash seance.",
   "ndx": {
     "value": 26895.39,
@@ -17,11 +17,40 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101), zatímco 47,52 % je RSI_D > 50; publisher breadth je v nesouladu. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nové analytické články bez jednoznačně ověřeného původního času publikace nebyly zařazeny; kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Ministr spravedlnosti USA uvedl, že nemá důkaz o trestném činu NVIDIA či jejího CEO; účetní a exportní rizika zůstávají. Prezident USA požaduje výrazné snížení sazeb před FOMC, kde se podle finančních médií očekává zvýšení. Kontrola zpráv je částečná.",
   "news": [
     {
+      "eventKey": "trump-fed-rate-cut-demand-20261206",
+      "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
+      "publishedAtUtc": "2026-12-06T15:28:00Z",
+      "publishedAtPrague": "06. 12. 2026, 16:28",
+      "time": "06. 12. 2026, 16:28",
+      "importanceScore": 78,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143",
+      "sourceLinks": [
+        {
+          "label": "Investing.com Philippines",
+          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
+        },
+        {
+          "label": "Investing.com Canada",
+          "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
+          "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
+        }
+      }
+    },
+    {
       "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
-      "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX.",
+      "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
       "publishedAtUtc": "2026-12-06T10:58:00Z",
       "publishedAtPrague": "06. 12. 2026, 11:58",
       "time": "06. 12. 2026, 11:58",
@@ -43,8 +72,8 @@
       "publicationTimeVerified": true,
       "translations": {
         "title": {
-          "cs": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX.",
-          "en": "NVIDIA | According to Investing.com analysis, prior financial statements may need to be restated over possible non-disclosure of dealings with Singapore cloud provider Megaspeed as related-party transactions. The company acknowledged material weaknesses in its internal financial controls but maintains they did not cause material misstatements; auditor PwC has not withdrawn its prior audit reports. The board is also investigating a former senior executive’s connection to a Super Micro Computer executive. A potential restatement could reveal the value of the transactions and increase regulatory risk; no restatement has yet been announced. According to the article, NVIDIA has lost approximately USD 2.4 trillion in market capitalization since early October. Relevant to NVDA and NDX valuation and risk premiums."
+          "cs": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
+          "en": "NVIDIA | According to Investing.com analysis, prior financial statements may need to be restated over possible non-disclosure of dealings with Singapore cloud provider Megaspeed as related-party transactions. The company acknowledged material weaknesses in its internal financial controls but maintains they did not cause material misstatements; auditor PwC has not withdrawn its prior audit reports. The board is also investigating a former senior executive’s connection to a Super Micro Computer executive. A potential restatement could reveal the value of the transactions and increase regulatory risk; no restatement has yet been announced. According to the article, NVIDIA has lost approximately USD 2.4 trillion in market capitalization since early October. Relevant to NVDA and NDX valuation and risk premiums. Article update: on 6 December US Attorney General Todd Blanche said authorities have no evidence of a crime by NVIDIA or its CEO and the investigations concern business relationships; this does not mean the investigations have ended or accounting risks have been ruled out."
         }
       }
     },
@@ -236,6 +265,30 @@
     }
   },
   "archive": [
+    {
+      "time": "06. 12. 2026 22:57 CET",
+      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a poslední NQ=F 26 937,75 (−2,60 %, 4. 12. 22:59 CET) ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové vyjádření k NVIDIA a požadavek prezidenta USA na snížení sazeb; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
+      "translations": {
+        "summary": {
+          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a poslední NQ=F 26 937,75 (−2,60 %, 4. 12. 22:59 CET) ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové vyjádření k NVIDIA a požadavek prezidenta USA na snížení sazeb; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth at 48.51% (49/101) and the last NQ=F quote at 26,937.75 (−2.60%, 4 December at 22:59 CET) verified; all six macro and all three Treasury references verified. New remarks concerning NVIDIA and the US President's demand for rate cuts; news coverage is partial. Breadth and TOP10 updaters are failing; RSI, oversold, futures ATH and complete FX/commodities and TOP10 not independently confirmed. Pages unavailable for verification."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com NVIDIA",
+          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
+        },
+        {
+          "label": "Investing.com Fed",
+          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
+        }
+      ]
+    },
     {
       "time": "06. 12. 2026 22:05 CET",
       "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ=F 26 937,75 (−2,60 %, 22:59 CET) k 4. 12. ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové analytické články bez jednoznačně ověřeného časového pásma nezařazeny; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
@@ -555,30 +608,6 @@
         "summary": {
           "cs": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny; soubor breadth nadále chybně uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. NQ závěr 26 937,75 b. (−2,60 %) ověřen samostatně. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Zprávy, TOP10, FX a komodity ověřeny částečně, RSI a percentil oversold nebyly nezávisle přepočteny. Kontroly publisheru nad limitem: futures, top10, markets, futures-ath, oversold, risk-model; veřejné Pages a nasazení nepotvrzeny.",
           "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December reverified; the breadth file still incorrectly reports 47.52% from the RSI_D > 50 column and its updater failed. NQ close at 26,937.75 points (−2.60%) verified separately. All six official macro and all three Treasury references verified. News, Top 10, FX and commodities partially verified; RSI and the oversold percentile were not independently recalculated. Publisher checks exceeding freshness limits: futures, top10, markets, futures-ath, oversold, risk-model; public Pages and deployment unconfirmed."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Investing.com VXN",
-          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 08:05 CET",
-      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. potvrzeny nezávislými zdroji. Publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a updater breadth selhal. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly tržních bloků publisheru z 07:24 CET jsou v limitu 55 min, kromě futures s limitem 5 min; RSI a percentil oversold nebyly nezávisle přepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; veřejné Pages nelze ověřit.",
-      "translations": {
-        "summary": {
-          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. potvrzeny nezávislými zdroji. Publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a updater breadth selhal. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly tržních bloků publisheru z 07:24 CET jsou v limitu 55 min, kromě futures s limitem 5 min; RSI a percentil oversold nebyly nezávisle přepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; veřejné Pages nelze ověřit.",
-          "en": "Weekend: cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December confirmed by independent sources. The publisher still reports 47.52% from the RSI_D > 50 column and the breadth updater failed. All six macro and all three Treasury references and the NQ close of 26,937.75 points (−2.60%) verified. The publisher's market block checks at 07:24 CET are within the 55-minute limit, except futures with a five-minute limit; RSI and the oversold percentile were not independently recalculated. News, FX, commodities and Top 10 partially verified; public Pages could not be verified."
         }
       },
       "sourceLinks": [
@@ -3247,13 +3276,21 @@
     {
       "name": "Investing.com Bitcoin 6. 12. 13:30 CET",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
+    },
+    {
+      "name": "Investing.com – požadavek na sazby",
+      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
+    },
+    {
+      "name": "Investing.com Canada – požadavek na sazby",
+      "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
     }
   ],
-  "reportAtUtc": "2026-12-06T21:05:49Z",
+  "reportAtUtc": "2026-12-06T21:57:47Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad čtvrtletního výkazu NVIDIA, nejistota návratnosti investic do AI a blížící se FOMC zatěžují sentiment. Nové analytické články bez jednoznačně ověřeného původního času publikace nebyly zařazeny; kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA’s delayed quarterly filing, uncertainty over returns on AI investment and the upcoming FOMC decision weigh on sentiment. New analytical articles without an unambiguously verified original publication time were excluded; news coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Ministr spravedlnosti USA uvedl, že nemá důkaz o trestném činu NVIDIA či jejího CEO; účetní a exportní rizika zůstávají. Prezident USA požaduje výrazné snížení sazeb před FOMC, kde se podle finančních médií očekává zvýšení. Kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). The US Attorney General said he has no evidence of a crime by NVIDIA or its CEO; accounting and export risks remain. The US President is calling for a substantial rate cut ahead of the FOMC, where financial media report that a hike is expected. News coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
