@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "06. 12. 2026 22:57 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny v Nasdaq; žádná nová cash seance.",
+  "updatedAtPrague": "07. 12. 2026 00:03 CET",
+  "marketStatus": "Cash NDX: uzavřen, poslední závěr 4. 12. 2026 ověřen; nová seance 7. 12. ještě nezačala.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101), zatímco 47,52 % je RSI_D > 50; publisher breadth je v nesouladu. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
+    "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101); publikovaný breadth nesprávně používá 47,52 % ze sloupce RSI_D > 50. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Ministr spravedlnosti USA uvedl, že nemá důkaz o trestném činu NVIDIA či jejího CEO; účetní a exportní rizika zůstávají. Prezident USA požaduje výrazné snížení sazeb před FOMC, kde se podle finančních médií očekává zvýšení. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Nový ověřený významný katalyzátor nenalezen; kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "trump-fed-rate-cut-demand-20261206",
@@ -265,6 +265,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 00:03 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101, 4. 12.) a poslední NQ=F 26 937,75 (−2,60 %, 4. 12. 22:59 CET) ověřeny; nová kotace NQ nepotvrzena. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101, 4. 12.) a poslední NQ=F 26 937,75 (−2,60 %, 4. 12. 22:59 CET) ověřeny; nová kotace NQ nepotvrzena. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December), MA50 breadth at 48.51% (49/101, 4 December) and the last NQ=F quote at 26,937.75 (−2.60%, 4 December at 22:59 CET) verified; no new NQ quote confirmed. All six macro and all three Treasury references verified, news coverage partial. Breadth and TOP10 updaters are failing; RSI, oversold, futures ATH and complete FX/commodities not independently confirmed. Pages could not be independently verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "StockCurry",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ]
+    },
     {
       "time": "06. 12. 2026 22:57 CET",
       "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a poslední NQ=F 26 937,75 (−2,60 %, 4. 12. 22:59 CET) ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové vyjádření k NVIDIA a požadavek prezidenta USA na snížení sazeb; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
@@ -598,30 +622,6 @@
         {
           "label": "Reuters / Investing.com",
           "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 09:05 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny; soubor breadth nadále chybně uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. NQ závěr 26 937,75 b. (−2,60 %) ověřen samostatně. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Zprávy, TOP10, FX a komodity ověřeny částečně, RSI a percentil oversold nebyly nezávisle přepočteny. Kontroly publisheru nad limitem: futures, top10, markets, futures-ath, oversold, risk-model; veřejné Pages a nasazení nepotvrzeny.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny; soubor breadth nadále chybně uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. NQ závěr 26 937,75 b. (−2,60 %) ověřen samostatně. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Zprávy, TOP10, FX a komodity ověřeny částečně, RSI a percentil oversold nebyly nezávisle přepočteny. Kontroly publisheru nad limitem: futures, top10, markets, futures-ath, oversold, risk-model; veřejné Pages a nasazení nepotvrzeny.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December reverified; the breadth file still incorrectly reports 47.52% from the RSI_D > 50 column and its updater failed. NQ close at 26,937.75 points (−2.60%) verified separately. All six official macro and all three Treasury references verified. News, Top 10, FX and commodities partially verified; RSI and the oversold percentile were not independently recalculated. Publisher checks exceeding freshness limits: futures, top10, markets, futures-ath, oversold, risk-model; public Pages and deployment unconfirmed."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Investing.com VXN",
-          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
         }
       ]
     }
@@ -3286,11 +3286,11 @@
       "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
     }
   ],
-  "reportAtUtc": "2026-12-06T21:57:47Z",
+  "reportAtUtc": "2026-12-06T23:03:57Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Ministr spravedlnosti USA uvedl, že nemá důkaz o trestném činu NVIDIA či jejího CEO; účetní a exportní rizika zůstávají. Prezident USA požaduje výrazné snížení sazeb před FOMC, kde se podle finančních médií očekává zvýšení. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). The US Attorney General said he has no evidence of a crime by NVIDIA or its CEO; accounting and export risks remain. The US President is calling for a substantial rate cut ahead of the FOMC, where financial media report that a hike is expected. News coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Nový ověřený významný katalyzátor nenalezen; kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA accounting risks, uncertainty about returns on AI investment and the risk of Fed tightening ahead of the 9 December FOMC persist. No newly verified significant catalyst was found; news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
