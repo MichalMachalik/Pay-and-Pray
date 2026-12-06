@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 05:02 CET",
+  "updatedAtPrague": "06. 12. 2026 06:04 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -2301,7 +2301,7 @@
       "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     }
   ],
-  "reportAtUtc": "2026-12-06T04:02:14Z",
+  "reportAtUtc": "2026-12-06T05:04:19Z",
   "translations": {
     "driver": {
       "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. V tomto běhu nebyla nalezena další zásadní zpráva s ověřeným původním časem; kontrola zpráv zůstává částečná.",

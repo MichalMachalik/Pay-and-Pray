@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 06:04 CET",
+      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater breadth stále selhává a zveřejněná hodnota 47,52 % odpovídá jinému sloupci. Makro 6/6 a Treasury 3/3 ověřeny, NQ závěr potvrzen z Yahoo historických dat. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nezávisle nepřepočteny. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) potvrzena; updater breadth stále selhává a zveřejněná hodnota 47,52 % odpovídá jinému sloupci. Makro 6/6 a Treasury 3/3 ověřeny, NQ závěr potvrzen z Yahoo historických dat. Kontroly futures a dalších tržních bloků podle status.json zastaralé; RSI a percentil 5denního výnosu nezávisle nepřepočteny. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+          "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% (49/101) confirmed; the breadth updater is still failing and the published 47.52% value corresponds to a different column. All six macro and all three Treasury references verified, NQ close confirmed from Yahoo historical data. Futures and other market block checks are stale according to status.json; RSI and five-day return percentile not independently recalculated. News, FX, commodities and Top 10 reviews partial; Pages unavailable for verification."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "StockCurry breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics/"
+        }
+      ]
+    },
+    {
       "time": "06. 12. 2026 05:02 CET",
       "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) přímo potvrzena; dashboard má nesprávnou hodnotu 47,52 % a updater selhává. Oficiální makro 6/6 a Treasury 3/3 ověřeny; NQ závěr potvrzen z Yahoo historických dat, kontrola futures zastaralá. RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages se nepodařilo načíst.",
       "translations": {
