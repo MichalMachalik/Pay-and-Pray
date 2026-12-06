@@ -46,6 +46,35 @@
       "kind": "new"
     },
     {
+      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
+      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+      "publishedAtUtc": "2026-12-06T03:44:00Z",
+      "publishedAtPrague": "06. 12. 2026, 04:44",
+      "time": "06. 12. 2026, 04:44",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
+      "sourceLinks": [
+        {
+          "label": "Investing.com UK",
+          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
+        },
+        {
+          "label": "Investing.com Canada",
+          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
+          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
+        }
+      },
+      "ndxRelevant": true
+    },
+    {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
       "title": "OpenAI / Anthropic | Podle Reuters obě společnosti po zjištění slabin v některých používaných kryptografických systémech při testování dosud nevydaných modelů urychlí přechod vlastních systémů na postkvantové standardy na první polovinu roku 2027, u kritických systémů ještě dříve. Posilují zabezpečení interních i komerčních modelů a omezují přístup k výsledkům výzkumu. Podle společností zjištění nepředstavují bezprostřední hrozbu pro veřejnost a netýkají se postkvantových standardů NIST. Relevantní pro náklady na zabezpečení a poptávku po kybernetické ochraně technologických společností; nejde o doložený finanční dopad na NDX.",
       "publishedAtUtc": "2026-12-05T18:44:00Z",
@@ -74,35 +103,6 @@
         }
       },
       "kind": "new"
-    },
-    {
-      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
-      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-      "publishedAtUtc": "2026-12-06T03:44:00Z",
-      "publishedAtPrague": "06. 12. 2026, 04:44",
-      "time": "06. 12. 2026, 04:44",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
-      "sourceLinks": [
-        {
-          "label": "Investing.com UK",
-          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
-        }
-      },
-      "ndxRelevant": true
     },
     {
       "eventKey": "ubs-tech-valuation-cfroi-20261206",
