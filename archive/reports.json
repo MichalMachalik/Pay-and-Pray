@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 02:58 CET",
+      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. SEC potvrzuje také přezkum vybraných dodávek NVIDIA na Tchaj-wanu. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "SEC NVIDIA 12b-25",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "StockCurry breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. SEC potvrzuje také přezkum vybraných dodávek NVIDIA na Tchaj-wanu. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
+          "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. The SEC filing also confirms a review of selected NVIDIA shipments in Taiwan. MA50 breadth of 48.51% (49/101) verified; updater still failing. All six macro and all three Treasury references and NQ close verified; futures and other market checks stale, RSI not recalculated, five-day return percentile unverified. News, FX, commodities and Top 10 reviews partial; Pages unavailable for verification."
+        }
+      }
+    },
+    {
       "time": "06. 12. 2026 01:55 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % ověřena, updater stále selhává. Makro 6/6 a Treasury 3/3 ověřeny. Zprávy částečně, Yahoo nedostupné, kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen, FX, komodity a TOP10 neúplně nezávisle ověřeny. Bez další zásadní ověřené novinky.",
       "sourceLinks": [
