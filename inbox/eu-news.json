@@ -5,36 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "italy-energy-bill-relief-2-5bn-20261205",
-      "title": "Itálie | Premiérka Giorgia Meloni 5. 12. oznámila přípravu nového opatření na snížení účtů za elektřinu v objemu přibližně 2,5 mld. EUR, které má pomoci domácnostem s vysokými náklady na energie a má být připraveno během několika týdnů. Jde o připravovaný dekret, nikoli schválené opatření. Meloni také očekává větší prostor pro výdaje po případném ukončení unijního postupu při nadměrném schodku v roce 2027. Relevantní pro italskou fiskální politiku, spotřebu domácností a energetický sektor.",
-      "publishedAtUtc": "2026-12-05T21:13:00Z",
-      "publishedAtPrague": "05. 12. 2026, 22:13",
-      "time": "05. 12. 2026, 22:13",
-      "importanceScore": 72,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/italys-meloni-plans-25-bln-energy-aid-package-before-2027-election-5069224",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/italys-meloni-plans-25-bln-energy-aid-package-before-2027-election-5069224"
-        },
-        {
-          "label": "Investing.com Italia",
-          "url": "https://it.investing.com/news/economy-news/meloni-pianifica-un-pacchetto-da-25-miliardi-per-lenergia-prima-delle-elezioni-2027-3677581"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Itálie | Premiérka Giorgia Meloni 5. 12. oznámila přípravu nového opatření na snížení účtů za elektřinu v objemu přibližně 2,5 mld. EUR, které má pomoci domácnostem s vysokými náklady na energie a má být připraveno během několika týdnů. Jde o připravovaný dekret, nikoli schválené opatření. Meloni také očekává větší prostor pro výdaje po případném ukončení unijního postupu při nadměrném schodku v roce 2027. Relevantní pro italskou fiskální politiku, spotřebu domácností a energetický sektor.",
-          "en": "Italy | On 5 December, Prime Minister Giorgia Meloni announced work on a new measure to reduce electricity bills worth approximately EUR 2.5 billion, intended to help households with high energy costs and expected to be ready within a few weeks. This is a draft decree, not an approved measure. Meloni also expects more fiscal room if the EU's excessive deficit procedure is ended in 2027. Relevant to Italian fiscal policy, household consumption and the energy sector."
-        }
-      }
-    },
-    {
       "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
       "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
       "publishedAtUtc": "2026-12-06T03:44:00Z",
@@ -66,5 +36,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-06T21:05:49Z"
+  "lastAttemptAtUtc": "2026-12-06T21:21:33Z"
 }
