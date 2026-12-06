@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 04:05 CET",
+  "updatedAtPrague": "06. 12. 2026 05:02 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. ověřena ve sloupci > SMA50 StockCurry; publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. přímo ověřena ve sloupci > SMA50 StockCurry; publisher stále uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a přezkum souladu vybraných dodávek regulovaných produktů na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Bitcoin po výprodeji část ztrát smazal; nejde o pohyb zavřeného NDX. Kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. V tomto běhu nebyla nalezena další zásadní zpráva s ověřeným původním časem; kontrola zpráv zůstává částečná.",
   "news": [
     {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
@@ -2287,13 +2287,25 @@
     {
       "name": "Investing.com – Bitcoin",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
+    },
+    {
+      "name": "Nasdaq NDX",
+      "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+    },
+    {
+      "name": "SEC NVIDIA NT 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+      "name": "StockCurry breadth",
+      "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     }
   ],
-  "reportAtUtc": "2026-12-06T03:05:11Z",
+  "reportAtUtc": "2026-12-06T04:02:14Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a přezkum souladu vybraných dodávek regulovaných produktů na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Bitcoin po výprodeji část ztrát smazal; nejde o pohyb zavřeného NDX. Kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and review of selected shipments of controlled products in Taiwan for compliance with US regulations, together with uncertainty over AI investment returns, weigh on sentiment. Bitcoin recovered part of its losses after the sell-off; this is not a move in the closed NDX market. News review partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. V tomto běhu nebyla nalezena další zásadní zpráva s ověřeným původním časem; kontrola zpráv zůstává částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q, identified material weaknesses in internal controls and review of selected shipments in Taiwan for compliance with US regulations, together with uncertainty over AI investment returns, weigh on sentiment. According to NVIDIA, the weaknesses did not result in misstatements in previously issued financial statements. No additional major story with a verified original publication time was found in this run; news review remains partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

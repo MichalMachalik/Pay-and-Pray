@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 05:02 CET",
+      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) přímo potvrzena; dashboard má nesprávnou hodnotu 47,52 % a updater selhává. Oficiální makro 6/6 a Treasury 3/3 ověřeny; NQ závěr potvrzen z Yahoo historických dat, kontrola futures zastaralá. RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages se nepodařilo načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % (49/101) přímo potvrzena; dashboard má nesprávnou hodnotu 47,52 % a updater selhává. Oficiální makro 6/6 a Treasury 3/3 ověřeny; NQ závěr potvrzen z Yahoo historických dat, kontrola futures zastaralá. RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages se nepodařilo načíst.",
+          "en": "Weekend: cash NDX 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% (49/101) directly confirmed; the dashboard has an incorrect 47.52% value and its updater is failing. All six official macro and all three Treasury references verified; NQ close confirmed from Yahoo historical data, futures check stale. RSI not recalculated, five-day return percentile unverified. News, FX, commodities and Top 10 reviews partial; Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "SEC NVIDIA NT 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "StockCurry breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ]
+    },
+    {
       "time": "06. 12. 2026 04:05 CET",
       "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. Bitcoin 43 497 USD (−5,5 %) dne 5. 12. ve 23:40 CET po částečném zotavení. MA50 breadth 48,51 % (49/101) ověřena, updater stále selhává. Makro 6/6, Treasury 3/3 a NQ závěr ověřeny; kontroly futures a dalších tržních bloků zastaralé, RSI nepřepočteno, percentil 5denního výnosu neověřen. Kontrola zpráv, FX, komodit a TOP10 částečná; Pages nedostupné pro ověření.",
       "translations": {
