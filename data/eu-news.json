@@ -92,39 +92,9 @@
           "en": "Italy | On 5 December, Prime Minister Giorgia Meloni announced work on a new measure to reduce electricity bills worth approximately EUR 2.5 billion, intended to help households with high energy costs and expected to be ready within a few weeks. This is a draft decree, not an approved measure. Meloni also expects more fiscal room if the EU's excessive deficit procedure is ended in 2027. Relevant to Italian fiscal policy, household consumption and the energy sector."
         }
       }
-    },
-    {
-      "eventKey": "mercedes-german-sites-labour-deal-20261205",
-      "title": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých závodů a příslibu investic přes 7 mld. EUR výměnou za 2,5 hodiny práce týdně navíc bez dodatečné mzdy a další mzdové ústupky do začátku příštího desetiletí. Relevantní pro kapitálové výdaje, náklady a konkurenceschopnost německého automobilového průmyslu.",
-      "publishedAtUtc": "2026-12-05T16:45:00Z",
-      "publishedAtPrague": "05. 12. 2026, 17:45",
-      "time": "05. 12. 2026, 17:45",
-      "importanceScore": 78,
-      "category": "corporate",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/"
-        },
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých závodů a příslibu investic přes 7 mld. EUR výměnou za 2,5 hodiny práce týdně navíc bez dodatečné mzdy a další mzdové ústupky do začátku příštího desetiletí. Relevantní pro kapitálové výdaje, náklady a konkurenceschopnost německého automobilového průmyslu.",
-          "en": "Mercedes-Benz | The carmaker and labour representatives agreed to preserve German sites and pledge more than EUR 7 billion in investment in exchange for 2.5 extra working hours per week without additional pay and further pay concessions until early next decade. Relevant to capital spending, costs and competitiveness in Germany's automotive industry."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T15:59:35Z",
-  "lastAttemptAtUtc": "2026-12-06T16:20:38Z"
+  "lastAttemptAtUtc": "2026-12-06T17:04:29Z"
 }
