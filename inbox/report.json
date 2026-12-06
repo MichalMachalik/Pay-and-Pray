@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "06. 12. 2026 08:05 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
+  "updatedAtPrague": "06. 12. 2026 09:05 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % znovu ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. ověřena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
   "news": [
     {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
@@ -213,12 +213,12 @@
   },
   "archive": [
     {
-      "time": "06. 12. 2026 08:05 CET",
-      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. potvrzeny nezávislými zdroji. Publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a updater breadth selhal. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly tržních bloků publisheru z 07:24 CET jsou v limitu 55 min, kromě futures s limitem 5 min; RSI a percentil oversold nebyly nezávisle přepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; veřejné Pages nelze ověřit.",
+      "time": "06. 12. 2026 09:05 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny; soubor breadth nadále chybně uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. NQ závěr 26 937,75 b. (−2,60 %) ověřen samostatně. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Zprávy, TOP10, FX a komodity ověřeny částečně, RSI a percentil oversold nebyly nezávisle přepočteny. Kontroly publisheru nad limitem: futures, top10, markets, futures-ath, oversold, risk-model; veřejné Pages a nasazení nepotvrzeny.",
       "translations": {
         "summary": {
-          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. potvrzeny nezávislými zdroji. Publisher nadále uvádí 47,52 % ze sloupce RSI_D > 50 a updater breadth selhal. Makro 6/6, Treasury 3/3 a NQ závěr 26 937,75 b. (−2,60 %) ověřeny. Kontroly tržních bloků publisheru z 07:24 CET jsou v limitu 55 min, kromě futures s limitem 5 min; RSI a percentil oversold nebyly nezávisle přepočteny. Zprávy, FX, komodity a TOP10 ověřeny částečně; veřejné Pages nelze ověřit.",
-          "en": "Weekend: cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December confirmed by independent sources. The publisher still reports 47.52% from the RSI_D > 50 column and the breadth updater failed. All six macro and all three Treasury references and the NQ close of 26,937.75 points (−2.60%) verified. The publisher's market block checks at 07:24 CET are within the 55-minute limit, except futures with a five-minute limit; RSI and the oversold percentile were not independently recalculated. News, FX, commodities and Top 10 partially verified; public Pages could not be verified."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) k 4. 12. znovu ověřeny; soubor breadth nadále chybně uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. NQ závěr 26 937,75 b. (−2,60 %) ověřen samostatně. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Zprávy, TOP10, FX a komodity ověřeny částečně, RSI a percentil oversold nebyly nezávisle přepočteny. Kontroly publisheru nad limitem: futures, top10, markets, futures-ath, oversold, risk-model; veřejné Pages a nasazení nepotvrzeny.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) for 4 December reverified; the breadth file still incorrectly reports 47.52% from the RSI_D > 50 column and its updater failed. NQ close at 26,937.75 points (−2.60%) verified separately. All six official macro and all three Treasury references verified. News, Top 10, FX and commodities partially verified; RSI and the oversold percentile were not independently recalculated. Publisher checks exceeding freshness limits: futures, top10, markets, futures-ath, oversold, risk-model; public Pages and deployment unconfirmed."
         }
       },
       "sourceLinks": [
@@ -1825,7 +1825,7 @@
       "url": "https://www.investing.com/equities/microsoft-corp"
     },
     {
-      "name": "FRED GDPC1",
+      "name": "BEA via FRED GDPC1",
       "url": "https://fred.stlouisfed.org/series/GDPC1"
     },
     {
@@ -2777,7 +2777,7 @@
       "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
     },
     {
-      "name": "Fed calendar",
+      "name": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
@@ -2847,13 +2847,17 @@
     {
       "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm?s=interest+rate+decision"
+    },
+    {
+      "name": "NQ futures close",
+      "url": "https://finance.yahoo.com/quote/NQ%3DF/history/?frequency=1d"
     }
   ],
-  "reportAtUtc": "2026-12-06T07:05:34Z",
+  "reportAtUtc": "2026-12-06T08:05:14.271Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA’s delayed 10-Q, identified material weaknesses in internal controls and review of selected shipments in Taiwan for compliance with US regulations, together with uncertainty over AI investment returns, weigh on sentiment. According to NVIDIA, the weaknesses did not result in misstatements in previously issued financial statements. No additional major new event with a verified original publication time was confirmed; news review remains partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a významné nedostatky v interních kontrolách spolu s nejistou návratností investic do AI zatěžují sentiment; podle NVIDIA nedostatky nevedly k nesprávnosti dříve vydaných výkazů. Foxconn 5. 12. potvrdil listopadové tržby vyšší meziročně o 49,3 % díky poptávce po AI infrastruktuře, což poskytuje protiváhu negativním signálům, nikoli důkaz obratu NDX. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%). NVIDIA's delayed 10-Q and material weaknesses in internal controls, together with uncertainty over AI investment returns, weigh on sentiment; NVIDIA says the weaknesses did not result in misstatements in previously issued financial statements. On 5 December Foxconn confirmed November revenue growth of 49.3% year on year, driven by demand for AI infrastructure, providing a counterweight to negative signals rather than evidence of an NDX reversal. No additional major new event with a verified original publication time was confirmed; news review remains partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
