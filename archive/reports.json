@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "06. 12. 2026 15:01 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %) k 4. 12. ověřen v Nasdaq a WSJ, VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) potvrzeny. UBS upozorňuje na riziko normalizace ziskovosti technologického sektoru. Oficiální makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Dle statusu z 14:25 CET selhaly breadth a TOP10; futures, markets, futures-ath, oversold a risk-model mimo časový limit. Yahoo nedostupné; NQ a RSI nezávisle nepotvrzeny, percentil oversold nepřepočten. FX, komodity a TOP10 neúplně ověřeny, Pages nepotvrzeny.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %) k 4. 12. ověřen v Nasdaq a WSJ, VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) potvrzeny. UBS upozorňuje na riziko normalizace ziskovosti technologického sektoru. Oficiální makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Dle statusu z 14:25 CET selhaly breadth a TOP10; futures, markets, futures-ath, oversold a risk-model mimo časový limit. Yahoo nedostupné; NQ a RSI nezávisle nepotvrzeny, percentil oversold nepřepočten. FX, komodity a TOP10 neúplně ověřeny, Pages nepotvrzeny.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%) for 4 December verified through Nasdaq and WSJ; VXN at 30.33 (+14.63%) and MA50 breadth of 48.51% (49/101) confirmed. UBS highlights the risk of technology-sector profitability normalization. All six official macro and three Treasury references verified; news review partial. According to the 14:25 CET status, breadth and Top 10 failed; futures, markets, futures ATH, oversold and risk model exceed freshness limits. Yahoo unavailable; NQ and RSI not independently confirmed, oversold percentile not recalculated. FX, commodities and Top 10 incompletely verified, Pages unconfirmed."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "StockCurry MA50 breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com / UBS",
+          "url": "https://ph.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-2737907"
+        }
+      ]
+    },
+    {
       "time": "06. 12. 2026 13:55 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %) k 4. 12. ověřen v Nasdaq a WSJ, VXN 30,33 (+14,63 %) a MA50 breadth 48,51 % (49/101) potvrzeny. Podmíněný výhled CIA na ztrátu příjmů Íránu z ropy do konce roku; kontrola zpráv částečná. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Dle statusu z 13:21 CET selhaly updatery breadth a TOP10; futures, markets, futures-ath, oversold a risk-model mimo časový limit. Yahoo nedostupné, NQ a RSI nezávisle nepotvrzeny, percentil oversold nepřepočten; TOP10, FX a komodity částečně ověřeny, Pages nepotvrzeny.",
       "translations": {
