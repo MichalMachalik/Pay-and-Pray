@@ -7,10 +7,10 @@
   "quoteField": "regularMarketPrice",
   "price": 26937.75,
   "changePercent": 0.0,
-  "quotedAtUtc": "2026-12-04T21:59:59Z",
-  "quotedAtPrague": "04. 12. 2026 22:59",
-  "fetchedAtUtc": "2026-12-06T23:04:54.793399Z",
-  "checkedAtUtc": "2026-12-06T23:04:54.793399Z",
-  "quoteStatus": "stale",
+  "quotedAtUtc": "2026-12-06T23:08:39Z",
+  "quotedAtPrague": "07. 12. 2026 00:08",
+  "fetchedAtUtc": "2026-12-06T23:18:41.510887Z",
+  "checkedAtUtc": "2026-12-06T23:18:41.510887Z",
+  "quoteStatus": "delayed",
   "delayed": true
 }

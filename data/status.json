@@ -1,14 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-06T23:05:43.538591Z",
+  "generatedAtUtc": "2026-12-06T23:18:41.770489Z",
   "blocks": {
     "futures": {
-      "status": "partial",
-      "lastSuccessAtUtc": "2026-12-06T23:04:54.793399Z",
-      "lastAttemptAtUtc": "2026-12-06T23:04:53.039259Z",
-      "details": [
-        "Last futures quote is older than 65 minutes; session open or calendar unavailable"
-      ]
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-06T23:18:41.510887Z",
+      "lastAttemptAtUtc": "2026-12-06T23:18:41.388898Z",
+      "details": []
     },
     "top10": {
       "status": "failed",
@@ -59,7 +57,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-06T23:03:57Z"
+      "lastAttemptAtUtc": "2026-12-06T23:17:59Z"
     },
     "economy": {
       "status": "ok",
