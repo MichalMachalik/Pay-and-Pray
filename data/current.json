@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "06. 12. 2026 06:59 CET",
+  "updatedAtPrague": "06. 12. 2026 08:05 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny Nasdaq a WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. přímo ověřena ve sloupci > SMA50 StockCurry; publisher stále uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. ověřena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. V tomto běhu nebyla nalezena další zásadní zpráva s ověřeným původním časem; kontrola zpráv zůstává částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
   "news": [
     {
       "eventKey": "openai-anthropic-pqc-migration-20261205",
@@ -341,7 +341,7 @@
       "url": "https://www.census.gov/retail/release_schedule.html"
     },
     {
-      "name": "Nasdaq – NDX",
+      "name": "Nasdaq NDX",
       "url": "https://indexes.nasdaq.com/index/Overview/NDX"
     },
     {
@@ -1061,7 +1061,7 @@
       "url": "https://www.reuters.com/markets/asia/singapore-third-quarter-gdp-grows-61-2026-11-24/"
     },
     {
-      "name": "StockCurry MA50 breadth",
+      "name": "StockCurry breadth",
       "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     },
     {
@@ -2197,7 +2197,7 @@
       "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
     },
     {
-      "name": "SEC NVIDIA 12b-25",
+      "name": "SEC NVIDIA NT 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
     },
     {
@@ -2273,7 +2273,7 @@
       "url": "https://finance.yahoo.com/quote/%5ENDX/history/?p=%5ENDX"
     },
     {
-      "name": "Yahoo Finance NQ daily",
+      "name": "Yahoo Finance NQ historical",
       "url": "https://finance.yahoo.com/quote/NQ%3DF/history/?p=NQ%3DF"
     },
     {
@@ -2289,23 +2289,23 @@
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
     },
     {
-      "name": "Nasdaq NDX",
-      "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+      "name": "FRED GDP USA y/y",
+      "url": "https://fred.stlouisfed.org/graph/?g=lMqc"
     },
     {
-      "name": "SEC NVIDIA NT 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      "name": "ECB deposit facility",
+      "url": "https://www.ecb.europa.eu/mopo/implement/sf/html/index.en.html"
     },
     {
-      "name": "StockCurry breadth",
-      "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+      "name": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm?s=interest+rate+decision"
     }
   ],
-  "reportAtUtc": "2026-12-06T05:59:32Z",
+  "reportAtUtc": "2026-12-06T07:05:34Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. V tomto běhu nebyla nalezena další zásadní zpráva s ověřeným původním časem; kontrola zpráv zůstává částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q, identified material weaknesses in internal controls and review of selected shipments in Taiwan for compliance with US regulations, together with uncertainty over AI investment returns, weigh on sentiment. According to NVIDIA, the weaknesses did not result in misstatements in previously issued financial statements. No additional major story with a verified original publication time was found in this run; news review remains partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q, zjištěné významné nedostatky v interních kontrolách a přezkum souladu vybraných dodávek na Tchaj-wanu s americkými předpisy spolu s nejistou návratností investic do AI zatěžují sentiment. Nedostatky podle NVIDIA nevedly k nesprávnosti dříve vydaných účetních výkazů. Další zásadní nová událost s ověřeným původním časem publikace nebyla potvrzena; kontrola zpráv zůstává částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%). NVIDIA’s delayed 10-Q, identified material weaknesses in internal controls and review of selected shipments in Taiwan for compliance with US regulations, together with uncertainty over AI investment returns, weigh on sentiment. According to NVIDIA, the weaknesses did not result in misstatements in previously issued financial statements. No additional major new event with a verified original publication time was confirmed; news review remains partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
