@@ -103,31 +103,6 @@
       "ndxRelevant": true
     },
     {
-      "eventKey": "taiwan-us-ai-server-transshipment-20261206",
-      "title": "Tchaj-wan / NVIDIA | Ministerstvo hospodářství Tchaj-wanu 6. 12. oznámilo spolupráci s USA při vyšetřování možného nelegálního převozu špičkových AI serverů do Číny přes třetí země; několik případů již řeší justice. NVIDIA prověřuje možné porušení vývozních omezení a přehodnocuje některé dodávky kontrolovaných výrobků na Tchaj-wanu. V srpnu tamní žalobci obžalovali devět osob včetně zaměstnanců NVIDIA a Super Micro. Ministerstvo zvažuje rozšíření kontrol a letos uspořádalo 18 osvětových setkání. Relevantní pro regulatorní riziko, dodávky AI čipů a náklady na dodržování pravidel.",
-      "publishedAtUtc": "2026-12-06T23:25:00Z",
-      "publishedAtPrague": "07. 12. 2026, 00:25",
-      "time": "07. 12. 2026, 00:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Tchaj-wan / NVIDIA | Ministerstvo hospodářství Tchaj-wanu 6. 12. oznámilo spolupráci s USA při vyšetřování možného nelegálního převozu špičkových AI serverů do Číny přes třetí země; několik případů již řeší justice. NVIDIA prověřuje možné porušení vývozních omezení a přehodnocuje některé dodávky kontrolovaných výrobků na Tchaj-wanu. V srpnu tamní žalobci obžalovali devět osob včetně zaměstnanců NVIDIA a Super Micro. Ministerstvo zvažuje rozšíření kontrol a letos uspořádalo 18 osvětových setkání. Relevantní pro regulatorní riziko, dodávky AI čipů a náklady na dodržování pravidel.",
-          "en": "Taiwan / NVIDIA | On 6 December Taiwan's economy ministry announced cooperation with US authorities investigating possible illegal diversion of high-end AI servers to China via third countries; several cases are already under judicial investigation. NVIDIA is reviewing possible export-control breaches and reassessing some shipments of controlled products in Taiwan. In August local prosecutors indicted nine people, including NVIDIA and Super Micro employees. The ministry is considering wider controls and has held 18 compliance outreach sessions this year. Relevant to regulatory risk, AI chip shipments and compliance costs."
-        }
-      }
-    },
-    {
       "eventKey": "megaspeed-foreign-agent-probe-20261207",
       "title": "NVIDIA / Megaspeed | Investing.com s odkazem na CBS News informuje o samostatném vyšetřování bývalé vedoucí pracovnice Megaspeed Alice Huang americkým ministerstvem spravedlnosti a FBI pro možné porušení pravidel registrace zahraničních agentů. Jde o jiné vyšetřování než případ možného porušení vývozních kontrol AI technologií do Číny; Huang nebyla obviněna. Jensen Huang popřel předání citlivých informací a ministr spravedlnosti uvedl, že momentálně nejsou důkazy k obvinění šéfa NVIDIA ani kohokoli ze společnosti. Alice Huang a Megaspeed popírají protiprávní jednání. Jde o mediální informaci, nikoli závěr vyšetřování; relevantní pro regulatorní riziko NVIDIA.",
       "publishedAtUtc": "2026-12-07T00:06:00Z",
