@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 08:05 CET",
+  "updatedAtPrague": "07. 12. 2026 09:03 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
+  "driver": "Reuters 6. 12. informuje, že americká NSA zvažuje omezení výzkumu kryptografie s využitím AI; podle zdrojů Google, OpenAI a Anthropic již citlivý výzkum na žádost NSA pozastavily. Nejde o schválené pravidlo; původní přesný čas článku nebyl jednoznačně potvrzen. Přetrvává nejistota před odloženým výkazem NVIDIA 10-Q a FOMC. WSJ: rozšířená seance MU −2,87 % (09:02 CET) a NVDA −1,32 % (08:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -178,31 +178,6 @@
         "title": {
           "cs": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
           "en": "NVIDIA | According to Investing.com analysis, prior financial statements may need to be restated over possible non-disclosure of dealings with Singapore cloud provider Megaspeed as related-party transactions. The company acknowledged material weaknesses in its internal financial controls but maintains they did not cause material misstatements; auditor PwC has not withdrawn its prior audit reports. The board is also investigating a former senior executive’s connection to a Super Micro Computer executive. A potential restatement could reveal the value of the transactions and increase regulatory risk; no restatement has yet been announced. According to the article, NVIDIA has lost approximately USD 2.4 trillion in market capitalization since early October. Relevant to NVDA and NDX valuation and risk premiums. Article update: on 6 December US Attorney General Todd Blanche said authorities have no evidence of a crime by NVIDIA or its CEO and the investigations concern business relationships; this does not mean the investigations have ended or accounting risks have been ruled out."
-        }
-      }
-    },
-    {
-      "eventKey": "boj-kyodo-rate-hike-plan-20261206",
-      "title": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
-      "publishedAtUtc": "2026-12-06T08:03:00Z",
-      "publishedAtPrague": "06. 12. 2026, 09:03",
-      "time": "06. 12. 2026, 09:03",
-      "importanceScore": 75,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
-          "en": "Japan | Reuters, citing Kyodo, reports that the Bank of Japan informed the government of its intention to raise its policy rate from 1.25% to 1.50% at the 17–18 December 2026 meeting. Neither the central bank nor the prime minister’s office immediately confirmed the report; no decision has been adopted. Some market participants expect rates of 1.75–2.00% by June 2027. Relevant to global yields, yen funding and technology equity risk premiums."
         }
       }
     },
@@ -2463,13 +2438,29 @@
     {
       "name": "Reuters AI financing, 4. 12.",
       "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493"
+    },
+    {
+      "name": "Reuters NSA",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+      "name": "Reuters / Investing.com NSA",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+    },
+    {
+      "name": "Reuters German orders",
+      "url": "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/"
+    },
+    {
+      "name": "Reuters sector rotation",
+      "url": "https://www.reuters.com/business/finance/healthcare-stocks-prove-an-antidote-tech-tremors-2026-12-07/"
     }
   ],
-  "reportAtUtc": "2026-12-07T07:05:32.398000Z",
+  "reportAtUtc": "2026-12-07T08:03:39Z",
   "translations": {
     "driver": {
-      "cs": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
-      "en": "Uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December) and the expected Fed rate increase. Reuters reported on 7 December on pressure on Asian AI project financing; the original lending report appeared on 4 December. WSJ: in extended trading MU −3.08% (07:42 CET), NVDA −2.09% (07:32 CET), versus the 4 December close. Nasdaq and EU news coverage partial; no additional major new event with a verified original publication time."
+      "cs": "Reuters 6. 12. informuje, že americká NSA zvažuje omezení výzkumu kryptografie s využitím AI; podle zdrojů Google, OpenAI a Anthropic již citlivý výzkum na žádost NSA pozastavily. Nejde o schválené pravidlo; původní přesný čas článku nebyl jednoznačně potvrzen. Přetrvává nejistota před odloženým výkazem NVIDIA 10-Q a FOMC. WSJ: rozšířená seance MU −2,87 % (09:02 CET) a NVDA −1,32 % (08:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "Reuters reported on 6 December that the US NSA is considering restrictions on AI-assisted cryptography research; according to sources, Google, OpenAI and Anthropic have already paused sensitive research at the NSA's request. This is not an adopted rule; the exact original article publication time could not be established unambiguously. Uncertainty persists ahead of NVIDIA's delayed 10-Q filing and the FOMC. WSJ: extended trading MU −2.87% (09:02 CET) and NVDA −1.32% (08:38 CET) versus the 4 December close. Nasdaq and EU news coverage partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

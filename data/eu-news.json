@@ -5,6 +5,35 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "germany-industrial-orders-2026-10-release-20261207",
+      "title": "Německo | Podle Reuters klesly průmyslové objednávky v říjnu meziměsíčně o 3,1 % po sezónním a kalendářním očištění, proti konsenzu růstu o 1,0 %. Zářijový růst byl revidován z 4,4 % na 4,9 %. Bez velkých zakázek objednávky klesly o 5,9 %; v období srpen–říjen proti předchozím třem měsícům o 5,0 %. Objednávky v automobilovém průmyslu poklesly o 7,9 %, ve strojírenství o 8,6 %, domácí o 10,5 %, zahraniční vzrostly o 2,1 %. Relevantní pro německý průmysl, evropské cyklické akcie a růstový výhled.",
+      "publishedAtUtc": "2026-12-07T07:13:00Z",
+      "publishedAtPrague": "07. 12. 2026, 08:13",
+      "time": "07. 12. 2026, 08:13",
+      "importanceScore": 76,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/germany-factory-orders-tumbled-in-october-f4a4bb0b"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Německo | Podle Reuters klesly průmyslové objednávky v říjnu meziměsíčně o 3,1 % po sezónním a kalendářním očištění, proti konsenzu růstu o 1,0 %. Zářijový růst byl revidován z 4,4 % na 4,9 %. Bez velkých zakázek objednávky klesly o 5,9 %; v období srpen–říjen proti předchozím třem měsícům o 5,0 %. Objednávky v automobilovém průmyslu poklesly o 7,9 %, ve strojírenství o 8,6 %, domácí o 10,5 %, zahraniční vzrostly o 2,1 %. Relevantní pro německý průmysl, evropské cyklické akcie a růstový výhled.",
+          "en": "Germany | According to Reuters, industrial orders fell 3.1% month on month in October, seasonally and calendar adjusted, against consensus growth of 1.0%. September growth was revised from 4.4% to 4.9%. Excluding large orders, orders fell 5.9%; in August–October they fell 5.0% versus the preceding three months. Automotive orders fell 7.9%, machinery orders 8.6%, and domestic orders 10.5%, while foreign orders rose 2.1%. Relevant to German industry, European cyclical equities and the growth outlook."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-moulin-december-rate-hike-20261206",
       "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
       "publishedAtUtc": "2026-12-06T19:46:00Z",
@@ -181,5 +210,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T07:16:08Z"
+  "lastAttemptAtUtc": "2026-12-07T08:03:39Z"
 }
