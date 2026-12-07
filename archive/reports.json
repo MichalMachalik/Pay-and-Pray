@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 18:02 CET",
+      "summary": "Cash NDX 26 422,66 b. (−1,76 %, 17:44 CET), CME NQ00 26 453,25 b. (−1,80 %, 17:31 CET). Pokračuje tlak na AI a automobilové akcie. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 422,66 b. (−1,76 %, 17:44 CET), CME NQ00 26 453,25 b. (−1,80 %, 17:31 CET). Pokračuje tlak na AI a automobilové akcie. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+          "en": "Cash NDX at 26,422.66 points (−1.76%, 17:44 CET), CME NQ00 at 26,453.25 points (−1.80%, 17:31 CET). Pressure on AI and automotive stocks persists. VXN 30.33 and MA50 breadth 48.51% (49/101) confirmed for 4 December; the published breadth uses the wrong column. All three Treasury and six macro references verified. Partial news coverage; TOP10 updater fails, Yahoo NQ=F, RSI, oversold, futures ATH and full FX/commodities not independently confirmed. Pages could not be independently verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 17:04 CET",
       "summary": "Cash NDX 26 572,21 b. (−1,20 %, 16:39 CET) a CME NQ00 26 514,50 b. (−1,57 %, 16:49 CET). Tlak na AI a automobilové akcie přetrvává. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
       "translations": {

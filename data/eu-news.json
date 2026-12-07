@@ -5,6 +5,31 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
+      "publishedAtUtc": "2026-12-07T15:35:19Z",
+      "publishedAtPrague": "07. 12. 2026, 16:35",
+      "time": "07. 12. 2026, 16:35",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
+      "importanceScore": 79,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
+          "en": "ECB | Candidate for the next ECB presidency Pablo Hernández de Cos endorsed gradual monetary tightening at his European Parliament hearing. Reuters reports that a third rate increase in six months is expected next week, not a decision already taken. De Cos noted that the labour market and initial policy stance differ from 2022, that stronger strategic resilience may put upward pressure on prices, and that AI could boost productivity. He did not take a definitive position on a potential increase in banks' minimum reserve requirements and will await ECB staff analysis. Relevant to rate expectations, bank liquidity and European equity valuations."
+        }
+      }
+    },
+    {
       "eventKey": "meta-muse-eu-launch-20261207",
       "title": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
       "translations": {
@@ -292,6 +317,39 @@
       }
     },
     {
+      "eventKey": "ecb-moulin-december-rate-hike-20261206",
+      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+      "publishedAtUtc": "2026-12-06T19:46:00Z",
+      "publishedAtPrague": "06. 12. 2026, 20:46",
+      "time": "06. 12. 2026, 20:46",
+      "importanceScore": 79,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+      "sourceLinks": [
+        {
+          "label": "Investing.com US",
+          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
+        },
+        {
+          "label": "Investing.com UK (regional edition, two minutes later)",
+          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
+        }
+      }
+    },
+    {
       "eventKey": "daimler-truck-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T09:08:00Z",
       "publishedAtPrague": "07. 12. 2026, 10:08",
@@ -338,39 +396,6 @@
         "title": {
           "cs": "Stabilus | Tržby FY2026 klesly o 7,6 % na 1 197,6 mil. EUR, zejména kvůli slabému automobilovému segmentu v Asii a Americe. Upravený EBIT 124,5 mil. EUR (loni 142,6 mil. EUR), marže 10,4 % (11,0 %), čistý zisk 26,4 mil. EUR (24,2 mil. EUR), upravené FCF 99 mil. EUR (119 mil. EUR); čistá zadluženost v poměru k EBITDA 2,72 proti 2,96. Výhled FY2027: tržby 1,1–1,3 mld. EUR, upravená EBIT marže 10–11 %, upravené FCF 80–115 mil. EUR. Navržená dividenda 0,22 EUR na akcii proti 0,35 EUR, podléhá schválení valnou hromadou. Konsenzus neověřen. Relevantní pro evropské dodavatele automobilového průmyslu a výhled poptávky.",
           "en": "Stabilus | FY2026 revenue fell 7.6% to EUR 1,197.6 million, mainly due to weak automotive business in Asia and the Americas. Adjusted EBIT was EUR 124.5 million (previous year EUR 142.6 million), margin 10.4% (11.0%), net profit EUR 26.4 million (EUR 24.2 million), adjusted FCF EUR 99 million (EUR 119 million); net debt to EBITDA ratio 2.72 versus 2.96. FY2027 guidance: revenue EUR 1.1–1.3 billion, adjusted EBIT margin 10–11%, adjusted FCF EUR 80–115 million. Proposed dividend EUR 0.22 per share versus EUR 0.35, subject to shareholder approval. Consensus unverified. Relevant to European automotive suppliers and the demand outlook."
-        }
-      }
-    },
-    {
-      "eventKey": "ecb-moulin-december-rate-hike-20261206",
-      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-      "publishedAtUtc": "2026-12-06T19:46:00Z",
-      "publishedAtPrague": "06. 12. 2026, 20:46",
-      "time": "06. 12. 2026, 20:46",
-      "importanceScore": 79,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-      "sourceLinks": [
-        {
-          "label": "Investing.com US",
-          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
-        },
-        {
-          "label": "Investing.com UK (regional edition, two minutes later)",
-          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
         }
       }
     },
@@ -454,35 +479,6 @@
       }
     },
     {
-      "eventKey": "reuters-dollar-fed-euro-20261207",
-      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-      "publishedAtUtc": "2026-12-07T01:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:02",
-      "time": "07. 12. 2026, 02:02",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
-        }
-      }
-    },
-    {
       "eventKey": "reuters-oil-supply-demand-20261207",
       "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
       "publishedAtUtc": "2026-12-07T00:55:00Z",
@@ -512,29 +508,33 @@
       }
     },
     {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
+      "eventKey": "reuters-dollar-fed-euro-20261207",
+      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+      "publishedAtUtc": "2026-12-07T01:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 02:02",
+      "time": "07. 12. 2026, 02:02",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
       "sourceLinks": [
         {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
         }
       ],
+      "euRelevant": true,
       "publicationTimeVerified": true,
-      "euRelevant": true
+      "translations": {
+        "title": {
+          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
+        }
+      }
     },
     {
       "eventKey": "nordex-deinste-68mw-order-20261207",
@@ -562,6 +562,31 @@
       }
     },
     {
+      "eventKey": "scout24-buyback-20261130-20261204",
+      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+      "publishedAtUtc": "2026-12-07T12:08:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:08",
+      "importanceScore": 49,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
+      "translations": {
+        "title": {
+          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
+        }
+      },
+      "time": "07. 12. 2026, 13:08",
+      "category": "corporate",
+      "source": "EQS News",
+      "sourceLinks": [
+        {
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "triton-tsm-iii-final-close-20261207",
       "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
       "publishedAtUtc": "2026-12-07T08:02:00Z",
@@ -583,6 +608,31 @@
         "title": {
           "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
           "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
+        }
+      }
+    },
+    {
+      "eventKey": "hypoport-baufinex-restructuring-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "importanceScore": 55,
+      "category": "corporate",
+      "source": "Hypoport / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
+      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+      "time": "07. 12. 2026, 07:30",
+      "sourceLinks": [
+        {
+          "label": "Hypoport / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
         }
       }
     },
@@ -637,31 +687,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "hypoport-baufinex-restructuring-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "importanceScore": 55,
-      "category": "corporate",
-      "source": "Hypoport / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
-      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-      "time": "07. 12. 2026, 07:30",
-      "sourceLinks": [
-        {
-          "label": "Hypoport / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
-        }
-      }
-    },
-    {
       "eventKey": "netcompany-buyback-20261130-20261204",
       "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
       "translations": {
@@ -689,5 +714,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T16:22:29Z"
+  "lastAttemptAtUtc": "2026-12-07T17:02:11Z"
 }
