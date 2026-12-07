@@ -537,31 +537,6 @@
       }
     },
     {
-      "eventKey": "nordex-deinste-68mw-order-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "time": "07. 12. 2026, 07:30",
-      "importanceScore": 56,
-      "source": "Nordex / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
-      "sourceLinks": [
-        {
-          "label": "Nordex / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-      "euRelevant": true,
-      "category": "corporate",
-      "translations": {
-        "title": {
-          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
-        }
-      }
-    },
-    {
       "eventKey": "scout24-buyback-20261130-20261204",
       "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
       "publishedAtUtc": "2026-12-07T12:08:00Z",
@@ -587,27 +562,27 @@
       "euRelevant": true
     },
     {
-      "eventKey": "triton-tsm-iii-final-close-20261207",
-      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-      "publishedAtUtc": "2026-12-07T08:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:02",
-      "time": "07. 12. 2026, 09:02",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Triton Partners / EQS",
-      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
+      "eventKey": "nordex-deinste-68mw-order-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "time": "07. 12. 2026, 07:30",
+      "importanceScore": 56,
+      "source": "Nordex / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
       "sourceLinks": [
         {
-          "label": "Triton Partners / EQS via TradingView",
-          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
+          "label": "Nordex / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
         }
       ],
-      "euRelevant": true,
       "publicationTimeVerified": true,
+      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
+      "euRelevant": true,
+      "category": "corporate",
       "translations": {
         "title": {
-          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
+          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
+          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
         }
       }
     },
@@ -633,6 +608,31 @@
         "title": {
           "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
           "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
+        }
+      }
+    },
+    {
+      "eventKey": "triton-tsm-iii-final-close-20261207",
+      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+      "publishedAtUtc": "2026-12-07T08:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:02",
+      "time": "07. 12. 2026, 09:02",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Triton Partners / EQS",
+      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
+      "sourceLinks": [
+        {
+          "label": "Triton Partners / EQS via TradingView",
+          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
         }
       }
     },
