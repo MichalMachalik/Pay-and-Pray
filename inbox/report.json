@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 08:05 CET",
+  "updatedAtPrague": "07. 12. 2026 09:03 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
+  "driver": "Reuters 6. 12. informuje, že americká NSA zvažuje omezení výzkumu kryptografie s využitím AI; podle zdrojů Google, OpenAI a Anthropic již citlivý výzkum na žádost NSA pozastavily. Nejde o schválené pravidlo; původní přesný čas článku nebyl jednoznačně potvrzen. Přetrvává nejistota před odloženým výkazem NVIDIA 10-Q a FOMC. WSJ: rozšířená seance MU −2,87 % (09:02 CET) a NVDA −1,32 % (08:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -182,31 +182,6 @@
       }
     },
     {
-      "eventKey": "boj-kyodo-rate-hike-plan-20261206",
-      "title": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
-      "publishedAtUtc": "2026-12-06T08:03:00Z",
-      "publishedAtPrague": "06. 12. 2026, 09:03",
-      "time": "06. 12. 2026, 09:03",
-      "importanceScore": 75,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
-          "en": "Japan | Reuters, citing Kyodo, reports that the Bank of Japan informed the government of its intention to raise its policy rate from 1.25% to 1.50% at the 17–18 December 2026 meeting. Neither the central bank nor the prime minister’s office immediately confirmed the report; no decision has been adopted. Some market participants expect rates of 1.75–2.00% by June 2027. Relevant to global yields, yen funding and technology equity risk premiums."
-        }
-      }
-    },
-    {
       "eventKey": "bitcoin-rebound-investing-20261206-1230",
       "title": "Bitcoin | Podle Investing.com dosáhl bitcoin 6. 12. ve 13:30 CET ceny 45 707,20 USD, podle metodiky poskytovatele +10,44 % za den, ale −23,08 % za posledních sedm dní. Jde o časově omezenou kotaci, nikoli aktuální cenu. Odraz po prudkém výprodeji je relevantní pro hodnotu bitcoinových aktiv společnosti Strategy (MSTR, člen NDX) a ochotu investorů nést riziko; dopad na pondělní kurz akcií není potvrzen.",
       "publishedAtUtc": "2026-12-06T12:31:00Z",
@@ -285,12 +260,12 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 08:05 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "time": "07. 12. 2026 09:03 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 846,25 b. (−0,34 %, 08:40 CET, WSJ). Reuters: NSA zvažuje omezení výzkumu kryptografie s AI; německé průmyslové objednávky −3,1 % m/m proti konsenzu +1,0 %. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close); VXN at 30.33 (+14.63%, 4 December); MA50 breadth at 48.51% (49/101) verified. WSJ CME NQ00 at 26,720.25 points (−0.81%, 07:30 CET, delayed quote). Uncertainty persists ahead of NVIDIA’s filing and the Fed. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 846,25 b. (−0,34 %, 08:40 CET, WSJ). Reuters: NSA zvažuje omezení výzkumu kryptografie s AI; německé průmyslové objednávky −3,1 % m/m proti konsenzu +1,0 %. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December), and MA50 breadth at 48.51% (49/101) verified. CME NQ00 at 26,846.25 points (−0.34%, 08:40 CET, WSJ). Reuters: NSA is considering restrictions on AI-assisted cryptography research; German industrial orders −3.1% m/m versus +1.0% consensus. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
         }
       },
       "sourceLinks": [
@@ -299,8 +274,8 @@
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Reuters / Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
+          "label": "Reuters NSA",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
         },
         {
           "label": "WSJ NQ00",
@@ -3011,13 +2986,29 @@
     {
       "name": "Reuters AI financing, 4. 12.",
       "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493"
+    },
+    {
+      "name": "Reuters NSA",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+      "name": "Reuters / Investing.com NSA",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+    },
+    {
+      "name": "Reuters German orders",
+      "url": "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/"
+    },
+    {
+      "name": "Reuters sector rotation",
+      "url": "https://www.reuters.com/business/finance/healthcare-stocks-prove-an-antidote-tech-tremors-2026-12-07/"
     }
   ],
-  "reportAtUtc": "2026-12-07T07:05:32.398Z",
+  "reportAtUtc": "2026-12-07T08:03:39Z",
   "translations": {
     "driver": {
-      "cs": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
-      "en": "Uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December) and the expected Fed rate increase. Reuters reported on 7 December on pressure on Asian AI project financing; the original lending report appeared on 4 December. WSJ: in extended trading MU −3.08% (07:42 CET), NVDA −2.09% (07:32 CET), versus the 4 December close. Nasdaq and EU news coverage partial; no additional major new event with a verified original publication time."
+      "cs": "Reuters 6. 12. informuje, že americká NSA zvažuje omezení výzkumu kryptografie s využitím AI; podle zdrojů Google, OpenAI a Anthropic již citlivý výzkum na žádost NSA pozastavily. Nejde o schválené pravidlo; původní přesný čas článku nebyl jednoznačně potvrzen. Přetrvává nejistota před odloženým výkazem NVIDIA 10-Q a FOMC. WSJ: rozšířená seance MU −2,87 % (09:02 CET) a NVDA −1,32 % (08:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "Reuters reported on 6 December that the US NSA is considering restrictions on AI-assisted cryptography research; according to sources, Google, OpenAI and Anthropic have already paused sensitive research at the NSA's request. This is not an adopted rule; the exact original article publication time could not be established unambiguously. Uncertainty persists ahead of NVIDIA's delayed 10-Q filing and the FOMC. WSJ: extended trading MU −2.87% (09:02 CET) and NVDA −1.32% (08:38 CET) versus the 4 December close. Nasdaq and EU news coverage partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
