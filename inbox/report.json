@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 13:57 CET",
+  "updatedAtPrague": "07. 12. 2026 14:58 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "CME NQ00 podle WSJ v 13:28 CET 26 688,75 b. (−0,92 % proti settlementu 4. 12.); další tlak na čipy a Tesla po ukončení jednání o fúzi se SpaceX. Přetrvává nejistota před výkazem NVIDIA a FOMC. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "CME NQ00 podle WSJ v 14:47 CET 26 615,50 b. (−1,20 % proti settlementu 4. 12.). Tesla a SpaceX ukončily jednání o fúzi kvůli neshodám včetně ocenění. Pokles čipů před odloženým výkazem NVIDIA a FOMC pokračuje; podle Reuters trh očekává zvýšení sazeb Fedu o 25 bb, nikoli již přijaté rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -74,6 +74,31 @@
         "title": {
           "cs": "NVIDIA / Fed | Reuters 7. 12. informuje, že termín pro podání odloženého kvartálního výkazu 10-Q společnosti NVIDIA připadá na středu 9. 12. a generální ředitel má ve čtvrtek 10. 12. vypovídat na neveřejném jednání zpravodajského výboru Sněmovny reprezentantů USA. Odklad souvisí s významnými nedostatky v interních kontrolách. Tento týden zasedá pět centrálních bank; u Fedu trh podle Reuters očekává zvýšení sazby o 25 bb navzdory slabým údajům o zaměstnanosti. Jde o očekávání, nikoli rozhodnutí. Relevantní pro rizikovou prémii NVDA, financování AI investic a ocenění NDX.",
           "en": "NVIDIA / Fed | Reuters reported on 7 December that NVIDIA’s delayed quarterly 10-Q filing is due on Wednesday, 9 December, and its CEO is due to testify at a closed-door meeting of the US House Intelligence Committee on Thursday, 10 December. The delay relates to material weaknesses in internal controls. Five central banks meet this week; according to Reuters, markets expect the Fed to raise rates by 25 bp despite weak employment data. This is an expectation, not a decision. Relevant to NVDA’s risk premium, AI investment financing and NDX valuations."
+        }
+      }
+    },
+    {
+      "eventKey": "meta-ofcom-teen-safeguards-20261207",
+      "title": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
+      "publishedAtUtc": "2026-12-07T09:21:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:21",
+      "time": "07. 12. 2026, 10:21",
+      "importanceScore": 55,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
+          "en": "Meta | On 7 December UK regulator Ofcom announced that Meta had agreed to introduce further protections on Facebook and Instagram for UK users aged 13–17 to reduce unwanted contact and grooming risks. The financial impact was not quantified; relevant to Meta’s regulatory risk and compliance costs."
         }
       }
     },
@@ -153,35 +178,6 @@
       }
     },
     {
-      "eventKey": "trump-fed-rate-cut-demand-20261206",
-      "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-      "publishedAtUtc": "2026-12-06T15:28:00Z",
-      "publishedAtPrague": "06. 12. 2026, 16:28",
-      "time": "06. 12. 2026, 16:28",
-      "importanceScore": 78,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143",
-      "sourceLinks": [
-        {
-          "label": "Investing.com Philippines",
-          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-          "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
-        }
-      }
-    },
-    {
       "eventKey": "us-equities-23h-trading-launch-20261207",
       "publishedAtUtc": "2026-12-06T23:48:00Z",
       "publishedAtPrague": "07. 12. 2026, 00:48",
@@ -211,27 +207,31 @@
       }
     },
     {
-      "eventKey": "meta-ofcom-teen-safeguards-20261207",
-      "title": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
-      "publishedAtUtc": "2026-12-07T09:21:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:21",
-      "time": "07. 12. 2026, 10:21",
-      "importanceScore": 55,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/",
+      "eventKey": "trump-fed-rate-cut-demand-20261206",
+      "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
+      "publishedAtUtc": "2026-12-06T15:28:00Z",
+      "publishedAtPrague": "06. 12. 2026, 16:28",
+      "time": "06. 12. 2026, 16:28",
+      "importanceScore": 78,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/"
+          "label": "Investing.com Philippines",
+          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
+        },
+        {
+          "label": "Investing.com Canada",
+          "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
         }
       ],
-      "publicationTimeVerified": true,
       "ndxRelevant": true,
+      "publicationTimeVerified": true,
       "translations": {
         "title": {
-          "cs": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
-          "en": "Meta | On 7 December UK regulator Ofcom announced that Meta had agreed to introduce further protections on Facebook and Instagram for UK users aged 13–17 to reduce unwanted contact and grooming risks. The financial impact was not quantified; relevant to Meta’s regulatory risk and compliance costs."
+          "cs": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
+          "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
         }
       }
     }
@@ -239,14 +239,14 @@
   "leaders": [
     {
       "ticker": "TSLA",
-      "changePercent": -7.6,
-      "impact": "Premarket 7. 12. 13:28 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -8.41,
+      "impact": "Premarket 7. 12. 14:37 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/tsla"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -5.11,
-      "impact": "Premarket 7. 12. 13:29 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -5.45,
+      "impact": "Premarket 7. 12. 14:30 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -284,12 +284,12 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 13:57 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), CME NQ00 26 688,75 b. (−0,92 %, 13:28 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6; Eurostat potvrdil HDP EU +1,5 % y/y ve Q3. Kontrola zpráv částečná, původní přesný čas zprávy o změně pravidel fúzí EU nezjištěn. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+      "time": "07. 12. 2026 14:58 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a CME NQ00 26 615,50 b. (−1,20 %, 14:47 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6. Evropská komise přijala nové pokyny k fúzím s účinností od 1. 1. 2027; přesný původní čas publikace nepotvrzen. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), CME NQ00 26 688,75 b. (−0,92 %, 13:28 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6; Eurostat potvrdil HDP EU +1,5 % y/y ve Q3. Kontrola zpráv částečná, původní přesný čas zprávy o změně pravidel fúzí EU nezjištěn. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close) and CME NQ00 at 26,688.75 points (−0.92%, 13:28 CET) verified. Tesla and SpaceX terminated merger talks. VXN 30.33 and MA50 breadth 48.51% (49/101) verified as of 4 December. Treasury 3/3, macro 6/6; Eurostat confirmed EU Q3 GDP growth of 1.5% y/y. Partial news coverage; exact original publication time of the EU merger rules news not established. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, futures ATH and full FX/commodities not independently confirmed. Pages could not be verified."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a CME NQ00 26 615,50 b. (−1,20 %, 14:47 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6. Evropská komise přijala nové pokyny k fúzím s účinností od 1. 1. 2027; přesný původní čas publikace nepotvrzen. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close) and CME NQ00 at 26,615.50 points (−1.20%, 14:47 CET) verified. Tesla and SpaceX terminated merger talks. VXN 30.33 and MA50 breadth 48.51% (49/101) verified as of 4 December. Treasury 3/3, macro 6/6. The European Commission adopted new merger guidelines effective 1 January 2027; exact original publication time unconfirmed. Partial news coverage. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, futures ATH and full FX/commodities not independently confirmed. Pages could not be verified."
         }
       },
       "sourceLinks": [
@@ -298,12 +298,12 @@
           "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
         },
         {
-          "label": "Reuters – reakce analytiků",
-          "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/"
+          "label": "Reuters – Tesla / SpaceX",
+          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
         },
         {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap"
+          "label": "European Commission",
+          "url": "https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en"
         }
       ]
     }
@@ -3032,11 +3032,11 @@
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T12:57:04Z",
+  "reportAtUtc": "2026-12-07T13:58:12Z",
   "translations": {
     "driver": {
-      "cs": "CME NQ00 podle WSJ v 13:28 CET 26 688,75 b. (−0,92 % proti settlementu 4. 12.); další tlak na čipy a Tesla po ukončení jednání o fúzi se SpaceX. Přetrvává nejistota před výkazem NVIDIA a FOMC. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported CME NQ00 at 26,688.75 points at 13:28 CET (−0.92% versus 4 December settlement); renewed pressure on chips and Tesla after merger talks with SpaceX ended. Uncertainty persists ahead of NVIDIA's filing and the FOMC. Nasdaq and EU news coverage is partial."
+      "cs": "CME NQ00 podle WSJ v 14:47 CET 26 615,50 b. (−1,20 % proti settlementu 4. 12.). Tesla a SpaceX ukončily jednání o fúzi kvůli neshodám včetně ocenění. Pokles čipů před odloženým výkazem NVIDIA a FOMC pokračuje; podle Reuters trh očekává zvýšení sazeb Fedu o 25 bb, nikoli již přijaté rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "WSJ reported CME NQ00 at 26,615.50 points at 14:47 CET (−1.20% versus 4 December settlement). Tesla and SpaceX terminated merger talks over disagreements including valuation. Chip stocks continue to decline ahead of NVIDIA's delayed filing and the FOMC; Reuters reports that markets expect a 25 bp Fed rate increase, not a decision already made. Nasdaq and EU news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
