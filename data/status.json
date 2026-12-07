@@ -1,56 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T20:24:21.653124Z",
+  "generatedAtUtc": "2026-12-07T20:57:42.325607Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T20:23:24.873913Z",
-      "lastAttemptAtUtc": "2026-12-07T20:23:24.738463Z",
+      "lastSuccessAtUtc": "2026-12-07T20:57:10.497219Z",
+      "lastAttemptAtUtc": "2026-12-07T20:57:10.195411Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T20:57:10.507507Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-07T20:23:24.884734Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T19:59:13.706685Z",
-      "lastAttemptAtUtc": "2026-12-07T19:59:13.560311Z",
+      "lastSuccessAtUtc": "2026-12-07T20:57:13.428956Z",
+      "lastAttemptAtUtc": "2026-12-07T20:57:13.336481Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T19:59:15.199100Z",
-      "lastAttemptAtUtc": "2026-12-07T19:59:15.069944Z",
+      "lastSuccessAtUtc": "2026-12-07T20:57:15.806353Z",
+      "lastAttemptAtUtc": "2026-12-07T20:57:15.524366Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T19:59:15.795678Z",
-      "lastAttemptAtUtc": "2026-12-07T19:59:15.385888Z",
+      "lastSuccessAtUtc": "2026-12-07T20:57:16.178150Z",
+      "lastAttemptAtUtc": "2026-12-07T20:57:15.908365Z",
       "details": []
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T20:57:16.617520Z",
       "lastSuccessAtUtc": "2026-12-05T18:01:57.435062Z",
-      "lastAttemptAtUtc": "2026-12-07T20:23:28.144920Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T19:59:19.158299Z",
-      "lastAttemptAtUtc": "2026-12-07T19:59:19.006076Z",
+      "lastSuccessAtUtc": "2026-12-07T20:57:18.606218Z",
+      "lastAttemptAtUtc": "2026-12-07T20:57:18.507176Z",
       "details": []
     },
     "report": {
       "status": "partial",
-      "lastSuccessAtUtc": "2026-12-07T20:00:06Z",
+      "lastSuccessAtUtc": "2026-12-07T20:55:33Z",
       "details": [
         "reuters-nvidia-filing-fed-week-20261207: invalid or future publication time"
       ]
@@ -59,11 +59,11 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-07T20:22:11Z"
+      "lastAttemptAtUtc": "2026-12-07T20:55:33Z"
     },
     "economy": {
-      "status": "stale",
-      "lastSuccessAtUtc": "2026-12-07T18:58:36Z",
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-07T20:55:33Z",
       "details": []
     }
   }

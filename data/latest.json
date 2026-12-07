@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "07. 12. 2026 21:00 CET",
-  "marketStatus": "Cash NDX: řádná seance 7. 12. 2026. Poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET; stáří při kontrole přibližně 70 min. Oficiální Nasdaq overview současně ukazoval 26 454,55 b. (−1,64 %), ale bez přesného času kotace; hodnotu NDX proto nepřepisujeme nečasovaným snímkem.",
+  "updatedAtPrague": "07. 12. 2026 21:55 CET",
+  "marketStatus": "Cash NDX: řádná seance 7. 12. 2026; poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET, při reportu stará přibližně 125 min. Oficiální Nasdaq overview ukazuje 26 454,55 b. (−1,64 %) bez času kotace, proto hodnotu nepřebíráme. NQ=F 26 442,25 b. (21:13 CET, delayed; Yahoo), stáří přibližně 42 min a mimo limit 5 min.",
   "ndx": {
     "value": 26425.28,
     "changePercent": -1.75,
@@ -269,16 +269,40 @@
     }
   },
   "catalyst": {
-    "event": "USA | G.19 Consumer Credit (Fed), zveřejnění plánováno 7. 12. ve 21:00 CET; v okamžiku kontroly Fed stále zobrazoval předchozí vydání z 6. 11. Následně FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET",
-    "timePrague": "07. 12. 2026 21:00 CET",
+    "event": "USA | Fed G.19 Consumer Credit bylo v kalendáři plánováno na 7. 12. v 21:00 CET; při kontrole v 21:55 CET stránka Fedu stále uváděla předchozí vydání z 6. 11., nové vydání tedy nebylo ověřitelné. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
+    "timePrague": "09. 12. 2026 20:00 CET",
     "translations": {
       "event": {
-        "cs": "USA | G.19 Consumer Credit (Fed), zveřejnění plánováno 7. 12. ve 21:00 CET; v okamžiku kontroly Fed stále zobrazoval předchozí vydání z 6. 11. Následně FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET",
-        "en": "USA | G.19 Consumer Credit (Fed), scheduled for release on 7 December at 21:00 CET; at the time of this check the Fed still displayed the previous release dated 6 November. Next, the FOMC decision on 9 December at 20:00 CET, with the press conference at 20:30 CET."
+        "cs": "USA | Fed G.19 Consumer Credit bylo v kalendáři plánováno na 7. 12. v 21:00 CET; při kontrole v 21:55 CET stránka Fedu stále uváděla předchozí vydání z 6. 11., nové vydání tedy nebylo ověřitelné. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
+        "en": "USA | The Fed's G.19 Consumer Credit release was scheduled for 7 December at 21:00 CET; at the 21:55 CET check, the Fed page still showed the previous release dated 6 November, so a new release could not be verified. The next major catalyst is the FOMC decision on 9 December 2026 at 20:00 CET, followed by the press conference at 20:30 CET."
       }
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 21:55 CET",
+      "summary": "Cash NDX 26 425,28 b. (−1,75 %, WSJ 19:50 CET; při reportu ~125 min stará); oficiální Nasdaq 26 454,55 (−1,64 %) bez času, bez náhrady. NQ=F 26 442,25 b. (Yahoo 21:13 CET, delayed; ~42 min). Reuters: Tesla >10 % níže po konci jednání se SpaceX, NVIDIA >5 % níže a odložený 10-Q kvůli významným nedostatkům interních kontrol; zvýšení Fedu o 25 bb je očekávání, ne rozhodnutí. Evropský STOXX 600 −0,25 %, Vestas −18,5 %, RENK −6,4 % (Reuters). Makro 6/6 oficiálních referencí ověřeno; Q3 2026 HDP y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %. RSI14 45,19, VXN 30,33 a MA50 breadth 47,52 % (48/101), vše k 4. 12.; breadth updater selhal. NQ futures feed překračuje 5min limit; TOP10 updater selhal. Pages workflow uspěl 20:24:28–20:24:56Z, přímá dostupnost veřejné URL nebyla potvrzena.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 425,28 b. (−1,75 %, WSJ 19:50 CET; při reportu ~125 min stará); oficiální Nasdaq 26 454,55 (−1,64 %) bez času, bez náhrady. NQ=F 26 442,25 b. (Yahoo 21:13 CET, delayed; ~42 min). Reuters: Tesla >10 % níže po konci jednání se SpaceX, NVIDIA >5 % níže a odložený 10-Q kvůli významným nedostatkům interních kontrol; zvýšení Fedu o 25 bb je očekávání, ne rozhodnutí. Evropský STOXX 600 −0,25 %, Vestas −18,5 %, RENK −6,4 % (Reuters). Makro 6/6 oficiálních referencí ověřeno; Q3 2026 HDP y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %. RSI14 45,19, VXN 30,33 a MA50 breadth 47,52 % (48/101), vše k 4. 12.; breadth updater selhal. NQ futures feed překračuje 5min limit; TOP10 updater selhal. Pages workflow uspěl 20:24:28–20:24:56Z, přímá dostupnost veřejné URL nebyla potvrzena.",
+          "en": "Cash NDX 26,425.28 points (−1.75%, WSJ at 19:50 CET; approximately 125 minutes old at report time); official Nasdaq showed 26,454.55 (−1.64%) without a quote time, so it was not substituted. NQ=F 26,442.25 points (Yahoo at 21:13 CET, delayed; approximately 42 minutes old). Reuters: Tesla fell more than 10% after merger talks with SpaceX ended; NVIDIA fell more than 5% and delayed its 10-Q because of material weaknesses in internal controls; a 25 bp Fed increase remains an expectation, not a decision. European STOXX 600 −0.25%, Vestas −18.5%, RENK −6.4% (Reuters). All six official macro references checked; Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%. RSI14 45.19, VXN 30.33 and MA50 breadth 47.52% (48/101), all as of 4 December; breadth updater failed. NQ futures feed exceeds the 5-minute freshness limit; TOP10 updater failed. Pages workflow succeeded from 20:24:28 to 20:24:56 UTC, but direct availability of the public URL was not confirmed."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – oficiální NDX",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – globální trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        },
+        {
+          "label": "Reuters – evropské trhy",
+          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 21:00 CET",
       "summary": "Cash NDX: poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %, 19:50 CET; stáří přibližně 70 min); oficiální Nasdaq overview ukazoval 26 454,55 b. (−1,64 %) bez času kotace, proto nebyla časovaná hodnota nahrazena. NQ=F 26 463,50 b. (19:49 CET, delayed; překročen limit stáří 5 min). Reuters: tlak na AI/čipy a Tesla po ukončení jednání se SpaceX. VXN 30,33, RSI14 45,19 a MA50 breadth 47,52 % (48/101), vše k 4. 12. G.19 bylo plánováno na 21:00 CET, ale Fed stále zobrazoval vydání z 6. 11.; makro 6/6 a Treasury 3/3 proto zůstávají na posledním ověření. EU zprávy částečně; breadth a TOP10 updatery selhaly. Pages build/deployment workflow uspěl, přímá dostupnost URL nebyla potvrzena.",
@@ -608,30 +632,6 @@
         {
           "label": "Reuters NSA",
           "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-        },
-        {
-          "label": "WSJ NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
-        }
-      ]
-    },
-    {
-      "time": "07. 12. 2026 08:05 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close); VXN at 30.33 (+14.63%, 4 December); MA50 breadth at 48.51% (49/101) verified. WSJ CME NQ00 at 26,720.25 points (−0.81%, 07:30 CET, delayed quote). Uncertainty persists ahead of NVIDIA’s filing and the Fed. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
         },
         {
           "label": "WSJ NQ00",
@@ -3392,7 +3392,7 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T20:00:06Z",
+  "reportAtUtc": "2026-12-07T20:55:33Z",
   "translations": {
     "driver": {
       "cs": "Reuters 7. 12. popsal pokles globálních akcií pod tlakem NVIDIA a Tesly před rozhodnutím Fedu. Tesla oslabila o více než 10 % po ukončení jednání o spojení se SpaceX; NVIDIA klesala o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. Nasdaq official overview potvrzuje intradenní NDX 26 454,55 (−1,64 %) k 7. 12., ale nezobrazuje čas kotace, proto zůstává poslední přesně časovaná hodnota WSJ.",
