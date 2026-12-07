@@ -221,6 +221,31 @@
       }
     },
     {
+      "eventKey": "heineken-buyback-completion-20261207",
+      "publishedAtUtc": "2026-12-07T11:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 12:00",
+      "importanceScore": 65,
+      "source": "Heineken / GlobeNewswire",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html",
+      "title": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
+      "translations": {
+        "title": {
+          "cs": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
+          "en": "Heineken | The company completed its EUR 750 million second buyback tranche, closing the entire EUR 1.5 billion programme. From 30 November to 4 December it repurchased 46,294 own shares on the exchange at an average EUR 85.29 and another 58,100 from Heineken Holding. In the second tranche it repurchased a total of 10,360,359 shares for EUR 749,944,599. Relevant to capital allocation in the European consumer sector."
+        }
+      },
+      "time": "07. 12. 2026, 12:00",
+      "sourceLinks": [
+        {
+          "label": "Heineken / GlobeNewswire",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "category": "corporate"
+    },
+    {
       "eventKey": "eu-opening-ai-weakness-20261207",
       "title": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii. Reuters následně uvedl, že v 10:39 CET index STOXX 600 vzrostl o 0,11 % na 657,33 bodu, protože zisky bank vyrovnaly ztráty průmyslových akcií; investoři čekali na revizi HDP a rozhodnutí Fedu. Jde o intradenní pozorování.",
       "publishedAtUtc": "2026-12-07T08:18:00Z",
@@ -437,6 +462,31 @@
       }
     },
     {
+      "eventKey": "iss-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T12:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:00",
+      "importanceScore": 53,
+      "source": "ISS / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html",
+      "title": "ISS | Dánská skupina od 30. 11. do 4. 12. odkoupila 198 730 vlastních akcií za přibližně 60,97 mil. DKK (rozdíl zveřejněných kumulativních hodnot). Od začátku programu odkoupila 8 554 273 akcií za 2,322 mld. DKK; limit činí 3,1 mld. DKK do 22. 2. 2027. Po transakcích drží 8 302 648 vlastních akcií, tedy 5,19 % kapitálu. Cílem programu je snížit základní kapitál a pokrýt závazky z akciových motivačních programů. Relevantní pro kapitálovou alokaci evropského sektoru služeb.",
+      "translations": {
+        "title": {
+          "cs": "ISS | Dánská skupina od 30. 11. do 4. 12. odkoupila 198 730 vlastních akcií za přibližně 60,97 mil. DKK (rozdíl zveřejněných kumulativních hodnot). Od začátku programu odkoupila 8 554 273 akcií za 2,322 mld. DKK; limit činí 3,1 mld. DKK do 22. 2. 2027. Po transakcích drží 8 302 648 vlastních akcií, tedy 5,19 % kapitálu. Cílem programu je snížit základní kapitál a pokrýt závazky z akciových motivačních programů. Relevantní pro kapitálovou alokaci evropského sektoru služeb.",
+          "en": "ISS | The Danish group repurchased 198,730 own shares from 30 November to 4 December for approximately DKK 60.97 million (difference between disclosed cumulative totals). Since the programme began it has repurchased 8,554,273 shares for DKK 2.322 billion; the limit is DKK 3.1 billion through 22 February 2027. Following the transactions it holds 8,302,648 treasury shares, or 5.19% of share capital. The programme aims to reduce share capital and meet obligations under share-based incentive schemes. Relevant to capital allocation in the European services sector."
+        }
+      },
+      "time": "07. 12. 2026, 13:00",
+      "sourceLinks": [
+        {
+          "label": "ISS / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "category": "corporate"
+    },
+    {
       "eventKey": "dhl-buyback-20261201-20261204",
       "title": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
       "publishedAtUtc": "2026-12-07T11:57:00Z",
@@ -639,5 +689,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T16:04:13Z"
+  "lastAttemptAtUtc": "2026-12-07T16:22:29Z"
 }
