@@ -1,23 +1,23 @@
 {
-  "updatedAtPrague": "07. 12. 2026 14:58 CET",
-  "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
+  "updatedAtPrague": "07. 12. 2026 16:03 CET",
+  "marketStatus": "Cash NDX: otevřená řádná seance 7. 12. 2026; intradenní kotace WSJ, nikoli závěr.",
   "ndx": {
-    "value": 26895.39,
-    "changePercent": -2.59,
+    "value": 26540.46,
+    "changePercent": -1.32,
     "ath": 31361.37,
-    "asOf": "04. 12. 2026 22:00 CET (závěr seance, Nasdaq)",
-    "quotedAtUtc": "2026-12-04T21:00:00Z",
-    "source": "Nasdaq",
-    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
-    "isDailyClose": true,
-    "state": "closed"
+    "asOf": "07. 12. 2026 16:01 CET (intradenní, WSJ)",
+    "quotedAtUtc": "2026-12-07T15:01:00Z",
+    "source": "WSJ",
+    "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
+    "isDailyClose": false,
+    "state": "open"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
+    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen FRED (CBOE)."
   },
-  "driver": "CME NQ00 podle WSJ v 14:47 CET 26 615,50 b. (−1,20 % proti settlementu 4. 12.). Tesla a SpaceX ukončily jednání o fúzi kvůli neshodám včetně ocenění. Pokles čipů před odloženým výkazem NVIDIA a FOMC pokračuje; podle Reuters trh očekává zvýšení sazeb Fedu o 25 bb, nikoli již přijaté rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "Cash NDX podle WSJ v 16:01 CET 26 540,46 b. (−1,32 % proti závěru 4. 12.); CME NQ00 v 15:36 CET 26 521,25 b. (−1,55 % proti settlementu). Po zahájení řádné seance pokračuje tlak na AI a automobilové akcie; Tesla a SpaceX ukončily jednání o fúzi. CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD pro Jane Street, Meta uvedla Muse v EU. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -47,6 +47,60 @@
           "en": "Tesla / SpaceX | At 13:38 CET Reuters published analyst reactions to the termination of merger talks. The companies failed to agree on terms including valuation; at the previous close Tesla was valued at USD 1.62 trillion and SpaceX at USD 1.79 trillion. The potential combination of Tesla's energy, robotics and manufacturing operations with Starlink, space operations and xAI will not proceed under the terms discussed. A D.A. Davidson analyst allowed for the possibility of a negotiating tactic, not a confirmed resumption of talks. Relevant to TSLA and SPCX valuations and expectations of AI synergies."
         }
       }
+    },
+    {
+      "eventKey": "coreweave-jane-street-equity-financing-20261207",
+      "title": "CoreWeave | Společnost ocenila nabídku akcií a warrantů za 3 mld. USD, kterou má od upisovatelů koupit Jane Street. Podle předběžného prospektu SEC jde o 7 mil. akcií a 43 mil. předplacených warrantů, každý s oddělitelným warrantem, za kombinovanou cenu 60 USD (přibližně 25 % nad pátečním závěrem); realizační cena oddělitelných warrantů je 95 USD. Uzavření se očekává 9. 12. při splnění podmínek. Firma očekává přes 1,5 mld. USD další zákaznické zálohy; společně s úvěrem 4,3 mld. USD a dalšími transakcemi uvádí kapitál přes 9,5 mld. USD a financování stávajících zakázek do konce 2027. Relevantní pro financování AI infrastruktury, poptávku po čipech a riziko ředění akcií.",
+      "translations": {
+        "title": {
+          "cs": "CoreWeave | Společnost ocenila nabídku akcií a warrantů za 3 mld. USD, kterou má od upisovatelů koupit Jane Street. Podle předběžného prospektu SEC jde o 7 mil. akcií a 43 mil. předplacených warrantů, každý s oddělitelným warrantem, za kombinovanou cenu 60 USD (přibližně 25 % nad pátečním závěrem); realizační cena oddělitelných warrantů je 95 USD. Uzavření se očekává 9. 12. při splnění podmínek. Firma očekává přes 1,5 mld. USD další zákaznické zálohy; společně s úvěrem 4,3 mld. USD a dalšími transakcemi uvádí kapitál přes 9,5 mld. USD a financování stávajících zakázek do konce 2027. Relevantní pro financování AI infrastruktury, poptávku po čipech a riziko ředění akcií.",
+          "en": "CoreWeave | The company priced a USD 3 billion stock and warrant offering that Jane Street has agreed to buy from the underwriters. The preliminary SEC prospectus specifies 7 million shares and 43 million pre-funded warrants, each with a detachable warrant, for a combined price of USD 60 (approximately 25% above Friday's close); the detachable warrants have a USD 95 exercise price. Closing is expected on 9 December subject to conditions. The company expects over USD 1.5 billion in additional customer prepayments; together with a USD 4.3 billion loan and other transactions it cites over USD 9.5 billion in capital and funding for its existing backlog through 2027. Relevant to AI infrastructure funding, chip demand and equity dilution risk."
+        }
+      },
+      "publishedAtUtc": "2026-12-07T14:32:00Z",
+      "publishedAtPrague": "07. 12. 2026, 15:32",
+      "time": "07. 12. 2026, 15:32",
+      "importanceScore": 83,
+      "category": "corporate",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/"
+        },
+        {
+          "label": "SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true
+    },
+    {
+      "eventKey": "meta-muse-eu-launch-20261207",
+      "title": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
+      "translations": {
+        "title": {
+          "cs": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
+          "en": "Meta | On 7 December it launched its personal AI agent Muse in the EU for users aged 18 and over on iOS, Android and the web. Basic use is free, with subscriptions for higher usage; EU AI glasses support is planned in the coming months. According to the company, conversations and virtual machine data are not shared with advertising systems. The app has seen millions of downloads since its September launch; last week Meta began a limited sale of the USD 299 Muse Charm device. Relevant to AI monetization and META's competitive position in the EU."
+        }
+      },
+      "publishedAtUtc": "2026-12-07T14:29:00Z",
+      "publishedAtPrague": "07. 12. 2026, 15:29",
+      "time": "07. 12. 2026, 15:29",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true
     },
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -239,14 +293,14 @@
   "leaders": [
     {
       "ticker": "TSLA",
-      "changePercent": -8.41,
-      "impact": "Premarket 7. 12. 14:37 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -11.48,
+      "impact": "Řádná seance 7. 12. 15:42 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/tsla"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -5.45,
-      "impact": "Premarket 7. 12. 14:30 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -6.31,
+      "impact": "Řádná seance 7. 12. 16:03 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -283,6 +337,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 16:03 CET",
+      "summary": "Cash NDX 26 540,46 b. (−1,32 %, 16:01 CET) a CME NQ00 26 521,25 b. (−1,55 %, 15:36 CET). CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth obsahuje nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 540,46 b. (−1,32 %, 16:01 CET) a CME NQ00 26 521,25 b. (−1,55 %, 15:36 CET). CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth obsahuje nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+          "en": "Cash NDX at 26,540.46 points (−1.32%, 16:01 CET) and CME NQ00 at 26,521.25 points (−1.55%, 15:36 CET). CoreWeave priced a USD 3 billion stock and warrant offering. VXN 30.33 and MA50 breadth 48.51% (49/101) confirmed for 4 December; the published breadth uses the wrong column. Treasury 3/3 and macro 6/6 verified. Partial news coverage; TOP10 updater fails, Yahoo NQ=F, RSI, oversold, futures ATH and full FX/commodities not independently confirmed. Pages could not be independently verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Reuters CoreWeave",
+          "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 14:58 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a CME NQ00 26 615,50 b. (−1,20 %, 14:47 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6. Evropská komise přijala nové pokyny k fúzím s účinností od 1. 1. 2027; přesný původní čas publikace nepotvrzen. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
@@ -602,30 +680,6 @@
         "summary": {
           "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nelze nezávisle načíst.",
           "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101, 4 December) verified. CME NQ00 at 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; Yahoo NQ=F not independently confirmed. All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters are failing; RSI, oversold, complete FX/commodities and the historical NQ=F high not independently confirmed. Pages could not be independently accessed."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "WSJ CME NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00?mod=quote_mds_pos3"
-        },
-        {
-          "label": "StockCurry",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        }
-      ]
-    },
-    {
-      "time": "07. 12. 2026 01:01 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 27 019,25 (+0,30 %, 7. 12. 00:22 CET), nikoli přímé ověření Yahoo NQ=F. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nedostupné pro nezávislé ověření.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 27 019,25 (+0,30 %, 7. 12. 00:22 CET), nikoli přímé ověření Yahoo NQ=F. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nedostupné pro nezávislé ověření.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December), and MA50 breadth at 48.51% (49/101, 4 December) verified. CME NQ00 at 27,019.25 (+0.30%, 7 December 00:22 CET) according to WSJ, not direct verification of Yahoo NQ=F. All six macro and all three Treasury references verified, news coverage partial. Breadth and TOP10 updaters are failing; RSI, oversold, complete FX/commodities and the historical NQ=F high not independently confirmed. Pages unavailable for independent verification."
         }
       },
       "sourceLinks": [
@@ -2024,7 +2078,7 @@
       "url": "https://www.cboe.com/data/quotes/VXN/dashboard"
     },
     {
-      "name": "FRED – VXN",
+      "name": "FRED VXN",
       "url": "https://fred.stlouisfed.org/series/VXNCLS"
     },
     {
@@ -3366,13 +3420,25 @@
     {
       "name": "Dow Jones / WSJ",
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
+    },
+    {
+      "name": "Reuters CoreWeave",
+      "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/"
+    },
+    {
+      "name": "Reuters Meta",
+      "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/"
+    },
+    {
+      "name": "SEC CoreWeave",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T13:58:12Z",
+  "reportAtUtc": "2026-12-07T15:03:07Z",
   "translations": {
     "driver": {
-      "cs": "CME NQ00 podle WSJ v 14:47 CET 26 615,50 b. (−1,20 % proti settlementu 4. 12.). Tesla a SpaceX ukončily jednání o fúzi kvůli neshodám včetně ocenění. Pokles čipů před odloženým výkazem NVIDIA a FOMC pokračuje; podle Reuters trh očekává zvýšení sazeb Fedu o 25 bb, nikoli již přijaté rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported CME NQ00 at 26,615.50 points at 14:47 CET (−1.20% versus 4 December settlement). Tesla and SpaceX terminated merger talks over disagreements including valuation. Chip stocks continue to decline ahead of NVIDIA's delayed filing and the FOMC; Reuters reports that markets expect a 25 bp Fed rate increase, not a decision already made. Nasdaq and EU news coverage is partial."
+      "cs": "Cash NDX podle WSJ v 16:01 CET 26 540,46 b. (−1,32 % proti závěru 4. 12.); CME NQ00 v 15:36 CET 26 521,25 b. (−1,55 % proti settlementu). Po zahájení řádné seance pokračuje tlak na AI a automobilové akcie; Tesla a SpaceX ukončily jednání o fúzi. CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD pro Jane Street, Meta uvedla Muse v EU. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "WSJ reported cash NDX at 26,540.46 points at 16:01 CET (−1.32% versus the 4 December close); CME NQ00 at 15:36 CET was 26,521.25 points (−1.55% versus settlement). Pressure on AI and automotive stocks continues after the regular session opened; Tesla and SpaceX terminated merger talks. CoreWeave priced a USD 3 billion stock and warrant offering for Jane Street, and Meta launched Muse in the EU. Nasdaq and EU news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",

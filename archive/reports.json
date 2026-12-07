@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 16:03 CET",
+      "summary": "Cash NDX 26 540,46 b. (−1,32 %, 16:01 CET) a CME NQ00 26 521,25 b. (−1,55 %, 15:36 CET). CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth obsahuje nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 540,46 b. (−1,32 %, 16:01 CET) a CME NQ00 26 521,25 b. (−1,55 %, 15:36 CET). CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth obsahuje nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+          "en": "Cash NDX at 26,540.46 points (−1.32%, 16:01 CET) and CME NQ00 at 26,521.25 points (−1.55%, 15:36 CET). CoreWeave priced a USD 3 billion stock and warrant offering. VXN 30.33 and MA50 breadth 48.51% (49/101) confirmed for 4 December; the published breadth uses the wrong column. Treasury 3/3 and macro 6/6 verified. Partial news coverage; TOP10 updater fails, Yahoo NQ=F, RSI, oversold, futures ATH and full FX/commodities not independently confirmed. Pages could not be independently verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Reuters CoreWeave",
+          "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 14:58 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a CME NQ00 26 615,50 b. (−1,20 %, 14:47 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6. Evropská komise přijala nové pokyny k fúzím s účinností od 1. 1. 2027; přesný původní čas publikace nepotvrzen. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
       "translations": {
