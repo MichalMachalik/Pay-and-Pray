@@ -308,6 +308,31 @@
       }
     },
     {
+      "eventKey": "ericsson-buyback-20261130-20261204",
+      "title": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
+      "publishedAtUtc": "2026-12-07T07:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 08:30",
+      "time": "07. 12. 2026, 08:30",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Ericsson / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html",
+      "sourceLinks": [
+        {
+          "label": "Ericsson / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
+          "en": "Ericsson | From 30 November to 4 December, the Swedish telecommunications equipment maker repurchased 500,000 of its own Class B shares for SEK 53,374,390 at an average price of SEK 106.7488. This is part of a programme of up to SEK 15 billion running until 31 March 2027 at the latest. The board intends to propose at the 2027 annual general meeting that the repurchased shares be cancelled, except those used for share-based incentive programmes. Following the transactions, the company holds 133,490,937 of its own Class B shares. Relevant to capital allocation in the European telecommunications sector."
+        }
+      }
+    },
+    {
       "eventKey": "ukraine-imf-eff-staff-agreement-20261206",
       "title": "Ukrajina / MMF | Podle Investing.com dosáhla Ukrajina a MMF dohody na úrovni pracovníků o druhé a třetí revizi čtyřletého programu EFF v objemu 8,1 mld. USD. Případná výplata 1,6 mld. USD zvýší celkové čerpání na 3,9 mld. USD; vyžaduje souhlas výkonné rady MMF a dostatečné finanční záruky dárců. MMF odhaduje mezery ve financování na 32–34 mld. USD v roce 2027 a 17 mld. USD v roce 2028. EU podle článku zvažuje dalších 45 mld. EUR finanční pomoci pro rok 2027. Nejde o schválenou výplatu; relevantní pro rozpočtové závazky EU a financování evropské bezpečnosti.",
       "publishedAtUtc": "2026-12-06T15:23:00Z",
@@ -339,5 +364,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T10:57:05Z"
+  "lastAttemptAtUtc": "2026-12-07T11:21:27Z"
 }
