@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 06:59 CET",
+  "updatedAtPrague": "07. 12. 2026 08:05 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+  "driver": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -2459,13 +2459,17 @@
     {
       "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/data/releaseschedule.htm"
+    },
+    {
+      "name": "Reuters AI financing, 4. 12.",
+      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493"
     }
   ],
-  "reportAtUtc": "2026-12-07T05:59:16Z",
+  "reportAtUtc": "2026-12-07T07:05:32.398000Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
-      "en": "Reuters reported on 7 December that uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December), AI financing and expected Fed tightening. According to Reuters, new export controls are delaying preparations for loan financing of some Asian AI projects. WSJ CME NQ00 at 26,735.00 points (−0.75%, 7 December 06:43 CET, delayed quote); Yahoo NQ=F not independently confirmed. News coverage partial."
+      "cs": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
+      "en": "Uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December) and the expected Fed rate increase. Reuters reported on 7 December on pressure on Asian AI project financing; the original lending report appeared on 4 December. WSJ: in extended trading MU −3.08% (07:42 CET), NVDA −2.09% (07:32 CET), versus the 4 December close. Nasdaq and EU news coverage partial; no additional major new event with a verified original publication time."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

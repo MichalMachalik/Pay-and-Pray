@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 06:59 CET",
+  "updatedAtPrague": "07. 12. 2026 08:05 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+  "driver": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -284,6 +284,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 08:05 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close); VXN at 30.33 (+14.63%, 4 December); MA50 breadth at 48.51% (49/101) verified. WSJ CME NQ00 at 26,720.25 points (−0.81%, 07:30 CET, delayed quote). Uncertainty persists ahead of NVIDIA’s filing and the Fed. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 06:59 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: nové exportní kontroly zpomalují přípravu financování některých asijských AI projektů; termín výkazu NVIDIA 9. 12. WSJ CME NQ00 26 735,00 b. (−0,75 %, 06:43 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
@@ -617,30 +641,6 @@
         {
           "label": "StockCurry",
           "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 16:59 CET",
-      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a NQ 26 937,75 b. (−2,60 %) k 4. 12. potvrzeny. Přetrvávají rizika účetních kontrol NVIDIA a rozhodnutí Fedu; nové zásadní události s ověřeným původním časem nenalezeny, kontrola zpráv částečná. Makro 6/6 a Treasury 3/3 ověřeny. StockCurry uvádí rozporné hodnoty MA50 breadth 47,52–48,51 %; updatery breadth a TOP10 selhaly. Kontroly ostatních tržních bloků překročily časový limit; RSI a oversold nepřepočteny, FX, komodity, futures ATH a úplný TOP10 neověřeny. Pages nedostupné pro kontrolu.",
-      "translations": {
-        "summary": {
-          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %) a NQ 26 937,75 b. (−2,60 %) k 4. 12. potvrzeny. Přetrvávají rizika účetních kontrol NVIDIA a rozhodnutí Fedu; nové zásadní události s ověřeným původním časem nenalezeny, kontrola zpráv částečná. Makro 6/6 a Treasury 3/3 ověřeny. StockCurry uvádí rozporné hodnoty MA50 breadth 47,52–48,51 %; updatery breadth a TOP10 selhaly. Kontroly ostatních tržních bloků překročily časový limit; RSI a oversold nepřepočteny, FX, komodity, futures ATH a úplný TOP10 neověřeny. Pages nedostupné pro kontrolu.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%) and NQ at 26,937.75 points (−2.60%) for 4 December confirmed. Risks from NVIDIA's accounting controls and the Fed decision persist; no additional major events with verified original publication times were found, and news review is partial. All six macro and three Treasury references verified. StockCurry shows conflicting MA50 breadth values of 47.52–48.51%; the breadth and Top 10 updaters failed. Other market block checks exceeded their freshness limits; RSI and oversold were not recalculated, and FX, commodities, futures ATH and the complete Top 10 were not verified. Pages was inaccessible for verification."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters NVIDIA",
-          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
-        },
-        {
-          "label": "MarketWatch 6. 12.",
-          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
         }
       ]
     }
@@ -3343,13 +3343,17 @@
     {
       "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/data/releaseschedule.htm"
+    },
+    {
+      "name": "Reuters AI financing, 4. 12.",
+      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493"
     }
   ],
-  "reportAtUtc": "2026-12-07T05:59:16Z",
+  "reportAtUtc": "2026-12-07T07:05:32.398000Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
-      "en": "Reuters reported on 7 December that uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December), AI financing and expected Fed tightening. According to Reuters, new export controls are delaying preparations for loan financing of some Asian AI projects. WSJ CME NQ00 at 26,735.00 points (−0.75%, 7 December 06:43 CET, delayed quote); Yahoo NQ=F not independently confirmed. News coverage partial."
+      "cs": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
+      "en": "Uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December) and the expected Fed rate increase. Reuters reported on 7 December on pressure on Asian AI project financing; the original lending report appeared on 4 December. WSJ: in extended trading MU −3.08% (07:42 CET), NVDA −2.09% (07:32 CET), versus the 4 December close. Nasdaq and EU news coverage partial; no additional major new event with a verified original publication time."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
