@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 09:56 CET",
+  "updatedAtPrague": "07. 12. 2026 11:02 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "Před odloženým výkazem NVIDIA 10-Q (9. 12.) a rozhodnutím Fedu přetrvává nejistota. Dow Jones v 09:18 CET hlásí slabost evropských akcií spojených s AI: Infineon −2 %, ASML −0,8 %. WSJ: rozšířená seance MU −2,95 % (09:53 CET) a NVDA −1,31 % (09:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová zpráva Nasdaq s ověřeným původním časem.",
+  "driver": "CME NQ00 podle WSJ v 10:31 CET 26 941,00 b. (+0,01 %), návrat k pátečnímu settlementu; nejistota před odloženým výkazem NVIDIA 10-Q a FOMC 9. 12. přetrvává. WSJ: premarket MU −2,97 % (10:58 CET), NVDA −2,20 % (10:42 CET) proti závěru 4. 12. Reuters v 10:21 CET informuje o dalších ochranných opatřeních Meta ve Spojeném království; finanční dopad nevyčíslen. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -124,6 +124,31 @@
       }
     },
     {
+      "eventKey": "meta-ofcom-teen-safeguards-20261207",
+      "title": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
+      "publishedAtUtc": "2026-12-07T09:21:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:21",
+      "time": "07. 12. 2026, 10:21",
+      "importanceScore": 55,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
+          "en": "Meta | On 7 December UK regulator Ofcom announced that Meta had agreed to introduce further protections on Facebook and Instagram for UK users aged 13–17 to reduce unwanted contact and grooming risks. The financial impact was not quantified; relevant to Meta’s regulatory risk and compliance costs."
+        }
+      }
+    },
+    {
       "eventKey": "trump-fed-rate-cut-demand-20261206",
       "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
       "publishedAtUtc": "2026-12-06T15:28:00Z",
@@ -215,18 +240,18 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -2.95,
-      "impact": "Rozšířená seance 7. 12. 09:53 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -2.97,
+      "impact": "Premarket 7. 12. 10:58 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -1.31,
-      "impact": "Rozšířená seance 7. 12. 09:38 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -2.2,
+      "impact": "Premarket 7. 12. 10:42 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
+  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (13. 11.; dnešní revize zatím nedostupná), ČR +1,7 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -259,6 +284,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 11:02 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 941,00 b. (+0,01 %, 10:31 CET, WSJ). Reuters: důvěra investorů v eurozóně Sentix 0,7 bodu proti konsenzu 1,9. Treasury 3/3 ověřeny; makro 5/6 aktuálních kontrol, dnešní revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth updater a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 941,00 b. (+0,01 %, 10:31 CET, WSJ). Reuters: důvěra investorů v eurozóně Sentix 0,7 bodu proti konsenzu 1,9. Treasury 3/3 ověřeny; makro 5/6 aktuálních kontrol, dnešní revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth updater a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December) and MA50 breadth 48.51% (49/101) verified. CME NQ00 26,941.00 points (+0.01%, 10:31 CET, WSJ). Reuters: euro area Sentix investor confidence 0.7 points versus 1.9 consensus. All three Treasury references verified; five of six current macro checks completed, today’s EU GDP revision unavailable. News coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Reuters Sentix",
+          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 09:56 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 825,00 b. (−0,42 %, 09:26 CET, WSJ). Evropské AI akcie v úvodu seance oslabují. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
@@ -592,30 +641,6 @@
         {
           "label": "Investing.com VXN",
           "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 19:58 CET",
-      "summary": "NDX cash 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k 4. 12. ověřeny. Bitcoin v 13:30 CET 45 707,20 USD (+10,44 % dle Investing.com). Makro 6/6 a Treasury 3/3 ověřeny. MA50 breadth 48,51 % (49/101) potvrzen; publisher používá nesprávný sloupec RSI_D. Updatery breadth a TOP10 nadále selhávají, hodnoty kapitalizací TOP10 částečně potvrzeny. NQ a futures ATH, RSI, oversold, FX a komodity nezávisle nepotvrzeny, kontrola zpráv částečná. Pages nedostupné při pokusu o ověření.",
-      "translations": {
-        "summary": {
-          "cs": "NDX cash 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k 4. 12. ověřeny. Bitcoin v 13:30 CET 45 707,20 USD (+10,44 % dle Investing.com). Makro 6/6 a Treasury 3/3 ověřeny. MA50 breadth 48,51 % (49/101) potvrzen; publisher používá nesprávný sloupec RSI_D. Updatery breadth a TOP10 nadále selhávají, hodnoty kapitalizací TOP10 částečně potvrzeny. NQ a futures ATH, RSI, oversold, FX a komodity nezávisle nepotvrzeny, kontrola zpráv částečná. Pages nedostupné při pokusu o ověření.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) for 4 December verified. Bitcoin at 13:30 CET was USD 45,707.20 (+10.44% according to Investing.com). Macro 6/6 and Treasury 3/3 verified. MA50 breadth of 48.51% (49/101) confirmed; publisher uses the incorrect RSI_D column. Breadth and TOP10 updaters continue to fail; TOP10 market capitalization values partially confirmed. NQ and futures ATH, RSI, oversold, FX and commodities not independently confirmed; news coverage partial. Pages inaccessible during the verification attempt."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
         }
       ]
     }
@@ -3344,15 +3369,15 @@
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T08:56:53Z",
+  "reportAtUtc": "2026-12-07T10:02:07Z",
   "translations": {
     "driver": {
-      "cs": "Před odloženým výkazem NVIDIA 10-Q (9. 12.) a rozhodnutím Fedu přetrvává nejistota. Dow Jones v 09:18 CET hlásí slabost evropských akcií spojených s AI: Infineon −2 %, ASML −0,8 %. WSJ: rozšířená seance MU −2,95 % (09:53 CET) a NVDA −1,31 % (09:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová zpráva Nasdaq s ověřeným původním časem.",
-      "en": "Uncertainty persists ahead of NVIDIA's delayed 10-Q filing (9 December) and the Fed decision. At 09:18 CET Dow Jones reported weakness in European AI-linked stocks: Infineon −2%, ASML −0.8%. WSJ: extended trading MU −2.95% (09:53 CET) and NVDA −1.31% (09:38 CET) versus the 4 December close. Nasdaq and EU news coverage partial; no additional major new Nasdaq headline with verified original publication time."
+      "cs": "CME NQ00 podle WSJ v 10:31 CET 26 941,00 b. (+0,01 %), návrat k pátečnímu settlementu; nejistota před odloženým výkazem NVIDIA 10-Q a FOMC 9. 12. přetrvává. WSJ: premarket MU −2,97 % (10:58 CET), NVDA −2,20 % (10:42 CET) proti závěru 4. 12. Reuters v 10:21 CET informuje o dalších ochranných opatřeních Meta ve Spojeném království; finanční dopad nevyčíslen. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "CME NQ00 according to WSJ at 10:31 CET: 26,941.00 points (+0.01%), back near Friday’s settlement; uncertainty persists ahead of NVIDIA’s delayed 10-Q filing and the 9 December FOMC. WSJ: premarket MU −2.97% (10:58 CET), NVDA −2.20% (10:42 CET) versus the 4 December close. At 10:21 CET Reuters reported further Meta safeguards in the UK; financial impact not quantified. Nasdaq and EU news coverage partial."
     },
     "macro": {
-      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
-      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED; latest common 2Y/10Y/30Y date is 3 December). Official rates: Fed 3.75–4.00%, ECB 2.50%, CNB 4.00%; Q3 2026 real GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%."
+      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (13. 11.; dnešní revize zatím nedostupná), ČR +1,7 %.",
+      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED; common date for 2Y/10Y/30Y is 3 December). Fed 3.75–4.00%, ECB 2.50%, CNB 4.00%; Q3 2026 real GDP y/y: US +2.3%, EU +1.5% (13 November; today’s revision not yet accessible), Czechia +1.7%."
     }
   }
 }

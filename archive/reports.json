@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 11:02 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 941,00 b. (+0,01 %, 10:31 CET, WSJ). Reuters: důvěra investorů v eurozóně Sentix 0,7 bodu proti konsenzu 1,9. Treasury 3/3 ověřeny; makro 5/6 aktuálních kontrol, dnešní revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth updater a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 941,00 b. (+0,01 %, 10:31 CET, WSJ). Reuters: důvěra investorů v eurozóně Sentix 0,7 bodu proti konsenzu 1,9. Treasury 3/3 ověřeny; makro 5/6 aktuálních kontrol, dnešní revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth updater a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December) and MA50 breadth 48.51% (49/101) verified. CME NQ00 26,941.00 points (+0.01%, 10:31 CET, WSJ). Reuters: euro area Sentix investor confidence 0.7 points versus 1.9 consensus. All three Treasury references verified; five of six current macro checks completed, today’s EU GDP revision unavailable. News coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Reuters Sentix",
+          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 09:56 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 825,00 b. (−0,42 %, 09:26 CET, WSJ). Evropské AI akcie v úvodu seance oslabují. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {
