@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 09:03 CET",
+  "updatedAtPrague": "07. 12. 2026 09:56 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "Reuters 6. 12. informuje, že americká NSA zvažuje omezení výzkumu kryptografie s využitím AI; podle zdrojů Google, OpenAI a Anthropic již citlivý výzkum na žádost NSA pozastavily. Nejde o schválené pravidlo; původní přesný čas článku nebyl jednoznačně potvrzen. Přetrvává nejistota před odloženým výkazem NVIDIA 10-Q a FOMC. WSJ: rozšířená seance MU −2,87 % (09:02 CET) a NVDA −1,32 % (08:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "Před odloženým výkazem NVIDIA 10-Q (9. 12.) a rozhodnutím Fedu přetrvává nejistota. Dow Jones v 09:18 CET hlásí slabost evropských akcií spojených s AI: Infineon −2 %, ASML −0,8 %. WSJ: rozšířená seance MU −2,95 % (09:53 CET) a NVDA −1,31 % (09:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová zpráva Nasdaq s ověřeným původním časem.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -215,14 +215,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -4.47,
-      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ).",
+      "changePercent": -2.95,
+      "impact": "Rozšířená seance 7. 12. 09:53 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -7.81,
-      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ).",
+      "changePercent": -1.31,
+      "impact": "Rozšířená seance 7. 12. 09:38 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -260,12 +260,12 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 09:03 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 846,25 b. (−0,34 %, 08:40 CET, WSJ). Reuters: NSA zvažuje omezení výzkumu kryptografie s AI; německé průmyslové objednávky −3,1 % m/m proti konsenzu +1,0 %. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "time": "07. 12. 2026 09:56 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 825,00 b. (−0,42 %, 09:26 CET, WSJ). Evropské AI akcie v úvodu seance oslabují. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 846,25 b. (−0,34 %, 08:40 CET, WSJ). Reuters: NSA zvažuje omezení výzkumu kryptografie s AI; německé průmyslové objednávky −3,1 % m/m proti konsenzu +1,0 %. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December), and MA50 breadth at 48.51% (49/101) verified. CME NQ00 at 26,846.25 points (−0.34%, 08:40 CET, WSJ). Reuters: NSA is considering restrictions on AI-assisted cryptography research; German industrial orders −3.1% m/m versus +1.0% consensus. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 825,00 b. (−0,42 %, 09:26 CET, WSJ). Evropské AI akcie v úvodu seance oslabují. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December), and MA50 breadth at 48.51% (49/101) verified. CME NQ00 at 26,825.00 points (−0.42%, 09:26 CET, WSJ). European AI stocks weaken in early trading. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
         }
       },
       "sourceLinks": [
@@ -274,12 +274,12 @@
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Reuters NSA",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-        },
-        {
           "label": "WSJ NQ00",
           "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Dow Jones / WSJ",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
         }
       ]
     }
@@ -3002,13 +3002,17 @@
     {
       "name": "Reuters sector rotation",
       "url": "https://www.reuters.com/business/finance/healthcare-stocks-prove-an-antidote-tech-tremors-2026-12-07/"
+    },
+    {
+      "name": "Dow Jones / WSJ",
+      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T08:03:39Z",
+  "reportAtUtc": "2026-12-07T08:56:53Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 6. 12. informuje, že americká NSA zvažuje omezení výzkumu kryptografie s využitím AI; podle zdrojů Google, OpenAI a Anthropic již citlivý výzkum na žádost NSA pozastavily. Nejde o schválené pravidlo; původní přesný čas článku nebyl jednoznačně potvrzen. Přetrvává nejistota před odloženým výkazem NVIDIA 10-Q a FOMC. WSJ: rozšířená seance MU −2,87 % (09:02 CET) a NVDA −1,32 % (08:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "Reuters reported on 6 December that the US NSA is considering restrictions on AI-assisted cryptography research; according to sources, Google, OpenAI and Anthropic have already paused sensitive research at the NSA's request. This is not an adopted rule; the exact original article publication time could not be established unambiguously. Uncertainty persists ahead of NVIDIA's delayed 10-Q filing and the FOMC. WSJ: extended trading MU −2.87% (09:02 CET) and NVDA −1.32% (08:38 CET) versus the 4 December close. Nasdaq and EU news coverage partial."
+      "cs": "Před odloženým výkazem NVIDIA 10-Q (9. 12.) a rozhodnutím Fedu přetrvává nejistota. Dow Jones v 09:18 CET hlásí slabost evropských akcií spojených s AI: Infineon −2 %, ASML −0,8 %. WSJ: rozšířená seance MU −2,95 % (09:53 CET) a NVDA −1,31 % (09:38 CET) proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová zpráva Nasdaq s ověřeným původním časem.",
+      "en": "Uncertainty persists ahead of NVIDIA's delayed 10-Q filing (9 December) and the Fed decision. At 09:18 CET Dow Jones reported weakness in European AI-linked stocks: Infineon −2%, ASML −0.8%. WSJ: extended trading MU −2.95% (09:53 CET) and NVDA −1.31% (09:38 CET) versus the 4 December close. Nasdaq and EU news coverage partial; no additional major new Nasdaq headline with verified original publication time."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
