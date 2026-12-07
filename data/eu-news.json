@@ -80,6 +80,35 @@
       "euRelevant": true
     },
     {
+      "eventKey": "tkms-fy2026-results-guidance-20261207",
+      "publishedAtUtc": "2026-12-07T07:49:00Z",
+      "publishedAtPrague": "07. 12. 2026, 08:49",
+      "time": "07. 12. 2026, 08:49",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/tkms-sees-profit-margin-topping-7-a-year-early-after-record-orders-5070063",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/tkms-sees-profit-margin-topping-7-a-year-early-after-record-orders-5070063"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/warship-maker-tkms-expects-margin-rise-above-7-after-record-year"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
+      "importanceScore": 77,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
+          "en": "TKMS | According to Investing.com, the German naval equipment manufacturer increased FY2025/26 revenue by 24% to EUR 2.7 billion and adjusted EBIT by 35% to EUR 176 million; the margin rose from 6.0% to 6.5%. New orders reached EUR 9 billion (book-to-bill 3.3) and backlog increased 35% to EUR 24.6 billion. The company proposes a dividend of EUR 0.70 per share and expects FY2026/27 sales growth of 2–5% and an adjusted operating margin above 7%, earlier than planned. Relevant to the European defence industry and TKMS valuation."
+        }
+      }
+    },
+    {
       "eventKey": "eu-sentix-december-20261207",
       "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
       "publishedAtUtc": "2026-12-07T09:35:00Z",
@@ -130,35 +159,6 @@
       }
     },
     {
-      "eventKey": "tkms-fy2026-results-guidance-20261207",
-      "publishedAtUtc": "2026-12-07T07:49:00Z",
-      "publishedAtPrague": "07. 12. 2026, 08:49",
-      "time": "07. 12. 2026, 08:49",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/tkms-sees-profit-margin-topping-7-a-year-early-after-record-orders-5070063",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/tkms-sees-profit-margin-topping-7-a-year-early-after-record-orders-5070063"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/warship-maker-tkms-expects-margin-rise-above-7-after-record-year"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
-      "importanceScore": 77,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
-          "en": "TKMS | According to Investing.com, the German naval equipment manufacturer increased FY2025/26 revenue by 24% to EUR 2.7 billion and adjusted EBIT by 35% to EUR 176 million; the margin rose from 6.0% to 6.5%. New orders reached EUR 9 billion (book-to-bill 3.3) and backlog increased 35% to EUR 24.6 billion. The company proposes a dividend of EUR 0.70 per share and expects FY2026/27 sales growth of 2–5% and an adjusted operating margin above 7%, earlier than planned. Relevant to the European defence industry and TKMS valuation."
-        }
-      }
-    },
-    {
       "eventKey": "germany-industrial-orders-2026-10-release-20261207",
       "title": "Německo | Podle Reuters klesly průmyslové objednávky v říjnu meziměsíčně o 3,1 % po sezónním a kalendářním očištění, proti konsenzu růstu o 1,0 %. Zářijový růst byl revidován z 4,4 % na 4,9 %. Bez velkých zakázek objednávky klesly o 5,9 %; v období srpen–říjen proti předchozím třem měsícům o 5,0 %. Objednávky v automobilovém průmyslu poklesly o 7,9 %, ve strojírenství o 8,6 %, domácí o 10,5 %, zahraniční vzrostly o 2,1 %. Relevantní pro německý průmysl, evropské cyklické akcie a růstový výhled.",
       "publishedAtUtc": "2026-12-07T07:13:00Z",
@@ -188,31 +188,6 @@
       }
     },
     {
-      "eventKey": "germany-vdma-investment-outlook-20261207",
-      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-      "publishedAtUtc": "2026-12-07T09:18:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:18",
-      "time": "07. 12. 2026, 10:18",
-      "importanceScore": 68,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
-        }
-      }
-    },
-    {
       "eventKey": "heineken-buyback-completion-20261207",
       "publishedAtUtc": "2026-12-07T11:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 12:00",
@@ -238,8 +213,33 @@
       "category": "corporate"
     },
     {
+      "eventKey": "germany-vdma-investment-outlook-20261207",
+      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+      "publishedAtUtc": "2026-12-07T09:18:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:18",
+      "time": "07. 12. 2026, 10:18",
+      "importanceScore": 68,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
+        }
+      }
+    },
+    {
       "eventKey": "eu-opening-ai-weakness-20261207",
-      "title": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii. Reuters následně uvedl, že v 10:39 CET index STOXX 600 vzrostl o 0,11 % na 657,33 bodu, protože zisky bank vyrovnaly ztráty průmyslových akcií; investoři čekali na revizi HDP a rozhodnutí Fedu. Jde o intradenní pozorování.",
+      "title": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii. Reuters následně uvedl, že v 10:39 CET index STOXX 600 vzrostl o 0,11 % na 657,33 bodu, protože zisky bank vyrovnaly ztráty průmyslových akcií; investoři čekali na revizi HDP a rozhodnutí Fedu. Jde o intradenní pozorování. Reuters následně oznámil závěr STOXX 600 na 654,96 bodu (−0,25 %); Vestas klesla o 18,5 % po incidentu s lopatkou větrné turbíny v nizozemském parku Hollandse Kust West, RENK o 6,4 % po snížení doporučení JPMorgan kvůli dlouhodobému výhledu poptávky po obrněných vozidlech a Genmab o 9,5 % po oznámeném odkladu žádosti o rozšíření amerického schválení léku Epkinly. Technologický sektor oslabil o 0,8 %.",
       "publishedAtUtc": "2026-12-07T08:18:00Z",
       "publishedAtPrague": "07. 12. 2026, 09:18",
       "time": "07. 12. 2026, 09:18",
@@ -261,8 +261,8 @@
       "publicationTimeVerified": true,
       "translations": {
         "title": {
-          "cs": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii. Reuters následně uvedl, že v 10:39 CET index STOXX 600 vzrostl o 0,11 % na 657,33 bodu, protože zisky bank vyrovnaly ztráty průmyslových akcií; investoři čekali na revizi HDP a rozhodnutí Fedu. Jde o intradenní pozorování.",
-          "en": "European markets | Dow Jones / WSJ reported at 09:18 CET on 7 December that in early trading the STOXX 600 fell 0.15%, DAX 0.4%, CAC 40 0.1% and FTSE MIB 0.2%; IBEX 35 was flat and AEX rose 0.2%. Infineon fell 2%, ASML 0.8% and Siemens Energy 0.95%. Weakness in AI-linked equities and industrials contributed to declines. This is a time-specific early-session snapshot, not index closing levels. Relevant to European technology stocks and the global risk premium. Reuters subsequently reported that at 10:39 CET the STOXX 600 rose 0.11% to 657.33 points as bank gains offset industrial stock losses; investors awaited the GDP revision and Fed decision. This is an intraday observation."
+          "cs": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii. Reuters následně uvedl, že v 10:39 CET index STOXX 600 vzrostl o 0,11 % na 657,33 bodu, protože zisky bank vyrovnaly ztráty průmyslových akcií; investoři čekali na revizi HDP a rozhodnutí Fedu. Jde o intradenní pozorování. Reuters následně oznámil závěr STOXX 600 na 654,96 bodu (−0,25 %); Vestas klesla o 18,5 % po incidentu s lopatkou větrné turbíny v nizozemském parku Hollandse Kust West, RENK o 6,4 % po snížení doporučení JPMorgan kvůli dlouhodobému výhledu poptávky po obrněných vozidlech a Genmab o 9,5 % po oznámeném odkladu žádosti o rozšíření amerického schválení léku Epkinly. Technologický sektor oslabil o 0,8 %.",
+          "en": "European markets | Dow Jones / WSJ reported at 09:18 CET on 7 December that in early trading the STOXX 600 fell 0.15%, DAX 0.4%, CAC 40 0.1% and FTSE MIB 0.2%; IBEX 35 was flat and AEX rose 0.2%. Infineon fell 2%, ASML 0.8% and Siemens Energy 0.95%. Weakness in AI-linked equities and industrials contributed to declines. This is a time-specific early-session snapshot, not index closing levels. Relevant to European technology stocks and the global risk premium. Reuters subsequently reported that at 10:39 CET the STOXX 600 rose 0.11% to 657.33 points as bank gains offset industrial stock losses; investors awaited the GDP revision and Fed decision. This is an intraday observation. Reuters subsequently reported the STOXX 600 closing at 654.96 points (−0.25%); Vestas fell 18.5% following a turbine blade incident at the Dutch Hollandse Kust West wind park, RENK fell 6.4% after a JPMorgan downgrade citing the long-term outlook for armoured vehicle demand, and Genmab fell 9.5% after an announced delay in seeking expanded US approval for Epkinly. Technology shares fell 0.8%."
         }
       }
     },
@@ -317,6 +317,39 @@
       }
     },
     {
+      "eventKey": "ecb-moulin-december-rate-hike-20261206",
+      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+      "publishedAtUtc": "2026-12-06T19:46:00Z",
+      "publishedAtPrague": "06. 12. 2026, 20:46",
+      "time": "06. 12. 2026, 20:46",
+      "importanceScore": 79,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+      "sourceLinks": [
+        {
+          "label": "Investing.com US",
+          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
+        },
+        {
+          "label": "Investing.com UK (regional edition, two minutes later)",
+          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
+        }
+      }
+    },
+    {
       "eventKey": "daimler-truck-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T09:08:00Z",
       "publishedAtPrague": "07. 12. 2026, 10:08",
@@ -363,39 +396,6 @@
         "title": {
           "cs": "Stabilus | Tržby FY2026 klesly o 7,6 % na 1 197,6 mil. EUR, zejména kvůli slabému automobilovému segmentu v Asii a Americe. Upravený EBIT 124,5 mil. EUR (loni 142,6 mil. EUR), marže 10,4 % (11,0 %), čistý zisk 26,4 mil. EUR (24,2 mil. EUR), upravené FCF 99 mil. EUR (119 mil. EUR); čistá zadluženost v poměru k EBITDA 2,72 proti 2,96. Výhled FY2027: tržby 1,1–1,3 mld. EUR, upravená EBIT marže 10–11 %, upravené FCF 80–115 mil. EUR. Navržená dividenda 0,22 EUR na akcii proti 0,35 EUR, podléhá schválení valnou hromadou. Konsenzus neověřen. Relevantní pro evropské dodavatele automobilového průmyslu a výhled poptávky.",
           "en": "Stabilus | FY2026 revenue fell 7.6% to EUR 1,197.6 million, mainly due to weak automotive business in Asia and the Americas. Adjusted EBIT was EUR 124.5 million (previous year EUR 142.6 million), margin 10.4% (11.0%), net profit EUR 26.4 million (EUR 24.2 million), adjusted FCF EUR 99 million (EUR 119 million); net debt to EBITDA ratio 2.72 versus 2.96. FY2027 guidance: revenue EUR 1.1–1.3 billion, adjusted EBIT margin 10–11%, adjusted FCF EUR 80–115 million. Proposed dividend EUR 0.22 per share versus EUR 0.35, subject to shareholder approval. Consensus unverified. Relevant to European automotive suppliers and the demand outlook."
-        }
-      }
-    },
-    {
-      "eventKey": "ecb-moulin-december-rate-hike-20261206",
-      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-      "publishedAtUtc": "2026-12-06T19:46:00Z",
-      "publishedAtPrague": "06. 12. 2026, 20:46",
-      "time": "06. 12. 2026, 20:46",
-      "importanceScore": 79,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-      "sourceLinks": [
-        {
-          "label": "Investing.com US",
-          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
-        },
-        {
-          "label": "Investing.com UK (regional edition, two minutes later)",
-          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
         }
       }
     },
@@ -479,6 +479,35 @@
       }
     },
     {
+      "eventKey": "reuters-oil-supply-demand-20261207",
+      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+      "publishedAtUtc": "2026-12-07T00:55:00Z",
+      "publishedAtPrague": "07. 12. 2026, 01:55",
+      "time": "07. 12. 2026, 01:55",
+      "importanceScore": 66,
+      "category": "energy",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
+        },
+        {
+          "label": "Reuters / Investing.com South Africa",
+          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
+        }
+      }
+    },
+    {
       "eventKey": "reuters-dollar-fed-euro-20261207",
       "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
       "publishedAtUtc": "2026-12-07T01:02:00Z",
@@ -508,31 +537,27 @@
       }
     },
     {
-      "eventKey": "reuters-oil-supply-demand-20261207",
-      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-      "publishedAtUtc": "2026-12-07T00:55:00Z",
-      "publishedAtPrague": "07. 12. 2026, 01:55",
-      "time": "07. 12. 2026, 01:55",
-      "importanceScore": 66,
-      "category": "energy",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+      "eventKey": "nordex-deinste-68mw-order-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "time": "07. 12. 2026, 07:30",
+      "importanceScore": 56,
+      "source": "Nordex / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
       "sourceLinks": [
         {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
-        },
-        {
-          "label": "Reuters / Investing.com South Africa",
-          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
+          "label": "Nordex / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
         }
       ],
-      "euRelevant": true,
       "publicationTimeVerified": true,
+      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
+      "euRelevant": true,
+      "category": "corporate",
       "translations": {
         "title": {
-          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
+          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
+          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
         }
       }
     },
@@ -587,31 +612,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "nordex-deinste-68mw-order-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "time": "07. 12. 2026, 07:30",
-      "importanceScore": 56,
-      "source": "Nordex / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
-      "sourceLinks": [
-        {
-          "label": "Nordex / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-      "euRelevant": true,
-      "category": "corporate",
-      "translations": {
-        "title": {
-          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
-        }
-      }
-    },
-    {
       "eventKey": "triton-tsm-iii-final-close-20261207",
       "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
       "publishedAtUtc": "2026-12-07T08:02:00Z",
@@ -633,6 +633,31 @@
         "title": {
           "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
           "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
+        }
+      }
+    },
+    {
+      "eventKey": "hypoport-baufinex-restructuring-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "importanceScore": 55,
+      "category": "corporate",
+      "source": "Hypoport / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
+      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+      "time": "07. 12. 2026, 07:30",
+      "sourceLinks": [
+        {
+          "label": "Hypoport / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
         }
       }
     },
@@ -687,31 +712,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "hypoport-baufinex-restructuring-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "importanceScore": 55,
-      "category": "corporate",
-      "source": "Hypoport / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
-      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-      "time": "07. 12. 2026, 07:30",
-      "sourceLinks": [
-        {
-          "label": "Hypoport / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
-        }
-      }
-    },
-    {
       "eventKey": "netcompany-buyback-20261130-20261204",
       "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
       "translations": {
@@ -739,5 +739,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T17:22:18Z"
+  "lastAttemptAtUtc": "2026-12-07T18:01:20Z"
 }
