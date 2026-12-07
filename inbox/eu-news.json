@@ -94,9 +94,34 @@
         }
       },
       "euRelevant": true
+    },
+    {
+      "eventKey": "eu-budget-france-italy-lepen-meloni-20261206",
+      "title": "Rozpočet EU | Podle Reuters se 6. 12. v Římě sešly italská premiérka Giorgia Meloni a francouzská politička Marine Le Pen. Le Pen prosazuje snížení francouzského příspěvku do rozpočtu EU o 60 % během pěti let a odklad dohody o novém sedmiletém rozpočtu až po francouzských prezidentských volbách. Podle analytika Lorenza Biondiho by to mohlo zkomplikovat snahu Itálie zachovat kohezní fondy a stabilní vlastní příspěvek. Jde o politický návrh, nikoli schválené rozpočtové opatření; relevantní pro budoucí financování EU a veřejné investice.",
+      "publishedAtUtc": "2026-12-06T08:09:00Z",
+      "publishedAtPrague": "06. 12. 2026, 09:09",
+      "time": "06. 12. 2026, 09:09",
+      "importanceScore": 58,
+      "category": "macro",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/meloni-and-le-pen-seek-to-mend-ties-as-europes-right-eyes-electoral-gains-5069541",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/meloni-and-le-pen-seek-to-mend-ties-as-europes-right-eyes-electoral-gains-5069541"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Rozpočet EU | Podle Reuters se 6. 12. v Římě sešly italská premiérka Giorgia Meloni a francouzská politička Marine Le Pen. Le Pen prosazuje snížení francouzského příspěvku do rozpočtu EU o 60 % během pěti let a odklad dohody o novém sedmiletém rozpočtu až po francouzských prezidentských volbách. Podle analytika Lorenza Biondiho by to mohlo zkomplikovat snahu Itálie zachovat kohezní fondy a stabilní vlastní příspěvek. Jde o politický návrh, nikoli schválené rozpočtové opatření; relevantní pro budoucí financování EU a veřejné investice.",
+          "en": "EU budget | According to Reuters, Italian Prime Minister Giorgia Meloni and French politician Marine Le Pen met in Rome on 6 December. Le Pen advocates cutting France’s contribution to the EU budget by 60% over five years and postponing agreement on the new seven-year budget until after the French presidential election. Analyst Lorenzo Biondi said this could complicate Italy’s efforts to preserve cohesion funds and keep its own contribution stable. This is a political proposal, not an adopted budget measure; relevant to future EU financing and public investment."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T01:01:16Z"
+  "lastAttemptAtUtc": "2026-12-07T01:19:55Z"
 }
