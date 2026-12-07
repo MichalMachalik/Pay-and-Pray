@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 22:59 CET",
+      "summary": "Cash NDX: poslední časovaná intradenní kotace WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); cash seance uzavřena, denní close s ověřeným časem nepotvrzen. NQ=F 26 500,75 b. (−1,62 %, 22:07 CET; delayed; stáří ~52 min, limit 5 min překročen). Reuters: Tesla >10 % níže po konci jednání se SpaceX, NVIDIA >5 % níže při odkladu 10-Q kvůli významným nedostatkům interních kontrol; očekávání Fed +25 bb není rozhodnutí. STOXX 600 uzavřel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Fed zveřejnil G.19 za říjen: celkový spotřebitelský úvěr +1,4 % SAAR, revolving −2,6 %, nerevolvingový +2,8 %. Makro 6/6 oficiálních sazeb a HDP referencí ověřeno; Q3 2026 HDP y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %. RSI14 45,19, VXN 30,33 a MA50 breadth 47,52 % (48/101), vše k 4. 12.; breadth stale. Markets, risk-model a oversold poslední kontrola 20:57 UTC; futures 21:17 UTC a mimo limit 5 min. TOP10 a breadth updatery selhaly. EU zprávy partial, checkedAtUtc beze změny. Pages deployment uspěl 21:18 UTC; přímá dostupnost webu nepotvrzena.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX: poslední časovaná intradenní kotace WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); cash seance uzavřena, denní close s ověřeným časem nepotvrzen. NQ=F 26 500,75 b. (−1,62 %, 22:07 CET; delayed; stáří ~52 min, limit 5 min překročen). Reuters: Tesla >10 % níže po konci jednání se SpaceX, NVIDIA >5 % níže při odkladu 10-Q kvůli významným nedostatkům interních kontrol; očekávání Fed +25 bb není rozhodnutí. STOXX 600 uzavřel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Fed zveřejnil G.19 za říjen: celkový spotřebitelský úvěr +1,4 % SAAR, revolving −2,6 %, nerevolvingový +2,8 %. Makro 6/6 oficiálních sazeb a HDP referencí ověřeno; Q3 2026 HDP y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %. RSI14 45,19, VXN 30,33 a MA50 breadth 47,52 % (48/101), vše k 4. 12.; breadth stale. Markets, risk-model a oversold poslední kontrola 20:57 UTC; futures 21:17 UTC a mimo limit 5 min. TOP10 a breadth updatery selhaly. EU zprávy partial, checkedAtUtc beze změny. Pages deployment uspěl 21:18 UTC; přímá dostupnost webu nepotvrzena.",
+          "en": "Cash NDX: the last timestamped intraday WSJ quote was 26,425.28 points (−1.75%, 19:50 CET / 18:50 UTC); the cash session is closed, but a timestamp-verified daily close was not confirmed. NQ=F was 26,500.75 points (−1.62%, 22:07 CET; delayed; approximately 52 minutes old, exceeding the 5-minute limit). Reuters: Tesla fell more than 10% after talks with SpaceX ended, and NVIDIA fell more than 5% amid a delayed 10-Q filing due to material weaknesses in internal controls; a 25 bp Fed hike remains an expectation, not a decision. STOXX 600 closed down 0.25% at 654.96; Vestas fell 18.5% and RENK 6.4%. The Fed published October G.19: total consumer credit rose 1.4% SAAR, revolving credit fell 2.6%, and nonrevolving credit rose 2.8%. All six official rate and GDP references were checked; Q3 2026 GDP y/y was US +2.3%, EU +1.5%, Czechia +1.7%. RSI14 45.19, VXN 30.33 and MA50 breadth 47.52% (48/101), all as of 4 December; breadth is stale. Markets, risk-model and oversold were last checked at 20:57 UTC; futures at 21:17 UTC and beyond the 5-minute limit. TOP10 and breadth updaters failed. EU news check partial, checkedAtUtc unchanged. Pages deployment succeeded at 21:18 UTC; direct website availability was not confirmed."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ – Cash NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters – globální trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        },
+        {
+          "label": "Federal Reserve – G.19 October 2026",
+          "url": "https://www.federalreserve.gov/releases/g19/current/"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 21:55 CET",
       "summary": "Cash NDX 26 425,28 b. (−1,75 %, WSJ 19:50 CET; při reportu ~125 min stará); oficiální Nasdaq 26 454,55 (−1,64 %) bez času, bez náhrady. NQ=F 26 442,25 b. (Yahoo 21:13 CET, delayed; ~42 min). Reuters: Tesla >10 % níže po konci jednání se SpaceX, NVIDIA >5 % níže a odložený 10-Q kvůli významným nedostatkům interních kontrol; zvýšení Fedu o 25 bb je očekávání, ne rozhodnutí. Evropský STOXX 600 −0,25 %, Vestas −18,5 %, RENK −6,4 % (Reuters). Makro 6/6 oficiálních referencí ověřeno; Q3 2026 HDP y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %. RSI14 45,19, VXN 30,33 a MA50 breadth 47,52 % (48/101), vše k 4. 12.; breadth updater selhal. NQ futures feed překračuje 5min limit; TOP10 updater selhal. Pages workflow uspěl 20:24:28–20:24:56Z, přímá dostupnost veřejné URL nebyla potvrzena.",
       "translations": {

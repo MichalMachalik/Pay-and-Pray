@@ -1,23 +1,23 @@
 {
-  "updatedAtPrague": "07. 12. 2026 21:55 CET",
-  "marketStatus": "Cash NDX: řádná seance 7. 12. 2026; poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET, při reportu stará přibližně 125 min. Oficiální Nasdaq overview ukazuje 26 454,55 b. (−1,64 %) bez času kotace, proto hodnotu nepřebíráme. NQ=F 26 442,25 b. (21:13 CET, delayed; Yahoo), stáří přibližně 42 min a mimo limit 5 min.",
+  "updatedAtPrague": "07. 12. 2026 22:59 CET",
+  "marketStatus": "Cash NDX: cash seance 7. 12. 2026 je uzavřena. Poslední přesně časovaná intradenní kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET / 18:50 UTC, při reportu stará přibližně 189 min. Denní close s ověřeným časem nebyl potvrzen; intradenní hodnotu nepřeznačujeme na close. NQ=F 26 500,75 b. (−1,62 %, Yahoo delayed, 22:07 CET / 21:07:25 UTC), stáří přibližně 52 min, limit 5 min překročen.",
   "ndx": {
     "value": 26425.28,
     "changePercent": -1.75,
     "ath": 31361.37,
-    "asOf": "07. 12. 2026 19:50 CET (intradenní, WSJ)",
+    "asOf": "07. 12. 2026 19:50 CET (intradenní, WSJ; cash seance od té doby uzavřena)",
     "quotedAtUtc": "2026-12-07T18:50:00Z",
     "source": "WSJ",
     "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": false,
-    "state": "open"
+    "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 47,52 % (48/101; publikované abovePct 47,5 % po zaokrouhlení), nikoli 48,51 %. Data breadth jsou k 4. 12.; updater 7. 12. selhal. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. VXN 30,33 (+14,63 %, 4. 12.) potvrzen jako VXN/CBOE, nikoli VIX."
   },
-  "driver": "Reuters 7. 12. popsal pokles globálních akcií pod tlakem NVIDIA a Tesly před rozhodnutím Fedu. Tesla oslabila o více než 10 % po ukončení jednání o spojení se SpaceX; NVIDIA klesala o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. Nasdaq official overview potvrzuje intradenní NDX 26 454,55 (−1,64 %) k 7. 12., ale nezobrazuje čas kotace, proto zůstává poslední přesně časovaná hodnota WSJ.",
+  "driver": "Reuters 7. 12. shrnul pokles globálních akcií před rozhodnutím Fedu: Tesla ztratila přes 10 % po neúspěšném jednání o spojení se SpaceX; NVIDIA klesla o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. NVIDIA podle Reuters od říjnového vrcholu ztratila 2,5 bil. USD tržní kapitalizace. Cash NDX: poslední přesně časovaná kotace WSJ zůstává 26 425,28 b. v 19:50 CET; po uzavření seance nebyl potvrzen přesnější časovaný close.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -269,12 +269,12 @@
     }
   },
   "catalyst": {
-    "event": "USA | Fed G.19 Consumer Credit bylo v kalendáři plánováno na 7. 12. v 21:00 CET; při kontrole v 21:55 CET stránka Fedu stále uváděla předchozí vydání z 6. 11., nové vydání tedy nebylo ověřitelné. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
+    "event": "USA | Federal Reserve zveřejnil 7. 12. 2026 release G.19 za říjen: celkový spotřebitelský úvěr vzrostl sezónně očištěným anualizovaným tempem 1,4 %, revolvingový úvěr klesl o 2,6 % a nerevolvingový vzrostl o 2,8 %. Další hlavní katalyzátor: dvoudenní zasedání FOMC 8.–9. 12.; rozhodnutí je v kalendáři na 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
     "timePrague": "09. 12. 2026 20:00 CET",
     "translations": {
       "event": {
-        "cs": "USA | Fed G.19 Consumer Credit bylo v kalendáři plánováno na 7. 12. v 21:00 CET; při kontrole v 21:55 CET stránka Fedu stále uváděla předchozí vydání z 6. 11., nové vydání tedy nebylo ověřitelné. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
-        "en": "USA | The Fed's G.19 Consumer Credit release was scheduled for 7 December at 21:00 CET; at the 21:55 CET check, the Fed page still showed the previous release dated 6 November, so a new release could not be verified. The next major catalyst is the FOMC decision on 9 December 2026 at 20:00 CET, followed by the press conference at 20:30 CET."
+        "cs": "USA | Federal Reserve zveřejnil 7. 12. 2026 release G.19 za říjen: celkový spotřebitelský úvěr vzrostl sezónně očištěným anualizovaným tempem 1,4 %, revolvingový úvěr klesl o 2,6 % a nerevolvingový vzrostl o 2,8 %. Další hlavní katalyzátor: dvoudenní zasedání FOMC 8.–9. 12.; rozhodnutí je v kalendáři na 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
+        "en": "USA | On 7 December 2026, the Federal Reserve published the October G.19 release: total consumer credit increased at a seasonally adjusted annual rate of 1.4%, revolving credit decreased 2.6%, and nonrevolving credit increased 2.8%. The next major catalyst is the two-day FOMC meeting on 8–9 December; the decision is scheduled for 9 December 2026 at 20:00 CET, followed by the press conference at 20:30 CET."
       }
     }
   },
@@ -2508,11 +2508,11 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T20:55:33Z",
+  "reportAtUtc": "2026-12-07T21:59:04Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 7. 12. popsal pokles globálních akcií pod tlakem NVIDIA a Tesly před rozhodnutím Fedu. Tesla oslabila o více než 10 % po ukončení jednání o spojení se SpaceX; NVIDIA klesala o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. Nasdaq official overview potvrzuje intradenní NDX 26 454,55 (−1,64 %) k 7. 12., ale nezobrazuje čas kotace, proto zůstává poslední přesně časovaná hodnota WSJ.",
-      "en": "Reuters reported on 7 December that global equities fell under pressure from NVIDIA and Tesla ahead of the Fed decision. Tesla lost more than 10% after ending talks on a possible combination with SpaceX; NVIDIA fell more than 5% amid a delayed 10-Q filing related to material weaknesses in internal controls and ahead of its CEO's congressional hearing. Reuters cited market expectations of a 25-basis-point Fed rate increase; this is not an adopted decision. Nasdaq's official overview showed an intraday NDX level of 26,454.55 (−1.64%) for 7 December but did not display a quote time, so the last precisely timestamped WSJ value is retained."
+      "cs": "Reuters 7. 12. shrnul pokles globálních akcií před rozhodnutím Fedu: Tesla ztratila přes 10 % po neúspěšném jednání o spojení se SpaceX; NVIDIA klesla o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. NVIDIA podle Reuters od říjnového vrcholu ztratila 2,5 bil. USD tržní kapitalizace. Cash NDX: poslední přesně časovaná kotace WSJ zůstává 26 425,28 b. v 19:50 CET; po uzavření seance nebyl potvrzen přesnější časovaný close.",
+      "en": "On 7 December, Reuters summarized a decline in global equities ahead of the Fed decision: Tesla lost more than 10% after talks on a possible combination with SpaceX failed; NVIDIA fell more than 5% amid a delayed 10-Q filing related to material weaknesses in internal controls and ahead of its CEO's congressional hearing. Reuters cited market expectations of a 25-basis-point Fed rate increase; this is not an adopted decision. Reuters said NVIDIA had lost USD 2.5 trillion in market capitalization since its October peak. The last precisely timestamped cash NDX quote remains WSJ's 26,425.28 points at 19:50 CET; no later timestamped closing quote was verified after the session ended."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
