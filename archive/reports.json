@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 00:55 CET",
+      "summary": "Cash NDX: posledni casovana kotace WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET / 18:50 UTC); seance uzavrena, poskytovatelske close snapshoty se rozchazeji a nejsou pouzity jako nahrada. NQ=F 26 517,75 b. (+0,10 %, 23:15:43 UTC; delayed; pri reportu stari 40 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 %; Fed +25 bb je ocekavani. Prvni 23hodinova seance US akcii: premarket priblizne 19 mld. USD, EDGX 33,1 mil. akcii / 132 tisic obchodu; SEC varuje pred nizsi likviditou. Makro 6/6 beze zmeny, posledni uplna kontrola 23:24:48 UTC. Risk-model, oversold, breadth a markets uspech 22:58 UTC; futures quote 23:15 UTC. TOP10 stale, posledni uspech 6. 12. 10:02 UTC. EU kontrola partial; checkedAtUtc nezmenen. Pages nova publikace nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Overview",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – overnight US stock trading",
+          "url": "https://www.reuters.com/business/wall-street-extends-day-faces-test-overnight-liquidity-2026-12-07/"
+        },
+        {
+          "label": "Reuters – global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX: posledni casovana kotace WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET / 18:50 UTC); seance uzavrena, poskytovatelske close snapshoty se rozchazeji a nejsou pouzity jako nahrada. NQ=F 26 517,75 b. (+0,10 %, 23:15:43 UTC; delayed; pri reportu stari 40 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 %; Fed +25 bb je ocekavani. Prvni 23hodinova seance US akcii: premarket priblizne 19 mld. USD, EDGX 33,1 mil. akcii / 132 tisic obchodu; SEC varuje pred nizsi likviditou. Makro 6/6 beze zmeny, posledni uplna kontrola 23:24:48 UTC. Risk-model, oversold, breadth a markets uspech 22:58 UTC; futures quote 23:15 UTC. TOP10 stale, posledni uspech 6. 12. 10:02 UTC. EU kontrola partial; checkedAtUtc nezmenen. Pages nova publikace nepotvrzena.",
+          "en": "Cash NDX: the last timestamped WSJ quote remains 26,425.28 points (−1.75%, 7 December 19:50 CET / 18:50 UTC); the session is closed, and provider closing snapshots diverge, so they are not used as a replacement. NQ=F was 26,517.75 points (+0.10%, 23:15:43 UTC; delayed; 40 minutes old at report time, exceeding the 5-minute limit). Sentiment Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, breadth 48.5% (49/101), oversold score 82.3/100 as of 7 December; VXN 30.33 is the 4 December close. Reuters: Tesla −10.4%, NVIDIA −5.7%; a 25 bp Fed increase is an expectation. The first 23-hour US equity session saw approximately USD 19 billion in pre-market activity and 33.1 million shares / 132,000 EDGX trades; the SEC warned of lower liquidity. Macro six-reference check retained, last complete check at 23:24:48 UTC. Risk-model, oversold, breadth and markets last succeeded at 22:58 UTC; futures quote at 23:15 UTC. TOP10 is stale, last successful update 6 December 10:02 UTC. EU check partial; checkedAtUtc unchanged. New Pages publication not confirmed."
+        }
+      }
+    },
+    {
       "time": "07. 12. 2026 23:57 CET",
       "summary": "Cash NDX zustava posledni presne casovanou kotaci WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); seance uzavrena, pri reportu stari 247 min. Oficialni Nasdaq snapshot 26 454,18 b. nema konkretni cas a zobrazuje nekonzistentni zmenu (−443,26 b. vs. 0,00 %), proto nenahrazuje casovanou hodnotu. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET; stari 57 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), technicky oversold score 82,3/100, vse k 7. 12.; VXN 30,33 (+14,63 %) je denni close 4. 12. Reuters: Tesla >10 % niz po ukonceni jednani se SpaceX, NVIDIA >5 % niz pri odkladu 10-Q kvuli materialnim nedostatkum internich kontrol; Fed +25 bb je trzni ocekavani, nikoli rozhodnuti. STOXX 600 uzavrel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Makro hodnoty zachovany; posledni kontrola 6 referenci 22:20 UTC, nova kompletni sestice v tomto behu nepotvrzena. Risk-model, oversold, breadth a markets uspech 22:00 UTC; futures quote 21:59:59 UTC je stary 57 min; TOP10 updater selhal, posledni uspesny snapshot 6. 12. v 10:02 UTC. EU kontrola partial, checkedAtUtc nezmenen.",
       "translations": {

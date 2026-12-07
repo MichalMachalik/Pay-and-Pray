@@ -1,54 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T23:26:19.750439Z",
+  "generatedAtUtc": "2026-12-07T23:57:32.764348Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T23:25:46.814154Z",
-      "lastAttemptAtUtc": "2026-12-07T23:25:46.598036Z",
+      "lastSuccessAtUtc": "2026-12-07T23:57:00.302996Z",
+      "lastAttemptAtUtc": "2026-12-07T23:57:00.140186Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T23:57:00.312543Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-07T23:25:46.824177Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:58:46.070199Z",
-      "lastAttemptAtUtc": "2026-12-07T22:58:45.917769Z",
+      "lastSuccessAtUtc": "2026-12-07T23:57:03.564345Z",
+      "lastAttemptAtUtc": "2026-12-07T23:57:03.451161Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:58:47.665966Z",
-      "lastAttemptAtUtc": "2026-12-07T22:58:47.533001Z",
+      "lastSuccessAtUtc": "2026-12-07T23:57:05.763100Z",
+      "lastAttemptAtUtc": "2026-12-07T23:57:05.588975Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:58:48.243037Z",
-      "lastAttemptAtUtc": "2026-12-07T22:58:47.840093Z",
+      "lastSuccessAtUtc": "2026-12-07T23:57:06.206310Z",
+      "lastAttemptAtUtc": "2026-12-07T23:57:05.888866Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:58:49.054007Z",
-      "lastAttemptAtUtc": "2026-12-07T22:58:48.644214Z",
+      "lastSuccessAtUtc": "2026-12-07T23:57:06.878908Z",
+      "lastAttemptAtUtc": "2026-12-07T23:57:06.558599Z",
       "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:58:50.567291Z",
-      "lastAttemptAtUtc": "2026-12-07T22:58:50.410834Z",
+      "lastSuccessAtUtc": "2026-12-07T23:57:09.268275Z",
+      "lastAttemptAtUtc": "2026-12-07T23:57:09.152945Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:57:04Z",
+      "lastSuccessAtUtc": "2026-12-07T23:55:58Z",
       "details": []
     },
     "eu-news": {
@@ -57,7 +57,7 @@
       "details": [
         "european-shares-close-renk-vestas-20261207: invalid or future publication time"
       ],
-      "lastAttemptAtUtc": "2026-12-07T23:24:48Z"
+      "lastAttemptAtUtc": "2026-12-07T23:55:58Z"
     },
     "economy": {
       "status": "ok",
