@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 01:01 CET",
+  "updatedAtPrague": "07. 12. 2026 02:01 CET",
   "marketStatus": "Cash NDX: uzavřen, poslední závěr 4. 12. 2026 ověřen; nová seance 7. 12. ještě nezačala.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101); publikovaný breadth nesprávně používá 47,52 % ze sloupce RSI_D > 50. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Po zahájení futures seance vykázal samostatný kontinuální kontrakt CME NQ00 podle WSJ mírný růst; nejde o cash NDX ani o přímé ověření kotace Yahoo NQ=F. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "trump-fed-rate-cut-demand-20261206",
@@ -2402,11 +2402,11 @@
       "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
     }
   ],
-  "reportAtUtc": "2026-12-07T00:01:23Z",
+  "reportAtUtc": "2026-12-07T01:01:16Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Po zahájení futures seance vykázal samostatný kontinuální kontrakt CME NQ00 podle WSJ mírný růst; nejde o cash NDX ani o přímé ověření kotace Yahoo NQ=F. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA accounting risks, uncertainty about returns on AI investment and the risk of Fed tightening ahead of the 9 December FOMC persist. After the futures session began, the separate continuous CME NQ00 contract showed a modest gain according to WSJ; this is neither cash NDX nor direct verification of Yahoo NQ=F. News coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA accounting risks, uncertainty about returns on AI investment and the risk of Fed tightening ahead of the 9 December FOMC persist. The continuous CME NQ00 contract was at 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; this is futures, not cash NDX or direct verification of Yahoo NQ=F. News coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
