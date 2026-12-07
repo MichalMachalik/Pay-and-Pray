@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 06:59 CET",
+  "updatedAtPrague": "07. 12. 2026 08:05 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+  "driver": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -207,32 +207,6 @@
       }
     },
     {
-      "eventKey": "meta-australia-under16-compliance-20261206",
-      "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-      "publishedAtUtc": "2026-12-06T06:08:00Z",
-      "publishedAtPrague": "06. 12. 2026, 07:08",
-      "time": "06. 12. 2026, 07:08",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-          "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
-        }
-      },
-      "kind": "new"
-    },
-    {
       "eventKey": "bitcoin-rebound-investing-20261206-1230",
       "title": "Bitcoin | Podle Investing.com dosáhl bitcoin 6. 12. ve 13:30 CET ceny 45 707,20 USD, podle metodiky poskytovatele +10,44 % za den, ale −23,08 % za posledních sedm dní. Jde o časově omezenou kotaci, nikoli aktuální cenu. Odraz po prudkém výprodeji je relevantní pro hodnotu bitcoinových aktiv společnosti Strategy (MSTR, člen NDX) a ochotu investorů nést riziko; dopad na pondělní kurz akcií není potvrzen.",
       "publishedAtUtc": "2026-12-06T12:31:00Z",
@@ -311,12 +285,12 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 06:59 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: nové exportní kontroly zpomalují přípravu financování některých asijských AI projektů; termín výkazu NVIDIA 9. 12. WSJ CME NQ00 26 735,00 b. (−0,75 %, 06:43 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "time": "07. 12. 2026 08:05 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: nové exportní kontroly zpomalují přípravu financování některých asijských AI projektů; termín výkazu NVIDIA 9. 12. WSJ CME NQ00 26 735,00 b. (−0,75 %, 06:43 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Reuters: new export controls are delaying financing preparations for some Asian AI projects; NVIDIA’s filing is due 9 December. WSJ CME NQ00 at 26,735.00 points (−0.75%, 06:43 CET). All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.); MA50 breadth 48,51 % (49/101) ověřeny. WSJ CME NQ00 26 720,25 b. (−0,81 %, 07:30 CET, zpožděná kotace). Přetrvává nejistota před výkazem NVIDIA a Fedem. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close); VXN at 30.33 (+14.63%, 4 December); MA50 breadth at 48.51% (49/101) verified. WSJ CME NQ00 at 26,720.25 points (−0.81%, 07:30 CET, delayed quote). Uncertainty persists ahead of NVIDIA’s filing and the Fed. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
         }
       },
       "sourceLinks": [
@@ -3033,13 +3007,17 @@
     {
       "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/data/releaseschedule.htm"
+    },
+    {
+      "name": "Reuters AI financing, 4. 12.",
+      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493"
     }
   ],
-  "reportAtUtc": "2026-12-07T05:59:16Z",
+  "reportAtUtc": "2026-12-07T07:05:32.398Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
-      "en": "Reuters reported on 7 December that uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December), AI financing and expected Fed tightening. According to Reuters, new export controls are delaying preparations for loan financing of some Asian AI projects. WSJ CME NQ00 at 26,735.00 points (−0.75%, 7 December 06:43 CET, delayed quote); Yahoo NQ=F not independently confirmed. News coverage partial."
+      "cs": "Nejistota okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.) a očekávaného zvýšení sazeb Fedu přetrvává. Reuters 7. 12. informuje o tlaku na financování asijských AI projektů; původní zpráva o úvěrech vyšla již 4. 12. WSJ: v rozšířené seanci MU −3,08 % (07:42 CET), NVDA −2,09 % (07:32 CET), proti závěru 4. 12. Kontrola zpráv Nasdaq a EU částečná; žádná další zásadní nová událost s ověřeným původním časem.",
+      "en": "Uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December) and the expected Fed rate increase. Reuters reported on 7 December on pressure on Asian AI project financing; the original lending report appeared on 4 December. WSJ: in extended trading MU −3.08% (07:42 CET), NVDA −2.09% (07:32 CET), versus the 4 December close. Nasdaq and EU news coverage partial; no additional major new event with a verified original publication time."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
