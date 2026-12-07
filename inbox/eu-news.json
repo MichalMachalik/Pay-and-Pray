@@ -5,6 +5,35 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "germany-industrial-orders-2026-10-release-20261207",
+      "title": "Německo | Podle Reuters klesly průmyslové objednávky v říjnu meziměsíčně o 3,1 % po sezónním a kalendářním očištění, proti konsenzu růstu o 1,0 %. Zářijový růst byl revidován z 4,4 % na 4,9 %. Bez velkých zakázek objednávky klesly o 5,9 %; v období srpen–říjen proti předchozím třem měsícům o 5,0 %. Objednávky v automobilovém průmyslu poklesly o 7,9 %, ve strojírenství o 8,6 %, domácí o 10,5 %, zahraniční vzrostly o 2,1 %. Relevantní pro německý průmysl, evropské cyklické akcie a růstový výhled.",
+      "publishedAtUtc": "2026-12-07T07:13:00Z",
+      "publishedAtPrague": "07. 12. 2026, 08:13",
+      "time": "07. 12. 2026, 08:13",
+      "importanceScore": 76,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/germany-factory-orders-tumbled-in-october-f4a4bb0b"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Německo | Podle Reuters klesly průmyslové objednávky v říjnu meziměsíčně o 3,1 % po sezónním a kalendářním očištění, proti konsenzu růstu o 1,0 %. Zářijový růst byl revidován z 4,4 % na 4,9 %. Bez velkých zakázek objednávky klesly o 5,9 %; v období srpen–říjen proti předchozím třem měsícům o 5,0 %. Objednávky v automobilovém průmyslu poklesly o 7,9 %, ve strojírenství o 8,6 %, domácí o 10,5 %, zahraniční vzrostly o 2,1 %. Relevantní pro německý průmysl, evropské cyklické akcie a růstový výhled.",
+          "en": "Germany | According to Reuters, industrial orders fell 3.1% month on month in October, seasonally and calendar adjusted, against consensus growth of 1.0%. September growth was revised from 4.4% to 4.9%. Excluding large orders, orders fell 5.9%; in August–October they fell 5.0% versus the preceding three months. Automotive orders fell 7.9%, machinery orders 8.6%, and domestic orders 10.5%, while foreign orders rose 2.1%. Relevant to German industry, European cyclical equities and the growth outlook."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-moulin-december-rate-hike-20261206",
       "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
       "publishedAtUtc": "2026-12-06T19:46:00Z",
@@ -96,6 +125,35 @@
       }
     },
     {
+      "eventKey": "reuters-dollar-fed-euro-20261207",
+      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+      "publishedAtUtc": "2026-12-07T01:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 02:02",
+      "time": "07. 12. 2026, 02:02",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
+        }
+      }
+    },
+    {
       "eventKey": "ukraine-imf-eff-staff-agreement-20261206",
       "title": "Ukrajina / MMF | Podle Investing.com dosáhla Ukrajina a MMF dohody na úrovni pracovníků o druhé a třetí revizi čtyřletého programu EFF v objemu 8,1 mld. USD. Případná výplata 1,6 mld. USD zvýší celkové čerpání na 3,9 mld. USD; vyžaduje souhlas výkonné rady MMF a dostatečné finanční záruky dárců. MMF odhaduje mezery ve financování na 32–34 mld. USD v roce 2027 a 17 mld. USD v roce 2028. EU podle článku zvažuje dalších 45 mld. EUR finanční pomoci pro rok 2027. Nejde o schválenou výplatu; relevantní pro rozpočtové závazky EU a financování evropské bezpečnosti.",
       "publishedAtUtc": "2026-12-06T15:23:00Z",
@@ -148,38 +206,9 @@
           "en": "EU budget | According to Reuters, Italian Prime Minister Giorgia Meloni and French politician Marine Le Pen met in Rome on 6 December. Le Pen advocates cutting France’s contribution to the EU budget by 60% over five years and postponing agreement on the new seven-year budget until after the French presidential election. Analyst Lorenzo Biondi said this could complicate Italy’s efforts to preserve cohesion funds and keep its own contribution stable. This is a political proposal, not an adopted budget measure; relevant to future EU financing and public investment."
         }
       }
-    },
-    {
-      "eventKey": "reuters-dollar-fed-euro-20261207",
-      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-      "publishedAtUtc": "2026-12-07T01:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:02",
-      "time": "07. 12. 2026, 02:02",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T07:16:08Z"
+  "lastAttemptAtUtc": "2026-12-07T08:03:39Z"
 }
