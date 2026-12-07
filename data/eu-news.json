@@ -113,6 +113,31 @@
       }
     },
     {
+      "eventKey": "daimler-truck-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T09:08:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:08",
+      "importanceScore": 60,
+      "category": "corporate",
+      "source": "Daimler Truck / EQS News",
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/daimler-truck-holding-ag-release-of-a-capital-market-information/433c77c0-828a-4850-aaa5-b70395d9a5c5_en",
+      "title": "Daimler Truck | Od 30. 11. do 4. 12. odkoupil výrobce 150 000 vlastních akcií na Xetře za celkem 6 653 942 EUR (součet vykázaných denních transakcí). Od zahájení programu 16. 3. do 4. 12. odkoupil 15 078 672 akcií. Relevantní pro kapitálovou politiku evropského automobilového průmyslu.",
+      "time": "07. 12. 2026, 10:08",
+      "sourceLinks": [
+        {
+          "label": "Daimler Truck / EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/daimler-truck-holding-ag-release-of-a-capital-market-information/433c77c0-828a-4850-aaa5-b70395d9a5c5_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Daimler Truck | Od 30. 11. do 4. 12. odkoupil výrobce 150 000 vlastních akcií na Xetře za celkem 6 653 942 EUR (součet vykázaných denních transakcí). Od zahájení programu 16. 3. do 4. 12. odkoupil 15 078 672 akcií. Relevantní pro kapitálovou politiku evropského automobilového průmyslu.",
+          "en": "Daimler Truck | From 30 November to 4 December, the manufacturer repurchased 150,000 of its own shares on Xetra for a total of EUR 6,653,942 (sum of reported daily transactions). From the start of the programme on 16 March through 4 December, it repurchased 15,078,672 shares. Relevant to capital allocation in the European automotive industry."
+        }
+      }
+    },
+    {
       "eventKey": "stabilus-fy2026-final-fy2027-guidance-20261207",
       "publishedAtUtc": "2026-12-07T06:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 07:00",
@@ -333,6 +358,31 @@
       }
     },
     {
+      "eventKey": "hypoport-baufinex-restructuring-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "importanceScore": 55,
+      "category": "corporate",
+      "source": "Hypoport / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
+      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+      "time": "07. 12. 2026, 07:30",
+      "sourceLinks": [
+        {
+          "label": "Hypoport / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
+        }
+      }
+    },
+    {
       "eventKey": "ukraine-imf-eff-staff-agreement-20261206",
       "title": "Ukrajina / MMF | Podle Investing.com dosáhla Ukrajina a MMF dohody na úrovni pracovníků o druhé a třetí revizi čtyřletého programu EFF v objemu 8,1 mld. USD. Případná výplata 1,6 mld. USD zvýší celkové čerpání na 3,9 mld. USD; vyžaduje souhlas výkonné rady MMF a dostatečné finanční záruky dárců. MMF odhaduje mezery ve financování na 32–34 mld. USD v roce 2027 a 17 mld. USD v roce 2028. EU podle článku zvažuje dalších 45 mld. EUR finanční pomoci pro rok 2027. Nejde o schválenou výplatu; relevantní pro rozpočtové závazky EU a financování evropské bezpečnosti.",
       "publishedAtUtc": "2026-12-06T15:23:00Z",
@@ -364,5 +414,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T11:57:04Z"
+  "lastAttemptAtUtc": "2026-12-07T12:18:21Z"
 }
