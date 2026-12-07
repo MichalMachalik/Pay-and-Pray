@@ -167,6 +167,31 @@
       }
     },
     {
+      "eventKey": "mercedes-buyback-20261130-20261204",
+      "title": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
+      "publishedAtUtc": "2026-12-07T10:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 11:30",
+      "time": "07. 12. 2026, 11:30",
+      "importanceScore": 60,
+      "category": "corporate",
+      "source": "Mercedes-Benz / EQS News",
+      "url": "https://www.eqs-news.com/de/news/sonstige-kapitalmarktinformationen/mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation/adf207a3-9a7b-4002-a6ab-7e5084896b2d_de",
+      "sourceLinks": [
+        {
+          "label": "Mercedes-Benz / EQS News",
+          "url": "https://www.eqs-news.com/de/news/sonstige-kapitalmarktinformationen/mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation/adf207a3-9a7b-4002-a6ab-7e5084896b2d_de"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
+          "en": "Mercedes-Benz | The automaker repurchased 935,000 of its own shares on Xetra from 30 November to 4 December for approximately EUR 35.73 million (calculated from reported daily volumes and rounded weighted prices). It repurchased a total of 11,329,690 shares from the programme's start on 1 September through 4 December. Relevant to capital allocation in the European automotive sector."
+        }
+      }
+    },
+    {
       "eventKey": "sartorius-enquyst-ipp-investment-20261207",
       "title": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
       "publishedAtUtc": "2026-12-07T11:00:00Z",
@@ -304,35 +329,6 @@
       }
     },
     {
-      "eventKey": "reuters-oil-supply-demand-20261207",
-      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-      "publishedAtUtc": "2026-12-07T00:55:00Z",
-      "publishedAtPrague": "07. 12. 2026, 01:55",
-      "time": "07. 12. 2026, 01:55",
-      "importanceScore": 66,
-      "category": "energy",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
-        },
-        {
-          "label": "Reuters / Investing.com South Africa",
-          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
-        }
-      }
-    },
-    {
       "eventKey": "reuters-dollar-fed-euro-20261207",
       "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
       "publishedAtUtc": "2026-12-07T01:02:00Z",
@@ -362,6 +358,35 @@
       }
     },
     {
+      "eventKey": "reuters-oil-supply-demand-20261207",
+      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+      "publishedAtUtc": "2026-12-07T00:55:00Z",
+      "publishedAtPrague": "07. 12. 2026, 01:55",
+      "time": "07. 12. 2026, 01:55",
+      "importanceScore": 66,
+      "category": "energy",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
+        },
+        {
+          "label": "Reuters / Investing.com South Africa",
+          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
+        }
+      }
+    },
+    {
       "eventKey": "nordex-deinste-68mw-order-20261207",
       "publishedAtUtc": "2026-12-07T06:30:00Z",
       "publishedAtPrague": "07. 12. 2026, 07:30",
@@ -383,31 +408,6 @@
         "title": {
           "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
           "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
-        }
-      }
-    },
-    {
-      "eventKey": "hypoport-baufinex-restructuring-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "importanceScore": 55,
-      "category": "corporate",
-      "source": "Hypoport / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
-      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-      "time": "07. 12. 2026, 07:30",
-      "sourceLinks": [
-        {
-          "label": "Hypoport / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
         }
       }
     },
@@ -487,6 +487,31 @@
       "euRelevant": true
     },
     {
+      "eventKey": "hypoport-baufinex-restructuring-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "importanceScore": 55,
+      "category": "corporate",
+      "source": "Hypoport / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
+      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+      "time": "07. 12. 2026, 07:30",
+      "sourceLinks": [
+        {
+          "label": "Hypoport / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
+        }
+      }
+    },
+    {
       "eventKey": "ukraine-imf-eff-staff-agreement-20261206",
       "title": "Ukrajina / MMF | Podle Investing.com dosáhla Ukrajina a MMF dohody na úrovni pracovníků o druhé a třetí revizi čtyřletého programu EFF v objemu 8,1 mld. USD. Případná výplata 1,6 mld. USD zvýší celkové čerpání na 3,9 mld. USD; vyžaduje souhlas výkonné rady MMF a dostatečné finanční záruky dárců. MMF odhaduje mezery ve financování na 32–34 mld. USD v roce 2027 a 17 mld. USD v roce 2028. EU podle článku zvažuje dalších 45 mld. EUR finanční pomoci pro rok 2027. Nejde o schválenou výplatu; relevantní pro rozpočtové závazky EU a financování evropské bezpečnosti.",
       "publishedAtUtc": "2026-12-06T15:23:00Z",
@@ -518,5 +543,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T13:58:12Z"
+  "lastAttemptAtUtc": "2026-12-07T14:20:15Z"
 }
