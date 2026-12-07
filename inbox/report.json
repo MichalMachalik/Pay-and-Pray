@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 01:01 CET",
+  "updatedAtPrague": "07. 12. 2026 02:01 CET",
   "marketStatus": "Cash NDX: uzavřen, poslední závěr 4. 12. 2026 ověřen; nová seance 7. 12. ještě nezačala.",
   "ndx": {
     "value": 26895.39,
@@ -17,37 +17,8 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101); publikovaný breadth nesprávně používá 47,52 % ze sloupce RSI_D > 50. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Po zahájení futures seance vykázal samostatný kontinuální kontrakt CME NQ00 podle WSJ mírný růst; nejde o cash NDX ani o přímé ověření kotace Yahoo NQ=F. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
   "news": [
-    {
-      "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
-      "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
-      "publishedAtUtc": "2026-12-06T10:58:00Z",
-      "publishedAtPrague": "06. 12. 2026, 11:58",
-      "time": "06. 12. 2026, 11:58",
-      "importanceScore": 85,
-      "category": "corporate",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
-          "en": "NVIDIA | According to Investing.com analysis, prior financial statements may need to be restated over possible non-disclosure of dealings with Singapore cloud provider Megaspeed as related-party transactions. The company acknowledged material weaknesses in its internal financial controls but maintains they did not cause material misstatements; auditor PwC has not withdrawn its prior audit reports. The board is also investigating a former senior executive’s connection to a Super Micro Computer executive. A potential restatement could reveal the value of the transactions and increase regulatory risk; no restatement has yet been announced. According to the article, NVIDIA has lost approximately USD 2.4 trillion in market capitalization since early October. Relevant to NVDA and NDX valuation and risk premiums. Article update: on 6 December US Attorney General Todd Blanche said authorities have no evidence of a crime by NVIDIA or its CEO and the investigations concern business relationships; this does not mean the investigations have ended or accounting risks have been ruled out."
-        }
-      }
-    },
     {
       "eventKey": "trump-fed-rate-cut-demand-20261206",
       "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
@@ -78,6 +49,35 @@
       }
     },
     {
+      "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
+      "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
+      "publishedAtUtc": "2026-12-06T10:58:00Z",
+      "publishedAtPrague": "06. 12. 2026, 11:58",
+      "time": "06. 12. 2026, 11:58",
+      "importanceScore": 85,
+      "category": "corporate",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
+          "en": "NVIDIA | According to Investing.com analysis, prior financial statements may need to be restated over possible non-disclosure of dealings with Singapore cloud provider Megaspeed as related-party transactions. The company acknowledged material weaknesses in its internal financial controls but maintains they did not cause material misstatements; auditor PwC has not withdrawn its prior audit reports. The board is also investigating a former senior executive’s connection to a Super Micro Computer executive. A potential restatement could reveal the value of the transactions and increase regulatory risk; no restatement has yet been announced. According to the article, NVIDIA has lost approximately USD 2.4 trillion in market capitalization since early October. Relevant to NVDA and NDX valuation and risk premiums. Article update: on 6 December US Attorney General Todd Blanche said authorities have no evidence of a crime by NVIDIA or its CEO and the investigations concern business relationships; this does not mean the investigations have ended or accounting risks have been ruled out."
+        }
+      }
+    },
+    {
       "eventKey": "boj-kyodo-rate-hike-plan-20261206",
       "title": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
       "publishedAtUtc": "2026-12-06T08:03:00Z",
@@ -101,32 +101,6 @@
           "en": "Japan | Reuters, citing Kyodo, reports that the Bank of Japan informed the government of its intention to raise its policy rate from 1.25% to 1.50% at the 17–18 December 2026 meeting. Neither the central bank nor the prime minister’s office immediately confirmed the report; no decision has been adopted. Some market participants expect rates of 1.75–2.00% by June 2027. Relevant to global yields, yen funding and technology equity risk premiums."
         }
       }
-    },
-    {
-      "eventKey": "meta-australia-under16-compliance-20261206",
-      "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-      "publishedAtUtc": "2026-12-06T06:08:00Z",
-      "publishedAtPrague": "06. 12. 2026, 07:08",
-      "time": "06. 12. 2026, 07:08",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-          "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
-        }
-      },
-      "kind": "new"
     },
     {
       "eventKey": "bitcoin-rebound-investing-20261206-1230",
@@ -157,6 +131,32 @@
           "en": "Bitcoin | According to Investing.com, Bitcoin reached USD 45,707.20 at 13:30 CET on 6 December, up 10.44% on the day under the provider’s methodology but down 23.08% over the previous seven days. This is a time-specific quote, not the current price. The rebound after a sharp sell-off is relevant to the value of the Bitcoin holdings of Strategy (MSTR, an NDX constituent) and investor risk appetite; the impact on Monday’s share price is unconfirmed."
         }
       }
+    },
+    {
+      "eventKey": "meta-australia-under16-compliance-20261206",
+      "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
+      "publishedAtUtc": "2026-12-06T06:08:00Z",
+      "publishedAtPrague": "06. 12. 2026, 07:08",
+      "time": "06. 12. 2026, 07:08",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
+          "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
+        }
+      },
+      "kind": "new"
     },
     {
       "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
@@ -266,12 +266,12 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 01:01 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 27 019,25 (+0,30 %, 7. 12. 00:22 CET), nikoli přímé ověření Yahoo NQ=F. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nedostupné pro nezávislé ověření.",
+      "time": "07. 12. 2026 02:01 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nelze nezávisle načíst.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 27 019,25 (+0,30 %, 7. 12. 00:22 CET), nikoli přímé ověření Yahoo NQ=F. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nedostupné pro nezávislé ověření.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December), and MA50 breadth at 48.51% (49/101, 4 December) verified. CME NQ00 at 27,019.25 (+0.30%, 7 December 00:22 CET) according to WSJ, not direct verification of Yahoo NQ=F. All six macro and all three Treasury references verified, news coverage partial. Breadth and TOP10 updaters are failing; RSI, oversold, complete FX/commodities and the historical NQ=F high not independently confirmed. Pages unavailable for independent verification."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nelze nezávisle načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101, 4 December) verified. CME NQ00 at 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; Yahoo NQ=F not independently confirmed. All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters are failing; RSI, oversold, complete FX/commodities and the historical NQ=F high not independently confirmed. Pages could not be independently accessed."
         }
       },
       "sourceLinks": [
@@ -2950,11 +2950,11 @@
       "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
     }
   ],
-  "reportAtUtc": "2026-12-07T00:01:23Z",
+  "reportAtUtc": "2026-12-07T01:01:16Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Po zahájení futures seance vykázal samostatný kontinuální kontrakt CME NQ00 podle WSJ mírný růst; nejde o cash NDX ani o přímé ověření kotace Yahoo NQ=F. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA accounting risks, uncertainty about returns on AI investment and the risk of Fed tightening ahead of the 9 December FOMC persist. After the futures session began, the separate continuous CME NQ00 contract showed a modest gain according to WSJ; this is neither cash NDX nor direct verification of Yahoo NQ=F. News coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA accounting risks, uncertainty about returns on AI investment and the risk of Fed tightening ahead of the 9 December FOMC persist. The continuous CME NQ00 contract was at 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; this is futures, not cash NDX or direct verification of Yahoo NQ=F. News coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
