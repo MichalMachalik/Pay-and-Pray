@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "07. 12. 2026 19:58 CET",
-  "marketStatus": "Cash NDX: otevřená řádná seance 7. 12. 2026; intradenní kotace WSJ, nikoli závěr.",
+  "updatedAtPrague": "07. 12. 2026 20:55 CET",
+  "marketStatus": "Cash NDX: řádná seance 7. 12. 2026. Poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET; stáří při kontrole přibližně 66 min. Oficiální Nasdaq overview současně ukazoval 26 454,55 b. (−1,64 %), ale bez přesného času kotace; hodnotu NDX proto nepřepisujeme nečasovaným snímkem.",
   "ndx": {
     "value": 26425.28,
     "changePercent": -1.75,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen FRED (CBOE)."
+    "reason": "StockCurry k 4. 12.: MA50 breadth 47,52 % (48/101; publikované abovePct 47,5 % po zaokrouhlení), nikoli 48,51 %. Data breadth jsou k 4. 12.; updater 7. 12. selhal. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. VXN 30,33 (+14,63 %, 4. 12.) potvrzen jako VXN/CBOE, nikoli VIX."
   },
-  "driver": "Podle Reuters 7. 12. pokračuje pokles polovodičů kvůli obavám o růst AI, odloženému kvartálnímu výkazu NVIDIA a nedostatkům v interních kontrolách. Tesla a SpaceX ukončily jednání o fúzi. Investoři čekají na rozhodnutí Fedu; Reuters uvádí očekávání zvýšení sazeb o 25 bb, nikoli potvrzené rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "Reuters 7. 12. popsal pokles globálních akcií pod tlakem NVIDIA a Tesly před rozhodnutím Fedu. Tesla oslabila o více než 10 % po ukončení jednání o spojení se SpaceX; NVIDIA klesala o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. Nasdaq official overview potvrzuje intradenní NDX 26 454,55 (−1,64 %) k 7. 12., ale nezobrazuje čas kotace, proto zůstává poslední přesně časovaná hodnota WSJ.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -101,35 +101,6 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true
-    },
-    {
-      "eventKey": "reuters-nvidia-filing-fed-week-20261207",
-      "publishedAtUtc": "2026-12-07T01:12:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:12",
-      "time": "07. 12. 2026, 02:12",
-      "source": "Reuters / Investing.com",
-      "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "NVIDIA / Fed | Reuters 7. 12. informuje, že termín pro podání odloženého kvartálního výkazu 10-Q společnosti NVIDIA připadá na středu 9. 12. a generální ředitel má ve čtvrtek 10. 12. vypovídat na neveřejném jednání zpravodajského výboru Sněmovny reprezentantů USA. Odklad souvisí s významnými nedostatky v interních kontrolách. Tento týden zasedá pět centrálních bank; u Fedu trh podle Reuters očekává zvýšení sazby o 25 bb navzdory slabým údajům o zaměstnanosti. Jde o očekávání, nikoli rozhodnutí. Relevantní pro rizikovou prémii NVDA, financování AI investic a ocenění NDX.",
-      "importanceScore": 86,
-      "category": "macro",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "NVIDIA / Fed | Reuters 7. 12. informuje, že termín pro podání odloženého kvartálního výkazu 10-Q společnosti NVIDIA připadá na středu 9. 12. a generální ředitel má ve čtvrtek 10. 12. vypovídat na neveřejném jednání zpravodajského výboru Sněmovny reprezentantů USA. Odklad souvisí s významnými nedostatky v interních kontrolách. Tento týden zasedá pět centrálních bank; u Fedu trh podle Reuters očekává zvýšení sazby o 25 bb navzdory slabým údajům o zaměstnanosti. Jde o očekávání, nikoli rozhodnutí. Relevantní pro rizikovou prémii NVDA, financování AI investic a ocenění NDX.",
-          "en": "NVIDIA / Fed | Reuters reported on 7 December that NVIDIA’s delayed quarterly 10-Q filing is due on Wednesday, 9 December, and its CEO is due to testify at a closed-door meeting of the US House Intelligence Committee on Thursday, 10 December. The delay relates to material weaknesses in internal controls. Five central banks meet this week; according to Reuters, markets expect the Fed to raise rates by 25 bp despite weak employment data. This is an expectation, not a decision. Relevant to NVDA’s risk premium, AI investment financing and NDX valuations."
-        }
-      }
     },
     {
       "eventKey": "taiwan-us-ai-server-transshipment-20261206",
@@ -298,16 +269,40 @@
     }
   },
   "catalyst": {
-    "event": "USA | Spotřebitelský úvěr G.19 (Fed); následně rozhodnutí FOMC 9. 12. ve 20:00 CET",
-    "timePrague": "07. 12. 2026 21:00 CET",
+    "event": "USA | Rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET; tisková konference ve 20:30 CET",
+    "timePrague": "09. 12. 2026 20:00 CET",
     "translations": {
       "event": {
-        "cs": "USA | Spotřebitelský úvěr G.19 (Fed); následně rozhodnutí FOMC 9. 12. ve 20:00 CET",
-        "en": "USA | Consumer credit G.19 (Fed); followed by the FOMC decision on 9 December at 20:00 CET"
+        "cs": "USA | Rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET; tisková konference ve 20:30 CET",
+        "en": "USA | FOMC decision on 9 December 2026 at 20:00 CET; press conference at 20:30 CET"
       }
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 20:55 CET",
+      "summary": "Cash NDX: poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %, 19:50 CET); oficiální Nasdaq overview ukazoval 26 454,55 b. (−1,64 %) bez času kotace, proto nebyla časovaná hodnota nahrazena. NQ=F 26 463,50 b. (19:49 CET, delayed; překročen limit stáří 5 min). Reuters: tlak na AI/čipy a Tesla po ukončení jednání se SpaceX. VXN 30,33, RSI14 45,19 a MA50 breadth 47,52 % (48/101), vše k 4. 12. Makro 6/6 a Treasury 3/3 naposledy ověřeny v předchozím běhu; v tomto běhu neaktualizovány. EU zprávy částečně; breadth a TOP10 updatery selhaly. GitHub Pages ani nasazení nelze potvrdit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX: poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %, 19:50 CET); oficiální Nasdaq overview ukazoval 26 454,55 b. (−1,64 %) bez času kotace, proto nebyla časovaná hodnota nahrazena. NQ=F 26 463,50 b. (19:49 CET, delayed; překročen limit stáří 5 min). Reuters: tlak na AI/čipy a Tesla po ukončení jednání se SpaceX. VXN 30,33, RSI14 45,19 a MA50 breadth 47,52 % (48/101), vše k 4. 12. Makro 6/6 a Treasury 3/3 naposledy ověřeny v předchozím běhu; v tomto běhu neaktualizovány. EU zprávy částečně; breadth a TOP10 updatery selhaly. GitHub Pages ani nasazení nelze potvrdit.",
+          "en": "Cash NDX: last timestamped WSJ quote 26,425.28 points (−1.75%, 19:50 CET); the official Nasdaq overview showed 26,454.55 points (−1.64%) without a quote time, so the timestamped value was not replaced. NQ=F at 26,463.50 points (19:49 CET, delayed; older than the 5-minute freshness limit). Reuters: pressure on AI/chip stocks and Tesla after merger talks with SpaceX ended. VXN 30.33, RSI14 45.19 and MA50 breadth 47.52% (48/101), all as of 4 December. Macro 6/6 and Treasury 3/3 were last verified in the previous run and were not refreshed in this run. EU news coverage partial; breadth and TOP10 updaters failed. GitHub Pages and deployment could not be confirmed."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – oficiální NDX",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – globální trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        },
+        {
+          "label": "Fed – oficiální kalendář FOMC",
+          "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 19:58 CET",
       "summary": "Cash NDX 26 425,28 b. (−1,75 %, 19:50 CET), CME NQ00 26 484,00 b. (−1,68 %, 19:34 CET). Tlak na AI a automobilové akcie pokračuje. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 a breadth updater selhávají, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
@@ -636,30 +631,6 @@
         },
         {
           "label": "Reuters / Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
-        },
-        {
-          "label": "WSJ NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
-        }
-      ]
-    },
-    {
-      "time": "07. 12. 2026 05:58 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: odložený výkaz NVIDIA 10-Q do 9. 12., neveřejné slyšení CEO 10. 12. WSJ CME NQ00 26 755,25 b. (−0,68 %, 05:35 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: odložený výkaz NVIDIA 10-Q do 9. 12., neveřejné slyšení CEO 10. 12. WSJ CME NQ00 26 755,25 b. (−0,68 %, 05:35 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Reuters: NVIDIA’s delayed 10-Q due by 9 December, closed-door CEO hearing on 10 December. WSJ CME NQ00 at 26,755.25 points (−0.68%, 05:35 CET). All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters",
           "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
         },
         {
@@ -3411,13 +3382,17 @@
     {
       "name": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap"
+    },
+    {
+      "name": "Fed – kalendář FOMC",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T18:58:36Z",
+  "reportAtUtc": "2026-12-07T19:55:49Z",
   "translations": {
     "driver": {
-      "cs": "Podle Reuters 7. 12. pokračuje pokles polovodičů kvůli obavám o růst AI, odloženému kvartálnímu výkazu NVIDIA a nedostatkům v interních kontrolách. Tesla a SpaceX ukončily jednání o fúzi. Investoři čekají na rozhodnutí Fedu; Reuters uvádí očekávání zvýšení sazeb o 25 bb, nikoli potvrzené rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "According to Reuters on 7 December, semiconductor stocks continue to decline amid concerns about AI growth, NVIDIA's delayed quarterly filing and deficiencies in its internal controls. Tesla and SpaceX ended merger talks. Investors await the Fed decision; Reuters reports expectations of a 25-basis-point rate increase, not a confirmed decision. Nasdaq and EU news coverage is partial."
+      "cs": "Reuters 7. 12. popsal pokles globálních akcií pod tlakem NVIDIA a Tesly před rozhodnutím Fedu. Tesla oslabila o více než 10 % po ukončení jednání o spojení se SpaceX; NVIDIA klesala o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. Nasdaq official overview potvrzuje intradenní NDX 26 454,55 (−1,64 %) k 7. 12., ale nezobrazuje čas kotace, proto zůstává poslední přesně časovaná hodnota WSJ.",
+      "en": "Reuters reported on 7 December that global equities fell under pressure from NVIDIA and Tesla ahead of the Fed decision. Tesla lost more than 10% after ending talks on a possible combination with SpaceX; NVIDIA fell more than 5% amid a delayed 10-Q filing related to material weaknesses in internal controls and ahead of its CEO's congressional hearing. Reuters cited market expectations of a 25-basis-point Fed rate increase; this is not an adopted decision. Nasdaq's official overview showed an intraday NDX level of 26,454.55 (−1.64%) for 7 December but did not display a quote time, so the last precisely timestamped WSJ value is retained."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
