@@ -238,35 +238,6 @@
       }
     },
     {
-      "eventKey": "reuters-nvidia-filing-fed-week-20261207",
-      "publishedAtUtc": "2026-12-07T01:12:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:12",
-      "time": "07. 12. 2026, 02:12",
-      "source": "Reuters / Investing.com",
-      "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
-      "importanceScore": 66,
-      "category": "markets",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
-          "en": "European markets | Reuters reported on 7 December that EURO STOXX 50 futures fell 0.4% and DAX futures 0.5% during the Asian session, amid uncertainty over NVIDIA’s delayed filing and anticipation of central bank decisions. These are figures from the original report, not current quotes or cash index closes. Relevant to European equities and the global risk premium."
-        }
-      }
-    },
-    {
       "eventKey": "reuters-oil-supply-demand-20261207",
       "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
       "publishedAtUtc": "2026-12-07T00:55:00Z",
@@ -831,5 +802,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T22:20:39Z"
+  "lastAttemptAtUtc": "2026-12-07T22:57:04Z"
 }
