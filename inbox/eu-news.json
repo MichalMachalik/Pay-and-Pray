@@ -687,6 +687,31 @@
       "euRelevant": true
     },
     {
+      "eventKey": "flatexdegiro-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T16:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 17:02",
+      "time": "07. 12. 2026, 17:02",
+      "source": "EQS",
+      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
+      "sourceLinks": [
+        {
+          "label": "EQS (TradingView)",
+          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,24 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+      "importanceScore": 45,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,24 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.24 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
+        }
+      }
+    },
+    {
       "eventKey": "netcompany-buyback-20261130-20261204",
       "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
       "translations": {
@@ -714,5 +739,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T17:02:11Z"
+  "lastAttemptAtUtc": "2026-12-07T17:22:18Z"
 }
