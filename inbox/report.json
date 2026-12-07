@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "07. 12. 2026 16:03 CET",
+  "updatedAtPrague": "07. 12. 2026 17:04 CET",
   "marketStatus": "Cash NDX: otevřená řádná seance 7. 12. 2026; intradenní kotace WSJ, nikoli závěr.",
   "ndx": {
-    "value": 26540.46,
-    "changePercent": -1.32,
+    "value": 26572.21,
+    "changePercent": -1.2,
     "ath": 31361.37,
-    "asOf": "07. 12. 2026 16:01 CET (intradenní, WSJ)",
-    "quotedAtUtc": "2026-12-07T15:01:00Z",
+    "asOf": "07. 12. 2026 16:39 CET (intradenní, WSJ)",
+    "quotedAtUtc": "2026-12-07T15:39:00Z",
     "source": "WSJ",
     "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen FRED (CBOE)."
   },
-  "driver": "Cash NDX podle WSJ v 16:01 CET 26 540,46 b. (−1,32 % proti závěru 4. 12.); CME NQ00 v 15:36 CET 26 521,25 b. (−1,55 % proti settlementu). Po zahájení řádné seance pokračuje tlak na AI a automobilové akcie; Tesla a SpaceX ukončily jednání o fúzi. CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD pro Jane Street, Meta uvedla Muse v EU. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "Cash NDX podle WSJ v 16:39 CET 26 572,21 b. (−1,20 % proti závěru 4. 12.); CME NQ00 v 16:49 CET 26 514,50 b. (−1,57 % proti settlementu). Tlak na AI a automobilové akcie přetrvává před FOMC: NVIDIA odložila podání 10-Q a oznámila nedostatky v interních kontrolách; Tesla a SpaceX ukončily jednání o fúzi. Reuters 7. 12. informuje o pokračujících obavách o AI růst. Kontrola zpráv Nasdaq a EU částečná; přesný původní čas dalších zpráv nebyl potvrzen.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -207,35 +207,6 @@
       }
     },
     {
-      "eventKey": "trump-fed-rate-cut-demand-20261206",
-      "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-      "publishedAtUtc": "2026-12-06T15:28:00Z",
-      "publishedAtPrague": "06. 12. 2026, 16:28",
-      "time": "06. 12. 2026, 16:28",
-      "importanceScore": 78,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143",
-      "sourceLinks": [
-        {
-          "label": "Investing.com Philippines",
-          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-          "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
-        }
-      }
-    },
-    {
       "eventKey": "us-equities-23h-trading-launch-20261207",
       "publishedAtUtc": "2026-12-06T23:48:00Z",
       "publishedAtPrague": "07. 12. 2026, 00:48",
@@ -293,14 +264,14 @@
   "leaders": [
     {
       "ticker": "TSLA",
-      "changePercent": -11.48,
-      "impact": "Řádná seance 7. 12. 15:42 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -10.36,
+      "impact": "Řádná seance 7. 12. 16:44 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/tsla"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -6.31,
-      "impact": "Řádná seance 7. 12. 16:03 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -5.84,
+      "impact": "Řádná seance 7. 12. 16:31 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -338,12 +309,12 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 16:03 CET",
-      "summary": "Cash NDX 26 540,46 b. (−1,32 %, 16:01 CET) a CME NQ00 26 521,25 b. (−1,55 %, 15:36 CET). CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth obsahuje nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+      "time": "07. 12. 2026 17:04 CET",
+      "summary": "Cash NDX 26 572,21 b. (−1,20 %, 16:39 CET) a CME NQ00 26 514,50 b. (−1,57 %, 16:49 CET). Tlak na AI a automobilové akcie přetrvává. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 540,46 b. (−1,32 %, 16:01 CET) a CME NQ00 26 521,25 b. (−1,55 %, 15:36 CET). CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth obsahuje nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
-          "en": "Cash NDX at 26,540.46 points (−1.32%, 16:01 CET) and CME NQ00 at 26,521.25 points (−1.55%, 15:36 CET). CoreWeave priced a USD 3 billion stock and warrant offering. VXN 30.33 and MA50 breadth 48.51% (49/101) confirmed for 4 December; the published breadth uses the wrong column. Treasury 3/3 and macro 6/6 verified. Partial news coverage; TOP10 updater fails, Yahoo NQ=F, RSI, oversold, futures ATH and full FX/commodities not independently confirmed. Pages could not be independently verified."
+          "cs": "Cash NDX 26 572,21 b. (−1,20 %, 16:39 CET) a CME NQ00 26 514,50 b. (−1,57 %, 16:49 CET). Tlak na AI a automobilové akcie přetrvává. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+          "en": "Cash NDX at 26,572.21 points (−1.20%, 16:39 CET) and CME NQ00 at 26,514.50 points (−1.57%, 16:49 CET). Pressure on AI and automotive stocks persists. VXN 30.33 and MA50 breadth 48.51% (49/101) confirmed for 4 December; the published breadth uses the wrong column. All three Treasury and six macro references verified. Partial news coverage; TOP10 updater fails, Yahoo NQ=F, RSI, oversold, futures ATH and full FX/commodities not independently confirmed. Pages could not be independently verified."
         }
       },
       "sourceLinks": [
@@ -356,8 +327,8 @@
           "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
         },
         {
-          "label": "Reuters CoreWeave",
-          "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
         }
       ]
     }
@@ -2474,7 +2445,7 @@
       "url": "https://adpemploymentreport.com/Default.aspx"
     },
     {
-      "name": "FRED DGS10",
+      "name": "FRED US10Y",
       "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
@@ -2902,7 +2873,7 @@
       "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
     },
     {
-      "name": "Fed December calendar",
+      "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
@@ -3096,13 +3067,17 @@
     {
       "name": "SEC CoreWeave",
       "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
     }
   ],
-  "reportAtUtc": "2026-12-07T15:03:07Z",
+  "reportAtUtc": "2026-12-07T16:04:13Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX podle WSJ v 16:01 CET 26 540,46 b. (−1,32 % proti závěru 4. 12.); CME NQ00 v 15:36 CET 26 521,25 b. (−1,55 % proti settlementu). Po zahájení řádné seance pokračuje tlak na AI a automobilové akcie; Tesla a SpaceX ukončily jednání o fúzi. CoreWeave ocenila nabídku akcií a warrantů za 3 mld. USD pro Jane Street, Meta uvedla Muse v EU. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported cash NDX at 26,540.46 points at 16:01 CET (−1.32% versus the 4 December close); CME NQ00 at 15:36 CET was 26,521.25 points (−1.55% versus settlement). Pressure on AI and automotive stocks continues after the regular session opened; Tesla and SpaceX terminated merger talks. CoreWeave priced a USD 3 billion stock and warrant offering for Jane Street, and Meta launched Muse in the EU. Nasdaq and EU news coverage is partial."
+      "cs": "Cash NDX podle WSJ v 16:39 CET 26 572,21 b. (−1,20 % proti závěru 4. 12.); CME NQ00 v 16:49 CET 26 514,50 b. (−1,57 % proti settlementu). Tlak na AI a automobilové akcie přetrvává před FOMC: NVIDIA odložila podání 10-Q a oznámila nedostatky v interních kontrolách; Tesla a SpaceX ukončily jednání o fúzi. Reuters 7. 12. informuje o pokračujících obavách o AI růst. Kontrola zpráv Nasdaq a EU částečná; přesný původní čas dalších zpráv nebyl potvrzen.",
+      "en": "WSJ reported cash NDX at 26,572.21 points at 16:39 CET (−1.20% versus the 4 December close); CME NQ00 at 16:49 CET was 26,514.50 points (−1.57% versus settlement). Pressure on AI and automotive stocks persists ahead of the FOMC: NVIDIA delayed its 10-Q filing and disclosed weaknesses in internal controls; Tesla and SpaceX terminated merger talks. On 7 December Reuters reported continued concerns about AI growth. Nasdaq and EU news coverage is partial; exact original publication times of additional stories were not confirmed."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
