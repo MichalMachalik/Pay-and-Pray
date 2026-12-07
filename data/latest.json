@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "07. 12. 2026 19:01 CET",
+  "updatedAtPrague": "07. 12. 2026 19:58 CET",
   "marketStatus": "Cash NDX: otevřená řádná seance 7. 12. 2026; intradenní kotace WSJ, nikoli závěr.",
   "ndx": {
-    "value": 26380.03,
-    "changePercent": -1.92,
+    "value": 26425.28,
+    "changePercent": -1.75,
     "ath": 31361.37,
-    "asOf": "07. 12. 2026 18:49 CET (intradenní, WSJ)",
-    "quotedAtUtc": "2026-12-07T17:49:00Z",
+    "asOf": "07. 12. 2026 19:50 CET (intradenní, WSJ)",
+    "quotedAtUtc": "2026-12-07T18:50:00Z",
     "source": "WSJ",
     "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen FRED (CBOE)."
   },
-  "driver": "Cash NDX podle WSJ v 18:49 CET 26 380,03 b. (−1,92 % proti závěru 4. 12.); CME NQ00 v 18:28 CET 26 444,75 b. (−1,83 % proti settlementu). Reuters 7. 12. popisuje přetrvávající obavy ohledně růstu AI před FOMC; NVIDIA odložila podání 10-Q a oznámila nedostatky v interních kontrolách, Tesla a SpaceX ukončily jednání o fúzi. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "Podle Reuters 7. 12. pokračuje pokles polovodičů kvůli obavám o růst AI, odloženému kvartálnímu výkazu NVIDIA a nedostatkům v interních kontrolách. Tesla a SpaceX ukončily jednání o fúzi. Investoři čekají na rozhodnutí Fedu; Reuters uvádí očekávání zvýšení sazeb o 25 bb, nikoli potvrzené rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -264,14 +264,14 @@
   "leaders": [
     {
       "ticker": "TSLA",
-      "changePercent": -10.84,
-      "impact": "Řádná seance 7. 12. 18:57 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -10.91,
+      "impact": "Řádná seance 7. 12. 19:32 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/tsla"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -6.66,
-      "impact": "Řádná seance 7. 12. 18:55 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -6.35,
+      "impact": "Řádná seance 7. 12. 19:38 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -308,6 +308,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 19:58 CET",
+      "summary": "Cash NDX 26 425,28 b. (−1,75 %, 19:50 CET), CME NQ00 26 484,00 b. (−1,68 %, 19:34 CET). Tlak na AI a automobilové akcie pokračuje. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 a breadth updater selhávají, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 425,28 b. (−1,75 %, 19:50 CET), CME NQ00 26 484,00 b. (−1,68 %, 19:34 CET). Tlak na AI a automobilové akcie pokračuje. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 a breadth updater selhávají, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
+          "en": "Cash NDX at 26,425.28 points (−1.75%, 19:50 CET), CME NQ00 at 26,484.00 points (−1.68%, 19:34 CET). Pressure on AI and automotive stocks persists. VXN 30.33 and MA50 breadth 48.51% (49/101) confirmed for 4 December; the published breadth uses the wrong column. All three Treasury and six macro references verified. Partial news coverage; TOP10 and breadth updaters fail, Yahoo NQ=F, RSI, oversold, futures ATH and full FX/commodities are not independently confirmed. Pages could not be independently verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 19:01 CET",
       "summary": "Cash NDX 26 380,03 b. (−1,92 %, 18:49 CET), CME NQ00 26 444,75 b. (−1,83 %, 18:28 CET). Tlak na AI a automobilové akcie pokračuje. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 updater selhává, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
@@ -637,30 +661,6 @@
         {
           "label": "Reuters",
           "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
-        },
-        {
-          "label": "WSJ NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
-        }
-      ]
-    },
-    {
-      "time": "07. 12. 2026 04:57 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: zákonodárci USA požadují přísnější kontrolu vývozu AI čipů; slyšení Lutnicka 17. 12. WSJ CME NQ00 26 863,50 b. (−0,28 %, 04:26 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: zákonodárci USA požadují přísnější kontrolu vývozu AI čipů; slyšení Lutnicka 17. 12. WSJ CME NQ00 26 863,50 b. (−0,28 %, 04:26 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Reuters: US lawmakers call for tighter AI chip export oversight; Lutnick hearing on 17 December. WSJ CME NQ00 at 26,863.50 points (−0.28%, 04:26 CET). All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771"
         },
         {
           "label": "WSJ NQ00",
@@ -3405,7 +3405,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm"
     },
     {
-      "name": "Reuters",
+      "name": "Reuters – Wall Street",
       "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
     },
     {
@@ -3413,11 +3413,11 @@
       "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap"
     }
   ],
-  "reportAtUtc": "2026-12-07T18:01:20Z",
+  "reportAtUtc": "2026-12-07T18:58:36Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX podle WSJ v 18:49 CET 26 380,03 b. (−1,92 % proti závěru 4. 12.); CME NQ00 v 18:28 CET 26 444,75 b. (−1,83 % proti settlementu). Reuters 7. 12. popisuje přetrvávající obavy ohledně růstu AI před FOMC; NVIDIA odložila podání 10-Q a oznámila nedostatky v interních kontrolách, Tesla a SpaceX ukončily jednání o fúzi. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported cash NDX at 26,380.03 points at 18:49 CET (−1.92% versus the 4 December close); CME NQ00 was 26,444.75 points at 18:28 CET (−1.83% versus settlement). On 7 December Reuters reported persistent concerns about AI growth ahead of the FOMC; NVIDIA delayed its 10-Q filing and disclosed weaknesses in internal controls, while Tesla and SpaceX terminated merger talks. Nasdaq and EU news coverage is partial."
+      "cs": "Podle Reuters 7. 12. pokračuje pokles polovodičů kvůli obavám o růst AI, odloženému kvartálnímu výkazu NVIDIA a nedostatkům v interních kontrolách. Tesla a SpaceX ukončily jednání o fúzi. Investoři čekají na rozhodnutí Fedu; Reuters uvádí očekávání zvýšení sazeb o 25 bb, nikoli potvrzené rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "According to Reuters on 7 December, semiconductor stocks continue to decline amid concerns about AI growth, NVIDIA's delayed quarterly filing and deficiencies in its internal controls. Tesla and SpaceX ended merger talks. Investors await the Fed decision; Reuters reports expectations of a 25-basis-point rate increase, not a confirmed decision. Nasdaq and EU news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
