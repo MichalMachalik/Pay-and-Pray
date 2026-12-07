@@ -342,39 +342,6 @@
       }
     },
     {
-      "eventKey": "ecb-moulin-december-rate-hike-20261206",
-      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-      "publishedAtUtc": "2026-12-06T19:46:00Z",
-      "publishedAtPrague": "06. 12. 2026, 20:46",
-      "time": "06. 12. 2026, 20:46",
-      "importanceScore": 79,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-      "sourceLinks": [
-        {
-          "label": "Investing.com US",
-          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
-        },
-        {
-          "label": "Investing.com UK (regional edition, two minutes later)",
-          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
-        }
-      }
-    },
-    {
       "eventKey": "daimler-truck-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T09:08:00Z",
       "publishedAtPrague": "07. 12. 2026, 10:08",
@@ -839,5 +806,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T19:18:07Z"
+  "lastAttemptAtUtc": "2026-12-07T19:55:49Z"
 }
