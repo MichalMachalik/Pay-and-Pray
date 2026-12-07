@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "07. 12. 2026 22:59 CET",
-  "marketStatus": "Cash NDX: cash seance 7. 12. 2026 je uzavřena. Poslední přesně časovaná intradenní kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET / 18:50 UTC, při reportu stará přibližně 189 min. Denní close s ověřeným časem nebyl potvrzen; intradenní hodnotu nepřeznačujeme na close. NQ=F 26 500,75 b. (−1,62 %, Yahoo delayed, 22:07 CET / 21:07:25 UTC), stáří přibližně 52 min, limit 5 min překročen.",
+  "updatedAtPrague": "07. 12. 2026 23:57 CET",
+  "marketStatus": "Cash NDX: seance 7. 12. 2026 uzavrena. Posledni presne casovana kotace WSJ zustava 26 425,28 b. (−1,75 %) v 19:50 CET / 18:50 UTC; pri reportu stara 247 min. Oficialni stranka Nasdaq uvadi snapshot 26 454,18 b. pro 7. 12. bez konkretniho casu; soucasne zobrazuje nekonzistentni pole (net change −443,26 b., zmena 0,00 % a previous close 26 454,18 b.), proto neni pouzita jako nahrada ani potvrzeny close. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET / 21:59:59 UTC), pri reportu stary 57 min; limit 5 min prekrocen.",
   "ndx": {
     "value": 26425.28,
     "changePercent": -1.75,
@@ -14,8 +14,8 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→",
-    "reason": "StockCurry k 4. 12.: MA50 breadth 47,52 % (48/101; publikované abovePct 47,5 % po zaokrouhlení), nikoli 48,51 %. Data breadth jsou k 4. 12.; updater 7. 12. selhal. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. VXN 30,33 (+14,63 %, 4. 12.) potvrzen jako VXN/CBOE, nikoli VIX."
+    "trend": "↓",
+    "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seanci klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technicky oversold score 82,3/100; nejde o RSI 82,3. VXN 30,33 (+14,63 %) je posledni denni close z 4. 12., nikoli aktualni intradenni hodnota. Sentiment zustava medvedi."
   },
   "driver": "Reuters 7. 12. shrnul pokles globálních akcií před rozhodnutím Fedu: Tesla ztratila přes 10 % po neúspěšném jednání o spojení se SpaceX; NVIDIA klesla o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. NVIDIA podle Reuters od říjnového vrcholu ztratila 2,5 bil. USD tržní kapitalizace. Cash NDX: poslední přesně časovaná kotace WSJ zůstává 26 425,28 b. v 19:50 CET; po uzavření seance nebyl potvrzen přesnější časovaný close.",
   "news": [
@@ -153,31 +153,6 @@
       }
     },
     {
-      "eventKey": "us-congress-lutnick-export-oversight-20261206",
-      "title": "USA / NVIDIA | Podle Reuters zákonodárci obou stran 6. 12. požadovali důkladnější kontrolu vývozu čipů do Číny. Ministr obchodu Howard Lutnick má 17. 12. vypovídat před senátním bankovním výborem. Senátor John Kennedy připustil možnost převodu pravomocí k vývozním kontrolám na ministerstvo financí nebo zahraničí, pokud vysvětlení nebude dostatečné. Výbor připravuje návrh na omezení vývozu pokročilých čipů a výrobních zařízení do Číny a sledování konečného určení čipů. Ministr spravedlnosti uvedl, že vyšetřovatelé zatím nemají důkazy o protiprávním jednání NVIDIA. Jde o návrhy a probíhající prověřování, nikoli schválené změny; relevantní pro regulatorní riziko a tržby z AI čipů.",
-      "publishedAtUtc": "2026-12-06T22:26:00Z",
-      "publishedAtPrague": "06. 12. 2026, 23:26",
-      "time": "06. 12. 2026, 23:26",
-      "importanceScore": 79,
-      "category": "regulation",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "USA / NVIDIA | Podle Reuters zákonodárci obou stran 6. 12. požadovali důkladnější kontrolu vývozu čipů do Číny. Ministr obchodu Howard Lutnick má 17. 12. vypovídat před senátním bankovním výborem. Senátor John Kennedy připustil možnost převodu pravomocí k vývozním kontrolám na ministerstvo financí nebo zahraničí, pokud vysvětlení nebude dostatečné. Výbor připravuje návrh na omezení vývozu pokročilých čipů a výrobních zařízení do Číny a sledování konečného určení čipů. Ministr spravedlnosti uvedl, že vyšetřovatelé zatím nemají důkazy o protiprávním jednání NVIDIA. Jde o návrhy a probíhající prověřování, nikoli schválené změny; relevantní pro regulatorní riziko a tržby z AI čipů.",
-          "en": "US / NVIDIA | Reuters reported that lawmakers from both parties called on 6 December for closer scrutiny of chip exports to China. Commerce Secretary Howard Lutnick is due to testify before the Senate Banking Committee on 17 December. Senator John Kennedy raised the possibility of transferring export-control authority to the Treasury or State Department if explanations are inadequate. The committee is working on a bill restricting exports of advanced chips and chipmaking equipment to China and tracking chips' ultimate destinations. The attorney general said investigators currently have no evidence of wrongdoing by NVIDIA. These are proposals and ongoing inquiries, not enacted changes; relevant to regulatory risk and AI chip revenue."
-        }
-      }
-    },
-    {
       "eventKey": "us-equities-23h-trading-launch-20261207",
       "publishedAtUtc": "2026-12-06T23:48:00Z",
       "publishedAtPrague": "07. 12. 2026, 00:48",
@@ -236,13 +211,13 @@
     {
       "ticker": "TSLA",
       "changePercent": -10.91,
-      "impact": "Řádná seance 7. 12. 19:32 CET (WSJ), proti závěru 4. 12.",
+      "impact": "Posledni casovana radna seance 7. 12. 19:32 CET (WSJ); starsi nez 4 h, neaktualizovano.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/tsla"
     },
     {
       "ticker": "NVDA",
       "changePercent": -6.35,
-      "impact": "Řádná seance 7. 12. 19:38 CET (WSJ), proti závěru 4. 12.",
+      "impact": "Posledni casovana radna seance 7. 12. 19:38 CET (WSJ); starsi nez 4 h, neaktualizovano.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -254,9 +229,9 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní odhad beze změny: NDX 6,30 % pod MA50 k závěru 4. 12. (publisher) a VXN 30,33 (4. 12., Investing.com). Riziko NVIDIA přetrvává; bez kalibrovaného přepočtu pravděpodobnosti.",
+    "athReason": "Subjektivni sestimesicni odhad 16 % beze zmeny; indikatory k 7. 12. ukazuji NDX 7,57 % pod MA50, RSI14 42,36 a MA50 breadth 48,5 %. VXN 30,33 je posledni denni close k 4. 12.; bez nove kalibrace se odhad pravdepodobnosti nemeni.",
     "downside": "−6,1 až −10,8 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,33 (2026-12-04). Referenční NDX modelu 2026-11-20.",
+    "downsideReason": "Modelovy 25. percentil koncove ceny pri VXN 30,33 (denni close 4. 12.); aktualni cash reference 26 425,28 b. Samotny VXN je starsi nez aktualni seance.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
@@ -279,6 +254,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 23:57 CET",
+      "summary": "Cash NDX zustava posledni presne casovanou kotaci WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); seance uzavrena, pri reportu stari 247 min. Oficialni Nasdaq snapshot 26 454,18 b. nema konkretni cas a zobrazuje nekonzistentni zmenu (−443,26 b. vs. 0,00 %), proto nenahrazuje casovanou hodnotu. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET; stari 57 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), technicky oversold score 82,3/100, vse k 7. 12.; VXN 30,33 (+14,63 %) je denni close 4. 12. Reuters: Tesla >10 % niz po ukonceni jednani se SpaceX, NVIDIA >5 % niz pri odkladu 10-Q kvuli materialnim nedostatkum internich kontrol; Fed +25 bb je trzni ocekavani, nikoli rozhodnuti. STOXX 600 uzavrel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Makro hodnoty zachovany; posledni kontrola 6 referenci 22:20 UTC, nova kompletni sestice v tomto behu nepotvrzena. Risk-model, oversold, breadth a markets uspech 22:00 UTC; futures quote 21:59:59 UTC je stary 57 min; TOP10 updater selhal, posledni uspesny snapshot 6. 12. v 10:02 UTC. EU kontrola partial, checkedAtUtc nezmenen.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX zustava posledni presne casovanou kotaci WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); seance uzavrena, pri reportu stari 247 min. Oficialni Nasdaq snapshot 26 454,18 b. nema konkretni cas a zobrazuje nekonzistentni zmenu (−443,26 b. vs. 0,00 %), proto nenahrazuje casovanou hodnotu. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET; stari 57 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), technicky oversold score 82,3/100, vse k 7. 12.; VXN 30,33 (+14,63 %) je denni close 4. 12. Reuters: Tesla >10 % niz po ukonceni jednani se SpaceX, NVIDIA >5 % niz pri odkladu 10-Q kvuli materialnim nedostatkum internich kontrol; Fed +25 bb je trzni ocekavani, nikoli rozhodnuti. STOXX 600 uzavrel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Makro hodnoty zachovany; posledni kontrola 6 referenci 22:20 UTC, nova kompletni sestice v tomto behu nepotvrzena. Risk-model, oversold, breadth a markets uspech 22:00 UTC; futures quote 21:59:59 UTC je stary 57 min; TOP10 updater selhal, posledni uspesny snapshot 6. 12. v 10:02 UTC. EU kontrola partial, checkedAtUtc nezmenen.",
+          "en": "Cash NDX remains at the last precisely timestamped WSJ quote of 26,425.28 points (−1.75%, 19:50 CET / 18:50 UTC); the session is closed and the quote was 247 minutes old at report time. The official Nasdaq snapshot shows 26,454.18 points without a specific quote time and displays inconsistent change fields (−443.26 points versus 0.00%), so it does not replace the timestamped value. NQ=F was 26,503.50 points (−1.61%, Yahoo delayed, 22:59 CET; 57 minutes old, exceeding the 5-minute limit). Sentiment is Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), and technical oversold score 82.3/100, all as of 7 December; VXN 30.33 (+14.63%) is the 4 December daily close. Reuters: Tesla fell more than 10% after merger talks with SpaceX ended, and NVIDIA fell more than 5% amid a delayed 10-Q due to material weaknesses in internal controls; a 25 bp Fed increase is a market expectation, not a decision. STOXX 600 closed down 0.25% at 654.96; Vestas fell 18.5% and RENK 6.4%. Macro values retained; the last six-reference check was at 22:20 UTC, and a new complete six-reference check was not confirmed in this run. Risk-model, oversold, breadth and markets last succeeded at 22:00 UTC; the futures quote at 21:59:59 UTC is 57 minutes old; the TOP10 updater failed, with its last successful snapshot on 6 December at 10:02 UTC. EU check remains partial and checkedAtUtc is unchanged."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ – Cash NDX, časovaná kotace",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Nasdaq – oficiální NDX snapshot 7. 12.",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – evropské trhy a close STOXX 600",
+          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 22:59 CET",
       "summary": "Cash NDX: poslední časovaná intradenní kotace WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); cash seance uzavřena, denní close s ověřeným časem nepotvrzen. NQ=F 26 500,75 b. (−1,62 %, 22:07 CET; delayed; stáří ~52 min, limit 5 min překročen). Reuters: Tesla >10 % níže po konci jednání se SpaceX, NVIDIA >5 % níže při odkladu 10-Q kvůli významným nedostatkům interních kontrol; očekávání Fed +25 bb není rozhodnutí. STOXX 600 uzavřel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Fed zveřejnil G.19 za říjen: celkový spotřebitelský úvěr +1,4 % SAAR, revolving −2,6 %, nerevolvingový +2,8 %. Makro 6/6 oficiálních sazeb a HDP referencí ověřeno; Q3 2026 HDP y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %. RSI14 45,19, VXN 30,33 a MA50 breadth 47,52 % (48/101), vše k 4. 12.; breadth stale. Markets, risk-model a oversold poslední kontrola 20:57 UTC; futures 21:17 UTC a mimo limit 5 min. TOP10 a breadth updatery selhaly. EU zprávy partial, checkedAtUtc beze změny. Pages deployment uspěl 21:18 UTC; přímá dostupnost webu nepotvrzena.",
@@ -612,30 +611,6 @@
         {
           "label": "Reuters Sentix",
           "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
-        }
-      ]
-    },
-    {
-      "time": "07. 12. 2026 09:56 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 825,00 b. (−0,42 %, 09:26 CET, WSJ). Evropské AI akcie v úvodu seance oslabují. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 825,00 b. (−0,42 %, 09:26 CET, WSJ). Evropské AI akcie v úvodu seance oslabují. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth updater používá nesprávný sloupec, TOP10 selhává; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December), and MA50 breadth at 48.51% (49/101) verified. CME NQ00 at 26,825.00 points (−0.42%, 09:26 CET, WSJ). European AI stocks weaken in early trading. All six macro and all three Treasury references verified, news coverage partial. Breadth updater uses the wrong column and TOP10 fails; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "WSJ NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
-        },
-        {
-          "label": "Dow Jones / WSJ",
-          "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
         }
       ]
     }
@@ -3392,7 +3367,7 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T21:59:04Z",
+  "reportAtUtc": "2026-12-07T22:57:04Z",
   "translations": {
     "driver": {
       "cs": "Reuters 7. 12. shrnul pokles globálních akcií před rozhodnutím Fedu: Tesla ztratila přes 10 % po neúspěšném jednání o spojení se SpaceX; NVIDIA klesla o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. NVIDIA podle Reuters od říjnového vrcholu ztratila 2,5 bil. USD tržní kapitalizace. Cash NDX: poslední přesně časovaná kotace WSJ zůstává 26 425,28 b. v 19:50 CET; po uzavření seance nebyl potvrzen přesnější časovaný close.",

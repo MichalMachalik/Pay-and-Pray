@@ -1,57 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T22:22:57.825091Z",
+  "generatedAtUtc": "2026-12-07T22:59:14.133348Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:22:19.820500Z",
-      "lastAttemptAtUtc": "2026-12-07T22:22:19.647998Z",
+      "lastSuccessAtUtc": "2026-12-07T22:58:43.959180Z",
+      "lastAttemptAtUtc": "2026-12-07T22:58:43.820617Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T22:58:43.972485Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-07T22:22:19.830644Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:00:44.940240Z",
-      "lastAttemptAtUtc": "2026-12-07T22:00:44.814669Z",
+      "lastSuccessAtUtc": "2026-12-07T22:58:46.070199Z",
+      "lastAttemptAtUtc": "2026-12-07T22:58:45.917769Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:00:46.544634Z",
-      "lastAttemptAtUtc": "2026-12-07T22:00:46.394778Z",
+      "lastSuccessAtUtc": "2026-12-07T22:58:47.665966Z",
+      "lastAttemptAtUtc": "2026-12-07T22:58:47.533001Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:00:47.101699Z",
-      "lastAttemptAtUtc": "2026-12-07T22:00:46.752136Z",
+      "lastSuccessAtUtc": "2026-12-07T22:58:48.243037Z",
+      "lastAttemptAtUtc": "2026-12-07T22:58:47.840093Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:00:47.789014Z",
-      "lastAttemptAtUtc": "2026-12-07T22:00:47.451266Z",
+      "lastSuccessAtUtc": "2026-12-07T22:58:49.054007Z",
+      "lastAttemptAtUtc": "2026-12-07T22:58:48.644214Z",
       "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T22:00:50.091954Z",
-      "lastAttemptAtUtc": "2026-12-07T22:00:49.961779Z",
+      "lastSuccessAtUtc": "2026-12-07T22:58:50.567291Z",
+      "lastAttemptAtUtc": "2026-12-07T22:58:50.410834Z",
       "details": []
     },
     "report": {
-      "status": "partial",
-      "lastSuccessAtUtc": "2026-12-07T21:59:04Z",
-      "details": [
-        "reuters-nvidia-filing-fed-week-20261207: invalid or future publication time"
-      ]
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-07T22:57:04Z",
+      "details": []
     },
     "eu-news": {
       "status": "partial",
@@ -59,7 +57,7 @@
       "details": [
         "european-shares-close-renk-vestas-20261207: invalid or future publication time"
       ],
-      "lastAttemptAtUtc": "2026-12-07T22:20:39Z"
+      "lastAttemptAtUtc": "2026-12-07T22:57:04Z"
     },
     "economy": {
       "status": "ok",

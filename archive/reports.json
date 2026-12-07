@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 23:57 CET",
+      "summary": "Cash NDX zustava posledni presne casovanou kotaci WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); seance uzavrena, pri reportu stari 247 min. Oficialni Nasdaq snapshot 26 454,18 b. nema konkretni cas a zobrazuje nekonzistentni zmenu (−443,26 b. vs. 0,00 %), proto nenahrazuje casovanou hodnotu. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET; stari 57 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), technicky oversold score 82,3/100, vse k 7. 12.; VXN 30,33 (+14,63 %) je denni close 4. 12. Reuters: Tesla >10 % niz po ukonceni jednani se SpaceX, NVIDIA >5 % niz pri odkladu 10-Q kvuli materialnim nedostatkum internich kontrol; Fed +25 bb je trzni ocekavani, nikoli rozhodnuti. STOXX 600 uzavrel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Makro hodnoty zachovany; posledni kontrola 6 referenci 22:20 UTC, nova kompletni sestice v tomto behu nepotvrzena. Risk-model, oversold, breadth a markets uspech 22:00 UTC; futures quote 21:59:59 UTC je stary 57 min; TOP10 updater selhal, posledni uspesny snapshot 6. 12. v 10:02 UTC. EU kontrola partial, checkedAtUtc nezmenen.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX zustava posledni presne casovanou kotaci WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); seance uzavrena, pri reportu stari 247 min. Oficialni Nasdaq snapshot 26 454,18 b. nema konkretni cas a zobrazuje nekonzistentni zmenu (−443,26 b. vs. 0,00 %), proto nenahrazuje casovanou hodnotu. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET; stari 57 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), technicky oversold score 82,3/100, vse k 7. 12.; VXN 30,33 (+14,63 %) je denni close 4. 12. Reuters: Tesla >10 % niz po ukonceni jednani se SpaceX, NVIDIA >5 % niz pri odkladu 10-Q kvuli materialnim nedostatkum internich kontrol; Fed +25 bb je trzni ocekavani, nikoli rozhodnuti. STOXX 600 uzavrel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Makro hodnoty zachovany; posledni kontrola 6 referenci 22:20 UTC, nova kompletni sestice v tomto behu nepotvrzena. Risk-model, oversold, breadth a markets uspech 22:00 UTC; futures quote 21:59:59 UTC je stary 57 min; TOP10 updater selhal, posledni uspesny snapshot 6. 12. v 10:02 UTC. EU kontrola partial, checkedAtUtc nezmenen.",
+          "en": "Cash NDX remains at the last precisely timestamped WSJ quote of 26,425.28 points (−1.75%, 19:50 CET / 18:50 UTC); the session is closed and the quote was 247 minutes old at report time. The official Nasdaq snapshot shows 26,454.18 points without a specific quote time and displays inconsistent change fields (−443.26 points versus 0.00%), so it does not replace the timestamped value. NQ=F was 26,503.50 points (−1.61%, Yahoo delayed, 22:59 CET; 57 minutes old, exceeding the 5-minute limit). Sentiment is Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), and technical oversold score 82.3/100, all as of 7 December; VXN 30.33 (+14.63%) is the 4 December daily close. Reuters: Tesla fell more than 10% after merger talks with SpaceX ended, and NVIDIA fell more than 5% amid a delayed 10-Q due to material weaknesses in internal controls; a 25 bp Fed increase is a market expectation, not a decision. STOXX 600 closed down 0.25% at 654.96; Vestas fell 18.5% and RENK 6.4%. Macro values retained; the last six-reference check was at 22:20 UTC, and a new complete six-reference check was not confirmed in this run. Risk-model, oversold, breadth and markets last succeeded at 22:00 UTC; the futures quote at 21:59:59 UTC is 57 minutes old; the TOP10 updater failed, with its last successful snapshot on 6 December at 10:02 UTC. EU check remains partial and checkedAtUtc is unchanged."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ – Cash NDX, časovaná kotace",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Nasdaq – oficiální NDX snapshot 7. 12.",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – evropské trhy a close STOXX 600",
+          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 22:59 CET",
       "summary": "Cash NDX: poslední časovaná intradenní kotace WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); cash seance uzavřena, denní close s ověřeným časem nepotvrzen. NQ=F 26 500,75 b. (−1,62 %, 22:07 CET; delayed; stáří ~52 min, limit 5 min překročen). Reuters: Tesla >10 % níže po konci jednání se SpaceX, NVIDIA >5 % níže při odkladu 10-Q kvůli významným nedostatkům interních kontrol; očekávání Fed +25 bb není rozhodnutí. STOXX 600 uzavřel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Fed zveřejnil G.19 za říjen: celkový spotřebitelský úvěr +1,4 % SAAR, revolving −2,6 %, nerevolvingový +2,8 %. Makro 6/6 oficiálních sazeb a HDP referencí ověřeno; Q3 2026 HDP y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %. RSI14 45,19, VXN 30,33 a MA50 breadth 47,52 % (48/101), vše k 4. 12.; breadth stale. Markets, risk-model a oversold poslední kontrola 20:57 UTC; futures 21:17 UTC a mimo limit 5 min. TOP10 a breadth updatery selhaly. EU zprávy partial, checkedAtUtc beze změny. Pages deployment uspěl 21:18 UTC; přímá dostupnost webu nepotvrzena.",
       "translations": {
