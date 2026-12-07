@@ -259,35 +259,6 @@
           "en": "Meta | On 7 December UK regulator Ofcom announced that Meta had agreed to introduce further protections on Facebook and Instagram for UK users aged 13–17 to reduce unwanted contact and grooming risks. The financial impact was not quantified; relevant to Meta’s regulatory risk and compliance costs."
         }
       }
-    },
-    {
-      "eventKey": "trump-fed-rate-cut-demand-20261206",
-      "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-      "publishedAtUtc": "2026-12-06T15:28:00Z",
-      "publishedAtPrague": "06. 12. 2026, 16:28",
-      "time": "06. 12. 2026, 16:28",
-      "importanceScore": 78,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143",
-      "sourceLinks": [
-        {
-          "label": "Investing.com Philippines",
-          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-          "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
-        }
-      }
     }
   ],
   "leaders": [
