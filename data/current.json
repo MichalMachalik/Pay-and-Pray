@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 13:57 CET",
+  "updatedAtPrague": "07. 12. 2026 14:58 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "CME NQ00 podle WSJ v 13:28 CET 26 688,75 b. (−0,92 % proti settlementu 4. 12.); další tlak na čipy a Tesla po ukončení jednání o fúzi se SpaceX. Přetrvává nejistota před výkazem NVIDIA a FOMC. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "CME NQ00 podle WSJ v 14:47 CET 26 615,50 b. (−1,20 % proti settlementu 4. 12.). Tesla a SpaceX ukončily jednání o fúzi kvůli neshodám včetně ocenění. Pokles čipů před odloženým výkazem NVIDIA a FOMC pokračuje; podle Reuters trh očekává zvýšení sazeb Fedu o 25 bb, nikoli již přijaté rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -239,14 +239,14 @@
   "leaders": [
     {
       "ticker": "TSLA",
-      "changePercent": -7.6,
-      "impact": "Premarket 7. 12. 13:28 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -8.41,
+      "impact": "Premarket 7. 12. 14:37 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/tsla"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -5.11,
-      "impact": "Premarket 7. 12. 13:29 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -5.45,
+      "impact": "Premarket 7. 12. 14:30 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -2484,11 +2484,11 @@
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T12:57:04Z",
+  "reportAtUtc": "2026-12-07T13:58:12Z",
   "translations": {
     "driver": {
-      "cs": "CME NQ00 podle WSJ v 13:28 CET 26 688,75 b. (−0,92 % proti settlementu 4. 12.); další tlak na čipy a Tesla po ukončení jednání o fúzi se SpaceX. Přetrvává nejistota před výkazem NVIDIA a FOMC. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported CME NQ00 at 26,688.75 points at 13:28 CET (−0.92% versus 4 December settlement); renewed pressure on chips and Tesla after merger talks with SpaceX ended. Uncertainty persists ahead of NVIDIA's filing and the FOMC. Nasdaq and EU news coverage is partial."
+      "cs": "CME NQ00 podle WSJ v 14:47 CET 26 615,50 b. (−1,20 % proti settlementu 4. 12.). Tesla a SpaceX ukončily jednání o fúzi kvůli neshodám včetně ocenění. Pokles čipů před odloženým výkazem NVIDIA a FOMC pokračuje; podle Reuters trh očekává zvýšení sazeb Fedu o 25 bb, nikoli již přijaté rozhodnutí. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "WSJ reported CME NQ00 at 26,615.50 points at 14:47 CET (−1.20% versus 4 December settlement). Tesla and SpaceX terminated merger talks over disagreements including valuation. Chip stocks continue to decline ahead of NVIDIA's delayed filing and the FOMC; Reuters reports that markets expect a 25 bp Fed rate increase, not a decision already made. Nasdaq and EU news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
