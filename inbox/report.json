@@ -1,13 +1,13 @@
 {
-  "updatedAtPrague": "07. 12. 2026 03:01 CET",
-  "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance 23/5 nenahrazuje řádnou seanci cash indexu.",
+  "updatedAtPrague": "07. 12. 2026 03:57 CET",
+  "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
     "ath": 31361.37,
-    "asOf": "04. 12. 2026 22:00 CET (závěr seance, Nasdaq / WSJ)",
+    "asOf": "04. 12. 2026 22:00 CET (závěr seance, Nasdaq)",
     "quotedAtUtc": "2026-12-04T21:00:00Z",
-    "source": "Nasdaq / Wall Street Journal",
+    "source": "Nasdaq",
     "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
     "isDailyClose": true,
     "state": "closed"
@@ -15,10 +15,60 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101); publikovaný breadth nesprávně používá 47,52 % ze sloupce RSI_D > 50. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
+    "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Nasdaq od 7. 12. 03:00 CET plánuje rozšířenou akciovou seanci 23/5; řádná seance zůstává beze změny. NVIDIA podala 4. 12. oznámení NT 10-Q o opožděném podání kvartálního výkazu; nejistota ohledně AI a Fedu přetrvává. Poslední nezávisle dostupný CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); novější NQ=F z publisheru není nezávisle potvrzen. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Reuters 7. 12. informuje o tlaku na asijské akcie před termínem opožděného výkazu NVIDIA a rozhodnutím Fedu; Tchaj-wan spolupracuje s USA při prověřování možného nelegálního převozu AI serverů. WSJ CME NQ00 26 930,00 b. (−0,03 %, 7. 12. 03:24 CET); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
   "news": [
+    {
+      "eventKey": "taiwan-us-ai-server-transshipment-20261206",
+      "title": "Tchaj-wan / NVIDIA | Ministerstvo hospodářství Tchaj-wanu 6. 12. oznámilo spolupráci s USA při vyšetřování možného nelegálního převozu špičkových AI serverů do Číny přes třetí země; několik případů již řeší justice. NVIDIA prověřuje možné porušení vývozních omezení a přehodnocuje některé dodávky kontrolovaných výrobků na Tchaj-wanu. V srpnu tamní žalobci obžalovali devět osob včetně zaměstnanců NVIDIA a Super Micro. Ministerstvo zvažuje rozšíření kontrol a letos uspořádalo 18 osvětových setkání. Relevantní pro regulatorní riziko, dodávky AI čipů a náklady na dodržování pravidel.",
+      "publishedAtUtc": "2026-12-06T23:25:00Z",
+      "publishedAtPrague": "07. 12. 2026, 00:25",
+      "time": "07. 12. 2026, 00:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Tchaj-wan / NVIDIA | Ministerstvo hospodářství Tchaj-wanu 6. 12. oznámilo spolupráci s USA při vyšetřování možného nelegálního převozu špičkových AI serverů do Číny přes třetí země; několik případů již řeší justice. NVIDIA prověřuje možné porušení vývozních omezení a přehodnocuje některé dodávky kontrolovaných výrobků na Tchaj-wanu. V srpnu tamní žalobci obžalovali devět osob včetně zaměstnanců NVIDIA a Super Micro. Ministerstvo zvažuje rozšíření kontrol a letos uspořádalo 18 osvětových setkání. Relevantní pro regulatorní riziko, dodávky AI čipů a náklady na dodržování pravidel.",
+          "en": "Taiwan / NVIDIA | On 6 December Taiwan's economy ministry announced cooperation with US authorities investigating possible illegal diversion of high-end AI servers to China via third countries; several cases are already under judicial investigation. NVIDIA is reviewing possible export-control breaches and reassessing some shipments of controlled products in Taiwan. In August local prosecutors indicted nine people, including NVIDIA and Super Micro employees. The ministry is considering wider controls and has held 18 compliance outreach sessions this year. Relevant to regulatory risk, AI chip shipments and compliance costs."
+        }
+      }
+    },
+    {
+      "eventKey": "megaspeed-foreign-agent-probe-20261207",
+      "title": "NVIDIA / Megaspeed | Investing.com s odkazem na CBS News informuje o samostatném vyšetřování bývalé vedoucí pracovnice Megaspeed Alice Huang americkým ministerstvem spravedlnosti a FBI pro možné porušení pravidel registrace zahraničních agentů. Jde o jiné vyšetřování než případ možného porušení vývozních kontrol AI technologií do Číny; Huang nebyla obviněna. Jensen Huang popřel předání citlivých informací a ministr spravedlnosti uvedl, že momentálně nejsou důkazy k obvinění šéfa NVIDIA ani kohokoli ze společnosti. Alice Huang a Megaspeed popírají protiprávní jednání. Jde o mediální informaci, nikoli závěr vyšetřování; relevantní pro regulatorní riziko NVIDIA.",
+      "publishedAtUtc": "2026-12-07T00:06:00Z",
+      "publishedAtPrague": "07. 12. 2026, 01:06",
+      "time": "07. 12. 2026, 01:06",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Investing.com (CBS News)",
+      "url": "https://ph.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-2738262",
+      "sourceLinks": [
+        {
+          "label": "Investing.com (CBS News)",
+          "url": "https://ph.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-2738262"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "NVIDIA / Megaspeed | Investing.com s odkazem na CBS News informuje o samostatném vyšetřování bývalé vedoucí pracovnice Megaspeed Alice Huang americkým ministerstvem spravedlnosti a FBI pro možné porušení pravidel registrace zahraničních agentů. Jde o jiné vyšetřování než případ možného porušení vývozních kontrol AI technologií do Číny; Huang nebyla obviněna. Jensen Huang popřel předání citlivých informací a ministr spravedlnosti uvedl, že momentálně nejsou důkazy k obvinění šéfa NVIDIA ani kohokoli ze společnosti. Alice Huang a Megaspeed popírají protiprávní jednání. Jde o mediální informaci, nikoli závěr vyšetřování; relevantní pro regulatorní riziko NVIDIA.",
+          "en": "NVIDIA / Megaspeed | Investing.com, citing CBS News, reports a separate US Justice Department and FBI investigation of former Megaspeed executive Alice Huang for possible violations of foreign-agent registration laws. This is separate from the probe of possible AI technology export-control violations involving China; Huang has not been charged. Jensen Huang denied sharing sensitive information, and the attorney general said there is currently no evidence to charge NVIDIA's CEO or anyone else at the company. Alice Huang and Megaspeed deny wrongdoing. This is a media report, not an investigative conclusion; relevant to NVIDIA's regulatory risk."
+        }
+      }
+    },
     {
       "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
       "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
@@ -222,13 +272,13 @@
     {
       "ticker": "MU",
       "changePercent": -4.47,
-      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ); after-hours −2,34 % dne 5. 12. v 02:59 CET.",
+      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
       "changePercent": -7.81,
-      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ); after-hours −3,74 % dne 5. 12. v 02:59 CET.",
+      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -266,12 +316,12 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 03:01 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "time": "07. 12. 2026 03:57 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Tchaj-wan spolupracuje s USA při vyšetřování možného nelegálního převozu AI serverů. WSJ CME NQ00 26 930,00 b. (−0,03 %, 03:24 CET). Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Nasdaq plans 23/5 trading from 7 December at 03:00 CET; NVIDIA filed NT 10-Q on 4 December. WSJ CME NQ00 at 26,973.50 points (+0.13%, 01:29 CET); newer Yahoo NQ=F not independently confirmed. All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Tchaj-wan spolupracuje s USA při vyšetřování možného nelegálního převozu AI serverů. WSJ CME NQ00 26 930,00 b. (−0,03 %, 03:24 CET). Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December), MA50 breadth at 48.51% (49/101) verified. Taiwan is cooperating with the US on an investigation of possible illegal AI server diversion. WSJ CME NQ00 at 26,930.00 points (−0.03%, 03:24 CET). All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
         }
       },
       "sourceLinks": [
@@ -280,12 +330,12 @@
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Nasdaq 23/5",
-          "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
         },
         {
-          "label": "NVIDIA NT 10-Q",
-          "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834"
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
         }
       ]
     }
@@ -2960,13 +3010,29 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/"
+    },
+    {
+      "name": "Reuters / Investing.com – Tchaj-wan",
+      "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
+    },
+    {
+      "name": "Investing.com – Megaspeed",
+      "url": "https://ph.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-2738262"
+    },
+    {
+      "name": "Reuters – Asie",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+    },
+    {
+      "name": "WSJ NQ00",
+      "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
     }
   ],
-  "reportAtUtc": "2026-12-07T02:01:31Z",
+  "reportAtUtc": "2026-12-07T02:57:58Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Nasdaq od 7. 12. 03:00 CET plánuje rozšířenou akciovou seanci 23/5; řádná seance zůstává beze změny. NVIDIA podala 4. 12. oznámení NT 10-Q o opožděném podání kvartálního výkazu; nejistota ohledně AI a Fedu přetrvává. Poslední nezávisle dostupný CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); novější NQ=F z publisheru není nezávisle potvrzen. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). Nasdaq plans expanded 23/5 equity trading from 7 December at 03:00 CET; regular trading hours remain unchanged. NVIDIA filed an NT 10-Q notice of late quarterly filing on 4 December; uncertainty surrounding AI and the Fed persists. The latest independently accessible CME NQ00 quote was 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; the publisher's newer NQ=F quote has not been independently confirmed. News coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Reuters 7. 12. informuje o tlaku na asijské akcie před termínem opožděného výkazu NVIDIA a rozhodnutím Fedu; Tchaj-wan spolupracuje s USA při prověřování možného nelegálního převozu AI serverů. WSJ CME NQ00 26 930,00 b. (−0,03 %, 7. 12. 03:24 CET); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). Reuters reported on 7 December that Asian shares were under pressure ahead of NVIDIA's delayed filing deadline and the Fed decision; Taiwan is cooperating with the US on a probe into possible illegal diversion of AI servers. WSJ CME NQ00 was 26,930.00 points (−0.03%, 7 December 03:24 CET); Yahoo NQ=F not independently confirmed. News coverage partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
