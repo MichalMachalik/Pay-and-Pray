@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 12:57 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) ověřen; CME NQ00 26 803,75 b. (−0,50 %, 12:19 CET, WSJ). VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Evropská komise 7. 12. přijala nové pokyny pro posuzování fúzí, použitelné od 1. 1. 2027; přesný původní čas zprávy nepotvrzen, proto nezařazena do časového poolu. Treasury 3/3, makro 5/6; revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) ověřen; CME NQ00 26 803,75 b. (−0,50 %, 12:19 CET, WSJ). VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Evropská komise 7. 12. přijala nové pokyny pro posuzování fúzí, použitelné od 1. 1. 2027; přesný původní čas zprávy nepotvrzen, proto nezařazena do časového poolu. Treasury 3/3, makro 5/6; revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+          "en": "Cash NDX 26,895.39 points (−2.59%, 4 December close) verified; CME NQ00 26,803.75 points (−0.50%, 12:19 CET, WSJ). VXN 30.33 (+14.63%, 4 December) and MA50 breadth 48.51% (49/101) verified. On 7 December the European Commission adopted new merger assessment guidelines applicable from 1 January 2027; the exact original news publication time was not confirmed, so it was not included in the time-window pool. Treasury 3/3, macro 5/6; EU GDP revision unavailable. Partial news coverage. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, futures ATH and full FX/commodities not independently confirmed. Pages could not be verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "European Commission",
+          "url": "https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 11:57 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 842,75 b. (−0,35 %, 11:14 CET, WSJ). Zahájen režim obchodování akcií 23/5. Treasury 3/3 ověřeny, makro 5/6 aktuálních kontrol; revize HDP EU nedostupná. Kontrola zpráv částečná; breadth a TOP10 updatery selhávají. RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {

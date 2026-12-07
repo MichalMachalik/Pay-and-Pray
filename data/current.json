@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 11:57 CET",
+  "updatedAtPrague": "07. 12. 2026 12:57 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "CME NQ00 podle WSJ v 11:14 CET 26 842,75 b. (−0,35 % proti settlementu 4. 12.); MU −3,84 % (11:55 CET) a NVDA −3,76 % (11:50 CET) v premarketu. Reuters 7. 12. upozorňuje na nejistotu před odloženým výkazem NVIDIA a rozhodnutím Fedu a na zavedení obchodování akcií 23/5. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "CME NQ00 podle WSJ v 12:19 CET 26 803,75 b. (−0,50 % proti settlementu 4. 12.); MU −3,86 % (12:40 CET) a NVDA −3,48 % (12:55 CET) v premarketu. Přetrvávají obavy o AI investice před odloženým výkazem NVIDIA a rozhodnutím Fedu. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -240,14 +240,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -3.84,
-      "impact": "Premarket 7. 12. 11:55 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -3.86,
+      "impact": "Premarket 7. 12. 12:40 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -3.76,
-      "impact": "Premarket 7. 12. 11:50 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -3.48,
+      "impact": "Premarket 7. 12. 12:55 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -2485,11 +2485,11 @@
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T10:57:05Z",
+  "reportAtUtc": "2026-12-07T11:57:04Z",
   "translations": {
     "driver": {
-      "cs": "CME NQ00 podle WSJ v 11:14 CET 26 842,75 b. (−0,35 % proti settlementu 4. 12.); MU −3,84 % (11:55 CET) a NVDA −3,76 % (11:50 CET) v premarketu. Reuters 7. 12. upozorňuje na nejistotu před odloženým výkazem NVIDIA a rozhodnutím Fedu a na zavedení obchodování akcií 23/5. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported CME NQ00 at 26,842.75 points at 11:14 CET (−0.35% versus 4 December settlement); MU −3.84% (11:55 CET) and NVDA −3.76% (11:50 CET) in premarket trading. On 7 December Reuters highlighted uncertainty ahead of NVIDIA's delayed filing and the Fed decision, and the introduction of 23/5 equity trading. Nasdaq and EU news coverage is partial."
+      "cs": "CME NQ00 podle WSJ v 12:19 CET 26 803,75 b. (−0,50 % proti settlementu 4. 12.); MU −3,86 % (12:40 CET) a NVDA −3,48 % (12:55 CET) v premarketu. Přetrvávají obavy o AI investice před odloženým výkazem NVIDIA a rozhodnutím Fedu. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "WSJ reported CME NQ00 at 26,803.75 points at 12:19 CET (−0.50% versus 4 December settlement); MU −3.86% (12:40 CET) and NVDA −3.48% (12:55 CET) in premarket trading. Concerns about AI investment persist ahead of NVIDIA's delayed filing and the Fed decision. Nasdaq and EU news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (13. 11.; dnešní revize zatím nedostupná), ČR +1,7 %.",

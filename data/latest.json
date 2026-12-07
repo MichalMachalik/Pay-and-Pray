@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 11:57 CET",
+  "updatedAtPrague": "07. 12. 2026 12:57 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "CME NQ00 podle WSJ v 11:14 CET 26 842,75 b. (−0,35 % proti settlementu 4. 12.); MU −3,84 % (11:55 CET) a NVDA −3,76 % (11:50 CET) v premarketu. Reuters 7. 12. upozorňuje na nejistotu před odloženým výkazem NVIDIA a rozhodnutím Fedu a na zavedení obchodování akcií 23/5. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "CME NQ00 podle WSJ v 12:19 CET 26 803,75 b. (−0,50 % proti settlementu 4. 12.); MU −3,86 % (12:40 CET) a NVDA −3,48 % (12:55 CET) v premarketu. Přetrvávají obavy o AI investice před odloženým výkazem NVIDIA a rozhodnutím Fedu. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -240,14 +240,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -3.84,
-      "impact": "Premarket 7. 12. 11:55 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -3.86,
+      "impact": "Premarket 7. 12. 12:40 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -3.76,
-      "impact": "Premarket 7. 12. 11:50 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -3.48,
+      "impact": "Premarket 7. 12. 12:55 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -284,6 +284,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 12:57 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) ověřen; CME NQ00 26 803,75 b. (−0,50 %, 12:19 CET, WSJ). VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Evropská komise 7. 12. přijala nové pokyny pro posuzování fúzí, použitelné od 1. 1. 2027; přesný původní čas zprávy nepotvrzen, proto nezařazena do časového poolu. Treasury 3/3, makro 5/6; revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) ověřen; CME NQ00 26 803,75 b. (−0,50 %, 12:19 CET, WSJ). VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Evropská komise 7. 12. přijala nové pokyny pro posuzování fúzí, použitelné od 1. 1. 2027; přesný původní čas zprávy nepotvrzen, proto nezařazena do časového poolu. Treasury 3/3, makro 5/6; revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+          "en": "Cash NDX 26,895.39 points (−2.59%, 4 December close) verified; CME NQ00 26,803.75 points (−0.50%, 12:19 CET, WSJ). VXN 30.33 (+14.63%, 4 December) and MA50 breadth 48.51% (49/101) verified. On 7 December the European Commission adopted new merger assessment guidelines applicable from 1 January 2027; the exact original news publication time was not confirmed, so it was not included in the time-window pool. Treasury 3/3, macro 5/6; EU GDP revision unavailable. Partial news coverage. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, futures ATH and full FX/commodities not independently confirmed. Pages could not be verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "European Commission",
+          "url": "https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 11:57 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 842,75 b. (−0,35 %, 11:14 CET, WSJ). Zahájen režim obchodování akcií 23/5. Treasury 3/3 ověřeny, makro 5/6 aktuálních kontrol; revize HDP EU nedostupná. Kontrola zpráv částečná; breadth a TOP10 updatery selhávají. RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze načíst.",
@@ -617,30 +641,6 @@
         {
           "label": "Investing.com Fed",
           "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 22:05 CET",
-      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ=F 26 937,75 (−2,60 %, 22:59 CET) k 4. 12. ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové analytické články bez jednoznačně ověřeného časového pásma nezařazeny; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
-      "translations": {
-        "summary": {
-          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ=F 26 937,75 (−2,60 %, 22:59 CET) k 4. 12. ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové analytické články bez jednoznačně ověřeného časového pásma nezařazeny; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth at 48.51% (49/101) and NQ=F at 26,937.75 (−2.60%, 22:59 CET) for 4 December verified; all six macro and all three Treasury references verified. New analytical articles without an unambiguously verified time zone were excluded; news coverage is partial. Breadth and TOP10 updaters are failing; RSI, oversold, futures ATH and complete FX/commodities and TOP10 not independently confirmed. Pages unavailable for verification."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Investing.com VXN",
-          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
         }
       ]
     }
@@ -3369,11 +3369,11 @@
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T10:57:05Z",
+  "reportAtUtc": "2026-12-07T11:57:04Z",
   "translations": {
     "driver": {
-      "cs": "CME NQ00 podle WSJ v 11:14 CET 26 842,75 b. (−0,35 % proti settlementu 4. 12.); MU −3,84 % (11:55 CET) a NVDA −3,76 % (11:50 CET) v premarketu. Reuters 7. 12. upozorňuje na nejistotu před odloženým výkazem NVIDIA a rozhodnutím Fedu a na zavedení obchodování akcií 23/5. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported CME NQ00 at 26,842.75 points at 11:14 CET (−0.35% versus 4 December settlement); MU −3.84% (11:55 CET) and NVDA −3.76% (11:50 CET) in premarket trading. On 7 December Reuters highlighted uncertainty ahead of NVIDIA's delayed filing and the Fed decision, and the introduction of 23/5 equity trading. Nasdaq and EU news coverage is partial."
+      "cs": "CME NQ00 podle WSJ v 12:19 CET 26 803,75 b. (−0,50 % proti settlementu 4. 12.); MU −3,86 % (12:40 CET) a NVDA −3,48 % (12:55 CET) v premarketu. Přetrvávají obavy o AI investice před odloženým výkazem NVIDIA a rozhodnutím Fedu. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "WSJ reported CME NQ00 at 26,803.75 points at 12:19 CET (−0.50% versus 4 December settlement); MU −3.86% (12:40 CET) and NVDA −3.48% (12:55 CET) in premarket trading. Concerns about AI investment persist ahead of NVIDIA's delayed filing and the Fed decision. Nasdaq and EU news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (13. 11.; dnešní revize zatím nedostupná), ČR +1,7 %.",
