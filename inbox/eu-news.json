@@ -34,6 +34,89 @@
       }
     },
     {
+      "eventKey": "eu-sentix-december-20261207",
+      "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
+      "publishedAtUtc": "2026-12-07T09:35:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:35",
+      "time": "07. 12. 2026, 10:35",
+      "importanceScore": 74,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
+          "en": "Euro area | The December Sentix investor confidence index fell from 2.4 to 0.7 points, below the 1.9-point consensus (Reuters). The current situation index fell to −4.8, expectations dropped 2.0 points to 6.3, and the German index fell 4.0 points to −7.3. The survey of 1,188 investors, including 226 institutional investors, took place on 3–5 December. Relevant to the demand outlook, European equities and ECB rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-moulin-december-rate-hike-20261206",
+      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+      "publishedAtUtc": "2026-12-06T19:46:00Z",
+      "publishedAtPrague": "06. 12. 2026, 20:46",
+      "time": "06. 12. 2026, 20:46",
+      "importanceScore": 79,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+      "sourceLinks": [
+        {
+          "label": "Investing.com US",
+          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
+        },
+        {
+          "label": "Investing.com UK (regional edition, two minutes later)",
+          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
+        }
+      }
+    },
+    {
+      "eventKey": "germany-vdma-investment-outlook-20261207",
+      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+      "publishedAtUtc": "2026-12-07T09:18:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:18",
+      "time": "07. 12. 2026, 10:18",
+      "importanceScore": 68,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
+        }
+      }
+    },
+    {
       "eventKey": "eu-opening-ai-weakness-20261207",
       "title": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii.",
       "publishedAtUtc": "2026-12-07T08:18:00Z",
@@ -55,31 +138,6 @@
         "title": {
           "cs": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii.",
           "en": "European markets | Dow Jones / WSJ reported at 09:18 CET on 7 December that in early trading the STOXX 600 fell 0.15%, DAX 0.4%, CAC 40 0.1% and FTSE MIB 0.2%; IBEX 35 was flat and AEX rose 0.2%. Infineon fell 2%, ASML 0.8% and Siemens Energy 0.95%. Weakness in AI-linked equities and industrials contributed to declines. This is a time-specific early-session snapshot, not index closing levels. Relevant to European technology stocks and the global risk premium."
-        }
-      }
-    },
-    {
-      "eventKey": "triton-tsm-iii-final-close-20261207",
-      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-      "publishedAtUtc": "2026-12-07T08:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:02",
-      "time": "07. 12. 2026, 09:02",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Triton Partners / EQS",
-      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
-      "sourceLinks": [
-        {
-          "label": "Triton Partners / EQS via TradingView",
-          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
         }
       }
     },
@@ -171,39 +229,6 @@
       }
     },
     {
-      "eventKey": "ecb-moulin-december-rate-hike-20261206",
-      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-      "publishedAtUtc": "2026-12-06T19:46:00Z",
-      "publishedAtPrague": "06. 12. 2026, 20:46",
-      "time": "06. 12. 2026, 20:46",
-      "importanceScore": 79,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-      "sourceLinks": [
-        {
-          "label": "Investing.com US",
-          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
-        },
-        {
-          "label": "Investing.com UK (regional edition, two minutes later)",
-          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
-        }
-      }
-    },
-    {
       "eventKey": "ukraine-imf-eff-staff-agreement-20261206",
       "title": "Ukrajina / MMF | Podle Investing.com dosáhla Ukrajina a MMF dohody na úrovni pracovníků o druhé a třetí revizi čtyřletého programu EFF v objemu 8,1 mld. USD. Případná výplata 1,6 mld. USD zvýší celkové čerpání na 3,9 mld. USD; vyžaduje souhlas výkonné rady MMF a dostatečné finanční záruky dárců. MMF odhaduje mezery ve financování na 32–34 mld. USD v roce 2027 a 17 mld. USD v roce 2028. EU podle článku zvažuje dalších 45 mld. EUR finanční pomoci pro rok 2027. Nejde o schválenou výplatu; relevantní pro rozpočtové závazky EU a financování evropské bezpečnosti.",
       "publishedAtUtc": "2026-12-06T15:23:00Z",
@@ -231,9 +256,34 @@
           "en": "Ukraine / IMF | According to Investing.com, Ukraine and the IMF reached a staff-level agreement on the second and third reviews of the four-year USD 8.1 billion EFF programme. A possible USD 1.6 billion disbursement would raise total payouts to USD 3.9 billion; it requires IMF Executive Board approval and adequate donor financing assurances. The IMF estimates funding gaps of USD 32–34 billion in 2027 and USD 17 billion in 2028. According to the article, the EU is considering a further EUR 45 billion in financial assistance for 2027. This is not an approved disbursement; relevant to EU budget commitments and European security financing."
         }
       }
+    },
+    {
+      "eventKey": "triton-tsm-iii-final-close-20261207",
+      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+      "publishedAtUtc": "2026-12-07T08:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:02",
+      "time": "07. 12. 2026, 09:02",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Triton Partners / EQS",
+      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
+      "sourceLinks": [
+        {
+          "label": "Triton Partners / EQS via TradingView",
+          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T09:24:01Z"
+  "lastAttemptAtUtc": "2026-12-07T10:02:07Z"
 }
