@@ -235,32 +235,6 @@
           "en": "Bitcoin | According to Investing.com, Bitcoin reached USD 45,707.20 at 13:30 CET on 6 December, up 10.44% on the day under the provider’s methodology but down 23.08% over the previous seven days. This is a time-specific quote, not the current price. The rebound after a sharp sell-off is relevant to the value of the Bitcoin holdings of Strategy (MSTR, an NDX constituent) and investor risk appetite; the impact on Monday’s share price is unconfirmed."
         }
       }
-    },
-    {
-      "eventKey": "meta-australia-under16-compliance-20261206",
-      "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-      "publishedAtUtc": "2026-12-06T06:08:00Z",
-      "publishedAtPrague": "06. 12. 2026, 07:08",
-      "time": "06. 12. 2026, 07:08",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-          "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
-        }
-      },
-      "kind": "new"
     }
   ],
   "leaders": [
