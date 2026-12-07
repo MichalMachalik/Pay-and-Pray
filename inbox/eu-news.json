@@ -5,6 +5,56 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "meta-muse-eu-launch-20261207",
+      "title": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
+      "translations": {
+        "title": {
+          "cs": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
+          "en": "Meta | On 7 December it launched its personal AI agent Muse in the EU for users aged 18 and over on iOS, Android and the web. Basic use is free, with subscriptions for higher usage; EU AI glasses support is planned in the coming months. According to the company, conversations and virtual machine data are not shared with advertising systems. The app has seen millions of downloads since its September launch; last week Meta began a limited sale of the USD 299 Muse Charm device. Relevant to AI monetization and META's competitive position in the EU."
+        }
+      },
+      "publishedAtUtc": "2026-12-07T14:29:00Z",
+      "publishedAtPrague": "07. 12. 2026, 15:29",
+      "time": "07. 12. 2026, 15:29",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "audi-us-factory-neckarsulm-20261207",
+      "title": "Audi / Volkswagen | Dozorčí rada Audi jednomyslně schválila plán první americké továrny za 4 mld. USD; stále vyžaduje souhlas dozorčí rady Volkswagen, jejíž jednání se očekává ve čtvrtek. Vedení a zástupci zaměstnanců se dohodli na perspektivě výroby velkoobjemového elektromobilu v Neckarsulmu podmíněné trvalým významným snížením výrobních a mzdových nákladů. IG Metall namítá, že dotčený model Q4 e-tron byl slíben závodu ve Zwickau. Relevantní pro evropskou výrobu automobilů, kapitálové výdaje a tarifní riziko.",
+      "translations": {
+        "title": {
+          "cs": "Audi / Volkswagen | Dozorčí rada Audi jednomyslně schválila plán první americké továrny za 4 mld. USD; stále vyžaduje souhlas dozorčí rady Volkswagen, jejíž jednání se očekává ve čtvrtek. Vedení a zástupci zaměstnanců se dohodli na perspektivě výroby velkoobjemového elektromobilu v Neckarsulmu podmíněné trvalým významným snížením výrobních a mzdových nákladů. IG Metall namítá, že dotčený model Q4 e-tron byl slíben závodu ve Zwickau. Relevantní pro evropskou výrobu automobilů, kapitálové výdaje a tarifní riziko.",
+          "en": "Audi / Volkswagen | Audi's supervisory board unanimously approved plans for its first US factory, a USD 4 billion investment; Volkswagen supervisory board approval remains necessary, with its meeting expected on Thursday. Management and labour representatives agreed on prospects for high-volume electric vehicle production in Neckarsulm conditional on substantial lasting reductions in manufacturing and labour costs. IG Metall objects that the Q4 e-tron model in question had been promised to the Zwickau plant. Relevant to European auto production, capital expenditure and tariff risk."
+        }
+      },
+      "publishedAtUtc": "2026-12-07T14:23:00Z",
+      "publishedAtPrague": "07. 12. 2026, 15:23",
+      "time": "07. 12. 2026, 15:23",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "tkms-fy2026-results-guidance-20261207",
       "publishedAtUtc": "2026-12-07T07:49:00Z",
       "publishedAtPrague": "07. 12. 2026, 08:49",
@@ -543,5 +593,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T14:20:15Z"
+  "lastAttemptAtUtc": "2026-12-07T15:03:07Z"
 }
