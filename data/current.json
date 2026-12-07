@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 11:02 CET",
+  "updatedAtPrague": "07. 12. 2026 11:57 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "CME NQ00 podle WSJ v 10:31 CET 26 941,00 b. (+0,01 %), návrat k pátečnímu settlementu; nejistota před odloženým výkazem NVIDIA 10-Q a FOMC 9. 12. přetrvává. WSJ: premarket MU −2,97 % (10:58 CET), NVDA −2,20 % (10:42 CET) proti závěru 4. 12. Reuters v 10:21 CET informuje o dalších ochranných opatřeních Meta ve Spojeném království; finanční dopad nevyčíslen. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "CME NQ00 podle WSJ v 11:14 CET 26 842,75 b. (−0,35 % proti settlementu 4. 12.); MU −3,84 % (11:55 CET) a NVDA −3,76 % (11:50 CET) v premarketu. Reuters 7. 12. upozorňuje na nejistotu před odloženým výkazem NVIDIA a rozhodnutím Fedu a na zavedení obchodování akcií 23/5. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -124,6 +124,35 @@
       }
     },
     {
+      "eventKey": "us-equities-23h-trading-launch-20261207",
+      "publishedAtUtc": "2026-12-06T23:48:00Z",
+      "publishedAtPrague": "07. 12. 2026, 00:48",
+      "time": "07. 12. 2026, 00:48",
+      "importanceScore": 70,
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA | Dne 7. 12. zahájily Nasdaq, NYSE Arca, Cboe EDGX, MEMX a 24X režim obchodování 23 hodin denně, pět dní v týdnu, s hodinovou přestávkou. Reuters uvádí, že první noční seance probíhala spořádaně, avšak s podstatně nižší likviditou než řádná seance. Relevantní pro cenotvorbu a likviditu akcií Nasdaq-100 mimo řádnou seanci; nejde o změnu času závěru cash NDX.",
+      "ndxRelevant": true,
+      "category": "market",
+      "translations": {
+        "title": {
+          "cs": "USA | Dne 7. 12. zahájily Nasdaq, NYSE Arca, Cboe EDGX, MEMX a 24X režim obchodování 23 hodin denně, pět dní v týdnu, s hodinovou přestávkou. Reuters uvádí, že první noční seance probíhala spořádaně, avšak s podstatně nižší likviditou než řádná seance. Relevantní pro cenotvorbu a likviditu akcií Nasdaq-100 mimo řádnou seanci; nejde o změnu času závěru cash NDX.",
+          "en": "USA | On 7 December, Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X launched trading 23 hours a day, five days a week, with a one-hour break. Reuters reported an orderly first overnight session, but with substantially lower liquidity than during regular hours. Relevant to price discovery and liquidity in Nasdaq-100 stocks outside regular hours; this does not change the cash NDX closing time."
+        }
+      }
+    },
+    {
       "eventKey": "meta-ofcom-teen-safeguards-20261207",
       "title": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
       "publishedAtUtc": "2026-12-07T09:21:00Z",
@@ -178,35 +207,6 @@
       }
     },
     {
-      "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
-      "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
-      "publishedAtUtc": "2026-12-06T10:58:00Z",
-      "publishedAtPrague": "06. 12. 2026, 11:58",
-      "time": "06. 12. 2026, 11:58",
-      "importanceScore": 85,
-      "category": "corporate",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
-          "en": "NVIDIA | According to Investing.com analysis, prior financial statements may need to be restated over possible non-disclosure of dealings with Singapore cloud provider Megaspeed as related-party transactions. The company acknowledged material weaknesses in its internal financial controls but maintains they did not cause material misstatements; auditor PwC has not withdrawn its prior audit reports. The board is also investigating a former senior executive’s connection to a Super Micro Computer executive. A potential restatement could reveal the value of the transactions and increase regulatory risk; no restatement has yet been announced. According to the article, NVIDIA has lost approximately USD 2.4 trillion in market capitalization since early October. Relevant to NVDA and NDX valuation and risk premiums. Article update: on 6 December US Attorney General Todd Blanche said authorities have no evidence of a crime by NVIDIA or its CEO and the investigations concern business relationships; this does not mean the investigations have ended or accounting risks have been ruled out."
-        }
-      }
-    },
-    {
       "eventKey": "bitcoin-rebound-investing-20261206-1230",
       "title": "Bitcoin | Podle Investing.com dosáhl bitcoin 6. 12. ve 13:30 CET ceny 45 707,20 USD, podle metodiky poskytovatele +10,44 % za den, ale −23,08 % za posledních sedm dní. Jde o časově omezenou kotaci, nikoli aktuální cenu. Odraz po prudkém výprodeji je relevantní pro hodnotu bitcoinových aktiv společnosti Strategy (MSTR, člen NDX) a ochotu investorů nést riziko; dopad na pondělní kurz akcií není potvrzen.",
       "publishedAtUtc": "2026-12-06T12:31:00Z",
@@ -240,14 +240,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -2.97,
-      "impact": "Premarket 7. 12. 10:58 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -3.84,
+      "impact": "Premarket 7. 12. 11:55 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -2.2,
-      "impact": "Premarket 7. 12. 10:42 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -3.76,
+      "impact": "Premarket 7. 12. 11:50 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -2485,11 +2485,11 @@
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T10:02:07Z",
+  "reportAtUtc": "2026-12-07T10:57:05Z",
   "translations": {
     "driver": {
-      "cs": "CME NQ00 podle WSJ v 10:31 CET 26 941,00 b. (+0,01 %), návrat k pátečnímu settlementu; nejistota před odloženým výkazem NVIDIA 10-Q a FOMC 9. 12. přetrvává. WSJ: premarket MU −2,97 % (10:58 CET), NVDA −2,20 % (10:42 CET) proti závěru 4. 12. Reuters v 10:21 CET informuje o dalších ochranných opatřeních Meta ve Spojeném království; finanční dopad nevyčíslen. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "CME NQ00 according to WSJ at 10:31 CET: 26,941.00 points (+0.01%), back near Friday’s settlement; uncertainty persists ahead of NVIDIA’s delayed 10-Q filing and the 9 December FOMC. WSJ: premarket MU −2.97% (10:58 CET), NVDA −2.20% (10:42 CET) versus the 4 December close. At 10:21 CET Reuters reported further Meta safeguards in the UK; financial impact not quantified. Nasdaq and EU news coverage partial."
+      "cs": "CME NQ00 podle WSJ v 11:14 CET 26 842,75 b. (−0,35 % proti settlementu 4. 12.); MU −3,84 % (11:55 CET) a NVDA −3,76 % (11:50 CET) v premarketu. Reuters 7. 12. upozorňuje na nejistotu před odloženým výkazem NVIDIA a rozhodnutím Fedu a na zavedení obchodování akcií 23/5. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "WSJ reported CME NQ00 at 26,842.75 points at 11:14 CET (−0.35% versus 4 December settlement); MU −3.84% (11:55 CET) and NVDA −3.76% (11:50 CET) in premarket trading. On 7 December Reuters highlighted uncertainty ahead of NVIDIA's delayed filing and the Fed decision, and the introduction of 23/5 equity trading. Nasdaq and EU news coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (13. 11.; dnešní revize zatím nedostupná), ČR +1,7 %.",
