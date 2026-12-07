@@ -1,67 +1,67 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T05:20:05.661469Z",
+  "generatedAtUtc": "2026-12-07T06:00:59.215899Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T05:19:19.926649Z",
-      "lastAttemptAtUtc": "2026-12-07T05:19:19.827003Z",
+      "lastSuccessAtUtc": "2026-12-07T06:00:28.006111Z",
+      "lastAttemptAtUtc": "2026-12-07T06:00:27.895605Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T06:00:28.016790Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-07T05:19:19.938040Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T05:02:04.930824Z",
-      "lastAttemptAtUtc": "2026-12-07T05:02:04.797215Z",
+      "lastSuccessAtUtc": "2026-12-07T06:00:30.068175Z",
+      "lastAttemptAtUtc": "2026-12-07T06:00:29.947803Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T05:02:07.510437Z",
-      "lastAttemptAtUtc": "2026-12-07T05:02:07.287119Z",
+      "lastSuccessAtUtc": "2026-12-07T06:00:31.818106Z",
+      "lastAttemptAtUtc": "2026-12-07T06:00:31.709976Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T05:02:08.041281Z",
-      "lastAttemptAtUtc": "2026-12-07T05:02:07.662354Z",
+      "lastSuccessAtUtc": "2026-12-07T06:00:32.267412Z",
+      "lastAttemptAtUtc": "2026-12-07T06:00:31.952400Z",
       "details": []
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T06:00:32.572078Z",
       "lastSuccessAtUtc": "2026-12-05T18:01:57.435062Z",
-      "lastAttemptAtUtc": "2026-12-07T05:19:22.820273Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T05:02:10.905955Z",
-      "lastAttemptAtUtc": "2026-12-07T05:02:10.770927Z",
+      "lastSuccessAtUtc": "2026-12-07T06:00:35.918891Z",
+      "lastAttemptAtUtc": "2026-12-07T06:00:35.795910Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T04:58:57Z",
+      "lastSuccessAtUtc": "2026-12-07T05:59:16Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-07T05:17:03Z"
+      "lastAttemptAtUtc": "2026-12-07T05:59:16Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T04:58:57Z",
+      "lastSuccessAtUtc": "2026-12-07T05:59:16Z",
       "details": []
     }
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 05:58 CET",
+  "updatedAtPrague": "07. 12. 2026 06:59 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "Reuters 7. 12. uvádí termín odloženého výkazu 10-Q NVIDIA 9. 12. a neveřejné slyšení jejího CEO 10. 12. Přetrvává nejistota financování AI a očekávání zpřísnění politiky Fedu. WSJ CME NQ00 26 755,25 b. (−0,68 %, 7. 12. 05:35 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+  "driver": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
@@ -310,6 +310,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 06:59 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: nové exportní kontroly zpomalují přípravu financování některých asijských AI projektů; termín výkazu NVIDIA 9. 12. WSJ CME NQ00 26 735,00 b. (−0,75 %, 06:43 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: nové exportní kontroly zpomalují přípravu financování některých asijských AI projektů; termín výkazu NVIDIA 9. 12. WSJ CME NQ00 26 735,00 b. (−0,75 %, 06:43 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Reuters: new export controls are delaying financing preparations for some Asian AI projects; NVIDIA’s filing is due 9 December. WSJ CME NQ00 at 26,735.00 points (−0.75%, 06:43 CET). All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 05:58 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: odložený výkaz NVIDIA 10-Q do 9. 12., neveřejné slyšení CEO 10. 12. WSJ CME NQ00 26 755,25 b. (−0,68 %, 05:35 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
@@ -643,30 +667,6 @@
         {
           "label": "MarketWatch 6. 12.",
           "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 15:59 CET",
-      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
-      "translations": {
-        "summary": {
-          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. ověřeny. Nové analýzy rizika opravy výkazů NVIDIA a zpráva Reuters/Kyodo o záměru BOJ zvýšit sazbu na 1,50 %. Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Status 15:18 CET: breadth a TOP10 selhaly, futures a další tržní kontroly překročily časový limit. RSI a percentil oversold nepřepočteny; FX, komodity a úplný TOP10 neověřeny, Pages nedostupné pro kontrolu.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth of 48.51% (49/101) and NQ at 26,937.75 points (−2.60%) for 4 December verified. New analysis of NVIDIA restatement risk and Reuters/Kyodo report of the BOJ’s intention to raise rates to 1.50%. All six macro and three Treasury references verified; news review partial. Status at 15:18 CET: breadth and Top 10 failed; futures and other market checks exceeded freshness limits. RSI and oversold percentile not recalculated; FX, commodities and complete Top 10 not verified, Pages inaccessible for verification."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Investing.com NVIDIA",
-          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
-        },
-        {
-          "label": "Reuters / Investing.com BOJ",
-          "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
         }
       ]
     }
@@ -2043,7 +2043,7 @@
       "url": "https://www.reuters.com/markets/asia/singapore-third-quarter-gdp-grows-61-2026-11-24/"
     },
     {
-      "name": "StockCurry breadth",
+      "name": "MA50 breadth",
       "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     },
     {
@@ -2223,7 +2223,7 @@
       "url": "https://www.reuters.com/business/finance/alice-huang-linked-firms-listed-270-million-ai-servers-china-records-show-2026-11-25/"
     },
     {
-      "name": "Investing.com VXN",
+      "name": "VXN",
       "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
     },
     {
@@ -2783,7 +2783,7 @@
       "url": "https://adpemploymentreport.com/Default.aspx"
     },
     {
-      "name": "FRED – US10Y",
+      "name": "FRED DGS10",
       "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
@@ -3363,15 +3363,19 @@
       "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771"
     },
     {
-      "name": "Reuters – NVIDIA a Fed",
+      "name": "Reuters / Investing.com",
       "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
+    },
+    {
+      "name": "Fed calendar",
+      "url": "https://www.federalreserve.gov/data/releaseschedule.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T04:58:57Z",
+  "reportAtUtc": "2026-12-07T05:59:16Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 7. 12. uvádí termín odloženého výkazu 10-Q NVIDIA 9. 12. a neveřejné slyšení jejího CEO 10. 12. Přetrvává nejistota financování AI a očekávání zpřísnění politiky Fedu. WSJ CME NQ00 26 755,25 b. (−0,68 %, 7. 12. 05:35 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
-      "en": "Reuters reported on 7 December that NVIDIA’s delayed 10-Q is due on 9 December and its CEO is due to testify in a closed-door hearing on 10 December. Uncertainty around AI financing and expectations of Fed tightening persist. WSJ CME NQ00 at 26,755.25 points (−0.68%, 7 December 05:35 CET, delayed quote); Yahoo NQ=F not independently confirmed. News coverage partial."
+      "cs": "Reuters 7. 12. potvrzuje přetrvávající nejistotu okolo odloženého výkazu NVIDIA 10-Q (termín 9. 12.), financování AI a očekávaného zpřísnění politiky Fedu. Nové exportní kontroly podle Reuters zpomalují přípravu úvěrového financování některých asijských AI projektů. WSJ CME NQ00 26 735,00 b. (−0,75 %, 7. 12. 06:43 CET, zpožděná kotace); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+      "en": "Reuters reported on 7 December that uncertainty persists around NVIDIA’s delayed 10-Q filing (due 9 December), AI financing and expected Fed tightening. According to Reuters, new export controls are delaying preparations for loan financing of some Asian AI projects. WSJ CME NQ00 at 26,735.00 points (−0.75%, 7 December 06:43 CET, delayed quote); Yahoo NQ=F not independently confirmed. News coverage partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
