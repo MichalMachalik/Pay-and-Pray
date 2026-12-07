@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 03:57 CET",
+  "updatedAtPrague": "07. 12. 2026 04:57 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Reuters 7. 12. informuje o tlaku na asijské akcie před termínem opožděného výkazu NVIDIA a rozhodnutím Fedu; Tchaj-wan spolupracuje s USA při prověřování možného nelegálního převozu AI serverů. WSJ CME NQ00 26 930,00 b. (−0,03 %, 7. 12. 03:24 CET); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Reuters 6. 12. informuje o tlaku zákonodárců na přísnější vývozní kontroly a slyšení ministra obchodu 17. 12. Účetní rizika NVIDIA přetrvávají. WSJ CME NQ00 26 863,50 b. (−0,28 %, 7. 12. 04:26 CET); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "taiwan-us-ai-server-transshipment-20261206",
@@ -66,6 +66,31 @@
         "title": {
           "cs": "NVIDIA / Megaspeed | Investing.com s odkazem na CBS News informuje o samostatném vyšetřování bývalé vedoucí pracovnice Megaspeed Alice Huang americkým ministerstvem spravedlnosti a FBI pro možné porušení pravidel registrace zahraničních agentů. Jde o jiné vyšetřování než případ možného porušení vývozních kontrol AI technologií do Číny; Huang nebyla obviněna. Jensen Huang popřel předání citlivých informací a ministr spravedlnosti uvedl, že momentálně nejsou důkazy k obvinění šéfa NVIDIA ani kohokoli ze společnosti. Alice Huang a Megaspeed popírají protiprávní jednání. Jde o mediální informaci, nikoli závěr vyšetřování; relevantní pro regulatorní riziko NVIDIA.",
           "en": "NVIDIA / Megaspeed | Investing.com, citing CBS News, reports a separate US Justice Department and FBI investigation of former Megaspeed executive Alice Huang for possible violations of foreign-agent registration laws. This is separate from the probe of possible AI technology export-control violations involving China; Huang has not been charged. Jensen Huang denied sharing sensitive information, and the attorney general said there is currently no evidence to charge NVIDIA's CEO or anyone else at the company. Alice Huang and Megaspeed deny wrongdoing. This is a media report, not an investigative conclusion; relevant to NVIDIA's regulatory risk."
+        }
+      }
+    },
+    {
+      "eventKey": "us-congress-lutnick-export-oversight-20261206",
+      "title": "USA / NVIDIA | Podle Reuters zákonodárci obou stran 6. 12. požadovali důkladnější kontrolu vývozu čipů do Číny. Ministr obchodu Howard Lutnick má 17. 12. vypovídat před senátním bankovním výborem. Senátor John Kennedy připustil možnost převodu pravomocí k vývozním kontrolám na ministerstvo financí nebo zahraničí, pokud vysvětlení nebude dostatečné. Výbor připravuje návrh na omezení vývozu pokročilých čipů a výrobních zařízení do Číny a sledování konečného určení čipů. Ministr spravedlnosti uvedl, že vyšetřovatelé zatím nemají důkazy o protiprávním jednání NVIDIA. Jde o návrhy a probíhající prověřování, nikoli schválené změny; relevantní pro regulatorní riziko a tržby z AI čipů.",
+      "publishedAtUtc": "2026-12-06T22:26:00Z",
+      "publishedAtPrague": "06. 12. 2026, 23:26",
+      "time": "06. 12. 2026, 23:26",
+      "importanceScore": 79,
+      "category": "regulation",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "USA / NVIDIA | Podle Reuters zákonodárci obou stran 6. 12. požadovali důkladnější kontrolu vývozu čipů do Číny. Ministr obchodu Howard Lutnick má 17. 12. vypovídat před senátním bankovním výborem. Senátor John Kennedy připustil možnost převodu pravomocí k vývozním kontrolám na ministerstvo financí nebo zahraničí, pokud vysvětlení nebude dostatečné. Výbor připravuje návrh na omezení vývozu pokročilých čipů a výrobních zařízení do Číny a sledování konečného určení čipů. Ministr spravedlnosti uvedl, že vyšetřovatelé zatím nemají důkazy o protiprávním jednání NVIDIA. Jde o návrhy a probíhající prověřování, nikoli schválené změny; relevantní pro regulatorní riziko a tržby z AI čipů.",
+          "en": "US / NVIDIA | Reuters reported that lawmakers from both parties called on 6 December for closer scrutiny of chip exports to China. Commerce Secretary Howard Lutnick is due to testify before the Senate Banking Committee on 17 December. Senator John Kennedy raised the possibility of transferring export-control authority to the Treasury or State Department if explanations are inadequate. The committee is working on a bill restricting exports of advanced chips and chipmaking equipment to China and tracking chips' ultimate destinations. The attorney general said investigators currently have no evidence of wrongdoing by NVIDIA. These are proposals and ongoing inquiries, not enacted changes; relevant to regulatory risk and AI chip revenue."
         }
       }
     },
@@ -207,35 +232,6 @@
         }
       },
       "kind": "new"
-    },
-    {
-      "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
-      "title": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-      "publishedAtUtc": "2026-12-06T03:44:00Z",
-      "publishedAtPrague": "06. 12. 2026, 04:44",
-      "time": "06. 12. 2026, 04:44",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951",
-      "sourceLinks": [
-        {
-          "label": "Investing.com UK",
-          "url": "https://uk.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5020951"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-4997906"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Írán | Ředitel CIA John Ratcliffe 5. 12. uvedl, že při pokračující americké námořní blokádě může Írán do konce roku 2026 přijít o veškeré příjmy z ropy, poprvé za 47 let. Podle něj se íránská inflace blíží 100 %. Katar potvrdil pokračování diplomatického úsilí; odhad ztracených příjmů v USD ani nový objem výpadku dodávek nebyly oznámeny. Jde o podmíněný výhled, nikoli již potvrzený výpadek. Relevantní pro rizikovou prémii ropy, dovozní náklady EU a inflační a úrokové riziko technologických akcií.",
-          "en": "Iran | On 5 December, CIA Director John Ratcliffe said that if the US naval blockade continues, Iran could lose all oil revenue by the end of 2026 for the first time in 47 years. He said Iranian inflation is approaching 100%. Qatar confirmed ongoing diplomatic efforts; no USD estimate of lost revenue or new volume of disrupted supply was announced. This is a conditional outlook, not an already confirmed disruption. Relevant to the oil risk premium, EU import costs, and inflation and interest-rate risks for technology equities."
-        }
-      },
-      "ndxRelevant": true
     }
   ],
   "leaders": [
@@ -2448,13 +2444,17 @@
     {
       "name": "WSJ NQ00",
       "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+    },
+    {
+      "name": "Reuters – vývozní kontroly",
+      "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771"
     }
   ],
-  "reportAtUtc": "2026-12-07T02:57:58Z",
+  "reportAtUtc": "2026-12-07T03:57:55Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Reuters 7. 12. informuje o tlaku na asijské akcie před termínem opožděného výkazu NVIDIA a rozhodnutím Fedu; Tchaj-wan spolupracuje s USA při prověřování možného nelegálního převozu AI serverů. WSJ CME NQ00 26 930,00 b. (−0,03 %, 7. 12. 03:24 CET); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). Reuters reported on 7 December that Asian shares were under pressure ahead of NVIDIA's delayed filing deadline and the Fed decision; Taiwan is cooperating with the US on a probe into possible illegal diversion of AI servers. WSJ CME NQ00 was 26,930.00 points (−0.03%, 7 December 03:24 CET); Yahoo NQ=F not independently confirmed. News coverage partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Reuters 6. 12. informuje o tlaku zákonodárců na přísnější vývozní kontroly a slyšení ministra obchodu 17. 12. Účetní rizika NVIDIA přetrvávají. WSJ CME NQ00 26 863,50 b. (−0,28 %, 7. 12. 04:26 CET); Yahoo NQ=F nezávisle nepotvrzen. Kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%). Reuters reported on 6 December that lawmakers were pressing for tighter export controls and a Commerce Secretary hearing on 17 December. NVIDIA accounting risks persist. WSJ CME NQ00 at 26,863.50 points (−0.28%, 7 December 04:26 CET); Yahoo NQ=F not independently confirmed. News coverage partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 04:57 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: zákonodárci USA požadují přísnější kontrolu vývozu AI čipů; slyšení Lutnicka 17. 12. WSJ CME NQ00 26 863,50 b. (−0,28 %, 04:26 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Reuters: zákonodárci USA požadují přísnější kontrolu vývozu AI čipů; slyšení Lutnicka 17. 12. WSJ CME NQ00 26 863,50 b. (−0,28 %, 04:26 CET). Makro 6/6 a Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Reuters: US lawmakers call for tighter AI chip export oversight; Lutnick hearing on 17 December. WSJ CME NQ00 at 26,863.50 points (−0.28%, 04:26 CET). All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, full FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771"
+        },
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 03:57 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Tchaj-wan spolupracuje s USA při vyšetřování možného nelegálního převozu AI serverů. WSJ CME NQ00 26 930,00 b. (−0,03 %, 03:24 CET). Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, úplné FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {
