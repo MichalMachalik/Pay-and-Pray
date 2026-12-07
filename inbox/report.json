@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "07. 12. 2026 02:01 CET",
-  "marketStatus": "Cash NDX: uzavřen, poslední závěr 4. 12. 2026 ověřen; nová seance 7. 12. ještě nezačala.",
+  "updatedAtPrague": "07. 12. 2026 03:01 CET",
+  "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance 23/5 nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,37 +17,8 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101); publikovaný breadth nesprávně používá 47,52 % ze sloupce RSI_D > 50. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Nasdaq od 7. 12. 03:00 CET plánuje rozšířenou akciovou seanci 23/5; řádná seance zůstává beze změny. NVIDIA podala 4. 12. oznámení NT 10-Q o opožděném podání kvartálního výkazu; nejistota ohledně AI a Fedu přetrvává. Poslední nezávisle dostupný CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); novější NQ=F z publisheru není nezávisle potvrzen. Kontrola zpráv je částečná.",
   "news": [
-    {
-      "eventKey": "trump-fed-rate-cut-demand-20261206",
-      "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-      "publishedAtUtc": "2026-12-06T15:28:00Z",
-      "publishedAtPrague": "06. 12. 2026, 16:28",
-      "time": "06. 12. 2026, 16:28",
-      "importanceScore": 78,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143",
-      "sourceLinks": [
-        {
-          "label": "Investing.com Philippines",
-          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
-        },
-        {
-          "label": "Investing.com Canada",
-          "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
-          "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
-        }
-      }
-    },
     {
       "eventKey": "nvda-megaspeed-restatement-risk-analysis-20261206",
       "title": "NVIDIA | Podle analýzy Investing.com může být nutné opravit dřívější finanční výkazy kvůli možnému nezveřejnění obchodů se singapurským poskytovatelem cloudu Megaspeed jako transakcí se spřízněnými stranami. Společnost přiznala významné nedostatky v interních finančních kontrolách, ale tvrdí, že nevedly k významným chybám ve výkazech; auditor PwC dosavadní auditní zprávy nestáhl. Představenstvo prověřuje také vazbu bývalého vedoucího pracovníka na vedení Super Micro Computer. Případná oprava může odhalit hodnotu obchodů a zvýšit regulatorní riziko; oprava zatím nebyla oznámena. Podle článku NVIDIA od začátku října ztratila přibližně 2,4 bil. USD tržní kapitalizace. Relevantní pro ocenění a rizikovou prémii NVDA a NDX. Aktualizace článku: ministr spravedlnosti USA Todd Blanche 6. 12. uvedl, že úřady nemají důkaz o trestném činu NVIDIA ani jejího generálního ředitele a prověřování se týká obchodních vazeb; nejde o ukončení prověřování ani vyloučení účetních rizik.",
@@ -78,6 +49,35 @@
       }
     },
     {
+      "eventKey": "trump-fed-rate-cut-demand-20261206",
+      "title": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
+      "publishedAtUtc": "2026-12-06T15:28:00Z",
+      "publishedAtPrague": "06. 12. 2026, 16:28",
+      "time": "06. 12. 2026, 16:28",
+      "importanceScore": 78,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143",
+      "sourceLinks": [
+        {
+          "label": "Investing.com Philippines",
+          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
+        },
+        {
+          "label": "Investing.com Canada",
+          "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Fed | Prezident USA Donald Trump 6. 12. požadoval výrazné snížení sazeb a vysokým nákladům financování přičetl slabost trhu bydlení a rostoucí náklady obsluhy státního dluhu. Podle Investing.com naopak trhy a ekonomové před FOMC 9. 12. převážně očekávají zvýšení o 25 bb na 4,00–4,25 %. Jde o politický požadavek a očekávání, nikoli rozhodnutí Fedu; článek uvádí říjnovou inflaci PCE 3,8 % a listopadový pokles zaměstnanosti o 6 000. Relevantní pro nezávislost měnové politiky, diskontní sazby a ocenění NDX.",
+          "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
+        }
+      }
+    },
+    {
       "eventKey": "boj-kyodo-rate-hike-plan-20261206",
       "title": "Japonsko | Reuters s odvoláním na Kyodo uvádí, že Bank of Japan informovala vládu o záměru zvýšit sazbu z 1,25 % na 1,50 % na zasedání 17.–18. 12. 2026. Centrální banka ani úřad premiéra zprávu bezprostředně nepotvrdily; nejde o přijaté rozhodnutí. Část účastníků trhu očekává do června 2027 sazbu 1,75–2,00 %. Relevantní pro globální výnosy, jenové financování a rizikovou prémii technologických akcií.",
       "publishedAtUtc": "2026-12-06T08:03:00Z",
@@ -101,6 +101,32 @@
           "en": "Japan | Reuters, citing Kyodo, reports that the Bank of Japan informed the government of its intention to raise its policy rate from 1.25% to 1.50% at the 17–18 December 2026 meeting. Neither the central bank nor the prime minister’s office immediately confirmed the report; no decision has been adopted. Some market participants expect rates of 1.75–2.00% by June 2027. Relevant to global yields, yen funding and technology equity risk premiums."
         }
       }
+    },
+    {
+      "eventKey": "meta-australia-under16-compliance-20261206",
+      "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
+      "publishedAtUtc": "2026-12-06T06:08:00Z",
+      "publishedAtPrague": "06. 12. 2026, 07:08",
+      "time": "06. 12. 2026, 07:08",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
+          "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
+        }
+      },
+      "kind": "new"
     },
     {
       "eventKey": "bitcoin-rebound-investing-20261206-1230",
@@ -131,32 +157,6 @@
           "en": "Bitcoin | According to Investing.com, Bitcoin reached USD 45,707.20 at 13:30 CET on 6 December, up 10.44% on the day under the provider’s methodology but down 23.08% over the previous seven days. This is a time-specific quote, not the current price. The rebound after a sharp sell-off is relevant to the value of the Bitcoin holdings of Strategy (MSTR, an NDX constituent) and investor risk appetite; the impact on Monday’s share price is unconfirmed."
         }
       }
-    },
-    {
-      "eventKey": "meta-australia-under16-compliance-20261206",
-      "title": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-      "publishedAtUtc": "2026-12-06T06:08:00Z",
-      "publishedAtPrague": "06. 12. 2026, 07:08",
-      "time": "06. 12. 2026, 07:08",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Meta | Podle Reuters společnost od účinnosti australského zákazu sociálních sítí pro osoby mladší 16 let v prosinci 2025 zablokovala přístup k přibližně 1,536 mil. účtů na Facebooku a Instagramu. Posílila detekci pomocí AI, hlášení rodiči a prevenci opětovné registrace. Australský regulátor dříve zjistil, že většina dospívajících sociální sítě nadále používala. Relevantní pro regulatorní riziko, náklady na dodržování pravidel a dosah služeb Meta; dopad na tržby nebyl vyčíslen.",
-          "en": "Meta | According to Reuters, since Australia's social media ban for under-16s took effect in December 2025, the company has blocked access to approximately 1.536 million Facebook and Instagram accounts. It strengthened AI-based detection, parental reporting and prevention of re-registration. Australia's regulator previously found that most teens were still using social media. Relevant to regulatory risk, compliance costs and the reach of Meta's services; the revenue impact was not quantified."
-        }
-      },
-      "kind": "new"
     },
     {
       "eventKey": "iran-oil-revenue-blockade-ratcliffe-20261206",
@@ -266,26 +266,26 @@
   },
   "archive": [
     {
-      "time": "07. 12. 2026 02:01 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nelze nezávisle načíst.",
+      "time": "07. 12. 2026 03:01 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nelze nezávisle načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101, 4 December) verified. CME NQ00 at 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; Yahoo NQ=F not independently confirmed. All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters are failing; RSI, oversold, complete FX/commodities and the historical NQ=F high not independently confirmed. Pages could not be independently accessed."
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Nasdaq plans 23/5 trading from 7 December at 03:00 CET; NVIDIA filed NT 10-Q on 4 December. WSJ CME NQ00 at 26,973.50 points (+0.13%, 01:29 CET); newer Yahoo NQ=F not independently confirmed. All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
         }
       },
       "sourceLinks": [
         {
-          "label": "Nasdaq",
+          "label": "Nasdaq NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "WSJ CME NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00?mod=quote_mds_pos3"
+          "label": "Nasdaq 23/5",
+          "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
         },
         {
-          "label": "StockCurry",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+          "label": "NVIDIA NT 10-Q",
+          "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834"
         }
       ]
     }
@@ -2948,13 +2948,25 @@
     {
       "name": "Investing.com Canada – požadavek na sazby",
       "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
+    },
+    {
+      "name": "Nasdaq 23/5",
+      "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+    },
+    {
+      "name": "NVIDIA NT 10-Q",
+      "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/"
     }
   ],
-  "reportAtUtc": "2026-12-07T01:01:16Z",
+  "reportAtUtc": "2026-12-07T02:01:31Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA accounting risks, uncertainty about returns on AI investment and the risk of Fed tightening ahead of the 9 December FOMC persist. The continuous CME NQ00 contract was at 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; this is futures, not cash NDX or direct verification of Yahoo NQ=F. News coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Nasdaq od 7. 12. 03:00 CET plánuje rozšířenou akciovou seanci 23/5; řádná seance zůstává beze změny. NVIDIA podala 4. 12. oznámení NT 10-Q o opožděném podání kvartálního výkazu; nejistota ohledně AI a Fedu přetrvává. Poslední nezávisle dostupný CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); novější NQ=F z publisheru není nezávisle potvrzen. Kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). Nasdaq plans expanded 23/5 equity trading from 7 December at 03:00 CET; regular trading hours remain unchanged. NVIDIA filed an NT 10-Q notice of late quarterly filing on 4 December; uncertainty surrounding AI and the Fed persists. The latest independently accessible CME NQ00 quote was 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; the publisher's newer NQ=F quote has not been independently confirmed. News coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
