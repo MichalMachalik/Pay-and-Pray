@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T18:03:28.415772Z",
+  "generatedAtUtc": "2026-12-07T18:25:05.344512Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-07T18:02:21.804699Z",
-      "lastAttemptAtUtc": "2026-12-07T18:02:21.681084Z",
+      "lastSuccessAtUtc": "2026-12-07T18:24:58.412103Z",
+      "lastAttemptAtUtc": "2026-12-07T18:24:58.292088Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T18:24:58.423367Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-07T18:02:21.815177Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -36,8 +36,8 @@
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-07T18:25:01.313367Z",
       "lastSuccessAtUtc": "2026-12-05T18:01:57.435062Z",
-      "lastAttemptAtUtc": "2026-12-07T18:02:26.050098Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
@@ -57,7 +57,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-07T18:01:20Z"
+      "lastAttemptAtUtc": "2026-12-07T18:23:00Z"
     },
     "economy": {
       "status": "ok",
