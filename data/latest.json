@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "07. 12. 2026 02:01 CET",
-  "marketStatus": "Cash NDX: uzavřen, poslední závěr 4. 12. 2026 ověřen; nová seance 7. 12. ještě nezačala.",
+  "updatedAtPrague": "07. 12. 2026 03:01 CET",
+  "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance 23/5 nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12. potvrzuje MA50 breadth 48,51 % (49/101); publikovaný breadth nesprávně používá 47,52 % ze sloupce RSI_D > 50. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12., bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Nasdaq od 7. 12. 03:00 CET plánuje rozšířenou akciovou seanci 23/5; řádná seance zůstává beze změny. NVIDIA podala 4. 12. oznámení NT 10-Q o opožděném podání kvartálního výkazu; nejistota ohledně AI a Fedu přetrvává. Poslední nezávisle dostupný CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); novější NQ=F z publisheru není nezávisle potvrzen. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "trump-fed-rate-cut-demand-20261206",
@@ -265,6 +265,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 03:01 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Nasdaq plans 23/5 trading from 7 December at 03:00 CET; NVIDIA filed NT 10-Q on 4 December. WSJ CME NQ00 at 26,973.50 points (+0.13%, 01:29 CET); newer Yahoo NQ=F not independently confirmed. All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Nasdaq 23/5",
+          "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+        },
+        {
+          "label": "NVIDIA NT 10-Q",
+          "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 02:01 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nelze nezávisle načíst.",
@@ -598,30 +622,6 @@
         {
           "label": "StockCurry MA50 breadth",
           "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 11:59 CET",
-      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. znovu ověřeny; NQ není cash NDX. Meta: přibližně 1,536 mil. australských účtů osob mladších 16 let zablokováno (Reuters, 6. 12.); další zásadní novinka s ověřeným původním časem nepotvrzena. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Breadth updater selhává a jeho hodnota 47,52 % odpovídá sloupci RSI_D > 50, nikoli SMA50. Kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překračují časové limity dle statusu z 11:26 CET; RSI a percentil oversold nezávisle nepřepočteny. Zprávy, TOP10, FX a komodity částečně ověřeny. Pages nelze načíst.",
-      "translations": {
-        "summary": {
-          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a NQ 26 937,75 b. (−2,60 %) k 4. 12. znovu ověřeny; NQ není cash NDX. Meta: přibližně 1,536 mil. australských účtů osob mladších 16 let zablokováno (Reuters, 6. 12.); další zásadní novinka s ověřeným původním časem nepotvrzena. Oficiální makro 6/6 a Treasury 3/3 ověřeny. Breadth updater selhává a jeho hodnota 47,52 % odpovídá sloupci RSI_D > 50, nikoli SMA50. Kontroly futures, TOP10, markets, futures-ath, oversold a risk-model překračují časové limity dle statusu z 11:26 CET; RSI a percentil oversold nezávisle nepřepočteny. Zprávy, TOP10, FX a komodity částečně ověřeny. Pages nelze načíst.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth of 48.51% (49/101) and NQ at 26,937.75 points (−2.60%) for 4 December reverified; NQ is not cash NDX. Meta: approximately 1.536 million Australian under-16 accounts blocked (Reuters, 6 December); no additional major story with verified original publication time confirmed. All six official macro and three Treasury references verified. The breadth updater fails and its 47.52% value corresponds to the RSI_D > 50 column, not SMA50. Futures, Top 10, markets, futures-ath, oversold and risk-model checks exceed their time limits according to the 11:26 CET status; RSI and oversold percentile not independently recalculated. News, Top 10, FX and commodities partially verified. Pages cannot be loaded."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry MA50 breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
         }
       ]
     }
@@ -3284,13 +3284,25 @@
     {
       "name": "Investing.com Canada – požadavek na sazby",
       "url": "https://ca.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-4998136"
+    },
+    {
+      "name": "Nasdaq 23/5",
+      "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+    },
+    {
+      "name": "NVIDIA NT 10-Q",
+      "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/"
     }
   ],
-  "reportAtUtc": "2026-12-07T01:01:16Z",
+  "reportAtUtc": "2026-12-07T02:01:31Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Přetrvávají účetní rizika NVIDIA, nejistota návratnosti investic do AI a riziko zpřísnění politiky Fedu před FOMC 9. 12. Kontinuální CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); jde o futures, nikoli cash NDX ani přímé ověření Yahoo NQ=F. Kontrola zpráv je částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). NVIDIA accounting risks, uncertainty about returns on AI investment and the risk of Fed tightening ahead of the 9 December FOMC persist. The continuous CME NQ00 contract was at 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; this is futures, not cash NDX or direct verification of Yahoo NQ=F. News coverage is partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %). Nasdaq od 7. 12. 03:00 CET plánuje rozšířenou akciovou seanci 23/5; řádná seance zůstává beze změny. NVIDIA podala 4. 12. oznámení NT 10-Q o opožděném podání kvartálního výkazu; nejistota ohledně AI a Fedu přetrvává. Poslední nezávisle dostupný CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); novější NQ=F z publisheru není nezávisle potvrzen. Kontrola zpráv je částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59%), and VXN at 30.33 (+14.63%). Nasdaq plans expanded 23/5 equity trading from 7 December at 03:00 CET; regular trading hours remain unchanged. NVIDIA filed an NT 10-Q notice of late quarterly filing on 4 December; uncertainty surrounding AI and the Fed persists. The latest independently accessible CME NQ00 quote was 26,973.50 points (+0.13%, 7 December 01:29 CET) according to WSJ; the publisher's newer NQ=F quote has not been independently confirmed. News coverage is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

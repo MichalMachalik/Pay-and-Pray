@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "07. 12. 2026 03:01 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 48,51 % (49/101) ověřeny. Nasdaq plánuje 23/5 od 7. 12. 03:00 CET; NVIDIA 4. 12. podala NT 10-Q. WSJ CME NQ00 26 973,50 b. (+0,13 %, 01:29 CET); novější Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6, Treasury 3/3 ověřeny; zprávy částečně. Breadth a TOP10 updatery selhávají; RSI, oversold, FX/komodity a futures ATH nezávisle nepotvrzeny. Pages nelze načíst.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December), VXN at 30.33 (+14.63%, 4 December) and MA50 breadth at 48.51% (49/101) verified. Nasdaq plans 23/5 trading from 7 December at 03:00 CET; NVIDIA filed NT 10-Q on 4 December. WSJ CME NQ00 at 26,973.50 points (+0.13%, 01:29 CET); newer Yahoo NQ=F not independently confirmed. All six macro and all three Treasury references verified; news coverage partial. Breadth and TOP10 updaters fail; RSI, oversold, FX/commodities and futures ATH not independently confirmed. Pages could not be loaded."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Nasdaq 23/5",
+          "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+        },
+        {
+          "label": "NVIDIA NT 10-Q",
+          "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834"
+        }
+      ]
+    },
+    {
       "time": "07. 12. 2026 02:01 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101, 4. 12.) ověřeny. CME NQ00 podle WSJ 26 973,50 b. (+0,13 %, 7. 12. 01:29 CET); Yahoo NQ=F nezávisle nepotvrzen. Makro 6/6 a Treasury 3/3 ověřeny, kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, úplné FX/komodity a historické maximum NQ=F nezávisle nepotvrzeny. Pages nelze nezávisle načíst.",
       "translations": {
