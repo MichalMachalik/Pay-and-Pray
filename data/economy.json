@@ -43,9 +43,9 @@
       "period": "2026-Q3",
       "comparison": "y/y",
       "valuePercent": 1.5,
-      "releaseDate": "2026-11-13",
+      "releaseDate": "2026-12-07",
       "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-13112026-ap"
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap"
     },
     {
       "id": "ČR",
@@ -57,5 +57,5 @@
       "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
     }
   ],
-  "checkedAtUtc": "2026-12-07T08:56:53Z"
+  "checkedAtUtc": "2026-12-07T12:17:34Z"
 }
