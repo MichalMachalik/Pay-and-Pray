@@ -80,56 +80,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-sentix-december-20261207",
-      "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-      "publishedAtUtc": "2026-12-07T09:35:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:35",
-      "time": "07. 12. 2026, 10:35",
-      "importanceScore": 74,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-          "en": "Euro area | The December Sentix investor confidence index fell from 2.4 to 0.7 points, below the 1.9-point consensus (Reuters). The current situation index fell to −4.8, expectations dropped 2.0 points to 6.3, and the German index fell 4.0 points to −7.3. The survey of 1,188 investors, including 226 institutional investors, took place on 3–5 December. Relevant to the demand outlook, European equities and ECB rate expectations."
-        }
-      }
-    },
-    {
-      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
-      "publishedAtUtc": "2026-12-07T08:31:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:31",
-      "time": "07. 12. 2026, 09:31",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-      "importanceScore": 75,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
-        }
-      }
-    },
-    {
       "eventKey": "tkms-fy2026-results-guidance-20261207",
       "publishedAtUtc": "2026-12-07T07:49:00Z",
       "publishedAtPrague": "07. 12. 2026, 08:49",
@@ -188,6 +138,81 @@
       }
     },
     {
+      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
+      "publishedAtUtc": "2026-12-07T08:31:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:31",
+      "time": "07. 12. 2026, 09:31",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-sentix-december-20261207",
+      "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
+      "publishedAtUtc": "2026-12-07T09:35:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:35",
+      "time": "07. 12. 2026, 10:35",
+      "importanceScore": 74,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
+          "en": "Euro area | The December Sentix investor confidence index fell from 2.4 to 0.7 points, below the 1.9-point consensus (Reuters). The current situation index fell to −4.8, expectations dropped 2.0 points to 6.3, and the German index fell 4.0 points to −7.3. The survey of 1,188 investors, including 226 institutional investors, took place on 3–5 December. Relevant to the demand outlook, European equities and ECB rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "european-shares-close-renk-vestas-20261207",
+      "title": "Evropské akcie | Reuters zaznamenal závěr STOXX 600 o 0,25 % níže na 654,96 bodu. Vestas propadl o 18,5 % po incidentu s listem turbíny v nizozemském offshore parku Hollandse Kust West; šlo o největší jednodenní pokles od roku 2017. RENK klesl o 6,4 % po snížení doporučení JPMorgan z „overweight“ na „neutral“ kvůli slabšímu dlouhodobému výhledu poptávky po obrněných vozidlech. Genmab ztratil 9,5 % poté, co Genmab a AbbVie upozornily na očekávaný odklad žádosti o rozšířené americké schválení přípravku Epkinly. Evropské technologické akcie odepsaly 0,8 %; Infineon klesl o 3,5 % a STMicroelectronics o 4,9 % při opatrnosti vůči AI akciím a odloženému výkazu NVIDIA. Relevantní pro evropské akciové indexy, průmysl, polovodiče a sentiment vůči AI.",
+      "publishedAtUtc": "2026-12-07T08:25:33Z",
+      "publishedAtPrague": "07. 12. 2026, 09:25:33",
+      "time": "07. 12. 2026, 09:25:33",
+      "importanceScore": 74,
+      "category": "market",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters – evropské akcie",
+          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropské akcie | Reuters zaznamenal závěr STOXX 600 o 0,25 % níže na 654,96 bodu. Vestas propadl o 18,5 % po incidentu s listem turbíny v nizozemském offshore parku Hollandse Kust West; šlo o největší jednodenní pokles od roku 2017. RENK klesl o 6,4 % po snížení doporučení JPMorgan z „overweight“ na „neutral“ kvůli slabšímu dlouhodobému výhledu poptávky po obrněných vozidlech. Genmab ztratil 9,5 % poté, co Genmab a AbbVie upozornily na očekávaný odklad žádosti o rozšířené americké schválení přípravku Epkinly. Evropské technologické akcie odepsaly 0,8 %; Infineon klesl o 3,5 % a STMicroelectronics o 4,9 % při opatrnosti vůči AI akciím a odloženému výkazu NVIDIA. Relevantní pro evropské akciové indexy, průmysl, polovodiče a sentiment vůči AI.",
+          "en": "European equities | Reuters reported that the STOXX 600 closed 0.25% lower at 654.96 points. Vestas plunged 18.5% after a turbine-blade incident at the Hollandse Kust West offshore wind park in the Netherlands, its largest one-day decline since 2017. RENK fell 6.4% after JPMorgan downgraded it from overweight to neutral, citing a weaker long-term outlook for armoured-vehicle demand. Genmab lost 9.5% after Genmab and AbbVie flagged an expected delay in seeking expanded US approval for Epkinly. European technology stocks fell 0.8%; Infineon declined 3.5% and STMicroelectronics 4.9% as investors remained cautious on AI-linked shares and NVIDIA's delayed filing. Relevant to European equity indices, industrials, semiconductors and AI sentiment."
+        }
+      }
+    },
+    {
       "eventKey": "germany-vdma-investment-outlook-20261207",
       "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
       "publishedAtUtc": "2026-12-07T09:18:00Z",
@@ -209,6 +234,64 @@
         "title": {
           "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
           "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
+        }
+      }
+    },
+    {
+      "eventKey": "reuters-nvidia-filing-fed-week-20261207",
+      "publishedAtUtc": "2026-12-07T01:12:00Z",
+      "publishedAtPrague": "07. 12. 2026, 02:12",
+      "time": "07. 12. 2026, 02:12",
+      "source": "Reuters / Investing.com",
+      "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
+      "importanceScore": 66,
+      "category": "markets",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
+          "en": "European markets | Reuters reported on 7 December that EURO STOXX 50 futures fell 0.4% and DAX futures 0.5% during the Asian session, amid uncertainty over NVIDIA’s delayed filing and anticipation of central bank decisions. These are figures from the original report, not current quotes or cash index closes. Relevant to European equities and the global risk premium."
+        }
+      }
+    },
+    {
+      "eventKey": "reuters-oil-supply-demand-20261207",
+      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+      "publishedAtUtc": "2026-12-07T00:55:00Z",
+      "publishedAtPrague": "07. 12. 2026, 01:55",
+      "time": "07. 12. 2026, 01:55",
+      "importanceScore": 66,
+      "category": "energy",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
+        },
+        {
+          "label": "Reuters / Investing.com South Africa",
+          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
         }
       }
     },
@@ -236,31 +319,6 @@
       "publicationTimeVerified": true,
       "euRelevant": true,
       "category": "corporate"
-    },
-    {
-      "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
-      "publishedAtUtc": "2026-12-07T12:59:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:59",
-      "title": "Fresenius Medical Care | Od 30. 11. do 3. 12. odkoupila společnost 1 833 969 vlastních akcií za přibližně 68,54 mil. EUR (součet vykázaných transakcí). První tranše programu oznámeného 26. 5. byla dokončena celkovým odkupem 15 367 102 akcií. Relevantní pro kapitálovou politiku evropského zdravotnického sektoru.",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/fresenius-medical-care-ag-release-of-a-capital-market-information/d9ceae02-8251-41bc-a453-1d7cd6df2318_en",
-      "importanceScore": 60,
-      "time": "07. 12. 2026, 13:59",
-      "source": "EQS",
-      "sourceLinks": [
-        {
-          "label": "EQS – oznámení emitenta",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/fresenius-medical-care-ag-release-of-a-capital-market-information/d9ceae02-8251-41bc-a453-1d7cd6df2318_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Fresenius Medical Care | Od 30. 11. do 3. 12. odkoupila společnost 1 833 969 vlastních akcií za přibližně 68,54 mil. EUR (součet vykázaných transakcí). První tranše programu oznámeného 26. 5. byla dokončena celkovým odkupem 15 367 102 akcií. Relevantní pro kapitálovou politiku evropského zdravotnického sektoru.",
-          "en": "Fresenius Medical Care | From 30 November to 3 December, the company repurchased 1,833,969 of its own shares for approximately EUR 68.54 million (sum of reported transactions). The first tranche of the programme announced on 26 May was completed with a total repurchase of 15,367,102 shares. Relevant to capital policy in the European healthcare sector."
-        }
-      }
     },
     {
       "eventKey": "eu-opening-ai-weakness-20261207",
@@ -292,6 +350,85 @@
       }
     },
     {
+      "eventKey": "reuters-dollar-fed-euro-20261207",
+      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+      "publishedAtUtc": "2026-12-07T01:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 02:02",
+      "time": "07. 12. 2026, 02:02",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
+        }
+      }
+    },
+    {
+      "eventKey": "stabilus-fy2026-final-fy2027-guidance-20261207",
+      "publishedAtUtc": "2026-12-07T06:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:00",
+      "time": "07. 12. 2026, 07:00",
+      "importanceScore": 64,
+      "source": "Stabilus / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/stabilus-se-confirms-preliminary-figures-for-fy2026-and-announces-forecast-for-fy2027/d8a3e5ae-efa3-4662-b0c1-c93fc879242c_en",
+      "sourceLinks": [
+        {
+          "label": "Stabilus / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/stabilus-se-confirms-preliminary-figures-for-fy2026-and-announces-forecast-for-fy2027/d8a3e5ae-efa3-4662-b0c1-c93fc879242c_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Stabilus | Tržby FY2026 klesly o 7,6 % na 1 197,6 mil. EUR, zejména kvůli slabému automobilovému segmentu v Asii a Americe. Upravený EBIT 124,5 mil. EUR (loni 142,6 mil. EUR), marže 10,4 % (11,0 %), čistý zisk 26,4 mil. EUR (24,2 mil. EUR), upravené FCF 99 mil. EUR (119 mil. EUR); čistá zadluženost v poměru k EBITDA 2,72 proti 2,96. Výhled FY2027: tržby 1,1–1,3 mld. EUR, upravená EBIT marže 10–11 %, upravené FCF 80–115 mil. EUR. Navržená dividenda 0,22 EUR na akcii proti 0,35 EUR, podléhá schválení valnou hromadou. Konsenzus neověřen. Relevantní pro evropské dodavatele automobilového průmyslu a výhled poptávky.",
+      "euRelevant": true,
+      "category": "corporate",
+      "translations": {
+        "title": {
+          "cs": "Stabilus | Tržby FY2026 klesly o 7,6 % na 1 197,6 mil. EUR, zejména kvůli slabému automobilovému segmentu v Asii a Americe. Upravený EBIT 124,5 mil. EUR (loni 142,6 mil. EUR), marže 10,4 % (11,0 %), čistý zisk 26,4 mil. EUR (24,2 mil. EUR), upravené FCF 99 mil. EUR (119 mil. EUR); čistá zadluženost v poměru k EBITDA 2,72 proti 2,96. Výhled FY2027: tržby 1,1–1,3 mld. EUR, upravená EBIT marže 10–11 %, upravené FCF 80–115 mil. EUR. Navržená dividenda 0,22 EUR na akcii proti 0,35 EUR, podléhá schválení valnou hromadou. Konsenzus neověřen. Relevantní pro evropské dodavatele automobilového průmyslu a výhled poptávky.",
+          "en": "Stabilus | FY2026 revenue fell 7.6% to EUR 1,197.6 million, mainly due to weak automotive business in Asia and the Americas. Adjusted EBIT was EUR 124.5 million (previous year EUR 142.6 million), margin 10.4% (11.0%), net profit EUR 26.4 million (EUR 24.2 million), adjusted FCF EUR 99 million (EUR 119 million); net debt to EBITDA ratio 2.72 versus 2.96. FY2027 guidance: revenue EUR 1.1–1.3 billion, adjusted EBIT margin 10–11%, adjusted FCF EUR 80–115 million. Proposed dividend EUR 0.22 per share versus EUR 0.35, subject to shareholder approval. Consensus unverified. Relevant to European automotive suppliers and the demand outlook."
+        }
+      }
+    },
+    {
+      "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
+      "publishedAtUtc": "2026-12-07T12:59:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:59",
+      "title": "Fresenius Medical Care | Od 30. 11. do 3. 12. odkoupila společnost 1 833 969 vlastních akcií za přibližně 68,54 mil. EUR (součet vykázaných transakcí). První tranše programu oznámeného 26. 5. byla dokončena celkovým odkupem 15 367 102 akcií. Relevantní pro kapitálovou politiku evropského zdravotnického sektoru.",
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/fresenius-medical-care-ag-release-of-a-capital-market-information/d9ceae02-8251-41bc-a453-1d7cd6df2318_en",
+      "importanceScore": 60,
+      "time": "07. 12. 2026, 13:59",
+      "source": "EQS",
+      "sourceLinks": [
+        {
+          "label": "EQS – oznámení emitenta",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/fresenius-medical-care-ag-release-of-a-capital-market-information/d9ceae02-8251-41bc-a453-1d7cd6df2318_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Fresenius Medical Care | Od 30. 11. do 3. 12. odkoupila společnost 1 833 969 vlastních akcií za přibližně 68,54 mil. EUR (součet vykázaných transakcí). První tranše programu oznámeného 26. 5. byla dokončena celkovým odkupem 15 367 102 akcií. Relevantní pro kapitálovou politiku evropského zdravotnického sektoru.",
+          "en": "Fresenius Medical Care | From 30 November to 3 December, the company repurchased 1,833,969 of its own shares for approximately EUR 68.54 million (sum of reported transactions). The first tranche of the programme announced on 26 May was completed with a total repurchase of 15,367,102 shares. Relevant to capital policy in the European healthcare sector."
+        }
+      }
+    },
+    {
       "eventKey": "mercedes-buyback-20261130-20261204",
       "title": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
       "publishedAtUtc": "2026-12-07T10:30:00Z",
@@ -313,31 +450,6 @@
         "title": {
           "cs": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
           "en": "Mercedes-Benz | The automaker repurchased 935,000 of its own shares on Xetra from 30 November to 4 December for approximately EUR 35.73 million (calculated from reported daily volumes and rounded weighted prices). It repurchased a total of 11,329,690 shares from the programme's start on 1 September through 4 December. Relevant to capital allocation in the European automotive sector."
-        }
-      }
-    },
-    {
-      "eventKey": "sartorius-enquyst-ipp-investment-20261207",
-      "title": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "time": "07. 12. 2026, 12:00",
-      "importanceScore": 58,
-      "category": "corporate",
-      "source": "EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en",
-      "sourceLinks": [
-        {
-          "label": "Sartorius Stedim Biotech / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-          "en": "Sartorius Stedim Biotech | The French biopharmaceutical technology supplier will expand its collaboration with US startup Enquyst Technologies on continuous purification of biological molecules (IPP). It will invest up to USD 13 million in a minority stake and support the technology from development to commercialization, aiming for higher product purity at lower manufacturing costs. Relevant to European biotechnology and the company's product portfolio."
         }
       }
     },
@@ -367,27 +479,77 @@
       }
     },
     {
-      "eventKey": "stabilus-fy2026-final-fy2027-guidance-20261207",
-      "publishedAtUtc": "2026-12-07T06:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:00",
-      "time": "07. 12. 2026, 07:00",
-      "importanceScore": 64,
-      "source": "Stabilus / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/stabilus-se-confirms-preliminary-figures-for-fy2026-and-announces-forecast-for-fy2027/d8a3e5ae-efa3-4662-b0c1-c93fc879242c_en",
+      "eventKey": "sartorius-enquyst-ipp-investment-20261207",
+      "title": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
+      "publishedAtUtc": "2026-12-07T11:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 12:00",
+      "time": "07. 12. 2026, 12:00",
+      "importanceScore": 58,
+      "category": "corporate",
+      "source": "EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en",
       "sourceLinks": [
         {
-          "label": "Stabilus / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/stabilus-se-confirms-preliminary-figures-for-fy2026-and-announces-forecast-for-fy2027/d8a3e5ae-efa3-4662-b0c1-c93fc879242c_en"
+          "label": "Sartorius Stedim Biotech / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Stabilus | Tržby FY2026 klesly o 7,6 % na 1 197,6 mil. EUR, zejména kvůli slabému automobilovému segmentu v Asii a Americe. Upravený EBIT 124,5 mil. EUR (loni 142,6 mil. EUR), marže 10,4 % (11,0 %), čistý zisk 26,4 mil. EUR (24,2 mil. EUR), upravené FCF 99 mil. EUR (119 mil. EUR); čistá zadluženost v poměru k EBITDA 2,72 proti 2,96. Výhled FY2027: tržby 1,1–1,3 mld. EUR, upravená EBIT marže 10–11 %, upravené FCF 80–115 mil. EUR. Navržená dividenda 0,22 EUR na akcii proti 0,35 EUR, podléhá schválení valnou hromadou. Konsenzus neověřen. Relevantní pro evropské dodavatele automobilového průmyslu a výhled poptávky.",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
+          "en": "Sartorius Stedim Biotech | The French biopharmaceutical technology supplier will expand its collaboration with US startup Enquyst Technologies on continuous purification of biological molecules (IPP). It will invest up to USD 13 million in a minority stake and support the technology from development to commercialization, aiming for higher product purity at lower manufacturing costs. Relevant to European biotechnology and the company's product portfolio."
+        }
+      }
+    },
+    {
+      "eventKey": "nordex-deinste-68mw-order-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "time": "07. 12. 2026, 07:30",
+      "importanceScore": 56,
+      "source": "Nordex / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
+      "sourceLinks": [
+        {
+          "label": "Nordex / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
       "euRelevant": true,
       "category": "corporate",
       "translations": {
         "title": {
-          "cs": "Stabilus | Tržby FY2026 klesly o 7,6 % na 1 197,6 mil. EUR, zejména kvůli slabému automobilovému segmentu v Asii a Americe. Upravený EBIT 124,5 mil. EUR (loni 142,6 mil. EUR), marže 10,4 % (11,0 %), čistý zisk 26,4 mil. EUR (24,2 mil. EUR), upravené FCF 99 mil. EUR (119 mil. EUR); čistá zadluženost v poměru k EBITDA 2,72 proti 2,96. Výhled FY2027: tržby 1,1–1,3 mld. EUR, upravená EBIT marže 10–11 %, upravené FCF 80–115 mil. EUR. Navržená dividenda 0,22 EUR na akcii proti 0,35 EUR, podléhá schválení valnou hromadou. Konsenzus neověřen. Relevantní pro evropské dodavatele automobilového průmyslu a výhled poptávky.",
-          "en": "Stabilus | FY2026 revenue fell 7.6% to EUR 1,197.6 million, mainly due to weak automotive business in Asia and the Americas. Adjusted EBIT was EUR 124.5 million (previous year EUR 142.6 million), margin 10.4% (11.0%), net profit EUR 26.4 million (EUR 24.2 million), adjusted FCF EUR 99 million (EUR 119 million); net debt to EBITDA ratio 2.72 versus 2.96. FY2027 guidance: revenue EUR 1.1–1.3 billion, adjusted EBIT margin 10–11%, adjusted FCF EUR 80–115 million. Proposed dividend EUR 0.22 per share versus EUR 0.35, subject to shareholder approval. Consensus unverified. Relevant to European automotive suppliers and the demand outlook."
+          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
+          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
+        }
+      }
+    },
+    {
+      "eventKey": "hypoport-baufinex-restructuring-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "importanceScore": 55,
+      "category": "corporate",
+      "source": "Hypoport / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
+      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+      "time": "07. 12. 2026, 07:30",
+      "sourceLinks": [
+        {
+          "label": "Hypoport / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
         }
       }
     },
@@ -492,168 +654,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "reuters-nvidia-filing-fed-week-20261207",
-      "publishedAtUtc": "2026-12-07T01:12:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:12",
-      "time": "07. 12. 2026, 02:12",
-      "source": "Reuters / Investing.com",
-      "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
-      "importanceScore": 66,
-      "category": "markets",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
-          "en": "European markets | Reuters reported on 7 December that EURO STOXX 50 futures fell 0.4% and DAX futures 0.5% during the Asian session, amid uncertainty over NVIDIA’s delayed filing and anticipation of central bank decisions. These are figures from the original report, not current quotes or cash index closes. Relevant to European equities and the global risk premium."
-        }
-      }
-    },
-    {
-      "eventKey": "reuters-oil-supply-demand-20261207",
-      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-      "publishedAtUtc": "2026-12-07T00:55:00Z",
-      "publishedAtPrague": "07. 12. 2026, 01:55",
-      "time": "07. 12. 2026, 01:55",
-      "importanceScore": 66,
-      "category": "energy",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
-        },
-        {
-          "label": "Reuters / Investing.com South Africa",
-          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
-        }
-      }
-    },
-    {
-      "eventKey": "reuters-dollar-fed-euro-20261207",
-      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-      "publishedAtUtc": "2026-12-07T01:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:02",
-      "time": "07. 12. 2026, 02:02",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
-        }
-      }
-    },
-    {
-      "eventKey": "nordex-deinste-68mw-order-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "time": "07. 12. 2026, 07:30",
-      "importanceScore": 56,
-      "source": "Nordex / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
-      "sourceLinks": [
-        {
-          "label": "Nordex / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-      "euRelevant": true,
-      "category": "corporate",
-      "translations": {
-        "title": {
-          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
-        }
-      }
-    },
-    {
-      "eventKey": "flatexdegiro-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T16:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 17:02",
-      "time": "07. 12. 2026, 17:02",
-      "source": "EQS",
-      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
-      "sourceLinks": [
-        {
-          "label": "EQS (TradingView)",
-          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
-        }
-      }
-    },
-    {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "triton-tsm-iii-final-close-20261207",
       "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
       "publishedAtUtc": "2026-12-07T08:02:00Z",
@@ -675,31 +675,6 @@
         "title": {
           "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
           "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
-        }
-      }
-    },
-    {
-      "eventKey": "hypoport-baufinex-restructuring-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "importanceScore": 55,
-      "category": "corporate",
-      "source": "Hypoport / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
-      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-      "time": "07. 12. 2026, 07:30",
-      "sourceLinks": [
-        {
-          "label": "Hypoport / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
         }
       }
     },
@@ -754,6 +729,31 @@
       "euRelevant": true
     },
     {
+      "eventKey": "scout24-buyback-20261130-20261204",
+      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+      "publishedAtUtc": "2026-12-07T12:08:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:08",
+      "importanceScore": 49,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
+      "translations": {
+        "title": {
+          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
+        }
+      },
+      "time": "07. 12. 2026, 13:08",
+      "category": "corporate",
+      "source": "EQS News",
+      "sourceLinks": [
+        {
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "netcompany-buyback-20261130-20261204",
       "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
       "translations": {
@@ -802,9 +802,34 @@
           "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
         }
       }
+    },
+    {
+      "eventKey": "flatexdegiro-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T16:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 17:02",
+      "time": "07. 12. 2026, 17:02",
+      "source": "EQS",
+      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
+      "sourceLinks": [
+        {
+          "label": "EQS (TradingView)",
+          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+      "importanceScore": 45,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T21:59:04Z"
+  "lastAttemptAtUtc": "2026-12-07T22:20:39Z"
 }
