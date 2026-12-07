@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "07. 12. 2026 12:57 CET",
+  "updatedAtPrague": "07. 12. 2026 13:57 CET",
   "marketStatus": "Cash NDX: uzavřen, závěr 4. 12. 2026 ověřen; rozšířená akciová seance nenahrazuje řádnou seanci cash indexu.",
   "ndx": {
     "value": 26895.39,
@@ -17,8 +17,37 @@
     "trend": "→",
     "reason": "StockCurry k 4. 12.: MA50 breadth 48,51 % (49/101), nikoli 47,52 % ze sloupce RSI_D > 50; publikovaný updater selhává. RSI14 45,19 a NDX 6,30 % pod MA50 z oversold.json k 4. 12. bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen Investing.com."
   },
-  "driver": "CME NQ00 podle WSJ v 12:19 CET 26 803,75 b. (−0,50 % proti settlementu 4. 12.); MU −3,86 % (12:40 CET) a NVDA −3,48 % (12:55 CET) v premarketu. Přetrvávají obavy o AI investice před odloženým výkazem NVIDIA a rozhodnutím Fedu. Kontrola zpráv Nasdaq a EU částečná.",
+  "driver": "CME NQ00 podle WSJ v 13:28 CET 26 688,75 b. (−0,92 % proti settlementu 4. 12.); další tlak na čipy a Tesla po ukončení jednání o fúzi se SpaceX. Přetrvává nejistota před výkazem NVIDIA a FOMC. Kontrola zpráv Nasdaq a EU částečná.",
   "news": [
+    {
+      "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
+      "publishedAtUtc": "2026-12-07T12:38:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:38",
+      "time": "07. 12. 2026, 13:38",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters – reakce analytiků",
+          "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
+      "importanceScore": 88,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
+          "en": "Tesla / SpaceX | At 13:38 CET Reuters published analyst reactions to the termination of merger talks. The companies failed to agree on terms including valuation; at the previous close Tesla was valued at USD 1.62 trillion and SpaceX at USD 1.79 trillion. The potential combination of Tesla's energy, robotics and manufacturing operations with Starlink, space operations and xAI will not proceed under the terms discussed. A D.A. Davidson analyst allowed for the possibility of a negotiating tactic, not a confirmed resumption of talks. Relevant to TSLA and SPCX valuations and expectations of AI synergies."
+        }
+      }
+    },
     {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
       "publishedAtUtc": "2026-12-07T01:12:00Z",
@@ -205,53 +234,23 @@
           "en": "Fed | On 6 December, US President Donald Trump called for a substantial rate cut, blaming high financing costs for weakness in the housing market and rising government debt-service costs. According to Investing.com, markets and economists instead largely expect a 25 bp increase to 4.00–4.25% at the 9 December FOMC meeting. These are a political demand and expectations, not a Fed decision; the article cites October PCE inflation of 3.8% and a November employment decline of 6,000. Relevant to monetary-policy independence, discount rates and NDX valuations."
         }
       }
-    },
-    {
-      "eventKey": "bitcoin-rebound-investing-20261206-1230",
-      "title": "Bitcoin | Podle Investing.com dosáhl bitcoin 6. 12. ve 13:30 CET ceny 45 707,20 USD, podle metodiky poskytovatele +10,44 % za den, ale −23,08 % za posledních sedm dní. Jde o časově omezenou kotaci, nikoli aktuální cenu. Odraz po prudkém výprodeji je relevantní pro hodnotu bitcoinových aktiv společnosti Strategy (MSTR, člen NDX) a ochotu investorů nést riziko; dopad na pondělní kurz akcií není potvrzen.",
-      "publishedAtUtc": "2026-12-06T12:31:00Z",
-      "publishedAtPrague": "06. 12. 2026, 13:31",
-      "time": "06. 12. 2026, 13:31",
-      "importanceScore": 60,
-      "category": "market",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
-        },
-        {
-          "label": "Nasdaq – členství MSTR",
-          "url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Bitcoin | Podle Investing.com dosáhl bitcoin 6. 12. ve 13:30 CET ceny 45 707,20 USD, podle metodiky poskytovatele +10,44 % za den, ale −23,08 % za posledních sedm dní. Jde o časově omezenou kotaci, nikoli aktuální cenu. Odraz po prudkém výprodeji je relevantní pro hodnotu bitcoinových aktiv společnosti Strategy (MSTR, člen NDX) a ochotu investorů nést riziko; dopad na pondělní kurz akcií není potvrzen.",
-          "en": "Bitcoin | According to Investing.com, Bitcoin reached USD 45,707.20 at 13:30 CET on 6 December, up 10.44% on the day under the provider’s methodology but down 23.08% over the previous seven days. This is a time-specific quote, not the current price. The rebound after a sharp sell-off is relevant to the value of the Bitcoin holdings of Strategy (MSTR, an NDX constituent) and investor risk appetite; the impact on Monday’s share price is unconfirmed."
-        }
-      }
     }
   ],
   "leaders": [
     {
-      "ticker": "MU",
-      "changePercent": -3.86,
-      "impact": "Premarket 7. 12. 12:40 CET (WSJ), proti závěru 4. 12.",
-      "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
+      "ticker": "TSLA",
+      "changePercent": -7.6,
+      "impact": "Premarket 7. 12. 13:28 CET (WSJ), proti závěru 4. 12.",
+      "sourceUrl": "https://www.wsj.com/market-data/stock/tsla"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -3.48,
-      "impact": "Premarket 7. 12. 12:55 CET (WSJ), proti závěru 4. 12.",
+      "changePercent": -5.11,
+      "impact": "Premarket 7. 12. 13:29 CET (WSJ), proti závěru 4. 12.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (13. 11.; dnešní revize zatím nedostupná), ČR +1,7 %.",
+  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -284,6 +283,30 @@
     }
   },
   "archive": [
+    {
+      "time": "07. 12. 2026 13:57 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), CME NQ00 26 688,75 b. (−0,92 %, 13:28 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6; Eurostat potvrdil HDP EU +1,5 % y/y ve Q3. Kontrola zpráv částečná, původní přesný čas zprávy o změně pravidel fúzí EU nezjištěn. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), CME NQ00 26 688,75 b. (−0,92 %, 13:28 CET) ověřeny. Tesla a SpaceX ukončily jednání o fúzi. VXN 30,33 a MA50 breadth 48,51 % (49/101) ověřeny k 4. 12. Treasury 3/3, makro 6/6; Eurostat potvrdil HDP EU +1,5 % y/y ve Q3. Kontrola zpráv částečná, původní přesný čas zprávy o změně pravidel fúzí EU nezjištěn. Updatery breadth a TOP10 selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
+          "en": "Cash NDX at 26,895.39 points (−2.59%, 4 December close) and CME NQ00 at 26,688.75 points (−0.92%, 13:28 CET) verified. Tesla and SpaceX terminated merger talks. VXN 30.33 and MA50 breadth 48.51% (49/101) verified as of 4 December. Treasury 3/3, macro 6/6; Eurostat confirmed EU Q3 GDP growth of 1.5% y/y. Partial news coverage; exact original publication time of the EU merger rules news not established. Breadth and TOP10 updaters fail; RSI, oversold, Yahoo NQ=F, futures ATH and full FX/commodities not independently confirmed. Pages could not be verified."
+        }
+      },
+      "sourceLinks": [
+        {
+          "label": "WSJ NQ00",
+          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
+        },
+        {
+          "label": "Reuters – reakce analytiků",
+          "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/"
+        },
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap"
+        }
+      ]
+    },
     {
       "time": "07. 12. 2026 12:57 CET",
       "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) ověřen; CME NQ00 26 803,75 b. (−0,50 %, 12:19 CET, WSJ). VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. Evropská komise 7. 12. přijala nové pokyny pro posuzování fúzí, použitelné od 1. 1. 2027; přesný původní čas zprávy nepotvrzen, proto nezařazena do časového poolu. Treasury 3/3, makro 5/6; revize HDP EU nedostupná. Kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze ověřit.",
@@ -617,30 +640,6 @@
         {
           "label": "Investing.com VXN",
           "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        }
-      ]
-    },
-    {
-      "time": "06. 12. 2026 22:57 CET",
-      "summary": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a poslední NQ=F 26 937,75 (−2,60 %, 4. 12. 22:59 CET) ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové vyjádření k NVIDIA a požadavek prezidenta USA na snížení sazeb; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
-      "translations": {
-        "summary": {
-          "cs": "NDX cash 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), MA50 breadth 48,51 % (49/101) a poslední NQ=F 26 937,75 (−2,60 %, 4. 12. 22:59 CET) ověřeny; makro 6/6 a Treasury 3/3 ověřeny. Nové vyjádření k NVIDIA a požadavek prezidenta USA na snížení sazeb; kontrola zpráv částečná. Breadth a TOP10 updatery selhávají; RSI, oversold, futures ATH a úplné FX/komodity a TOP10 nezávisle nepotvrzeny. Pages nedostupné pro ověření.",
-          "en": "Cash NDX at 26,895.39 points (−2.59%), VXN at 30.33 (+14.63%), MA50 breadth at 48.51% (49/101) and the last NQ=F quote at 26,937.75 (−2.60%, 4 December at 22:59 CET) verified; all six macro and all three Treasury references verified. New remarks concerning NVIDIA and the US President's demand for rate cuts; news coverage is partial. Breadth and TOP10 updaters are failing; RSI, oversold, futures ATH and complete FX/commodities and TOP10 not independently confirmed. Pages unavailable for verification."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Investing.com NVIDIA",
-          "url": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
-        },
-        {
-          "label": "Investing.com Fed",
-          "url": "https://ph.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-2738143"
         }
       ]
     }
@@ -3369,15 +3368,15 @@
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
     }
   ],
-  "reportAtUtc": "2026-12-07T11:57:04Z",
+  "reportAtUtc": "2026-12-07T12:57:04Z",
   "translations": {
     "driver": {
-      "cs": "CME NQ00 podle WSJ v 12:19 CET 26 803,75 b. (−0,50 % proti settlementu 4. 12.); MU −3,86 % (12:40 CET) a NVDA −3,48 % (12:55 CET) v premarketu. Přetrvávají obavy o AI investice před odloženým výkazem NVIDIA a rozhodnutím Fedu. Kontrola zpráv Nasdaq a EU částečná.",
-      "en": "WSJ reported CME NQ00 at 26,803.75 points at 12:19 CET (−0.50% versus 4 December settlement); MU −3.86% (12:40 CET) and NVDA −3.48% (12:55 CET) in premarket trading. Concerns about AI investment persist ahead of NVIDIA's delayed filing and the Fed decision. Nasdaq and EU news coverage is partial."
+      "cs": "CME NQ00 podle WSJ v 13:28 CET 26 688,75 b. (−0,92 % proti settlementu 4. 12.); další tlak na čipy a Tesla po ukončení jednání o fúzi se SpaceX. Přetrvává nejistota před výkazem NVIDIA a FOMC. Kontrola zpráv Nasdaq a EU částečná.",
+      "en": "WSJ reported CME NQ00 at 26,688.75 points at 13:28 CET (−0.92% versus 4 December settlement); renewed pressure on chips and Tesla after merger talks with SpaceX ended. Uncertainty persists ahead of NVIDIA's filing and the FOMC. Nasdaq and EU news coverage is partial."
     },
     "macro": {
-      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (13. 11.; dnešní revize zatím nedostupná), ČR +1,7 %.",
-      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED; common date for 2Y/10Y/30Y is 3 December). Fed 3.75–4.00%, ECB 2.50%, CNB 4.00%; Q3 2026 real GDP y/y: US +2.3%, EU +1.5% (13 November; today’s revision not yet accessible), Czechia +1.7%."
+      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",
+      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED; common date for 2Y/10Y/30Y is 3 December). Fed 3.75–4.00%, ECB 2.50%, CNB 4.00%; Q3 2026 real GDP y/y: US +2.3%, EU +1.5% (Eurostat revision on 7 December, unchanged), Czechia +1.7%."
     }
   }
 }
