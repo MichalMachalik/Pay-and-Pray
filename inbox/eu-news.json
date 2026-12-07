@@ -5,6 +5,64 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "reuters-nvidia-filing-fed-week-20261207",
+      "publishedAtUtc": "2026-12-07T01:12:00Z",
+      "publishedAtPrague": "07. 12. 2026, 02:12",
+      "time": "07. 12. 2026, 02:12",
+      "source": "Reuters / Investing.com",
+      "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
+      "importanceScore": 66,
+      "category": "markets",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
+          "en": "European markets | Reuters reported on 7 December that EURO STOXX 50 futures fell 0.4% and DAX futures 0.5% during the Asian session, amid uncertainty over NVIDIA’s delayed filing and anticipation of central bank decisions. These are figures from the original report, not current quotes or cash index closes. Relevant to European equities and the global risk premium."
+        }
+      }
+    },
+    {
+      "eventKey": "reuters-oil-supply-demand-20261207",
+      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+      "publishedAtUtc": "2026-12-07T00:55:00Z",
+      "publishedAtPrague": "07. 12. 2026, 01:55",
+      "time": "07. 12. 2026, 01:55",
+      "importanceScore": 66,
+      "category": "energy",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
+        },
+        {
+          "label": "Reuters / Investing.com South Africa",
+          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
+          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-moulin-december-rate-hike-20261206",
       "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
       "publishedAtUtc": "2026-12-06T19:46:00Z",
@@ -34,35 +92,6 @@
         "title": {
           "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
           "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
-        }
-      }
-    },
-    {
-      "eventKey": "reuters-nvidia-filing-fed-week-20261207",
-      "publishedAtUtc": "2026-12-07T01:12:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:12",
-      "time": "07. 12. 2026, 02:12",
-      "source": "Reuters / Investing.com",
-      "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4998275"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
-      "importanceScore": 66,
-      "category": "markets",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské trhy | Reuters 7. 12. informuje o poklesu futures EURO STOXX 50 o 0,4 % a DAX o 0,5 % v průběhu asijské seance, při nejistotě kolem odloženého výkazu NVIDIA a očekávání rozhodnutí centrálních bank. Jde o hodnoty z původní zprávy, nikoli aktuální kotace ani závěry cash indexů. Relevantní pro evropské akcie a globální rizikovou prémii.",
-          "en": "European markets | Reuters reported on 7 December that EURO STOXX 50 futures fell 0.4% and DAX futures 0.5% during the Asian session, amid uncertainty over NVIDIA’s delayed filing and anticipation of central bank decisions. These are figures from the original report, not current quotes or cash index closes. Relevant to European equities and the global risk premium."
         }
       }
     },
@@ -123,5 +152,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T05:59:16Z"
+  "lastAttemptAtUtc": "2026-12-07T06:16:01Z"
 }
