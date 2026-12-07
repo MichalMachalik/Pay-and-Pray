@@ -30,6 +30,31 @@
       }
     },
     {
+      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
+      "publishedAtUtc": "2026-12-07T08:31:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:31",
+      "time": "07. 12. 2026, 09:31",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
+        }
+      }
+    },
+    {
       "eventKey": "tkms-fy2026-results-guidance-20261207",
       "publishedAtUtc": "2026-12-07T07:49:00Z",
       "publishedAtPrague": "07. 12. 2026, 08:49",
@@ -55,31 +80,6 @@
         "title": {
           "cs": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
           "en": "TKMS | According to Investing.com, the German naval equipment manufacturer increased FY2025/26 revenue by 24% to EUR 2.7 billion and adjusted EBIT by 35% to EUR 176 million; the margin rose from 6.0% to 6.5%. New orders reached EUR 9 billion (book-to-bill 3.3) and backlog increased 35% to EUR 24.6 billion. The company proposes a dividend of EUR 0.70 per share and expects FY2026/27 sales growth of 2–5% and an adjusted operating margin above 7%, earlier than planned. Relevant to the European defence industry and TKMS valuation."
-        }
-      }
-    },
-    {
-      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
-      "publishedAtUtc": "2026-12-07T08:31:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:31",
-      "time": "07. 12. 2026, 09:31",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-      "importanceScore": 75,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
         }
       }
     },
@@ -134,6 +134,31 @@
         "title": {
           "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
           "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
+        }
+      }
+    },
+    {
+      "eventKey": "sartorius-enquyst-ipp-investment-20261207",
+      "title": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
+      "publishedAtUtc": "2026-12-07T11:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 12:00",
+      "time": "07. 12. 2026, 12:00",
+      "importanceScore": 58,
+      "category": "corporate",
+      "source": "EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en",
+      "sourceLinks": [
+        {
+          "label": "Sartorius Stedim Biotech / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
+          "en": "Sartorius Stedim Biotech | The French biopharmaceutical technology supplier will expand its collaboration with US startup Enquyst Technologies on continuous purification of biological molecules (IPP). It will invest up to USD 13 million in a minority stake and support the technology from development to commercialization, aiming for higher product purity at lower manufacturing costs. Relevant to European biotechnology and the company's product portfolio."
         }
       }
     },
@@ -217,35 +242,127 @@
       }
     },
     {
-      "eventKey": "ecb-moulin-december-rate-hike-20261206",
-      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-      "publishedAtUtc": "2026-12-06T19:46:00Z",
-      "publishedAtPrague": "06. 12. 2026, 20:46",
-      "time": "06. 12. 2026, 20:46",
-      "importanceScore": 79,
-      "category": "macro",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+      "eventKey": "triton-tsm-iii-final-close-20261207",
+      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+      "publishedAtUtc": "2026-12-07T08:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:02",
+      "time": "07. 12. 2026, 09:02",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Triton Partners / EQS",
+      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
       "sourceLinks": [
         {
-          "label": "Investing.com US",
-          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
-        },
-        {
-          "label": "Investing.com UK (regional edition, two minutes later)",
-          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
+          "label": "Triton Partners / EQS via TradingView",
+          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
         }
       ],
       "euRelevant": true,
       "publicationTimeVerified": true,
       "translations": {
         "title": {
-          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
-          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
+          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
+        }
+      }
+    },
+    {
+      "eventKey": "ericsson-buyback-20261130-20261204",
+      "title": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
+      "publishedAtUtc": "2026-12-07T07:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 08:30",
+      "time": "07. 12. 2026, 08:30",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Ericsson / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html",
+      "sourceLinks": [
+        {
+          "label": "Ericsson / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
+          "en": "Ericsson | From 30 November to 4 December, the Swedish telecommunications equipment maker repurchased 500,000 of its own Class B shares for SEK 53,374,390 at an average price of SEK 106.7488. This is part of a programme of up to SEK 15 billion running until 31 March 2027 at the latest. The board intends to propose at the 2027 annual general meeting that the repurchased shares be cancelled, except those used for share-based incentive programmes. Following the transactions, the company holds 133,490,937 of its own Class B shares. Relevant to capital allocation in the European telecommunications sector."
+        }
+      }
+    },
+    {
+      "eventKey": "exor-buyback-20261130-20261204",
+      "title": "Exor | Investiční holding od 30. 11. do 4. 12. odkoupil 119 829 vlastních akcií na Euronext Amsterdam a 120 176 na CBOE DXE, celkem 240 005 akcií za 17 848 483,70 EUR bez poplatků. V rámci druhé tranše programu do 125 mil. EUR dosud vynaložil přibližně 107 mil. EUR na 1 475 675 akcií. K 7. 12. držel 8 235 345 vlastních kmenových akcií (3,96 % vydaného kmenového kapitálu). Relevantní pro kapitálovou politiku evropského investičního holdingu.",
+      "translations": {
+        "title": {
+          "cs": "Exor | Investiční holding od 30. 11. do 4. 12. odkoupil 119 829 vlastních akcií na Euronext Amsterdam a 120 176 na CBOE DXE, celkem 240 005 akcií za 17 848 483,70 EUR bez poplatků. V rámci druhé tranše programu do 125 mil. EUR dosud vynaložil přibližně 107 mil. EUR na 1 475 675 akcií. K 7. 12. držel 8 235 345 vlastních kmenových akcií (3,96 % vydaného kmenového kapitálu). Relevantní pro kapitálovou politiku evropského investičního holdingu.",
+          "en": "Exor | From 30 November to 4 December, the investment holding company repurchased 119,829 own shares on Euronext Amsterdam and 120,176 on CBOE DXE, totaling 240,005 shares for EUR 17,848,483.70 excluding fees. Under the second tranche of the program of up to EUR 125 million, it has spent approximately EUR 107 million on 1,475,675 shares to date. As of 7 December it held 8,235,345 ordinary treasury shares (3.96% of issued ordinary share capital). Relevant to the capital allocation of the European investment holding company."
+        }
+      },
+      "publishedAtUtc": "2026-12-07T07:29:00Z",
+      "publishedAtPrague": "07. 12. 2026, 08:29",
+      "time": "07. 12. 2026, 08:29",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Exor / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416042/0/en/exor-press-release-periodic-report-on-the-buyback-program.html",
+      "sourceLinks": [
+        {
+          "label": "Exor / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416042/0/en/exor-press-release-periodic-report-on-the-buyback-program.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "nordex-deinste-68mw-order-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "time": "07. 12. 2026, 07:30",
+      "importanceScore": 56,
+      "source": "Nordex / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
+      "sourceLinks": [
+        {
+          "label": "Nordex / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
+      "euRelevant": true,
+      "category": "corporate",
+      "translations": {
+        "title": {
+          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
+          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
+        }
+      }
+    },
+    {
+      "eventKey": "hypoport-baufinex-restructuring-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "importanceScore": 55,
+      "category": "corporate",
+      "source": "Hypoport / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
+      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+      "time": "07. 12. 2026, 07:30",
+      "sourceLinks": [
+        {
+          "label": "Hypoport / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
         }
       }
     },
@@ -337,102 +454,35 @@
       }
     },
     {
-      "eventKey": "nordex-deinste-68mw-order-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "time": "07. 12. 2026, 07:30",
-      "importanceScore": 56,
-      "source": "Nordex / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en",
+      "eventKey": "ecb-moulin-december-rate-hike-20261206",
+      "title": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+      "publishedAtUtc": "2026-12-06T19:46:00Z",
+      "publishedAtPrague": "06. 12. 2026, 20:46",
+      "time": "06. 12. 2026, 20:46",
+      "importanceScore": 79,
+      "category": "macro",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
       "sourceLinks": [
         {
-          "label": "Nordex / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/68-mw-for-repowering-in-lower-saxony-germany-nordex-group-receives-order-for-ten-n175-6-x-turbines/9fccb5ae-b173-4644-a1f8-95def04ba502_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-      "euRelevant": true,
-      "category": "corporate",
-      "translations": {
-        "title": {
-          "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
-          "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
-        }
-      }
-    },
-    {
-      "eventKey": "hypoport-baufinex-restructuring-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "importanceScore": 55,
-      "category": "corporate",
-      "source": "Hypoport / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
-      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-      "time": "07. 12. 2026, 07:30",
-      "sourceLinks": [
+          "label": "Investing.com US",
+          "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
+        },
         {
-          "label": "Hypoport / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
-        }
-      }
-    },
-    {
-      "eventKey": "triton-tsm-iii-final-close-20261207",
-      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-      "publishedAtUtc": "2026-12-07T08:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:02",
-      "time": "07. 12. 2026, 09:02",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Triton Partners / EQS",
-      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
-      "sourceLinks": [
+          "label": "Investing.com UK (regional edition, two minutes later)",
+          "url": "https://uk.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5021241"
+        },
         {
-          "label": "Triton Partners / EQS via TradingView",
-          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/us/ecb-will-likely-need-hike-rates-upcoming-meeting-says-moulin-2026-12-06/"
         }
       ],
       "euRelevant": true,
       "publicationTimeVerified": true,
       "translations": {
         "title": {
-          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
-        }
-      }
-    },
-    {
-      "eventKey": "ericsson-buyback-20261130-20261204",
-      "title": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
-      "publishedAtUtc": "2026-12-07T07:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 08:30",
-      "time": "07. 12. 2026, 08:30",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Ericsson / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html",
-      "sourceLinks": [
-        {
-          "label": "Ericsson / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
-          "en": "Ericsson | From 30 November to 4 December, the Swedish telecommunications equipment maker repurchased 500,000 of its own Class B shares for SEK 53,374,390 at an average price of SEK 106.7488. This is part of a programme of up to SEK 15 billion running until 31 March 2027 at the latest. The board intends to propose at the 2027 annual general meeting that the repurchased shares be cancelled, except those used for share-based incentive programmes. Following the transactions, the company holds 133,490,937 of its own Class B shares. Relevant to capital allocation in the European telecommunications sector."
+          "cs": "ECB | Člen Rady guvernérů ECB a guvernér Banque de France Emmanuel Moulin 6. 12. uvedl, že další zvýšení sazeb v prosinci bude pravděpodobně nutné, avšak reakce má zůstat umírněná a závislá na datech. Inflace eurozóny podle něj dosahuje 3,7 % oproti cíli 2 %. Podle Investing.com investoři očekávají zvýšení depozitní sazby z aktuálních 2,50 % na jednání 17. 12. a připouštějí další zpřísnění do poloviny roku 2027. Moulin upozornil, že pokles cen ropy a normalizace situace na Blízkém východě mohou inflaci rychle snížit. Nejde o přijaté rozhodnutí ECB; relevantní pro výnosy dluhopisů, financování a ocenění evropských akcií.",
+          "en": "ECB | On 6 December, ECB Governing Council member and Banque de France Governor Emmanuel Moulin said another rate increase in December would probably be necessary, but the response should remain measured and data-dependent. He put euro-area inflation at 3.7% against the 2% target. According to Investing.com, investors expect an increase in the deposit rate from its current 2.50% at the 17 December meeting and allow for further tightening by mid-2027. Moulin noted that falling oil prices and a normalization of conditions in the Middle East could quickly reduce inflation. This is not an adopted ECB decision; relevant to bond yields, financing and European equity valuations."
         }
       }
     },
@@ -464,34 +514,9 @@
           "en": "Ukraine / IMF | According to Investing.com, Ukraine and the IMF reached a staff-level agreement on the second and third reviews of the four-year USD 8.1 billion EFF programme. A possible USD 1.6 billion disbursement would raise total payouts to USD 3.9 billion; it requires IMF Executive Board approval and adequate donor financing assurances. The IMF estimates funding gaps of USD 32–34 billion in 2027 and USD 17 billion in 2028. According to the article, the EU is considering a further EUR 45 billion in financial assistance for 2027. This is not an approved disbursement; relevant to EU budget commitments and European security financing."
         }
       }
-    },
-    {
-      "eventKey": "sartorius-enquyst-ipp-investment-20261207",
-      "title": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "time": "07. 12. 2026, 12:00",
-      "importanceScore": 58,
-      "category": "corporate",
-      "source": "EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en",
-      "sourceLinks": [
-        {
-          "label": "Sartorius Stedim Biotech / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-          "en": "Sartorius Stedim Biotech | The French biopharmaceutical technology supplier will expand its collaboration with US startup Enquyst Technologies on continuous purification of biological molecules (IPP). It will invest up to USD 13 million in a minority stake and support the technology from development to commercialization, aiming for higher product purity at lower manufacturing costs. Relevant to European biotechnology and the company's product portfolio."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T13:17:40Z"
+  "lastAttemptAtUtc": "2026-12-07T13:58:12Z"
 }
