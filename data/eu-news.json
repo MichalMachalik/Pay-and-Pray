@@ -96,35 +96,6 @@
       }
     },
     {
-      "eventKey": "reuters-dollar-fed-euro-20261207",
-      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-      "publishedAtUtc": "2026-12-07T01:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:02",
-      "time": "07. 12. 2026, 02:02",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
-        }
-      }
-    },
-    {
       "eventKey": "reuters-oil-supply-demand-20261207",
       "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
       "publishedAtUtc": "2026-12-07T00:55:00Z",
@@ -150,6 +121,35 @@
         "title": {
           "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
           "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
+        }
+      }
+    },
+    {
+      "eventKey": "reuters-dollar-fed-euro-20261207",
+      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+      "publishedAtUtc": "2026-12-07T01:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 02:02",
+      "time": "07. 12. 2026, 02:02",
+      "importanceScore": 65,
+      "category": "macro",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
+          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
         }
       }
     },
@@ -181,34 +181,9 @@
           "en": "Ukraine / IMF | According to Investing.com, Ukraine and the IMF reached a staff-level agreement on the second and third reviews of the four-year USD 8.1 billion EFF programme. A possible USD 1.6 billion disbursement would raise total payouts to USD 3.9 billion; it requires IMF Executive Board approval and adequate donor financing assurances. The IMF estimates funding gaps of USD 32–34 billion in 2027 and USD 17 billion in 2028. According to the article, the EU is considering a further EUR 45 billion in financial assistance for 2027. This is not an approved disbursement; relevant to EU budget commitments and European security financing."
         }
       }
-    },
-    {
-      "eventKey": "eu-budget-france-italy-lepen-meloni-20261206",
-      "title": "Rozpočet EU | Podle Reuters se 6. 12. v Římě sešly italská premiérka Giorgia Meloni a francouzská politička Marine Le Pen. Le Pen prosazuje snížení francouzského příspěvku do rozpočtu EU o 60 % během pěti let a odklad dohody o novém sedmiletém rozpočtu až po francouzských prezidentských volbách. Podle analytika Lorenza Biondiho by to mohlo zkomplikovat snahu Itálie zachovat kohezní fondy a stabilní vlastní příspěvek. Jde o politický návrh, nikoli schválené rozpočtové opatření; relevantní pro budoucí financování EU a veřejné investice.",
-      "publishedAtUtc": "2026-12-06T08:09:00Z",
-      "publishedAtPrague": "06. 12. 2026, 09:09",
-      "time": "06. 12. 2026, 09:09",
-      "importanceScore": 58,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/meloni-and-le-pen-seek-to-mend-ties-as-europes-right-eyes-electoral-gains-5069541",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/meloni-and-le-pen-seek-to-mend-ties-as-europes-right-eyes-electoral-gains-5069541"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Rozpočet EU | Podle Reuters se 6. 12. v Římě sešly italská premiérka Giorgia Meloni a francouzská politička Marine Le Pen. Le Pen prosazuje snížení francouzského příspěvku do rozpočtu EU o 60 % během pěti let a odklad dohody o novém sedmiletém rozpočtu až po francouzských prezidentských volbách. Podle analytika Lorenza Biondiho by to mohlo zkomplikovat snahu Itálie zachovat kohezní fondy a stabilní vlastní příspěvek. Jde o politický návrh, nikoli schválené rozpočtové opatření; relevantní pro budoucí financování EU a veřejné investice.",
-          "en": "EU budget | According to Reuters, Italian Prime Minister Giorgia Meloni and French politician Marine Le Pen met in Rome on 6 December. Le Pen advocates cutting France’s contribution to the EU budget by 60% over five years and postponing agreement on the new seven-year budget until after the French presidential election. Analyst Lorenzo Biondi said this could complicate Italy’s efforts to preserve cohesion funds and keep its own contribution stable. This is a political proposal, not an adopted budget measure; relevant to future EU financing and public investment."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-07T08:03:39Z"
+  "lastAttemptAtUtc": "2026-12-07T08:16:06Z"
 }
