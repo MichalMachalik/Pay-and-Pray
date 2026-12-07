@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "07. 12. 2026 20:55 CET",
-  "marketStatus": "Cash NDX: řádná seance 7. 12. 2026. Poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET; stáří při kontrole přibližně 66 min. Oficiální Nasdaq overview současně ukazoval 26 454,55 b. (−1,64 %), ale bez přesného času kotace; hodnotu NDX proto nepřepisujeme nečasovaným snímkem.",
+  "updatedAtPrague": "07. 12. 2026 21:00 CET",
+  "marketStatus": "Cash NDX: řádná seance 7. 12. 2026. Poslední časovaná kotace WSJ 26 425,28 b. (−1,75 %) v 19:50 CET; stáří při kontrole přibližně 70 min. Oficiální Nasdaq overview současně ukazoval 26 454,55 b. (−1,64 %), ale bez přesného času kotace; hodnotu NDX proto nepřepisujeme nečasovaným snímkem.",
   "ndx": {
     "value": 26425.28,
     "changePercent": -1.75,
@@ -269,12 +269,12 @@
     }
   },
   "catalyst": {
-    "event": "USA | Rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET; tisková konference ve 20:30 CET",
-    "timePrague": "09. 12. 2026 20:00 CET",
+    "event": "USA | G.19 Consumer Credit (Fed), zveřejnění plánováno 7. 12. ve 21:00 CET; v okamžiku kontroly Fed stále zobrazoval předchozí vydání z 6. 11. Následně FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET",
+    "timePrague": "07. 12. 2026 21:00 CET",
     "translations": {
       "event": {
-        "cs": "USA | Rozhodnutí FOMC 9. 12. 2026 ve 20:00 CET; tisková konference ve 20:30 CET",
-        "en": "USA | FOMC decision on 9 December 2026 at 20:00 CET; press conference at 20:30 CET"
+        "cs": "USA | G.19 Consumer Credit (Fed), zveřejnění plánováno 7. 12. ve 21:00 CET; v okamžiku kontroly Fed stále zobrazoval předchozí vydání z 6. 11. Následně FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET",
+        "en": "USA | G.19 Consumer Credit (Fed), scheduled for release on 7 December at 21:00 CET; at the time of this check the Fed still displayed the previous release dated 6 November. Next, the FOMC decision on 9 December at 20:00 CET, with the press conference at 20:30 CET."
       }
     }
   },
@@ -2502,9 +2502,13 @@
     {
       "name": "Fed – kalendář FOMC",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "name": "Fed – G.19 Consumer Credit",
+      "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T19:55:49Z",
+  "reportAtUtc": "2026-12-07T20:00:06Z",
   "translations": {
     "driver": {
       "cs": "Reuters 7. 12. popsal pokles globálních akcií pod tlakem NVIDIA a Tesly před rozhodnutím Fedu. Tesla oslabila o více než 10 % po ukončení jednání o spojení se SpaceX; NVIDIA klesala o více než 5 % při odkladu výkazu 10-Q kvůli významným nedostatkům v interních kontrolách a před slyšením CEO v Kongresu. Reuters uvádí tržní očekávání zvýšení sazby Fedu o 25 bb; nejde o přijaté rozhodnutí. Nasdaq official overview potvrzuje intradenní NDX 26 454,55 (−1,64 %) k 7. 12., ale nezobrazuje čas kotace, proto zůstává poslední přesně časovaná hodnota WSJ.",
