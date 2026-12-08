@@ -1,6 +1,7 @@
 {
   "requestedAtUtc": "2026-12-08T20:17:04Z",
   "blocks": [
+    "futures",
     "top10",
     "membership",
     "breadth"
