@@ -839,7 +839,13 @@
           "label": "Reuters – Wall Street futures and technology shares, 8 Dec 2026",
           "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
         }
-      ]
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 00:03 CET: cash NDX ponechán na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Oficiální Nasdaq zobrazuje pro 8. 12. hodnotu 26 485,53 (+0,12 %), avšak bez přesného času; nejde proto o potvrzení časované uzavírací kotace. NQ=F poslední uložená kotace 26 685,25 (+0,73 %) z 21:59:59 UTC je při kontrole stará 63 min 20 s a mimo limit 5 min. Denní indikátory k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 32,44 je denní close k 7. 12. Makro všech šest údajů nebylo v tomto běhu znovu ověřeno; checkedAtUtc zůstává 22:17:17 UTC. EU kontrola zůstává partial; checkedAtUtc 30. 11. beze změny. Poslední data/status.json (22:19:56 UTC) hlásí TOP10 failed, ostatní technické bloky OK; report a EU stav vyžadují novou validaci publisherem. FOMC rozhodnutí je podle kalendáře Fedu naplánováno na 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
+          "en": "Check at 00:03 CET on 9 December 2026: cash NDX remains at the last precisely time-verified close of 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC. Nasdaq's official page shows 26,485.53 (+0.12%) for 8 December, but provides no exact time; this therefore does not confirm a time-stamped closing quote. The latest stored NQ=F quote, 26,685.25 (+0.73%) at 21:59:59 UTC, was 63 minutes 20 seconds old at this check and outside the five-minute limit. Daily indicators for 8 December: RSI14 44.38; NDX 6.50% below MA50; MA50 breadth 48.5% (49/101); the oversold score of 77.2/100 is not RSI. VXN 32.44 is the daily close for 7 December. All six macro figures were not reverified in this run; checkedAtUtc remains 22:17:17 UTC. EU coverage remains partial; checkedAtUtc 30 November is unchanged. The latest data/status.json (22:19:56 UTC) reports TOP10 failed while the other technical blocks are OK; report and EU status require fresh publisher validation. According to the Federal Reserve calendar, the FOMC decision is scheduled for 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
+        }
+      }
     }
   ],
   "history": [
