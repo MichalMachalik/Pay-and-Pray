@@ -80,31 +80,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-sentix-december-20261207",
-      "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-      "publishedAtUtc": "2026-12-07T09:35:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:35",
-      "time": "07. 12. 2026, 10:35",
-      "importanceScore": 74,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-          "en": "Euro area | The December Sentix investor confidence index fell from 2.4 to 0.7 points, below the 1.9-point consensus (Reuters). The current situation index fell to −4.8, expectations dropped 2.0 points to 6.3, and the German index fell 4.0 points to −7.3. The survey of 1,188 investors, including 226 institutional investors, took place on 3–5 December. Relevant to the demand outlook, European equities and ECB rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "tkms-fy2026-results-guidance-20261207",
       "publishedAtUtc": "2026-12-07T07:49:00Z",
       "publishedAtPrague": "07. 12. 2026, 08:49",
@@ -130,6 +105,31 @@
         "title": {
           "cs": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
           "en": "TKMS | According to Investing.com, the German naval equipment manufacturer increased FY2025/26 revenue by 24% to EUR 2.7 billion and adjusted EBIT by 35% to EUR 176 million; the margin rose from 6.0% to 6.5%. New orders reached EUR 9 billion (book-to-bill 3.3) and backlog increased 35% to EUR 24.6 billion. The company proposes a dividend of EUR 0.70 per share and expects FY2026/27 sales growth of 2–5% and an adjusted operating margin above 7%, earlier than planned. Relevant to the European defence industry and TKMS valuation."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-sentix-december-20261207",
+      "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
+      "publishedAtUtc": "2026-12-07T09:35:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:35",
+      "time": "07. 12. 2026, 10:35",
+      "importanceScore": 74,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
+          "en": "Euro area | The December Sentix investor confidence index fell from 2.4 to 0.7 points, below the 1.9-point consensus (Reuters). The current situation index fell to −4.8, expectations dropped 2.0 points to 6.3, and the German index fell 4.0 points to −7.3. The survey of 1,188 investors, including 226 institutional investors, took place on 3–5 December. Relevant to the demand outlook, European equities and ECB rate expectations."
         }
       }
     },
@@ -517,56 +517,6 @@
       }
     },
     {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "triton-tsm-iii-final-close-20261207",
-      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-      "publishedAtUtc": "2026-12-07T08:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:02",
-      "time": "07. 12. 2026, 09:02",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Triton Partners / EQS",
-      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
-      "sourceLinks": [
-        {
-          "label": "Triton Partners / EQS via TradingView",
-          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
-        }
-      }
-    },
-    {
       "eventKey": "hypoport-baufinex-restructuring-20261207",
       "publishedAtUtc": "2026-12-07T06:30:00Z",
       "publishedAtPrague": "07. 12. 2026, 07:30",
@@ -638,6 +588,56 @@
         "title": {
           "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
           "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
+        }
+      }
+    },
+    {
+      "eventKey": "scout24-buyback-20261130-20261204",
+      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+      "publishedAtUtc": "2026-12-07T12:08:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:08",
+      "importanceScore": 49,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
+      "translations": {
+        "title": {
+          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
+        }
+      },
+      "time": "07. 12. 2026, 13:08",
+      "category": "corporate",
+      "source": "EQS News",
+      "sourceLinks": [
+        {
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "triton-tsm-iii-final-close-20261207",
+      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+      "publishedAtUtc": "2026-12-07T08:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:02",
+      "time": "07. 12. 2026, 09:02",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Triton Partners / EQS",
+      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
+      "sourceLinks": [
+        {
+          "label": "Triton Partners / EQS via TradingView",
+          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
+        }
+      ],
+      "euRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
+          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
         }
       }
     },
