@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T22:19:17.642836Z",
+  "generatedAtUtc": "2026-12-08T22:19:56.111721Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -10,8 +10,8 @@
     },
     "top10": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-08T22:18:46.292260Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
+      "lastAttemptAtUtc": "2026-12-08T22:18:46.292260Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
