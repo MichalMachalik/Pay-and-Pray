@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T06:59:03.762526Z",
+  "generatedAtUtc": "2026-12-08T06:59:44.283277Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -10,34 +10,34 @@
     },
     "top10": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-08T06:59:00.629079Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
+      "lastAttemptAtUtc": "2026-12-08T06:59:00.629079Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T06:04:24.880084Z",
-      "lastAttemptAtUtc": "2026-12-08T06:04:24.734060Z",
+      "lastSuccessAtUtc": "2026-12-08T06:59:38.658450Z",
+      "lastAttemptAtUtc": "2026-12-08T06:59:38.508970Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T06:04:27.341750Z",
-      "lastAttemptAtUtc": "2026-12-08T06:04:27.143974Z",
+      "lastSuccessAtUtc": "2026-12-08T06:59:40.146606Z",
+      "lastAttemptAtUtc": "2026-12-08T06:59:39.996441Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T06:04:27.937694Z",
-      "lastAttemptAtUtc": "2026-12-08T06:04:27.530046Z",
+      "lastSuccessAtUtc": "2026-12-08T06:59:40.744716Z",
+      "lastAttemptAtUtc": "2026-12-08T06:59:40.334958Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T06:04:28.716637Z",
-      "lastAttemptAtUtc": "2026-12-08T06:04:28.305382Z",
+      "lastSuccessAtUtc": "2026-12-08T06:59:41.536422Z",
+      "lastAttemptAtUtc": "2026-12-08T06:59:41.125372Z",
       "details": []
     },
     "risk-model": {
