@@ -5,6 +5,31 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "totalenergies-german-offshore-wind-licences-20261208",
+      "publishedAtUtc": "2026-12-08T05:55:00Z",
+      "publishedAtPrague": "08. 12. 2026, 06:55",
+      "time": "08. 12. 2026, 06:55",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/totalenergies-may-freeze-german-wind-licences-sue-state-over-planned-wind-rules-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/totalenergies-may-freeze-german-wind-licences-sue-state-over-planned-wind-rules-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
+      "importanceScore": 77,
+      "category": "energy-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
+          "en": "TotalEnergies / Germany | Reuters published a report on Euronext on 8 December at 06:55 CET saying CEO Patrick Pouyanné is considering freezing three German offshore wind licences and taking legal action against the German state over planned rule changes. TotalEnergies says it has spent EUR 800 million on the North Sea and Baltic Sea licences; it wants either to be allowed to compete in auctions for state-backed contracts or to return the licences without penalties. Pouyanné also cited delays in grid connections. This is a conditional threat, not an announced suspension of the projects. Relevant to European energy regulation and capital expenditure."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
       "publishedAtUtc": "2026-12-07T15:35:19Z",
       "publishedAtPrague": "07. 12. 2026, 16:35",
@@ -382,5 +407,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T09:59:03Z"
+  "lastAttemptAtUtc": "2026-12-08T10:15:16Z"
 }

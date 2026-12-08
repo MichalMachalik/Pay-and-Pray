@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T10:01:24.550840Z",
+  "generatedAtUtc": "2026-12-08T10:16:21.300724Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T10:00:38.161426Z",
-      "lastAttemptAtUtc": "2026-12-08T10:00:38.069321Z",
+      "lastSuccessAtUtc": "2026-12-08T10:16:18.821875Z",
+      "lastAttemptAtUtc": "2026-12-08T10:16:18.596433Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T10:16:18.835113Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-08T10:00:38.171246Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -54,11 +54,8 @@
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
-      "details": [
-        "european-stoxx600-open-thyssenkrupp-negative-cashflow-20261208: invalid or future publication time",
-        "totalenergies-german-offshore-wind-licences-20261208: invalid or future publication time"
-      ],
-      "lastAttemptAtUtc": "2026-12-08T09:59:03Z"
+      "details": [],
+      "lastAttemptAtUtc": "2026-12-08T10:15:16Z"
     },
     "economy": {
       "status": "ok",
