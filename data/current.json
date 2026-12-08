@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 22:59 CET",
-  "marketStatus": "Cash NDX: poslední přesně časově ověřený close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; dostupné zdroje pro 8. 12. poskytují nesourodé intradenní či nečasované snímky, proto nový close nepřebírám. NQ=F 26 702,25 (+0,80 %), quote 21:09:32 UTC; k 21:59:57 UTC stáří 50 min 25 s, delayed a mimo limit 5 min. Cash NDX a NQ futures zůstávají oddělené.",
+  "updatedAtPrague": "09. 12. 2026 00:03 CET",
+  "marketStatus": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Oficiální stránka Nasdaq zobrazuje pro 8. 12. snímek 26 485,53 (+0,12 %), ale bez přesného času; kvůli nejednoznačnému časování nepřepisuji pole cash close. NQ=F poslední uložená kotace 26 685,25 (+0,73 %) z 8. 12. 21:59:59 UTC je opožděná a při kontrole stará 63 min 20 s, mimo limit 5 min.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -15,7 +15,7 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seancí klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 82,3/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný opožděný close 7. 12. v 21:15:01 UTC; nejde o VIX ani intradenní kotaci."
+    "reason": "Denní indikátory k 8. 12.: cash NDX RSI14 44,38; cena 6,50 % pod MA50 a MA50 za 5 seancí klesla o 1,21 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 77,2/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný denní close k 7. 12.; nejde o VIX ani intradenní kotaci."
   },
   "driver": "Reutersův závěrečný snímek z 8. 12. potvrzuje růst širokých amerických indexů: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal 4 %, NVIDIA klesla o 0,8 % a ztrátu prodloužila na pět seancí. Tržní šíře zůstala negativní, poklesové tituly převážily na NYSE i Nasdaqu. Tyto údaje nejsou kotací cash NDX. Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; veřejné zdroje pro 8. 12. ukazují rozdílné neuzavřené či nečasované hodnoty, proto nový close není potvrzen. NQ=F 26 702,25 (+0,80 %), quote 21:09:32 UTC, delayed; k 21:59:57 UTC stáří 50 min 25 s, mimo limit 5 min.",
   "news": [
@@ -118,7 +118,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní šestiměsíční odhad 16 % beze změny; indikátory k 7. 12. ukazují NDX 7,57 % pod MA50, RSI14 42,36 a MA50 breadth 48,5 %. Nový Cboe VXN close 32,44 je k 7. 12.; subjektivní odhad nebyl nově kalibrován.",
+    "athReason": "Subjektivní šestiměsíční odhad 16 % beze změny; poslední denní indikátory k 8. 12. ukazují NDX 6,50 % pod MA50, RSI14 44,38 a MA50 breadth 48,5 %. Cboe VXN 32,44 je poslední dostupný close k 7. 12.; subjektivní odhad nebyl nově kalibrován.",
     "downside": "−6,5 až −11,5 %",
     "downsideReason": "Přepočet podle nezměněné metodiky ndx-evidence-volatility-v1: VXN 32,44 (denní close 7. 12.), cash NDX 26 454,18 (close 7. 12.), lognormální terminální cena, nulový očekávaný jednoduchý výnos a 25. percentil. Orientační pokles činí 6,5 % za 1 měsíc (cílová hladina přibližně 24 726 b.) a 11,5 % za 3 měsíce (přibližně 23 403 b.). Nejde o směrovou předpověď, empirickou pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
@@ -2380,7 +2380,7 @@
       "url": "https://www.bls.gov/news.release/prod2.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T21:59:57Z",
+  "reportAtUtc": "2026-12-08T23:03:19Z",
   "translations": {
     "driver": {
       "cs": "Reutersův závěrečný snímek z 8. 12. potvrzuje růst širokých amerických indexů: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal 4 %, NVIDIA klesla o 0,8 % a ztrátu prodloužila na pět seancí. Tržní šíře zůstala negativní, poklesové tituly převážily na NYSE i Nasdaqu. Tyto údaje nejsou kotací cash NDX. Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; veřejné zdroje pro 8. 12. ukazují rozdílné neuzavřené či nečasované hodnoty, proto nový close není potvrzen. NQ=F 26 702,25 (+0,80 %), quote 21:09:32 UTC, delayed; k 21:59:57 UTC stáří 50 min 25 s, mimo limit 5 min.",
