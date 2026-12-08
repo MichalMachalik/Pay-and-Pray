@@ -105,31 +105,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "heineken-buyback-completion-20261207",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "importanceScore": 65,
-      "source": "Heineken / GlobeNewswire",
-      "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html",
-      "title": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-      "translations": {
-        "title": {
-          "cs": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-          "en": "Heineken | The company completed its EUR 750 million second buyback tranche, closing the entire EUR 1.5 billion programme. From 30 November to 4 December it repurchased 46,294 own shares on the exchange at an average EUR 85.29 and another 58,100 from Heineken Holding. In the second tranche it repurchased a total of 10,360,359 shares for EUR 749,944,599. Relevant to capital allocation in the European consumer sector."
-        }
-      },
-      "time": "07. 12. 2026, 12:00",
-      "sourceLinks": [
-        {
-          "label": "Heineken / GlobeNewswire",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "category": "corporate"
-    },
-    {
       "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
       "publishedAtUtc": "2026-12-07T12:59:00Z",
       "publishedAtPrague": "07. 12. 2026, 13:59",
@@ -151,56 +126,6 @@
         "title": {
           "cs": "Fresenius Medical Care | Od 30. 11. do 3. 12. odkoupila společnost 1 833 969 vlastních akcií za přibližně 68,54 mil. EUR (součet vykázaných transakcí). První tranše programu oznámeného 26. 5. byla dokončena celkovým odkupem 15 367 102 akcií. Relevantní pro kapitálovou politiku evropského zdravotnického sektoru.",
           "en": "Fresenius Medical Care | From 30 November to 3 December, the company repurchased 1,833,969 of its own shares for approximately EUR 68.54 million (sum of reported transactions). The first tranche of the programme announced on 26 May was completed with a total repurchase of 15,367,102 shares. Relevant to capital policy in the European healthcare sector."
-        }
-      }
-    },
-    {
-      "eventKey": "mercedes-buyback-20261130-20261204",
-      "title": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
-      "publishedAtUtc": "2026-12-07T10:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 11:30",
-      "time": "07. 12. 2026, 11:30",
-      "importanceScore": 60,
-      "category": "corporate",
-      "source": "Mercedes-Benz / EQS News",
-      "url": "https://www.eqs-news.com/de/news/sonstige-kapitalmarktinformationen/mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation/adf207a3-9a7b-4002-a6ab-7e5084896b2d_de",
-      "sourceLinks": [
-        {
-          "label": "Mercedes-Benz / EQS News",
-          "url": "https://www.eqs-news.com/de/news/sonstige-kapitalmarktinformationen/mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation/adf207a3-9a7b-4002-a6ab-7e5084896b2d_de"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
-          "en": "Mercedes-Benz | The automaker repurchased 935,000 of its own shares on Xetra from 30 November to 4 December for approximately EUR 35.73 million (calculated from reported daily volumes and rounded weighted prices). It repurchased a total of 11,329,690 shares from the programme's start on 1 September through 4 December. Relevant to capital allocation in the European automotive sector."
-        }
-      }
-    },
-    {
-      "eventKey": "sartorius-enquyst-ipp-investment-20261207",
-      "title": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "time": "07. 12. 2026, 12:00",
-      "importanceScore": 58,
-      "category": "corporate",
-      "source": "EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en",
-      "sourceLinks": [
-        {
-          "label": "Sartorius Stedim Biotech / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-          "en": "Sartorius Stedim Biotech | The French biopharmaceutical technology supplier will expand its collaboration with US startup Enquyst Technologies on continuous purification of biological molecules (IPP). It will invest up to USD 13 million in a minority stake and support the technology from development to commercialization, aiming for higher product purity at lower manufacturing costs. Relevant to European biotechnology and the company's product portfolio."
         }
       }
     },
@@ -330,31 +255,6 @@
       }
     },
     {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "gea-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T13:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 14:00",
@@ -380,25 +280,25 @@
       }
     },
     {
-      "eventKey": "netcompany-buyback-20261130-20261204",
-      "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
+      "eventKey": "scout24-buyback-20261130-20261204",
+      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+      "publishedAtUtc": "2026-12-07T12:08:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:08",
+      "importanceScore": 49,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
       "translations": {
         "title": {
-          "cs": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
-          "en": "Netcompany | From 30 November to 4 December, the Danish IT group repurchased 33,550 of its own shares for DKK 13,004,175. Since the programme began it has repurchased 1,952,953 shares for DKK 658,151,881; the programme is capped at DKK 750 million and 3,250,000 shares and ends no later than 29 January 2027. Following the transactions and vesting of restricted share units it holds 2,295,554 treasury shares (4.99% of capital). The programme adjusts the capital structure and covers share-based incentives. Relevant to capital allocation in the European IT sector."
+          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
         }
       },
-      "publishedAtUtc": "2026-12-07T10:51:00Z",
-      "publishedAtPrague": "07. 12. 2026, 11:51",
-      "time": "07. 12. 2026, 11:51",
-      "importanceScore": 48,
+      "time": "07. 12. 2026, 13:08",
       "category": "corporate",
-      "source": "Netcompany / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416101/0/en/transactions-in-connection-with-share-buyback-programme.html",
+      "source": "EQS News",
       "sourceLinks": [
         {
-          "label": "Netcompany / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416101/0/en/transactions-in-connection-with-share-buyback-programme.html"
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
         }
       ],
       "publicationTimeVerified": true,
@@ -407,5 +307,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T10:15:16Z"
+  "lastAttemptAtUtc": "2026-12-08T11:00:32Z"
 }
