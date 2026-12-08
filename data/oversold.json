@@ -4,32 +4,32 @@
   "instrumentType": "INDEX",
   "indicator": "RSI",
   "period": 14,
-  "value": 42.36,
-  "asOf": "2026-12-07",
-  "ndxClose": 26454.18,
-  "ma20": 27088.39,
-  "ma20DistancePct": -2.34,
-  "ma50": 28619.81,
-  "ma50DistancePct": -7.57,
-  "ma50Change5SessionsPct": -1.17,
+  "value": 44.38,
+  "asOf": "2026-12-08",
+  "ndxClose": 26691.38,
+  "ma20": 27027.57,
+  "ma20DistancePct": -1.24,
+  "ma50": 28548.11,
+  "ma50DistancePct": -6.5,
+  "ma50Change5SessionsPct": -1.21,
   "ma50TrendRole": "separate_midterm_trend_filter_not_in_oversold_score",
-  "rsiChangeFiveSessions": -3.88,
+  "rsiChangeFiveSessions": -5.14,
   "trendConfirmation": "worsening",
   "technicalOversold": {
-    "score": 82.3,
+    "score": 77.2,
     "percentiles": {
-      "rsi14": 81.0,
-      "priceToMA20": 83.3,
-      "return5Sessions": 82.5
+      "rsi14": 75.8,
+      "priceToMA20": 69.4,
+      "return5Sessions": 86.5
     },
     "referenceSessions": 252,
-    "return5SessionsPct": -2.26,
+    "return5SessionsPct": -3.02,
     "method": "Unweighted mean of three lower-tail ranks vs prior 252 sessions"
   },
   "source": "Yahoo Finance cash ^NDX daily closes; Wilder RSI(14) calculated",
   "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history/",
   "methodology": "Cash NDX daily Wilder RSI(14): below 20 extremely oversold, 20–30 oversold. This indicates past selling pressure, not a reversal guarantee, forecast or instruction to trade. technicalOversold.score (0–100) is the average lower-tail percentile for RSI14, MA20 gap, and 5d return over 252 earlier sessions; not a percentage of decline completed. MA50 level, NDX distance and 5-session MA50 slope are an independent medium-term trend context, not scored twice.",
   "isProviderSnapshot": false,
-  "collectedAtUtc": "2026-12-07T22:00:47.101699Z",
-  "checkedAtUtc": "2026-12-08T21:19:42.206372Z"
+  "collectedAtUtc": "2026-12-08T22:18:51.896692Z",
+  "checkedAtUtc": "2026-12-08T22:18:51.896692Z"
 }
