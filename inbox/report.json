@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 14:02 CET",
-  "marketStatus": "Cash NDX: poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 683 b. (+0,73 %), quote 12:11:12 UTC, při reportu stáří 50 min 56 s; delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 14:59 CET",
+  "marketStatus": "Cash NDX: poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; americký cash trh je před otevřením a nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 682,25 b. (+0,72 %), quote 13:11:01 UTC; při reportu stáří 48 min 05 s, delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,37 +17,8 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seancí klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 82,3/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný opožděný close 7. 12. v 21:15:01 UTC; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",
+  "driver": "Reuters 8. 12. v 11:02:31 UTC popsal opatrný odraz amerických akcií a futures po výprodeji taženém pochybnostmi o návratnosti AI investic. V předotevíracím snímku byly Nasdaq 100 futures +0,72 %, S&P 500 futures +0,41 % a Dow futures +0,11 %; NVIDIA +1,6 % po ztrátě přes 16 % za čtyři seance, Intel +2,0 %, AMD +2,3 % a Micron +1,8 %. Nejde o aktuální kotaci cash NDX. Trh dál řeší trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahájil dvoudenní zasedání 8.–9. 12. a rozhodnutí oznámí 9. 12. Reuters současně uvedl, že Evropská komise připravuje nástroje ke snížení závislosti na kritických dodávkách, zejména z Číny: diverzifikaci při závislosti alespoň 40 % na jednom dodavateli a možnost rychlé obchodní reakce včetně cel. Návrh se týká 204 strategických produktů, u více než poloviny případů je dominantním dodavatelem Čína.",
   "news": [
-    {
-      "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
-      "publishedAtUtc": "2026-12-07T12:38:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:38",
-      "time": "07. 12. 2026, 13:38",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters – reakce analytiků",
-          "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
-      "importanceScore": 88,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
-          "en": "Tesla / SpaceX | At 13:38 CET Reuters published analyst reactions to the termination of merger talks. The companies failed to agree on terms including valuation; at the previous close Tesla was valued at USD 1.62 trillion and SpaceX at USD 1.79 trillion. The potential combination of Tesla's energy, robotics and manufacturing operations with Starlink, space operations and xAI will not proceed under the terms discussed. A D.A. Davidson analyst allowed for the possibility of a negotiating tactic, not a confirmed resumption of talks. Relevant to TSLA and SPCX valuations and expectations of AI synergies."
-        }
-      }
-    },
     {
       "eventKey": "coreweave-jane-street-equity-financing-20261207",
       "title": "CoreWeave | Společnost ocenila nabídku akcií a warrantů za 3 mld. USD, kterou má od upisovatelů koupit Jane Street. Podle předběžného prospektu SEC jde o 7 mil. akcií a 43 mil. předplacených warrantů, každý s oddělitelným warrantem, za kombinovanou cenu 60 USD (přibližně 25 % nad pátečním závěrem); realizační cena oddělitelných warrantů je 95 USD. Uzavření se očekává 9. 12. při splnění podmínek. Firma očekává přes 1,5 mld. USD další zákaznické zálohy; společně s úvěrem 4,3 mld. USD a dalšími transakcemi uvádí kapitál přes 9,5 mld. USD a financování stávajících zakázek do konce 2027. Relevantní pro financování AI infrastruktury, poptávku po čipech a riziko ředění akcií.",
@@ -78,6 +49,31 @@
       "ndxRelevant": true
     },
     {
+      "eventKey": "reuters-us-futures-ai-selloff-fed-20261208",
+      "title": "USA / AI | Reuters 8. 12. ve 11:02:31 UTC popsal předotevírací odraz amerických indexových futures po výprodeji AI akcií: Nasdaq 100 futures +0,72 %, S&P 500 +0,41 % a Dow +0,11 %. NVIDIA v předobchodní fázi +1,6 % po ztrátě přes 16 % za čtyři seance; Intel +2,0 %, AMD +2,3 % a Micron +1,8 %. Přetrvávají otázky návratnosti AI CAPEX, monetizace a kybernetické bezpečnosti. FOMC zahájil dvoudenní zasedání 8.–9. 12.; trh podle Reuters čeká zvýšení sazeb o 25 bb 9. 12. Jde o časovaný předotevírací snímek, nikoli aktuální kotaci cash NDX.",
+      "translations": {
+        "title": {
+          "cs": "USA / AI | Reuters 8. 12. ve 11:02:31 UTC popsal předotevírací odraz amerických indexových futures po výprodeji AI akcií: Nasdaq 100 futures +0,72 %, S&P 500 +0,41 % a Dow +0,11 %. NVIDIA v předobchodní fázi +1,6 % po ztrátě přes 16 % za čtyři seance; Intel +2,0 %, AMD +2,3 % a Micron +1,8 %. Přetrvávají otázky návratnosti AI CAPEX, monetizace a kybernetické bezpečnosti. FOMC zahájil dvoudenní zasedání 8.–9. 12.; trh podle Reuters čeká zvýšení sazeb o 25 bb 9. 12. Jde o časovaný předotevírací snímek, nikoli aktuální kotaci cash NDX.",
+          "en": "U.S. / AI | At 11:02:31 UTC on 8 December, Reuters described a pre-market rebound in U.S. index futures after a selloff in AI shares: Nasdaq 100 futures +0.72%, S&P 500 +0.41% and Dow +0.11%. NVIDIA was up 1.6% premarket after losing more than 16% over four sessions; Intel +2.0%, AMD +2.3% and Micron +1.8%. Questions remain over the returns on AI CAPEX, monetization and cybersecurity. The FOMC began its two-day meeting on 8–9 December; Reuters said markets expected a 25 bp rate increase on 9 December. This is a timestamped pre-market snapshot, not a current cash NDX quote."
+        }
+      },
+      "publishedAtUtc": "2026-12-08T11:02:31Z",
+      "publishedAtPrague": "08. 12. 2026, 12:02",
+      "time": "08. 12. 2026, 12:02",
+      "importanceScore": 82,
+      "category": "market",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true
+    },
+    {
       "eventKey": "meta-muse-eu-launch-20261207",
       "title": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
       "translations": {
@@ -97,6 +93,31 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true
+    },
+    {
+      "eventKey": "bls-productivity-revision-q3-2026-20261208",
+      "title": "USA / produktivita | BLS 8. 12. v 08:30 ET (13:30 UTC) zveřejnil revizi za Q3 2026: produktivita mimo zemědělství vzrostla mezičtvrtletně anualizovaně o 4,9 % a meziročně o 2,4 %; jednotkové náklady práce klesly mezičtvrtletně anualizovaně o 2,0 %, ale meziročně vzrostly o 1,8 %. Revize zvýšila kvartální anualizovaný růst produktivity z předběžných 3,6 % na 4,9 % a snížila odpovídající změnu jednotkových nákladů práce z −0,7 % na −2,0 %. Údaj je relevantní pro výhled mezd, marží a měnové politiky; kvartální anualizované hodnoty nejsou meziročními tempy.",
+      "translations": {
+        "title": {
+          "cs": "USA / produktivita | BLS 8. 12. v 08:30 ET (13:30 UTC) zveřejnil revizi za Q3 2026: produktivita mimo zemědělství vzrostla mezičtvrtletně anualizovaně o 4,9 % a meziročně o 2,4 %; jednotkové náklady práce klesly mezičtvrtletně anualizovaně o 2,0 %, ale meziročně vzrostly o 1,8 %. Revize zvýšila kvartální anualizovaný růst produktivity z předběžných 3,6 % na 4,9 % a snížila odpovídající změnu jednotkových nákladů práce z −0,7 % na −2,0 %. Údaj je relevantní pro výhled mezd, marží a měnové politiky; kvartální anualizované hodnoty nejsou meziročními tempy.",
+          "en": "U.S. / productivity | At 08:30 ET (13:30 UTC) on 8 December, the BLS published its Q3 2026 revision: nonfarm business productivity rose 4.9% quarter on quarter at an annualized rate and 2.4% year on year; unit labor costs fell 2.0% quarter on quarter at an annualized rate but rose 1.8% year on year. The revision raised annualized quarterly productivity growth from the preliminary 3.6% to 4.9% and lowered the corresponding change in unit labor costs from −0.7% to −2.0%. The release is relevant to the outlook for wages, margins and monetary policy; annualized quarterly rates are not year-on-year rates."
+        }
+      },
+      "publishedAtUtc": "2026-12-08T13:30:00Z",
+      "publishedAtPrague": "08. 12. 2026, 14:30",
+      "time": "08. 12. 2026, 14:30",
+      "importanceScore": 63,
+      "category": "macro",
+      "source": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
+      "sourceLinks": [
+        {
+          "label": "BLS – Productivity and Costs, Q3 2026 revised",
+          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
         }
       ],
       "publicationTimeVerified": true,
@@ -166,12 +187,12 @@
     }
   },
   "catalyst": {
-    "event": "USA | BLS zveřejní revizi produktivity a jednotkových nákladů práce za Q3 2026 dne 8. 12. v 14:30 CET (08:30 ET). Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
-    "timePrague": "08. 12. 2026 14:30 CET",
+    "event": "USA | BLS 8. 12. v 14:30 CET zveřejnil revizi produktivity za Q3 2026: produktivita mimo zemědělství +4,9 % q/q anualizovaně a +2,4 % y/y; jednotkové náklady práce −2,0 % q/q anualizovaně a +1,8 % y/y. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
+    "timePrague": "09. 12. 2026 20:00 CET",
     "translations": {
       "event": {
-        "cs": "USA | BLS zveřejní revizi produktivity a jednotkových nákladů práce za Q3 2026 dne 8. 12. v 14:30 CET (08:30 ET). Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
-        "en": "USA | The BLS will release its revision of Q3 2026 productivity and unit labor costs on 8 December at 14:30 CET (08:30 ET). The next major catalyst is the FOMC decision on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
+        "cs": "USA | BLS 8. 12. v 14:30 CET zveřejnil revizi produktivity za Q3 2026: produktivita mimo zemědělství +4,9 % q/q anualizovaně a +2,4 % y/y; jednotkové náklady práce −2,0 % q/q anualizovaně a +1,8 % y/y. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
+        "en": "U.S. | At 14:30 CET on 8 December, the BLS published its Q3 2026 productivity revision: nonfarm business productivity +4.9% q/q annualized and +2.4% y/y; unit labor costs −2.0% q/q annualized and +1.8% y/y. The next major catalyst is the FOMC decision on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
       }
     }
   },
@@ -661,6 +682,30 @@
         "summary": {
           "cs": "Kontrola 08. 12. 2026 14:02 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 683 b. (+0,73 %), quote 12:11:12 UTC, při kontrole starý 50 min 56 s, delayed a mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je opožděný close 7. 12.; model ndx-evidence-volatility-v1 beze změny, 25. percentil terminální ceny −6,5 % za 1 měsíc a −11,5 % za 3 měsíce. Reuters v časovaném snímku 10:06 UTC uvádí Nasdaq 100 E-mini +0,44 %, NVIDIA +1,4 % před otevřením po ztrátě přes 16 % za čtyři seance; evropský STOXX 600 +0,46 % k 09:24 GMT, banky +1,6 %, technologie +1,3 %, Thyssenkrupp −6,2 % po varování před záporným cash flow. BLS revize produktivity Q3 je plánována dnes na 14:30 CET; FOMC rozhodne 9. 12. ve 20:00 CET. Makro sazby a GDP nebyly v tomto běhu kompletně znovu ověřeny, checkedAtUtc se neposouvá. EU kontrola partial; checkedAtUtc zachován. Stavové bloky z 12:21 UTC: futures, markets, futures-ath, oversold, breadth a risk-model OK, ale NQ kotace překračuje 5min limit; TOP10 failed, poslední úspěch 6. 12. 10:02 UTC kvůli nenalezené tabulce CompaniesMarketCap. Pages nasazení ani dostupnost nebyly v tomto běhu ověřeny.",
           "en": "Check at 14:02 CET on 8 December 2026: cash NDX retained at the last verified close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; no new timestamped cash quote for 8 December was verified. NQ=F was 26,683 (+0.73%), quoted at 12:11:12 UTC and 50 minutes 56 seconds old at this check; delayed and outside the 5-minute limit. Daily indicators as of 7 December: RSI14 42.36; NDX 7.57% below MA50; MA50 breadth 48.5% (49/101); the 82.3/100 oversold score is not RSI. VXN 32.44 (+6.96%) is a delayed 7 December close; the ndx-evidence-volatility-v1 model is unchanged, with 25th-percentile terminal-price scenarios of −6.5% over one month and −11.5% over three months. In a timestamped Reuters snapshot at 10:06 UTC, Nasdaq 100 E-minis were up 0.44% and NVIDIA was up 1.4% premarket after losing more than 16% over four sessions; the European STOXX 600 was up 0.46% by 09:24 GMT, banks 1.6%, technology 1.3%, while Thyssenkrupp fell 6.2% after warning of negative cash flow. The BLS Q3 productivity revision is scheduled for today at 14:30 CET; the FOMC decision is due on 9 December at 20:00 CET. Macro rates and GDP were not fully reverified in this run, so checkedAtUtc was not advanced. EU check remains partial; checkedAtUtc is retained. Status blocks from 12:21 UTC: futures, markets, futures-ath, oversold, breadth and risk-model OK, but the NQ quote exceeds the 5-minute limit; TOP10 failed, last successful on 6 December at 10:02 UTC because the CompaniesMarketCap table could not be found. Pages deployment and availability were not verified in this run."
+        }
+      }
+    },
+    {
+      "time": "08. 12. 2026 14:59 CET",
+      "summary": "Kontrola 08. 12. 2026 14:59 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; před otevřením americké seance nebyla ověřena nová cash kotace. NQ=F 26 682,25 (+0,72 %), quote 13:11:01 UTC, stáří 48 min 05 s; delayed a mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je denní close 7. 12., nikoli intradenní hodnota. Reuters 8. 12. ve 11:02:31 UTC popsal předotevírací odraz Nasdaq 100 futures +0,72 % a NVIDIA +1,6 % po ztrátě přes 16 % za čtyři seance. BLS ve 13:30 UTC revidoval Q3 produktivitu na +4,9 % q/q anualizovaně (+2,4 % y/y) a jednotkové náklady práce na −2,0 % q/q anualizovaně (+1,8 % y/y). Makro sazby a GDP 6/6 ověřeny proti oficiálním zdrojům; economy checkedAtUtc aktualizován. EU kontrola zůstává partial; checkedAtUtc zachován, doplněna ověřená zpráva Reuters o návrzích EU na diverzifikaci kritických dodávek. Stavové bloky dle posledního status.json (13:21:38 UTC): futures blok OK, ale kotace stará; markets poslední úspěch 13:03:34 UTC a při reportu přesahuje 55min limit; oversold, breadth a risk-model OK, TOP10 failed s posledním úspěchem 6. 12. kvůli nenalezené tabulce CompaniesMarketCap. Publisher run 48069156484: refresh úspěšný, health selhal (HEALTH=2), DEPLOY přeskočen kvůli partial/stale blokům. Samostatný Pages build 48069298104 skončil success 13:22:09 UTC; dostupnost veřejné URL se nepodařilo potvrdit.",
+      "sourceLinks": [
+        {
+          "label": "Reuters – U.S. futures and AI stocks, 8 Dec 2026",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "label": "Reuters – EU critical-supply proposals, 8 Dec 2026",
+          "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/"
+        },
+        {
+          "label": "BLS – Productivity and Costs, Q3 2026 revised",
+          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 14:59 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; před otevřením americké seance nebyla ověřena nová cash kotace. NQ=F 26 682,25 (+0,72 %), quote 13:11:01 UTC, stáří 48 min 05 s; delayed a mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je denní close 7. 12., nikoli intradenní hodnota. Reuters 8. 12. ve 11:02:31 UTC popsal předotevírací odraz Nasdaq 100 futures +0,72 % a NVIDIA +1,6 % po ztrátě přes 16 % za čtyři seance. BLS ve 13:30 UTC revidoval Q3 produktivitu na +4,9 % q/q anualizovaně (+2,4 % y/y) a jednotkové náklady práce na −2,0 % q/q anualizovaně (+1,8 % y/y). Makro sazby a GDP 6/6 ověřeny proti oficiálním zdrojům; economy checkedAtUtc aktualizován. EU kontrola zůstává partial; checkedAtUtc zachován, doplněna ověřená zpráva Reuters o návrzích EU na diverzifikaci kritických dodávek. Stavové bloky dle posledního status.json (13:21:38 UTC): futures blok OK, ale kotace stará; markets poslední úspěch 13:03:34 UTC a při reportu přesahuje 55min limit; oversold, breadth a risk-model OK, TOP10 failed s posledním úspěchem 6. 12. kvůli nenalezené tabulce CompaniesMarketCap. Publisher run 48069156484: refresh úspěšný, health selhal (HEALTH=2), DEPLOY přeskočen kvůli partial/stale blokům. Samostatný Pages build 48069298104 skončil success 13:22:09 UTC; dostupnost veřejné URL se nepodařilo potvrdit.",
+          "en": "Check at 14:59 CET on 8 December 2026: cash NDX retained at the last verified close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; no new cash quote was verified before the U.S. session opened. NQ=F was 26,682.25 (+0.72%), quoted at 13:11:01 UTC and 48 minutes 5 seconds old; delayed and outside the 5-minute limit. Daily indicators as of 7 December: RSI14 42.36; NDX 7.57% below MA50; MA50 breadth 48.5% (49/101); the 82.3/100 oversold score is not RSI. VXN 32.44 (+6.96%) is the 7 December daily close, not an intraday value. At 11:02:31 UTC on 8 December, Reuters described a pre-market rebound in Nasdaq 100 futures of 0.72% and NVIDIA of 1.6% after a loss of more than 16% over four sessions. At 13:30 UTC, the BLS revised Q3 productivity to +4.9% q/q annualized (+2.4% y/y) and unit labor costs to −2.0% q/q annualized (+1.8% y/y). All six macro rate/GDP references were checked against official sources; economy checkedAtUtc was advanced. EU coverage remains partial; checkedAtUtc was retained and a verified Reuters report on EU proposals to diversify critical supplies was added. Latest status.json blocks (13:21:38 UTC): futures block OK but its quote is stale; markets last succeeded at 13:03:34 UTC and exceeded the 55-minute limit at report time; oversold, breadth and risk-model OK; TOP10 failed, last successful on 6 December because the CompaniesMarketCap table was not found. Publisher run 48069156484: refresh succeeded, health failed (HEALTH=2), and DEPLOY was skipped because of partial/stale blocks. A separate Pages build, run 48069298104, completed successfully at 13:22:09 UTC; public URL availability could not be confirmed."
         }
       }
     }
@@ -3417,11 +3462,11 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T13:02:08Z",
+  "reportAtUtc": "2026-12-08T13:59:06Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",
-      "en": "Reuters described a cautious rebound in U.S. futures on 8 December after a selloff driven by concerns about returns on AI investment. In a timestamped snapshot at 10:06 UTC, Nasdaq 100 E-mini futures were up 0.44%, S&P 500 E-minis 0.30% and Dow E-minis 0.12%; NVIDIA was up 1.4% premarket after losing more than 16% over the previous four sessions, while Intel gained 2.2%, AMD 2.6% and Micron 1.8%. This is a timed futures/equity snapshot, not a current cash NDX quote. Reuters identified AI capital-expenditure trajectories, monetization, cybersecurity and interest rates as continuing risks; the FOMC begins its two-day meeting on 8 December and decides on 9 December. The European STOXX 600 rose 0.46% to 657.98 by 09:24 GMT; banks gained 1.6% and technology 1.3%. Thyssenkrupp fell 6.2% after warning of negative cash flow in the current fiscal year. The European Commission is due to present measures on 10 December to reduce dependence on critical supplies from China."
+      "cs": "Reuters 8. 12. v 11:02:31 UTC popsal opatrný odraz amerických akcií a futures po výprodeji taženém pochybnostmi o návratnosti AI investic. V předotevíracím snímku byly Nasdaq 100 futures +0,72 %, S&P 500 futures +0,41 % a Dow futures +0,11 %; NVIDIA +1,6 % po ztrátě přes 16 % za čtyři seance, Intel +2,0 %, AMD +2,3 % a Micron +1,8 %. Nejde o aktuální kotaci cash NDX. Trh dál řeší trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahájil dvoudenní zasedání 8.–9. 12. a rozhodnutí oznámí 9. 12. Reuters současně uvedl, že Evropská komise připravuje nástroje ke snížení závislosti na kritických dodávkách, zejména z Číny: diverzifikaci při závislosti alespoň 40 % na jednom dodavateli a možnost rychlé obchodní reakce včetně cel. Návrh se týká 204 strategických produktů, u více než poloviny případů je dominantním dodavatelem Čína.",
+      "en": "Reuters reported at 11:02:31 UTC on 8 December a cautious rebound in U.S. equities and futures after a selloff driven by doubts about the returns on AI investment. In the pre-market snapshot, Nasdaq 100 futures were up 0.72%, S&P 500 futures 0.41% and Dow futures 0.11%; NVIDIA was up 1.6% after losing more than 16% over four sessions, Intel 2.0%, AMD 2.3% and Micron 1.8%. These are not current cash NDX quotes. Markets remain focused on the trajectory of AI CAPEX, monetization, cybersecurity and interest rates; the FOMC began its two-day meeting on 8–9 December and will announce its decision on 9 December. Reuters also reported that the European Commission is preparing tools to reduce dependence on critical supplies, particularly from China: diversification where at least 40% of a supply comes from one country, and a rapid trade-response tool that could include tariffs. The proposal concerns 204 strategic products; China is the dominant supplier in more than half of those cases."
     },
     "macro": {
       "cs": "US Treasury CMT | 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 % (stejný den, oficiální Treasury). FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
