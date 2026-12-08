@@ -200,6 +200,30 @@
       }
     },
     {
+      "time": "08. 12. 2026 08:59 CET",
+      "summary": "Kontrola 08. 12. 2026 08:59 CET: cash NDX ponechán na posledním ověřeném pravidelném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview uvádí 26 454,55 b. (rozdíl 0,37 b.). Nasdaq od 6. 12. provozuje rozšířenou 23/5 seanci pro akcie, ale nová časovaná cash NDX hodnota nebyla nezávisle ověřena. NQ=F 26 690,00 b. (+0,75 %), quote 07:11:01 UTC; při reportu starý 48 min 11 s, delayed a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. Cboe VXN 32,44 (+6,96 %) je opožděný close 7. 12.; modelový downside −6,1 až −10,8 % vychází z dřívějšího VXN 30,33 a nebyl přepočten. Reuters 8. 12. popsal nejistotu kolem monetizace AI a tlak na NVIDIA; samostatný článek Reuters o svědectví právního ředitele NVIDIA před Kongresem ukázal mezery v odpovědnosti za exportní kontroly a sledování GPU, bez vyčísleného finančního dopadu. FOMC začíná dvoudenní jednání; rozhodnutí se očekává 9. 12. v 20:00 CET, nikoli dnes. BLS revize produktivity Q3 a Census obchodní bilance za říjen jsou plánovány dnes v 14:30 CET. Makro 6/6 nebylo v tomto běhu znovu ověřeno; economy input ponechán beze změny. EU kontrola partial, checkedAtUtc zachován. Stavové bloky generovány 07:22:11 UTC: futures/risk-model/oversold/breadth/markets byly při posledním úspěchu OK, ale tržní kotace futures je zastaralá; TOP10 failed od 6. 12., poslední úspěch 6. 12. 10:02 UTC. Markets úspěšně aktualizován 06:59:38 UTC, při reportu již za limitem 55 min. Pages nasazení ani dostupnost nebyly v tomto běhu ověřeny.",
+      "sourceLinks": [
+        {
+          "label": "Reuters – Asian markets and central banks, 8 Dec 2026",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        },
+        {
+          "label": "Reuters – NVIDIA export-control testimony",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/"
+        },
+        {
+          "label": "Nasdaq – 23/5 trading hours",
+          "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers#page=2"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 08:59 CET: cash NDX ponechán na posledním ověřeném pravidelném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview uvádí 26 454,55 b. (rozdíl 0,37 b.). Nasdaq od 6. 12. provozuje rozšířenou 23/5 seanci pro akcie, ale nová časovaná cash NDX hodnota nebyla nezávisle ověřena. NQ=F 26 690,00 b. (+0,75 %), quote 07:11:01 UTC; při reportu starý 48 min 11 s, delayed a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. Cboe VXN 32,44 (+6,96 %) je opožděný close 7. 12.; modelový downside −6,1 až −10,8 % vychází z dřívějšího VXN 30,33 a nebyl přepočten. Reuters 8. 12. popsal nejistotu kolem monetizace AI a tlak na NVIDIA; samostatný článek Reuters o svědectví právního ředitele NVIDIA před Kongresem ukázal mezery v odpovědnosti za exportní kontroly a sledování GPU, bez vyčísleného finančního dopadu. FOMC začíná dvoudenní jednání; rozhodnutí se očekává 9. 12. v 20:00 CET, nikoli dnes. BLS revize produktivity Q3 a Census obchodní bilance za říjen jsou plánovány dnes v 14:30 CET. Makro 6/6 nebylo v tomto běhu znovu ověřeno; economy input ponechán beze změny. EU kontrola partial, checkedAtUtc zachován. Stavové bloky generovány 07:22:11 UTC: futures/risk-model/oversold/breadth/markets byly při posledním úspěchu OK, ale tržní kotace futures je zastaralá; TOP10 failed od 6. 12., poslední úspěch 6. 12. 10:02 UTC. Markets úspěšně aktualizován 06:59:38 UTC, při reportu již za limitem 55 min. Pages nasazení ani dostupnost nebyly v tomto běhu ověřeny.",
+          "en": "Check at 08:59 CET on 8 December 2026: cash NDX retained at the last verified regular-session close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; Nasdaq Overview shows 26,454.55 (a 0.37-point difference). Nasdaq has operated an expanded 23/5 equity session since 6 December, but a new timestamped cash NDX value was not independently verified. NQ=F was 26,690.00 (+0.75%), quote 07:11:01 UTC; 48 minutes 11 seconds old at report time, delayed and outside the 5-minute limit. Daily technical blocks as of 7 December: RSI14 42.36; price 7.57% below MA50; MA50 breadth 48.5% (49/101); oversold score 82.3/100. Cboe VXN 32.44 (+6.96%) is a delayed 7 December close; the model downside of −6.1% to −10.8% uses the earlier VXN of 30.33 and has not been recalculated. Reuters on 8 December described uncertainty about AI monetization and pressure on NVIDIA; a separate Reuters article on testimony by NVIDIA's general counsel to Congress exposed gaps in export-control responsibility and GPU tracking, without a quantified financial impact. The FOMC begins a two-day meeting; the decision is expected on 9 December at 20:00 CET, not today. The BLS Q3 productivity revision and Census October trade balance are scheduled for today at 14:30 CET. Macro six-of-six was not reverified in this run; the economy input was left unchanged. EU check remains partial and checkedAtUtc is retained. Status blocks were generated at 07:22:11 UTC: futures/risk-model/oversold/breadth/markets were OK at their last successful checks, but the futures market quote is stale; TOP10 has failed since 6 December, last successful on 6 December at 10:02 UTC. Markets last updated successfully at 06:59:38 UTC and was already beyond its 55-minute limit at report time. Pages deployment and availability were not verified in this run."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 07:57 CET",
       "summary": "Kontrola 08. 12. 2026 07:57 CET: cash NDX zůstává na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview 26 454,55 b. (rozdíl 0,37 b.). NQ=F snapshot 26 717,75 b. (+0,86 %), quote 06:14:17 UTC, při kontrole starý 43 min 20 s a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. VXN 32,44 (+6,96 %) je opožděný close 7. 12.; modelový downside −6,1 až −10,8 % nebyl přepočten. Reuters 8. 12. uvádí růst asijských indexů (MSCI Asia ex-Japan +0,51 %, Nikkei +0,56 %, KOSPI +1,49 %) a NQ futures +0,77 % v čase článku; nejde o cash NDX ani aktuální kotaci. Makro 6/6 beze změny podle posledního ověření 06:03:05 UTC; nové úplné ověření všech šesti údajů v tomto běhu neprovedeno. EU kontrola partial, checkedAtUtc zachován. Stavové bloky generovány 06:24:21 UTC: futures/risk-model/oversold/breadth/markets ok při posledním úspěchu; TOP10 failed, poslední úspěch 6. 12. 10:02 UTC.",
       "sourceLinks": [
@@ -532,30 +556,6 @@
         {
           "label": "Fed – oficiální kalendář FOMC",
           "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-        }
-      ]
-    },
-    {
-      "time": "07. 12. 2026 19:58 CET",
-      "summary": "Cash NDX 26 425,28 b. (−1,75 %, 19:50 CET), CME NQ00 26 484,00 b. (−1,68 %, 19:34 CET). Tlak na AI a automobilové akcie pokračuje. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 a breadth updater selhávají, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 425,28 b. (−1,75 %, 19:50 CET), CME NQ00 26 484,00 b. (−1,68 %, 19:34 CET). Tlak na AI a automobilové akcie pokračuje. VXN 30,33 a MA50 breadth 48,51 % (49/101) potvrzeny k 4. 12.; publikovaný breadth používá nesprávný sloupec. Treasury 3/3 a makro 6/6 ověřeny. Zprávy částečně; TOP10 a breadth updater selhávají, Yahoo NQ=F, RSI, oversold, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze nezávisle ověřit.",
-          "en": "Cash NDX at 26,425.28 points (−1.75%, 19:50 CET), CME NQ00 at 26,484.00 points (−1.68%, 19:34 CET). Pressure on AI and automotive stocks persists. VXN 30.33 and MA50 breadth 48.51% (49/101) confirmed for 4 December; the published breadth uses the wrong column. All three Treasury and six macro references verified. Partial news coverage; TOP10 and breadth updaters fail, Yahoo NQ=F, RSI, oversold, futures ATH and full FX/commodities are not independently confirmed. Pages could not be independently verified."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "WSJ NDX",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "WSJ NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
         }
       ]
     }
