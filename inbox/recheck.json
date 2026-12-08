@@ -4,6 +4,7 @@
     "futures",
     "top10",
     "membership",
-    "breadth"
+    "breadth",
+    "markets"
   ]
 }
