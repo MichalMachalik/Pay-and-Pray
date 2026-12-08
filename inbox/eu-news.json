@@ -255,182 +255,32 @@
       "euRelevant": true
     },
     {
-      "eventKey": "iss-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T12:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:00",
-      "importanceScore": 53,
-      "source": "ISS / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html",
-      "title": "ISS | Dánská skupina od 30. 11. do 4. 12. odkoupila 198 730 vlastních akcií za přibližně 60,97 mil. DKK (rozdíl zveřejněných kumulativních hodnot). Od začátku programu odkoupila 8 554 273 akcií za 2,322 mld. DKK; limit činí 3,1 mld. DKK do 22. 2. 2027. Po transakcích drží 8 302 648 vlastních akcií, tedy 5,19 % kapitálu. Cílem programu je snížit základní kapitál a pokrýt závazky z akciových motivačních programů. Relevantní pro kapitálovou alokaci evropského sektoru služeb.",
-      "translations": {
-        "title": {
-          "cs": "ISS | Dánská skupina od 30. 11. do 4. 12. odkoupila 198 730 vlastních akcií za přibližně 60,97 mil. DKK (rozdíl zveřejněných kumulativních hodnot). Od začátku programu odkoupila 8 554 273 akcií za 2,322 mld. DKK; limit činí 3,1 mld. DKK do 22. 2. 2027. Po transakcích drží 8 302 648 vlastních akcií, tedy 5,19 % kapitálu. Cílem programu je snížit základní kapitál a pokrýt závazky z akciových motivačních programů. Relevantní pro kapitálovou alokaci evropského sektoru služeb.",
-          "en": "ISS | The Danish group repurchased 198,730 own shares from 30 November to 4 December for approximately DKK 60.97 million (difference between disclosed cumulative totals). Since the programme began it has repurchased 8,554,273 shares for DKK 2.322 billion; the limit is DKK 3.1 billion through 22 February 2027. Following the transactions it holds 8,302,648 treasury shares, or 5.19% of share capital. The programme aims to reduce share capital and meet obligations under share-based incentive schemes. Relevant to capital allocation in the European services sector."
-        }
-      },
-      "time": "07. 12. 2026, 13:00",
-      "sourceLinks": [
-        {
-          "label": "ISS / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "category": "corporate"
-    },
-    {
-      "eventKey": "dhl-buyback-20261201-20261204",
-      "title": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-      "publishedAtUtc": "2026-12-07T11:57:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:57",
-      "importanceScore": 53,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en",
-      "translations": {
-        "title": {
-          "cs": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-          "en": "DHL | From 1 to 4 December, it repurchased 620,680 of its own shares for EUR 36,912,984.98 at an average price of EUR 59.4718 per share across four European trading venues. Relevant to capital allocation and shareholders of the European logistics group."
-        }
-      },
-      "time": "07. 12. 2026, 12:57",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "heineken-buyback-completion-20261207",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "importanceScore": 65,
-      "source": "Heineken / GlobeNewswire",
-      "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html",
-      "title": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-      "translations": {
-        "title": {
-          "cs": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-          "en": "Heineken | The company completed its EUR 750 million second buyback tranche, closing the entire EUR 1.5 billion programme. From 30 November to 4 December it repurchased 46,294 own shares on the exchange at an average EUR 85.29 and another 58,100 from Heineken Holding. In the second tranche it repurchased a total of 10,360,359 shares for EUR 749,944,599. Relevant to capital allocation in the European consumer sector."
-        }
-      },
-      "time": "07. 12. 2026, 12:00",
-      "sourceLinks": [
-        {
-          "label": "Heineken / GlobeNewswire",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "category": "corporate"
-    },
-    {
-      "eventKey": "sartorius-enquyst-ipp-investment-20261207",
-      "title": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "time": "07. 12. 2026, 12:00",
-      "importanceScore": 58,
-      "category": "corporate",
-      "source": "EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en",
-      "sourceLinks": [
-        {
-          "label": "Sartorius Stedim Biotech / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology/1910fe74-0bb7-47b5-8169-e72d95374a7e_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
-          "en": "Sartorius Stedim Biotech | The French biopharmaceutical technology supplier will expand its collaboration with US startup Enquyst Technologies on continuous purification of biological molecules (IPP). It will invest up to USD 13 million in a minority stake and support the technology from development to commercialization, aiming for higher product purity at lower manufacturing costs. Relevant to European biotechnology and the company's product portfolio."
-        }
-      }
-    },
-    {
-      "eventKey": "netcompany-buyback-20261130-20261204",
-      "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
-      "translations": {
-        "title": {
-          "cs": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
-          "en": "Netcompany | From 30 November to 4 December, the Danish IT group repurchased 33,550 of its own shares for DKK 13,004,175. Since the programme began it has repurchased 1,952,953 shares for DKK 658,151,881; the programme is capped at DKK 750 million and 3,250,000 shares and ends no later than 29 January 2027. Following the transactions and vesting of restricted share units it holds 2,295,554 treasury shares (4.99% of capital). The programme adjusts the capital structure and covers share-based incentives. Relevant to capital allocation in the European IT sector."
-        }
-      },
-      "publishedAtUtc": "2026-12-07T10:51:00Z",
-      "publishedAtPrague": "07. 12. 2026, 11:51",
-      "time": "07. 12. 2026, 11:51",
-      "importanceScore": 48,
-      "category": "corporate",
-      "source": "Netcompany / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416101/0/en/transactions-in-connection-with-share-buyback-programme.html",
-      "sourceLinks": [
-        {
-          "label": "Netcompany / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416101/0/en/transactions-in-connection-with-share-buyback-programme.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "mercedes-buyback-20261130-20261204",
-      "title": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
-      "publishedAtUtc": "2026-12-07T10:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 11:30",
-      "time": "07. 12. 2026, 11:30",
-      "importanceScore": 60,
-      "category": "corporate",
-      "source": "Mercedes-Benz / EQS News",
-      "url": "https://www.eqs-news.com/de/news/sonstige-kapitalmarktinformationen/mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation/adf207a3-9a7b-4002-a6ab-7e5084896b2d_de",
-      "sourceLinks": [
-        {
-          "label": "Mercedes-Benz / EQS News",
-          "url": "https://www.eqs-news.com/de/news/sonstige-kapitalmarktinformationen/mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation/adf207a3-9a7b-4002-a6ab-7e5084896b2d_de"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
-          "en": "Mercedes-Benz | The automaker repurchased 935,000 of its own shares on Xetra from 30 November to 4 December for approximately EUR 35.73 million (calculated from reported daily volumes and rounded weighted prices). It repurchased a total of 11,329,690 shares from the programme's start on 1 September through 4 December. Relevant to capital allocation in the European automotive sector."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-sentix-december-20261207",
-      "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-      "publishedAtUtc": "2026-12-07T09:35:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:35",
-      "time": "07. 12. 2026, 10:35",
-      "importanceScore": 74,
-      "category": "macro",
+      "eventKey": "apple-europe-development-centre-berlin-20261208",
+      "publishedAtUtc": "2026-12-08T11:03:00Z",
+      "publishedAtPrague": "08. 12. 2026, 12:03",
+      "time": "08. 12. 2026, 12:03",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
+          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
         }
       ],
       "publicationTimeVerified": true,
+      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+      "importanceScore": 53,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-          "en": "Euro area | The December Sentix investor confidence index fell from 2.4 to 0.7 points, below the 1.9-point consensus (Reuters). The current situation index fell to −4.8, expectations dropped 2.0 points to 6.3, and the German index fell 4.0 points to −7.3. The survey of 1,188 investors, including 226 institutional investors, took place on 3–5 December. Relevant to the demand outlook, European equities and ECB rate expectations."
+          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
         }
       }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T11:20:24Z"
+  "lastAttemptAtUtc": "2026-12-08T12:03:15Z"
 }
