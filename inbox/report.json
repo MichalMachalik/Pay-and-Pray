@@ -152,7 +152,7 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivni sestimesicni odhad 16 % beze zmeny; indikatory k 7. 12. ukazuji NDX 7,57 % pod MA50, RSI14 42,36 a MA50 breadth 48,5 %. VXN 30,33 je posledni denni close k 4. 12.; bez nove kalibrace se odhad pravdepodobnosti nemeni.",
     "downside": "−6,1 až −10,8 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny při VXN 30,33 (denní close 4. 12.); cash NDX reference zůstává poslední přesně časovaná kotace WSJ 26 425,28 b. z 7. 12. 19:50 CET. VXN není nová intradenní kotace; modelová metodika ani odhad se nemění.",
+    "downsideReason": "Modelový 25. percentil koncové ceny při VXN 30,33 (denní close 4. 12.); cash NDX reference je ověřený denní close 26 454,18 b. z 7. 12. 22:15:59 UTC. VXN není nová intradenní kotace; modelová metodika ani odhad se nemění.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
