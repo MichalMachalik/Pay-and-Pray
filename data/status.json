@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T20:18:13.300017Z",
+  "generatedAtUtc": "2026-12-08T20:19:15.841300Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -18,20 +18,20 @@
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T19:23:37.035823Z",
-      "lastAttemptAtUtc": "2026-12-08T19:23:36.917031Z",
+      "lastSuccessAtUtc": "2026-12-08T20:18:49.511236Z",
+      "lastAttemptAtUtc": "2026-12-08T20:18:49.358594Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T19:23:38.547563Z",
-      "lastAttemptAtUtc": "2026-12-08T19:23:38.420881Z",
+      "lastSuccessAtUtc": "2026-12-08T20:18:51.188344Z",
+      "lastAttemptAtUtc": "2026-12-08T20:18:51.046875Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T19:23:38.999734Z",
-      "lastAttemptAtUtc": "2026-12-08T19:23:38.682899Z",
+      "lastSuccessAtUtc": "2026-12-08T20:18:51.812267Z",
+      "lastAttemptAtUtc": "2026-12-08T20:18:51.383390Z",
       "details": []
     },
     "breadth": {
@@ -44,8 +44,8 @@
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T19:23:41.810806Z",
-      "lastAttemptAtUtc": "2026-12-08T19:23:41.688816Z",
+      "lastSuccessAtUtc": "2026-12-08T20:18:52.371945Z",
+      "lastAttemptAtUtc": "2026-12-08T20:18:52.218551Z",
       "details": []
     },
     "report": {
