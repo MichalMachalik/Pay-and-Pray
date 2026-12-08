@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T20:19:15.841300Z",
+  "generatedAtUtc": "2026-12-08T21:04:17.755155Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T20:18:13.046799Z",
-      "lastAttemptAtUtc": "2026-12-08T20:18:12.893596Z",
+      "lastSuccessAtUtc": "2026-12-08T21:04:13.113935Z",
+      "lastAttemptAtUtc": "2026-12-08T21:04:12.872069Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T21:04:13.127942Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-08T20:04:35.648306Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -36,8 +36,8 @@
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T21:04:15.337813Z",
       "lastSuccessAtUtc": "2026-12-08T18:24:25.317729Z",
-      "lastAttemptAtUtc": "2026-12-08T20:04:39.834294Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
@@ -50,7 +50,7 @@
     },
     "report": {
       "status": "partial",
-      "lastSuccessAtUtc": "2026-12-08T20:03:01Z",
+      "lastSuccessAtUtc": "2026-12-08T21:02:58Z",
       "details": [
         "reuters-ai-rising-cost-of-money-20261208: invalid or future publication time"
       ]
@@ -61,7 +61,7 @@
       "details": [
         "reuters-europe-shares-thyssenkrupp-negative-cashflow-20261208: invalid or future publication time"
       ],
-      "lastAttemptAtUtc": "2026-12-08T20:17:04Z"
+      "lastAttemptAtUtc": "2026-12-08T21:02:58Z"
     },
     "economy": {
       "status": "ok",
