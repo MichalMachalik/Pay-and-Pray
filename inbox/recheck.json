@@ -3,11 +3,6 @@
   "blocks": [
     "top10",
     "membership",
-    "futures",
-    "futures-ath",
-    "markets",
-    "oversold",
-    "breadth",
-    "risk-model"
+    "futures"
   ]
 }
