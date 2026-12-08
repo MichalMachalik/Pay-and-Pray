@@ -521,35 +521,6 @@
       }
     },
     {
-      "eventKey": "reuters-dollar-fed-euro-20261207",
-      "title": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-      "publishedAtUtc": "2026-12-07T01:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 02:02",
-      "time": "07. 12. 2026, 02:02",
-      "importanceScore": 65,
-      "category": "macro",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Měny / Fed | Reuters 7. 12. informuje, že euro se v asijské seanci pohybovalo kolem 1,0829 USD po pátečním poklesu pod 1,08 USD, na nejnižší úroveň za 20 měsíců. Investoři očekávají ve středu zvýšení sazby Fedu o 25 bb a připouštějí i menší pravděpodobnost zvýšení o 50 bb. Rabobank očekává kurz kolem 1,08 USD v horizontu tří měsíců. Jde o časově omezenou kotaci z aktualizované zprávy a očekávání, nikoli aktuální kurz nebo rozhodnutí Fedu; relevantní pro dovozní náklady a konkurenceschopnost evropských exportérů.",
-          "en": "Currencies / Fed | Reuters reported on 7 December that the euro traded around USD 1.0829 during the Asian session after briefly falling below USD 1.08 on Friday, a 20-month low. Investors expect a 25-basis-point Fed rate increase on Wednesday, with a smaller possibility of a 50-basis-point increase. Rabobank expects the exchange rate to remain around USD 1.08 over three months. This is a time-limited quote from the updated report and a set of expectations, not a current exchange rate or a Fed decision; relevant to import costs and the competitiveness of European exporters."
-        }
-      }
-    },
-    {
       "eventKey": "nordex-deinste-68mw-order-20261207",
       "publishedAtUtc": "2026-12-07T06:30:00Z",
       "publishedAtPrague": "07. 12. 2026, 07:30",
