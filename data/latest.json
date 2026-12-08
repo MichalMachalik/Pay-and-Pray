@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 00:55 CET",
-  "marketStatus": "Cash NDX: seance 7. 12. uzavrena; posledni presne casovana hodnota WSJ 26 425,28 b. (−1,75 %) z 19:50 CET / 18:50 UTC zustava zachovana. Nasdaq overview pri nove kontrole vraci ruzne snapshoty (26 454,18 az 26 454,55 b.) a nekonzistentni pole zmeny; Yahoo a dalsi historicke prehledy se rovnez rozchazeji, proto novy close ani cas neni potvrzen. NQ futures z data/futures.json: 26 517,75 b. (+0,10 %), quote 23:15:43 UTC / 00:15 CET, delayed; pri tomto reportu stari 40 min, limit 5 min prekrocen.",
+  "updatedAtPrague": "08. 12. 2026 01:59 CET",
+  "marketStatus": "Cash NDX: poslední přesně časovaná kotace WSJ 26 425,28 b. (−1,75 %) z 7. 12. 19:50 CET / 18:50 UTC; seance uzavřena. Historické přehledy pro close 7. 12. shodně uvádějí 26 454,18 b., ale bez ověřeného času kotace; oficiální Nasdaq dynamické snapshoty se v okamžiku kontroly rozcházejí, proto časovaná WSJ kotace zůstává zachována a close není vydáván za novou časovanou kotaci. NQ=F 26 479,75 b. (−0,04 %), quote 00:13:23 UTC, delayed; při reportu stáří přibližně 47 min, limit 5 min překročen.",
   "ndx": {
     "value": 26425.28,
     "changePercent": -1.75,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seanci klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technicky oversold score 82,3/100; nejde o RSI 82,3. VXN 30,33 (+14,63 %) je posledni denni close z 4. 12., nikoli aktualni intradenni hodnota. Sentiment zustava medvedi."
   },
-  "driver": "Reuters 7. 12. potvrdil pokles akcií před FOMC: Tesla −10,4 % po nedohodě se SpaceX na podmínkách spojení, NVIDIA −5,7 % po odkladu 10-Q a přiznání významných nedostatků interních kontrol; očekávané zvýšení Fedu o 25 bb je tržní očekávání, nikoli rozhodnutí. Reuters rovněž popsal spuštění regulovaného obchodování amerických akcií až 23 hodin denně: první předobchodní aktivita dosáhla přibližně 19 mld. USD (asi 4 % objemu pondělní řádné seance) a EDGX vykázal 33,1 mil. akcií v přibližně 132 tisících obchodech; SEC upozorňuje na nižší likviditu, širší spready a vyšší náklady mimo hlavní seanci. Cash NDX zůstává poslední přesně časovanou hodnotou WSJ 26 425,28 b. z 7. 12. 19:50 CET; následné snapshoty poskytovatelů se rozcházejí, proto není denní close ani změna nahrazena nejednotnou kotací.",
+  "driver": "Reuters 7. 12. potvrdil pokles akcií před FOMC: Tesla −10,4 % po nedohodě se SpaceX na podmínkách spojení, NVIDIA −5,7 % po odkladu 10-Q a přiznání významných nedostatků interních kontrol. Fed +25 bb zůstává tržním očekáváním, nikoli rozhodnutím. Regulované obchodování amerických akcií se rozšířilo až na 23 hodin denně; první předobchodní aktivita dosáhla přibližně 19 mld. USD a EDGX vykázal 33,1 mil. akcií ve 132 tisících obchodech. SEC upozorňuje na nižší likviditu a širší spready mimo hlavní seanci.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -152,7 +152,7 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivni sestimesicni odhad 16 % beze zmeny; indikatory k 7. 12. ukazuji NDX 7,57 % pod MA50, RSI14 42,36 a MA50 breadth 48,5 %. VXN 30,33 je posledni denni close k 4. 12.; bez nove kalibrace se odhad pravdepodobnosti nemeni.",
     "downside": "−6,1 až −10,8 %",
-    "downsideReason": "Modelovy 25. percentil koncove ceny pri VXN 30,33 (denni close 4. 12.); cash NDX reference 26 425,28 b. z posledni presne casovane kotace WSJ. VXN je starsi nez aktualni seance; modelova metodika a odhad se nemeni.",
+    "downsideReason": "Modelový 25. percentil koncové ceny při VXN 30,33 (denní close 4. 12.); cash NDX reference zůstává poslední přesně časovaná kotace WSJ 26 425,28 b. z 7. 12. 19:50 CET. VXN není nová intradenní kotace; modelová metodika ani odhad se nemění.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
@@ -165,16 +165,40 @@
     }
   },
   "catalyst": {
-    "event": "USA | Federal Reserve zveřejnil 7. 12. 2026 release G.19 za říjen: celkový spotřebitelský úvěr vzrostl sezónně očištěným anualizovaným tempem 1,4 %, revolvingový úvěr klesl o 2,6 % a nerevolvingový vzrostl o 2,8 %. Další hlavní katalyzátor: dvoudenní zasedání FOMC 8.–9. 12.; rozhodnutí je v kalendáři na 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
-    "timePrague": "09. 12. 2026 20:00 CET",
+    "event": "USA | 8. 12. v 14:30 CET zveřejní BLS revizi produktivity a jednotkových nákladů práce za Q3 2026; ve stejný čas Census zveřejní obchodní bilanci zboží a služeb za říjen. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
+    "timePrague": "08. 12. 2026 14:30 CET",
     "translations": {
       "event": {
-        "cs": "USA | Federal Reserve zveřejnil 7. 12. 2026 release G.19 za říjen: celkový spotřebitelský úvěr vzrostl sezónně očištěným anualizovaným tempem 1,4 %, revolvingový úvěr klesl o 2,6 % a nerevolvingový vzrostl o 2,8 %. Další hlavní katalyzátor: dvoudenní zasedání FOMC 8.–9. 12.; rozhodnutí je v kalendáři na 9. 12. 2026 ve 20:00 CET a tisková konference ve 20:30 CET.",
-        "en": "USA | On 7 December 2026, the Federal Reserve published the October G.19 release: total consumer credit increased at a seasonally adjusted annual rate of 1.4%, revolving credit decreased 2.6%, and nonrevolving credit increased 2.8%. The next major catalyst is the two-day FOMC meeting on 8–9 December; the decision is scheduled for 9 December 2026 at 20:00 CET, followed by the press conference at 20:30 CET."
+        "cs": "USA | 8. 12. v 14:30 CET zveřejní BLS revizi produktivity a jednotkových nákladů práce za Q3 2026; ve stejný čas Census zveřejní obchodní bilanci zboží a služeb za říjen. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
+        "en": "USA | On 8 December at 14:30 CET, the BLS will release its revision of Q3 2026 productivity and unit labor costs; at the same time, the Census Bureau will publish the October trade balance in goods and services. The next major catalyst is the FOMC decision on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
       }
     }
   },
   "archive": [
+    {
+      "time": "08. 12. 2026 01:59 CET",
+      "summary": "Cash NDX zůstává na poslední přesně časované kotaci WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET); denní historické přehledy uvádějí close 26 454,18 b., ale bez ověřeného času a Nasdaq snapshoty se rozcházejí. NQ=F 26 479,75 b. (−0,04 %, 00:13:23 UTC, delayed; stáří přibližně 47 min, limit 5 min překročen). Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 % před FOMC; Fed +25 bb je očekávání. Risk-model, oversold, breadth a markets naposledy uspěly 23:57 UTC; futures 00:23 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. Makro 6/6 beze změny, poslední úplná kontrola 23:24:48 UTC. EU kontrola zůstává partial; checkedAtUtc beze změny. Další makro: BLS produktivita a Census obchodní bilance 8. 12. 14:30 CET; FOMC 9. 12. 20:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Overview",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Global markets, 7 December",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        },
+        {
+          "label": "BLS – Productivity and Costs release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/prod2.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX zůstává na poslední přesně časované kotaci WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET); denní historické přehledy uvádějí close 26 454,18 b., ale bez ověřeného času a Nasdaq snapshoty se rozcházejí. NQ=F 26 479,75 b. (−0,04 %, 00:13:23 UTC, delayed; stáří přibližně 47 min, limit 5 min překročen). Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 % před FOMC; Fed +25 bb je očekávání. Risk-model, oversold, breadth a markets naposledy uspěly 23:57 UTC; futures 00:23 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. Makro 6/6 beze změny, poslední úplná kontrola 23:24:48 UTC. EU kontrola zůstává partial; checkedAtUtc beze změny. Další makro: BLS produktivita a Census obchodní bilance 8. 12. 14:30 CET; FOMC 9. 12. 20:00 CET.",
+          "en": "Cash NDX remains at the last precisely timestamped WSJ quote of 26,425.28 points (−1.75%, 7 December 19:50 CET); daily historical feeds show a 26,454.18 close but provide no verified quote time, while Nasdaq snapshots diverge. NQ=F is 26,479.75 points (−0.04%, 00:13:23 UTC, delayed; approximately 47 minutes old, exceeding the 5-minute limit). Sentiment Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), and technical oversold score 82.3/100 as of 7 December; VXN 30.33 is the 4 December close. Reuters: Tesla −10.4%, NVIDIA −5.7% ahead of the FOMC; a 25 bp Fed increase is an expectation. Risk-model, oversold, breadth and markets last succeeded at 23:57 UTC; futures at 00:23 UTC; TOP10 updater failed, last successful 6 December 10:02 UTC. Macro six-reference values retained, last complete check 23:24:48 UTC. EU check remains partial; checkedAtUtc unchanged. Next macro releases: BLS productivity and Census trade balance on 8 December at 14:30 CET; FOMC on 9 December at 20:00 CET."
+        }
+      }
+    },
     {
       "time": "08. 12. 2026 00:55 CET",
       "summary": "Cash NDX: posledni casovana kotace WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET / 18:50 UTC); seance uzavrena, poskytovatelske close snapshoty se rozchazeji a nejsou pouzity jako nahrada. NQ=F 26 517,75 b. (+0,10 %, 23:15:43 UTC; delayed; pri reportu stari 40 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 %; Fed +25 bb je ocekavani. Prvni 23hodinova seance US akcii: premarket priblizne 19 mld. USD, EDGX 33,1 mil. akcii / 132 tisic obchodu; SEC varuje pred nizsi likviditou. Makro 6/6 beze zmeny, posledni uplna kontrola 23:24:48 UTC. Risk-model, oversold, breadth a markets uspech 22:58 UTC; futures quote 23:15 UTC. TOP10 stale, posledni uspech 6. 12. 10:02 UTC. EU kontrola partial; checkedAtUtc nezmenen. Pages nova publikace nepotvrzena.",
@@ -508,30 +532,6 @@
         {
           "label": "European Commission",
           "url": "https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en"
-        }
-      ]
-    },
-    {
-      "time": "07. 12. 2026 11:57 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 842,75 b. (−0,35 %, 11:14 CET, WSJ). Zahájen režim obchodování akcií 23/5. Treasury 3/3 ověřeny, makro 5/6 aktuálních kontrol; revize HDP EU nedostupná. Kontrola zpráv částečná; breadth a TOP10 updatery selhávají. RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze načíst.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a MA50 breadth 48,51 % (49/101) ověřeny. CME NQ00 26 842,75 b. (−0,35 %, 11:14 CET, WSJ). Zahájen režim obchodování akcií 23/5. Treasury 3/3 ověřeny, makro 5/6 aktuálních kontrol; revize HDP EU nedostupná. Kontrola zpráv částečná; breadth a TOP10 updatery selhávají. RSI, oversold, Yahoo NQ=F, futures ATH a úplné FX/komodity nezávisle nepotvrzeny. Pages nelze načíst.",
-          "en": "Cash NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December) and MA50 breadth 48.51% (49/101) verified. CME NQ00 26,842.75 points (−0.35%, 11:14 CET, WSJ). 23/5 stock trading launched. All three Treasury references verified, five of six current macro checks completed; EU GDP revision unavailable. News coverage partial; breadth and TOP10 updaters fail. RSI, oversold, Yahoo NQ=F, futures ATH and full FX/commodities not independently confirmed. Pages could not be loaded."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "WSJ NQ00",
-          "url": "https://www.wsj.com/market-data/quotes/futures/NQ00"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/"
         }
       ]
     }
@@ -3288,11 +3288,11 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-07T23:55:58Z",
+  "reportAtUtc": "2026-12-08T00:59:58Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 7. 12. potvrdil pokles akcií před FOMC: Tesla −10,4 % po nedohodě se SpaceX na podmínkách spojení, NVIDIA −5,7 % po odkladu 10-Q a přiznání významných nedostatků interních kontrol; očekávané zvýšení Fedu o 25 bb je tržní očekávání, nikoli rozhodnutí. Reuters rovněž popsal spuštění regulovaného obchodování amerických akcií až 23 hodin denně: první předobchodní aktivita dosáhla přibližně 19 mld. USD (asi 4 % objemu pondělní řádné seance) a EDGX vykázal 33,1 mil. akcií v přibližně 132 tisících obchodech; SEC upozorňuje na nižší likviditu, širší spready a vyšší náklady mimo hlavní seanci. Cash NDX zůstává poslední přesně časovanou hodnotou WSJ 26 425,28 b. z 7. 12. 19:50 CET; následné snapshoty poskytovatelů se rozcházejí, proto není denní close ani změna nahrazena nejednotnou kotací.",
-      "en": "Reuters confirmed on 7 December that equities fell ahead of the FOMC: Tesla dropped 10.4% after failing to agree with SpaceX on combination terms, while NVIDIA fell 5.7% after delaying its 10-Q and acknowledging material weaknesses in internal controls. A 25 bp Fed increase remains a market expectation, not a decision. Reuters also reported the launch of regulated US stock trading for up to 23 hours a day: first-session pre-market activity reached approximately USD 19 billion (about 4% of Monday's regular-session volume), while EDGX recorded 33.1 million shares in approximately 132,000 trades; the SEC warned of lower liquidity, wider spreads and higher costs outside the main session. Cash NDX remains at the last precisely timestamped WSJ value of 26,425.28 points on 7 December at 19:50 CET; subsequent provider snapshots diverge, so the daily close and change have not been replaced with an inconsistent quote."
+      "cs": "Reuters 7. 12. potvrdil pokles akcií před FOMC: Tesla −10,4 % po nedohodě se SpaceX na podmínkách spojení, NVIDIA −5,7 % po odkladu 10-Q a přiznání významných nedostatků interních kontrol. Fed +25 bb zůstává tržním očekáváním, nikoli rozhodnutím. Regulované obchodování amerických akcií se rozšířilo až na 23 hodin denně; první předobchodní aktivita dosáhla přibližně 19 mld. USD a EDGX vykázal 33,1 mil. akcií ve 132 tisících obchodech. SEC upozorňuje na nižší likviditu a širší spready mimo hlavní seanci.",
+      "en": "Reuters confirmed on 7 December that equities fell ahead of the Fed: Tesla dropped 10.4% after merger talks with SpaceX failed to reach agreement on terms, while NVIDIA fell 5.7% after delaying its 10-Q and disclosing material weaknesses in internal controls. A 25 bp Fed increase remains a market expectation, not a decision. Regulated US equity trading expanded to as much as 23 hours a day; the first pre-market activity reached approximately USD 19 billion and EDGX recorded 33.1 million shares across 132,000 trades. The SEC warns of lower liquidity and wider spreads outside the main session."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; společné datum 2Y/10Y/30Y 3. 12.). FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (revize Eurostat 7. 12., beze změny), ČR +1,7 %.",

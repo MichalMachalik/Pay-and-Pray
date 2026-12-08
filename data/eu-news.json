@@ -105,6 +105,31 @@
       }
     },
     {
+      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
+      "publishedAtUtc": "2026-12-07T08:31:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:31",
+      "time": "07. 12. 2026, 09:31",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
+        }
+      }
+    },
+    {
       "eventKey": "tkms-fy2026-results-guidance-20261207",
       "publishedAtUtc": "2026-12-07T07:49:00Z",
       "publishedAtPrague": "07. 12. 2026, 08:49",
@@ -130,31 +155,6 @@
         "title": {
           "cs": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
           "en": "TKMS | According to Investing.com, the German naval equipment manufacturer increased FY2025/26 revenue by 24% to EUR 2.7 billion and adjusted EBIT by 35% to EUR 176 million; the margin rose from 6.0% to 6.5%. New orders reached EUR 9 billion (book-to-bill 3.3) and backlog increased 35% to EUR 24.6 billion. The company proposes a dividend of EUR 0.70 per share and expects FY2026/27 sales growth of 2–5% and an adjusted operating margin above 7%, earlier than planned. Relevant to the European defence industry and TKMS valuation."
-        }
-      }
-    },
-    {
-      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
-      "publishedAtUtc": "2026-12-07T08:31:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:31",
-      "time": "07. 12. 2026, 09:31",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-      "importanceScore": 75,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
         }
       }
     },
@@ -188,31 +188,6 @@
       }
     },
     {
-      "eventKey": "heineken-buyback-completion-20261207",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "importanceScore": 65,
-      "source": "Heineken / GlobeNewswire",
-      "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html",
-      "title": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-      "translations": {
-        "title": {
-          "cs": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-          "en": "Heineken | The company completed its EUR 750 million second buyback tranche, closing the entire EUR 1.5 billion programme. From 30 November to 4 December it repurchased 46,294 own shares on the exchange at an average EUR 85.29 and another 58,100 from Heineken Holding. In the second tranche it repurchased a total of 10,360,359 shares for EUR 749,944,599. Relevant to capital allocation in the European consumer sector."
-        }
-      },
-      "time": "07. 12. 2026, 12:00",
-      "sourceLinks": [
-        {
-          "label": "Heineken / GlobeNewswire",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "category": "corporate"
-    },
-    {
       "eventKey": "germany-vdma-investment-outlook-20261207",
       "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
       "publishedAtUtc": "2026-12-07T09:18:00Z",
@@ -236,6 +211,31 @@
           "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
         }
       }
+    },
+    {
+      "eventKey": "heineken-buyback-completion-20261207",
+      "publishedAtUtc": "2026-12-07T11:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 12:00",
+      "importanceScore": 65,
+      "source": "Heineken / GlobeNewswire",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html",
+      "title": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
+      "translations": {
+        "title": {
+          "cs": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
+          "en": "Heineken | The company completed its EUR 750 million second buyback tranche, closing the entire EUR 1.5 billion programme. From 30 November to 4 December it repurchased 46,294 own shares on the exchange at an average EUR 85.29 and another 58,100 from Heineken Holding. In the second tranche it repurchased a total of 10,360,359 shares for EUR 749,944,599. Relevant to capital allocation in the European consumer sector."
+        }
+      },
+      "time": "07. 12. 2026, 12:00",
+      "sourceLinks": [
+        {
+          "label": "Heineken / GlobeNewswire",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "category": "corporate"
     },
     {
       "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
@@ -467,6 +467,31 @@
       "category": "corporate"
     },
     {
+      "eventKey": "dhl-buyback-20261201-20261204",
+      "title": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
+      "publishedAtUtc": "2026-12-07T11:57:00Z",
+      "publishedAtPrague": "07. 12. 2026, 12:57",
+      "importanceScore": 53,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en",
+      "translations": {
+        "title": {
+          "cs": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
+          "en": "DHL | From 1 to 4 December, it repurchased 620,680 of its own shares for EUR 36,912,984.98 at an average price of EUR 59.4718 per share across four European trading venues. Relevant to capital allocation and shareholders of the European logistics group."
+        }
+      },
+      "time": "07. 12. 2026, 12:57",
+      "category": "corporate",
+      "source": "EQS News",
+      "sourceLinks": [
+        {
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
       "publishedAtUtc": "2026-12-07T01:12:00Z",
       "publishedAtPrague": "07. 12. 2026, 02:12",
@@ -494,60 +519,6 @@
           "en": "European markets | Reuters reported on 7 December that EURO STOXX 50 futures fell 0.4% and DAX futures 0.5% during the Asian session, amid uncertainty over NVIDIA’s delayed filing and anticipation of central bank decisions. These are figures from the original report, not current quotes or cash index closes. Relevant to European equities and the global risk premium."
         }
       }
-    },
-    {
-      "eventKey": "reuters-oil-supply-demand-20261207",
-      "title": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-      "publishedAtUtc": "2026-12-07T00:55:00Z",
-      "publishedAtPrague": "07. 12. 2026, 01:55",
-      "time": "07. 12. 2026, 01:55",
-      "importanceScore": 66,
-      "category": "energy",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
-        },
-        {
-          "label": "Reuters / Investing.com South Africa",
-          "url": "https://za.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4613646"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Energie / ropa | Reuters 7. 12. informuje, že v 00:24 UTC klesly futures Brent o 0,03 USD na 91,60 USD za barel a WTI o 0,05 USD na 83,10 USD za barel. Listopadové dodávky ropy z Blízkého východu přesáhly 80 % předválečné úrovně; IEA očekává ve čtvrtém čtvrtletí přebytek nabídky. Saudi Aramco snížila lednové ceny ropy pro asijské odběratele na nejnižší úroveň za několik desetiletí. Riziko výpadků námořní dopravy přetrvává. Jde o časově označené kotace z článku, nikoli aktuální ceny. Relevantní pro dovozní náklady EU, inflaci a evropské energetické akcie.",
-          "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
-        }
-      }
-    },
-    {
-      "eventKey": "dhl-buyback-20261201-20261204",
-      "title": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-      "publishedAtUtc": "2026-12-07T11:57:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:57",
-      "importanceScore": 53,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en",
-      "translations": {
-        "title": {
-          "cs": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-          "en": "DHL | From 1 to 4 December, it repurchased 620,680 of its own shares for EUR 36,912,984.98 at an average price of EUR 59.4718 per share across four European trading venues. Relevant to capital allocation and shareholders of the European logistics group."
-        }
-      },
-      "time": "07. 12. 2026, 12:57",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "eventKey": "reuters-dollar-fed-euro-20261207",
@@ -579,31 +550,6 @@
       }
     },
     {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "nordex-deinste-68mw-order-20261207",
       "publishedAtUtc": "2026-12-07T06:30:00Z",
       "publishedAtPrague": "07. 12. 2026, 07:30",
@@ -625,31 +571,6 @@
         "title": {
           "cs": "Nordex | Německý výrobce získal zakázku na dodávku a instalaci deseti turbín N175/6.X o celkovém výkonu 68 MW pro obnovu větrné elektrárny Deinste v Dolním Sasku, včetně prémiového servisu na 20 let. Výstavba má začít na podzim 2027, uvedení do provozu se očekává v létě 2028. Hodnota kontraktu nezveřejněna. Relevantní pro evropské obnovitelné zdroje, objednávky a budoucí servisní příjmy Nordexu.",
           "en": "Nordex | The German manufacturer received an order to supply and install ten N175/6.X turbines with a combined capacity of 68 MW to repower the Deinste wind farm in Lower Saxony, including 20 years of premium service. Construction is scheduled for autumn 2027 and commissioning is expected in summer 2028. Contract value undisclosed. Relevant to European renewables, orders and Nordex's future service revenue."
-        }
-      }
-    },
-    {
-      "eventKey": "hypoport-baufinex-restructuring-20261207",
-      "publishedAtUtc": "2026-12-07T06:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 07:30",
-      "importanceScore": 55,
-      "category": "corporate",
-      "source": "Hypoport / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
-      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-      "time": "07. 12. 2026, 07:30",
-      "sourceLinks": [
-        {
-          "label": "Hypoport / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
-          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
         }
       }
     },
@@ -679,29 +600,29 @@
       }
     },
     {
-      "eventKey": "gea-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T13:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 14:00",
-      "time": "07. 12. 2026, 14:00",
-      "source": "GEA Group / EQS",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en",
+      "eventKey": "scout24-buyback-20261130-20261204",
+      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+      "publishedAtUtc": "2026-12-07T12:08:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:08",
+      "importanceScore": 49,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
+      "translations": {
+        "title": {
+          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
+        }
+      },
+      "time": "07. 12. 2026, 13:08",
+      "category": "corporate",
+      "source": "EQS News",
       "sourceLinks": [
         {
-          "label": "GEA Group / EQS",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en"
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-      "importanceScore": 47,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-          "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
-        }
-      }
+      "euRelevant": true
     },
     {
       "eventKey": "triton-tsm-iii-final-close-20261207",
@@ -779,6 +700,56 @@
       "euRelevant": true
     },
     {
+      "eventKey": "hypoport-baufinex-restructuring-20261207",
+      "publishedAtUtc": "2026-12-07T06:30:00Z",
+      "publishedAtPrague": "07. 12. 2026, 07:30",
+      "importanceScore": 55,
+      "category": "corporate",
+      "source": "Hypoport / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en",
+      "title": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+      "time": "07. 12. 2026, 07:30",
+      "sourceLinks": [
+        {
+          "label": "Hypoport / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/schwaebisch-hall-and-hypoport-bring-genopace-and-baufinex-together-under-the-baufinex-brand/22bdd98a-5289-462a-98e0-2749af4c65d1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Hypoport / Schwäbisch Hall | Společnosti plánují sjednotit hypoteční platformy pod značkou BAUFINEX. GENOPACE se má přejmenovat na BAUFINEX Solutions, s plánovanými podíly Hypoport Real Estate & Mortgage a BAUFINEX po 50 %. Obě provozní společnosti zůstanou právně nezávislé; dokončení se očekává 1. 7. 2027 po uzavření zbývajících dohod a získání potřebných schválení. Relevantní pro digitalizaci a distribuci německých hypoték.",
+          "en": "Hypoport / Schwäbisch Hall | The companies plan to unite their mortgage platforms under the BAUFINEX brand. GENOPACE is to be renamed BAUFINEX Solutions, with Hypoport Real Estate & Mortgage and BAUFINEX each expected to hold a 50% stake. Both operating companies will remain legally independent; completion is expected on 1 July 2027, subject to outstanding agreements and required approvals. Relevant to the digitalisation and distribution of German mortgages."
+        }
+      }
+    },
+    {
+      "eventKey": "gea-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T13:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 14:00",
+      "time": "07. 12. 2026, 14:00",
+      "source": "GEA Group / EQS",
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en",
+      "sourceLinks": [
+        {
+          "label": "GEA Group / EQS",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
+      "importanceScore": 47,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
+          "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
+        }
+      }
+    },
+    {
       "eventKey": "netcompany-buyback-20261130-20261204",
       "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
       "translations": {
@@ -806,5 +777,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T00:21:40Z"
+  "lastAttemptAtUtc": "2026-12-08T00:59:58Z"
 }

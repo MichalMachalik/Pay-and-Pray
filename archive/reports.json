@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 01:59 CET",
+      "summary": "Cash NDX zůstává na poslední přesně časované kotaci WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET); denní historické přehledy uvádějí close 26 454,18 b., ale bez ověřeného času a Nasdaq snapshoty se rozcházejí. NQ=F 26 479,75 b. (−0,04 %, 00:13:23 UTC, delayed; stáří přibližně 47 min, limit 5 min překročen). Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 % před FOMC; Fed +25 bb je očekávání. Risk-model, oversold, breadth a markets naposledy uspěly 23:57 UTC; futures 00:23 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. Makro 6/6 beze změny, poslední úplná kontrola 23:24:48 UTC. EU kontrola zůstává partial; checkedAtUtc beze změny. Další makro: BLS produktivita a Census obchodní bilance 8. 12. 14:30 CET; FOMC 9. 12. 20:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Overview",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Global markets, 7 December",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        },
+        {
+          "label": "BLS – Productivity and Costs release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/prod2.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX zůstává na poslední přesně časované kotaci WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET); denní historické přehledy uvádějí close 26 454,18 b., ale bez ověřeného času a Nasdaq snapshoty se rozcházejí. NQ=F 26 479,75 b. (−0,04 %, 00:13:23 UTC, delayed; stáří přibližně 47 min, limit 5 min překročen). Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 % před FOMC; Fed +25 bb je očekávání. Risk-model, oversold, breadth a markets naposledy uspěly 23:57 UTC; futures 00:23 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. Makro 6/6 beze změny, poslední úplná kontrola 23:24:48 UTC. EU kontrola zůstává partial; checkedAtUtc beze změny. Další makro: BLS produktivita a Census obchodní bilance 8. 12. 14:30 CET; FOMC 9. 12. 20:00 CET.",
+          "en": "Cash NDX remains at the last precisely timestamped WSJ quote of 26,425.28 points (−1.75%, 7 December 19:50 CET); daily historical feeds show a 26,454.18 close but provide no verified quote time, while Nasdaq snapshots diverge. NQ=F is 26,479.75 points (−0.04%, 00:13:23 UTC, delayed; approximately 47 minutes old, exceeding the 5-minute limit). Sentiment Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), and technical oversold score 82.3/100 as of 7 December; VXN 30.33 is the 4 December close. Reuters: Tesla −10.4%, NVIDIA −5.7% ahead of the FOMC; a 25 bp Fed increase is an expectation. Risk-model, oversold, breadth and markets last succeeded at 23:57 UTC; futures at 00:23 UTC; TOP10 updater failed, last successful 6 December 10:02 UTC. Macro six-reference values retained, last complete check 23:24:48 UTC. EU check remains partial; checkedAtUtc unchanged. Next macro releases: BLS productivity and Census trade balance on 8 December at 14:30 CET; FOMC on 9 December at 20:00 CET."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 00:55 CET",
       "summary": "Cash NDX: posledni casovana kotace WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET / 18:50 UTC); seance uzavrena, poskytovatelske close snapshoty se rozchazeji a nejsou pouzity jako nahrada. NQ=F 26 517,75 b. (+0,10 %, 23:15:43 UTC; delayed; pri reportu stari 40 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 %; Fed +25 bb je ocekavani. Prvni 23hodinova seance US akcii: premarket priblizne 19 mld. USD, EDGX 33,1 mil. akcii / 132 tisic obchodu; SEC varuje pred nizsi likviditou. Makro 6/6 beze zmeny, posledni uplna kontrola 23:24:48 UTC. Risk-model, oversold, breadth a markets uspech 22:58 UTC; futures quote 23:15 UTC. TOP10 stale, posledni uspech 6. 12. 10:02 UTC. EU kontrola partial; checkedAtUtc nezmenen. Pages nova publikace nepotvrzena.",
       "sourceLinks": [
