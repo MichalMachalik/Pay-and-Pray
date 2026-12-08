@@ -130,33 +130,29 @@
       }
     },
     {
-      "eventKey": "tkms-fy2026-results-guidance-20261207",
-      "publishedAtUtc": "2026-12-07T07:49:00Z",
-      "publishedAtPrague": "07. 12. 2026, 08:49",
-      "time": "07. 12. 2026, 08:49",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/tkms-sees-profit-margin-topping-7-a-year-early-after-record-orders-5070063",
+      "eventKey": "heineken-buyback-completion-20261207",
+      "publishedAtUtc": "2026-12-07T11:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 12:00",
+      "importanceScore": 65,
+      "source": "Heineken / GlobeNewswire",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html",
+      "title": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
+      "translations": {
+        "title": {
+          "cs": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
+          "en": "Heineken | The company completed its EUR 750 million second buyback tranche, closing the entire EUR 1.5 billion programme. From 30 November to 4 December it repurchased 46,294 own shares on the exchange at an average EUR 85.29 and another 58,100 from Heineken Holding. In the second tranche it repurchased a total of 10,360,359 shares for EUR 749,944,599. Relevant to capital allocation in the European consumer sector."
+        }
+      },
+      "time": "07. 12. 2026, 12:00",
       "sourceLinks": [
         {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/tkms-sees-profit-margin-topping-7-a-year-early-after-record-orders-5070063"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/warship-maker-tkms-expects-margin-rise-above-7-after-record-year"
+          "label": "Heineken / GlobeNewswire",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
-      "importanceScore": 77,
-      "category": "corporate",
       "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
-          "en": "TKMS | According to Investing.com, the German naval equipment manufacturer increased FY2025/26 revenue by 24% to EUR 2.7 billion and adjusted EBIT by 35% to EUR 176 million; the margin rose from 6.0% to 6.5%. New orders reached EUR 9 billion (book-to-bill 3.3) and backlog increased 35% to EUR 24.6 billion. The company proposes a dividend of EUR 0.70 per share and expects FY2026/27 sales growth of 2–5% and an adjusted operating margin above 7%, earlier than planned. Relevant to the European defence industry and TKMS valuation."
-        }
-      }
+      "category": "corporate"
     },
     {
       "eventKey": "germany-vdma-investment-outlook-20261207",
@@ -182,31 +178,6 @@
           "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
         }
       }
-    },
-    {
-      "eventKey": "heineken-buyback-completion-20261207",
-      "publishedAtUtc": "2026-12-07T11:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:00",
-      "importanceScore": 65,
-      "source": "Heineken / GlobeNewswire",
-      "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html",
-      "title": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-      "translations": {
-        "title": {
-          "cs": "Heineken | Společnost dokončila druhou tranši zpětného odkupu za 750 mil. EUR a tím uzavřela celý program za 1,5 mld. EUR. Od 30. 11. do 4. 12. odkoupila na burze 46 294 vlastních akcií za průměrných 85,29 EUR a dalších 58 100 od Heineken Holding. V druhé tranši odkoupila celkem 10 360 359 akcií za 749 944 599 EUR. Relevantní pro kapitálovou alokaci evropského spotřebního sektoru.",
-          "en": "Heineken | The company completed its EUR 750 million second buyback tranche, closing the entire EUR 1.5 billion programme. From 30 November to 4 December it repurchased 46,294 own shares on the exchange at an average EUR 85.29 and another 58,100 from Heineken Holding. In the second tranche it repurchased a total of 10,360,359 shares for EUR 749,944,599. Relevant to capital allocation in the European consumer sector."
-        }
-      },
-      "time": "07. 12. 2026, 12:00",
-      "sourceLinks": [
-        {
-          "label": "Heineken / GlobeNewswire",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/07/3416105/0/en/heineken-n-v-reports-the-completion-of-the-second-tranche-of-its-share-buyback-programme.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "category": "corporate"
     },
     {
       "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
@@ -438,6 +409,31 @@
       "euRelevant": true
     },
     {
+      "eventKey": "flatexdegiro-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T16:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 17:02",
+      "time": "07. 12. 2026, 17:02",
+      "source": "EQS",
+      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
+      "sourceLinks": [
+        {
+          "label": "EQS (TradingView)",
+          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+      "importanceScore": 45,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
+        }
+      }
+    },
+    {
       "eventKey": "scout24-buyback-20261130-20261204",
       "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
       "publishedAtUtc": "2026-12-07T12:08:00Z",
@@ -488,31 +484,6 @@
       }
     },
     {
-      "eventKey": "flatexdegiro-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T16:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 17:02",
-      "time": "07. 12. 2026, 17:02",
-      "source": "EQS",
-      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
-      "sourceLinks": [
-        {
-          "label": "EQS (TradingView)",
-          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
-        }
-      }
-    },
-    {
       "eventKey": "gea-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T13:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 14:00",
@@ -536,56 +507,6 @@
           "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
         }
       }
-    },
-    {
-      "eventKey": "ericsson-buyback-20261130-20261204",
-      "title": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
-      "publishedAtUtc": "2026-12-07T07:30:00Z",
-      "publishedAtPrague": "07. 12. 2026, 08:30",
-      "time": "07. 12. 2026, 08:30",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Ericsson / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html",
-      "sourceLinks": [
-        {
-          "label": "Ericsson / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/share-buybacks-in-ericsson-during-the-period-november-30--december-4-2026-302958929.html"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Ericsson | Švédský výrobce telekomunikační techniky od 30. 11. do 4. 12. odkoupil 500 000 vlastních akcií třídy B za 53 374 390 SEK při průměrné ceně 106,7488 SEK. Jde o součást programu do 15 mld. SEK, který běží nejdéle do 31. 3. 2027. Představenstvo hodlá na valné hromadě v roce 2027 navrhnout zrušení odkoupených akcií kromě těch určených na akciové motivační programy. Po transakcích společnost drží 133 490 937 vlastních akcií třídy B. Relevantní pro kapitálovou politiku evropského telekomunikačního sektoru.",
-          "en": "Ericsson | From 30 November to 4 December, the Swedish telecommunications equipment maker repurchased 500,000 of its own Class B shares for SEK 53,374,390 at an average price of SEK 106.7488. This is part of a programme of up to SEK 15 billion running until 31 March 2027 at the latest. The board intends to propose at the 2027 annual general meeting that the repurchased shares be cancelled, except those used for share-based incentive programmes. Following the transactions, the company holds 133,490,937 of its own Class B shares. Relevant to capital allocation in the European telecommunications sector."
-        }
-      }
-    },
-    {
-      "eventKey": "exor-buyback-20261130-20261204",
-      "title": "Exor | Investiční holding od 30. 11. do 4. 12. odkoupil 119 829 vlastních akcií na Euronext Amsterdam a 120 176 na CBOE DXE, celkem 240 005 akcií za 17 848 483,70 EUR bez poplatků. V rámci druhé tranše programu do 125 mil. EUR dosud vynaložil přibližně 107 mil. EUR na 1 475 675 akcií. K 7. 12. držel 8 235 345 vlastních kmenových akcií (3,96 % vydaného kmenového kapitálu). Relevantní pro kapitálovou politiku evropského investičního holdingu.",
-      "translations": {
-        "title": {
-          "cs": "Exor | Investiční holding od 30. 11. do 4. 12. odkoupil 119 829 vlastních akcií na Euronext Amsterdam a 120 176 na CBOE DXE, celkem 240 005 akcií za 17 848 483,70 EUR bez poplatků. V rámci druhé tranše programu do 125 mil. EUR dosud vynaložil přibližně 107 mil. EUR na 1 475 675 akcií. K 7. 12. držel 8 235 345 vlastních kmenových akcií (3,96 % vydaného kmenového kapitálu). Relevantní pro kapitálovou politiku evropského investičního holdingu.",
-          "en": "Exor | From 30 November to 4 December, the investment holding company repurchased 119,829 own shares on Euronext Amsterdam and 120,176 on CBOE DXE, totaling 240,005 shares for EUR 17,848,483.70 excluding fees. Under the second tranche of the program of up to EUR 125 million, it has spent approximately EUR 107 million on 1,475,675 shares to date. As of 7 December it held 8,235,345 ordinary treasury shares (3.96% of issued ordinary share capital). Relevant to the capital allocation of the European investment holding company."
-        }
-      },
-      "publishedAtUtc": "2026-12-07T07:29:00Z",
-      "publishedAtPrague": "07. 12. 2026, 08:29",
-      "time": "07. 12. 2026, 08:29",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Exor / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416042/0/en/exor-press-release-periodic-report-on-the-buyback-program.html",
-      "sourceLinks": [
-        {
-          "label": "Exor / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416042/0/en/exor-press-release-periodic-report-on-the-buyback-program.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "eventKey": "netcompany-buyback-20261130-20261204",
@@ -615,5 +536,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T07:20:19Z"
+  "lastAttemptAtUtc": "2026-12-08T07:59:12Z"
 }
