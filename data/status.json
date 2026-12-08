@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T20:05:29.039566Z",
+  "generatedAtUtc": "2026-12-08T20:18:13.300017Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T20:04:35.638667Z",
-      "lastAttemptAtUtc": "2026-12-08T20:04:35.465255Z",
+      "lastSuccessAtUtc": "2026-12-08T20:18:13.046799Z",
+      "lastAttemptAtUtc": "2026-12-08T20:18:12.893596Z",
       "details": []
     },
     "top10": {
@@ -61,11 +61,11 @@
       "details": [
         "reuters-europe-shares-thyssenkrupp-negative-cashflow-20261208: invalid or future publication time"
       ],
-      "lastAttemptAtUtc": "2026-12-08T20:03:01Z"
+      "lastAttemptAtUtc": "2026-12-08T20:17:04Z"
     },
     "economy": {
-      "status": "stale",
-      "lastSuccessAtUtc": "2026-12-08T18:57:51Z",
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-08T20:17:04Z",
       "details": []
     }
   }
