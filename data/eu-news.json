@@ -105,31 +105,6 @@
       }
     },
     {
-      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
-      "publishedAtUtc": "2026-12-07T08:31:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:31",
-      "time": "07. 12. 2026, 09:31",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
-      "sourceLinks": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-      "importanceScore": 75,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
-          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
-        }
-      }
-    },
-    {
       "eventKey": "tkms-fy2026-results-guidance-20261207",
       "publishedAtUtc": "2026-12-07T07:49:00Z",
       "publishedAtPrague": "07. 12. 2026, 08:49",
@@ -155,6 +130,31 @@
         "title": {
           "cs": "TKMS | Podle Investing.com zvýšil německý výrobce námořní techniky ve FY2025/26 tržby o 24 % na 2,7 mld. EUR a očištěný EBIT o 35 % na 176 mil. EUR; marže vzrostla z 6,0 % na 6,5 %. Nové objednávky dosáhly 9 mld. EUR (book-to-bill 3,3) a zásoba zakázek vzrostla o 35 % na 24,6 mld. EUR. Firma navrhuje dividendu 0,70 EUR na akcii a pro FY2026/27 očekává růst tržeb 2–5 % a očištěnou provozní marži nad 7 %, dříve než plánovala. Relevantní pro evropský obranný průmysl a ocenění TKMS.",
           "en": "TKMS | According to Investing.com, the German naval equipment manufacturer increased FY2025/26 revenue by 24% to EUR 2.7 billion and adjusted EBIT by 35% to EUR 176 million; the margin rose from 6.0% to 6.5%. New orders reached EUR 9 billion (book-to-bill 3.3) and backlog increased 35% to EUR 24.6 billion. The company proposes a dividend of EUR 0.70 per share and expects FY2026/27 sales growth of 2–5% and an adjusted operating margin above 7%, earlier than planned. Relevant to the European defence industry and TKMS valuation."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-labour-deal-market-reaction-20261207",
+      "publishedAtUtc": "2026-12-07T08:31:00Z",
+      "publishedAtPrague": "07. 12. 2026, 09:31",
+      "time": "07. 12. 2026, 09:31",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Investing.com 7. 12. uvedl růst akcií o 1,1 % po víkendové dohodě s odbory a zaměstnaneckými zástupci; v předobchodní fázi Tradegate dosahoval růst až 3,2 %. Dohoda zachovává německé výrobní závody do konce roku 2031 a zavazuje firmu k investicím přes 7 mld. EUR; pracovní doba se zvýší z 35 na 37,5 hodiny týdně bez dodatečné odměny. Relevantní pro náklady, investiční výdaje a konkurenceschopnost evropských automobilek.",
+          "en": "Mercedes-Benz | On 7 December Investing.com reported shares up 1.1% following a weekend agreement with unions and employee representatives; the gain had reached 3.2% in Tradegate premarket trading. The agreement keeps German production sites open through the end of 2031 and commits the company to investments exceeding EUR 7 billion; weekly working hours increase from 35 to 37.5 without additional pay. Relevant to European automakers' costs, capital expenditure and competitiveness."
         }
       }
     },
@@ -188,31 +188,6 @@
       }
     },
     {
-      "eventKey": "germany-vdma-investment-outlook-20261207",
-      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-      "publishedAtUtc": "2026-12-07T09:18:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:18",
-      "time": "07. 12. 2026, 10:18",
-      "importanceScore": 68,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
-        }
-      }
-    },
-    {
       "eventKey": "heineken-buyback-completion-20261207",
       "publishedAtUtc": "2026-12-07T11:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 12:00",
@@ -236,6 +211,31 @@
       "publicationTimeVerified": true,
       "euRelevant": true,
       "category": "corporate"
+    },
+    {
+      "eventKey": "germany-vdma-investment-outlook-20261207",
+      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+      "publishedAtUtc": "2026-12-07T09:18:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:18",
+      "time": "07. 12. 2026, 10:18",
+      "importanceScore": 68,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
+        }
+      }
     },
     {
       "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
@@ -719,5 +719,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T01:59:05Z"
+  "lastAttemptAtUtc": "2026-12-08T02:17:22Z"
 }
