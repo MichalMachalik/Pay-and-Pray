@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 16:58 CET",
-  "marketStatus": "Cash NDX: zachován poslední nezávisle ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace nebyla potvrzena. NQ=F 26 558,75 b. (+0,26 %), quote 15:47:33 UTC; v 15:58:31 UTC stáří 10 min 58 s, delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 19:01 CET",
+  "marketStatus": "Cash NDX: zachován poslední nezávisle ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace NDX nebyla potvrzena. NQ=F 26 589,50 b. (+0,37 %), quote 17:10:15 UTC; v 18:01:06 UTC stáří 50 min 51 s, delayed a mimo limit 5 min. NQ futures nejsou cash NDX; Reuters snapshot Nasdaq Composite není náhradou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seancí klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 82,3/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný opožděný close 7. 12. v 21:15:01 UTC; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Reuters 8. 12. v aktualizovaném snímku z 15:07 UTC uvedl Dow +0,15 %, S&P 500 +0,18 % a Nasdaq Composite +0,37 %; Microsoft a Meta vedly zotavení technologií, NVIDIA byla přibližně beze změny a Tesla −3,3 % po ukončení jednání o fúzi se SpaceX. Trh stále řeší návratnost AI CAPEX, exportní a regulatorní rizika čipů. Přesná časovaná cash kotace NDX nebyla nezávisle potvrzena. FOMC jedná 8.–9. 12.; oficiální kalendář potvrzuje rozhodnutí 9. 12. ve 20:00 CET a tiskovou konferenci ve 20:30 CET.",
+  "driver": "Reuters 8. 12. v článku aktualizovaném během seance zachytil v 11:42 ET (16:42 UTC) Dow −0,03 %, S&P 500 −0,07 % a Nasdaq Composite +0,11 %. NVIDIA klesala o 1,1 % a za čtyři seance ztratila přes 16 %; polovodičový index SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 % a Meta +1,7 %. Trh čeká na středeční rozhodnutí FOMC; Reuters uvádí očekávání zvýšení sazeb o 25 bb. Jde o snapshot širokých indexů, nikoli o kotaci cash NDX. FOMC zasedá 8.–9. 12.; oficiální kalendář potvrzuje rozhodnutí 9. 12. ve 20:00 CET a tiskovou konferenci ve 20:30 CET.",
   "news": [
     {
       "eventKey": "reuters-us-futures-ai-selloff-fed-20261208",
@@ -110,7 +110,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US Treasury CMT | 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 % (stejný den, oficiální Treasury). FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
+  "macro": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:01 UTC.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -2372,15 +2372,15 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T15:58:31Z",
+  "reportAtUtc": "2026-12-08T18:01:06Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 8. 12. v aktualizovaném snímku z 15:07 UTC uvedl Dow +0,15 %, S&P 500 +0,18 % a Nasdaq Composite +0,37 %; Microsoft a Meta vedly zotavení technologií, NVIDIA byla přibližně beze změny a Tesla −3,3 % po ukončení jednání o fúzi se SpaceX. Trh stále řeší návratnost AI CAPEX, exportní a regulatorní rizika čipů. Přesná časovaná cash kotace NDX nebyla nezávisle potvrzena. FOMC jedná 8.–9. 12.; oficiální kalendář potvrzuje rozhodnutí 9. 12. ve 20:00 CET a tiskovou konferenci ve 20:30 CET.",
-      "en": "In an updated snapshot at 15:07 UTC on 8 December, Reuters reported the Dow +0.15%, S&P 500 +0.18% and Nasdaq Composite +0.37%; Microsoft and Meta led the technology recovery, NVIDIA was approximately unchanged and Tesla was down 3.3% after ending merger talks with SpaceX. Markets continue to assess AI CAPEX returns and chip export and regulatory risks. A timestamped cash NDX quote was not independently confirmed. The FOMC meets on 8–9 December; the official calendar confirms the decision on 9 December at 20:00 CET and the press conference at 20:30 CET."
+      "cs": "Reuters 8. 12. v článku aktualizovaném během seance zachytil v 11:42 ET (16:42 UTC) Dow −0,03 %, S&P 500 −0,07 % a Nasdaq Composite +0,11 %. NVIDIA klesala o 1,1 % a za čtyři seance ztratila přes 16 %; polovodičový index SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 % a Meta +1,7 %. Trh čeká na středeční rozhodnutí FOMC; Reuters uvádí očekávání zvýšení sazeb o 25 bb. Jde o snapshot širokých indexů, nikoli o kotaci cash NDX. FOMC zasedá 8.–9. 12.; oficiální kalendář potvrzuje rozhodnutí 9. 12. ve 20:00 CET a tiskovou konferenci ve 20:30 CET.",
+      "en": "Reuters' 8 December article reported the following intraday snapshot at 11:42 ET (16:42 UTC): Dow −0.03%, S&P 500 −0.07% and Nasdaq Composite +0.11%. NVIDIA was down 1.1% and had lost more than 16% over four sessions; the SOX semiconductor index was down 0.9%, while Microsoft gained 2.2%, Amazon 1.5% and Meta 1.7%. Markets are awaiting Wednesday's FOMC decision; Reuters reported expectations of a 25 bp rate increase. This is a broad-index snapshot, not a cash NDX quote. The FOMC meets on 8–9 December; the official calendar confirms the decision on 9 December at 20:00 CET and the press conference at 20:30 CET."
     },
     "macro": {
-      "cs": "US Treasury CMT | 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 % (stejný den, oficiální Treasury). FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
-      "en": "U.S. Treasury CMT | 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37% (same date, official Treasury). Fed 3.75–4.00% (effective 29 October), ECB deposit rate 2.50% (16 September), CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December)."
+      "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:01 UTC.",
+      "en": "U.S. Treasury CMT | latest verified observations for 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37%. Fed 3.75–4.00% (effective 29 October); ECB deposit facility 2.50% (16 September); CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December). All six official rate and GDP figures were rechecked on 8 December at 18:01 UTC."
     }
   }
 }

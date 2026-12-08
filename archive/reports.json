@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 19:01 CET",
+      "summary": "Kontrola 08. 12. 2026 19:01 CET: cash NDX zůstává na posledním ověřeném close 26 454,18 b. (−1,64 %) z 7. 12. 22:15:59 UTC; nová časovaná cash kotace nebyla potvrzena. NQ=F 26 589,50 (+0,37 %), quote 17:10:15 UTC, delayed; stáří 50 min 51 s, mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; breadth 48,5 % (49/101); oversold score 82,3/100 není RSI; VXN 32,44 je denní close 7. 12., nikoli intradenní kotace. Reuters v 11:42 ET (16:42 UTC) uvedl Dow −0,03 %, S&P 500 −0,07 %, Nasdaq Composite +0,11 %; NVIDIA −1,1 %, Microsoft +2,2 %, Amazon +1,5 %, Meta +1,7 %, SOX −0,9 %. EU: Reuters STOXX 600 +0,46 % na 657,98 b.; Thyssenkrupp −6,2 % po varování před záporným cash flow. Všech šest oficiálních sazebních a GDP údajů ověřeno; economy checkedAtUtc posunut. EU kontrola zůstává partial, checkedAtUtc beze změny. Status bloků k 17:21:21 UTC: futures/markets/futures-ath/oversold/breadth/risk-model OK, TOP10 failed (poslední úspěch 6. 12.; tabulka CompaniesMarketCap nenalezena), report stale; Pages dostupnost se nepodařilo nezávisle ověřit.",
+      "sourceLinks": [
+        {
+          "label": "Reuters – U.S. markets, 8 Dec 2026",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "label": "Reuters – European shares, 8 Dec 2026",
+          "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/"
+        },
+        {
+          "label": "Federal Reserve – December 2026 calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 19:01 CET: cash NDX zůstává na posledním ověřeném close 26 454,18 b. (−1,64 %) z 7. 12. 22:15:59 UTC; nová časovaná cash kotace nebyla potvrzena. NQ=F 26 589,50 (+0,37 %), quote 17:10:15 UTC, delayed; stáří 50 min 51 s, mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; breadth 48,5 % (49/101); oversold score 82,3/100 není RSI; VXN 32,44 je denní close 7. 12., nikoli intradenní kotace. Reuters v 11:42 ET (16:42 UTC) uvedl Dow −0,03 %, S&P 500 −0,07 %, Nasdaq Composite +0,11 %; NVIDIA −1,1 %, Microsoft +2,2 %, Amazon +1,5 %, Meta +1,7 %, SOX −0,9 %. EU: Reuters STOXX 600 +0,46 % na 657,98 b.; Thyssenkrupp −6,2 % po varování před záporným cash flow. Všech šest oficiálních sazebních a GDP údajů ověřeno; economy checkedAtUtc posunut. EU kontrola zůstává partial, checkedAtUtc beze změny. Status bloků k 17:21:21 UTC: futures/markets/futures-ath/oversold/breadth/risk-model OK, TOP10 failed (poslední úspěch 6. 12.; tabulka CompaniesMarketCap nenalezena), report stale; Pages dostupnost se nepodařilo nezávisle ověřit.",
+          "en": "Check at 19:01 CET on 8 December 2026: cash NDX remains at the last independently verified close of 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC; no new timestamped cash quote was confirmed. NQ=F was 26,589.50 (+0.37%), quoted at 17:10:15 UTC and delayed; age 50 minutes 51 seconds, outside the 5-minute limit. Daily indicators dated 7 December: RSI14 42.36; NDX 7.57% below MA50; breadth 48.5% (49/101); oversold score 82.3/100 is not RSI; VXN 32.44 is the 7 December daily close, not an intraday quote. Reuters reported at 11:42 ET (16:42 UTC) Dow −0.03%, S&P 500 −0.07%, Nasdaq Composite +0.11%; NVIDIA −1.1%, Microsoft +2.2%, Amazon +1.5%, Meta +1.7%, SOX −0.9%. In Europe, Reuters reported the STOXX 600 +0.46% at 657.98; Thyssenkrupp −6.2% after warning of negative cash flow. All six official rate and GDP figures were verified; economy checkedAtUtc was advanced. EU review remains partial, and checkedAtUtc is unchanged. Blocks in status.json at 17:21:21 UTC: futures/markets/futures-ath/oversold/breadth/risk-model OK; TOP10 failed (last success 6 December; CompaniesMarketCap table not found); report stale; Pages availability could not be independently verified."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 16:58 CET",
       "summary": "Kontrola 08. 12. 2026 16:58 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) z 7. 12. 22:15:59 UTC; nová časovaná cash kotace nebyla ověřena. NQ=F 26 558,75 (+0,26 %), quote 15:47:33 UTC, stáří 10 min 58 s; delayed a mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) zůstává posledním denním close 7. 12., nikoli intradenní kotací. Reuters v aktualizovaném snímku 15:07 UTC uvedl Dow +0,15 %, S&P 500 +0,18 % a Nasdaq Composite +0,37 %; Microsoft a Meta vedly zotavení, NVIDIA byla přibližně beze změny a Tesla −3,3 %. EU: Reuters 8. 12. v 08:28 UTC uvedl STOXX 600 +0,46 % na 657,98 b.; banky +1,6 %, průmysl +0,8 %, technologie +1,3 %, Thyssenkrupp −6,2 % po varování před záporným cash flow. Makro sazby a GDP zachovány; úplná kontrola všech šesti oficiálních údajů dnes nebyla provedena, checkedAtUtc beze změny (14:22:34 UTC). Stav bloků dle status.json 15:57:46 UTC: futures updater OK, ale kotace již mimo 5min limit; markets poslední úspěch 15:03:35 UTC; oversold, breadth a risk-model poslední úspěch 15:03:37–41 UTC; TOP10 failed, poslední úspěch 6. 12. kvůli nenalezené tabulce CompaniesMarketCap; economy poslední kontrola 14:22:34 UTC; EU kontrola partial. Pages build run 48099977231 skončil success 15:58:21 UTC; veřejnou dostupnost URL se nepodařilo potvrdit.",
       "sourceLinks": [
