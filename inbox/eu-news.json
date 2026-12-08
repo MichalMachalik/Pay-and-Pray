@@ -188,31 +188,6 @@
       }
     },
     {
-      "eventKey": "european-shares-close-renk-vestas-20261207",
-      "title": "Evropské akcie | Reuters zaznamenal závěr STOXX 600 o 0,25 % níže na 654,96 bodu. Vestas propadl o 18,5 % po incidentu s listem turbíny v nizozemském offshore parku Hollandse Kust West; šlo o největší jednodenní pokles od roku 2017. RENK klesl o 6,4 % po snížení doporučení JPMorgan z „overweight“ na „neutral“ kvůli slabšímu dlouhodobému výhledu poptávky po obrněných vozidlech. Genmab ztratil 9,5 % poté, co Genmab a AbbVie upozornily na očekávaný odklad žádosti o rozšířené americké schválení přípravku Epkinly. Evropské technologické akcie odepsaly 0,8 %; Infineon klesl o 3,5 % a STMicroelectronics o 4,9 % při opatrnosti vůči AI akciím a odloženému výkazu NVIDIA. Relevantní pro evropské akciové indexy, průmysl, polovodiče a sentiment vůči AI.",
-      "publishedAtUtc": "2026-12-07T08:25:33Z",
-      "publishedAtPrague": "07. 12. 2026, 09:25:33",
-      "time": "07. 12. 2026, 09:25:33",
-      "importanceScore": 74,
-      "category": "market",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters – evropské akcie",
-          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské akcie | Reuters zaznamenal závěr STOXX 600 o 0,25 % níže na 654,96 bodu. Vestas propadl o 18,5 % po incidentu s listem turbíny v nizozemském offshore parku Hollandse Kust West; šlo o největší jednodenní pokles od roku 2017. RENK klesl o 6,4 % po snížení doporučení JPMorgan z „overweight“ na „neutral“ kvůli slabšímu dlouhodobému výhledu poptávky po obrněných vozidlech. Genmab ztratil 9,5 % poté, co Genmab a AbbVie upozornily na očekávaný odklad žádosti o rozšířené americké schválení přípravku Epkinly. Evropské technologické akcie odepsaly 0,8 %; Infineon klesl o 3,5 % a STMicroelectronics o 4,9 % při opatrnosti vůči AI akciím a odloženému výkazu NVIDIA. Relevantní pro evropské akciové indexy, průmysl, polovodiče a sentiment vůči AI.",
-          "en": "European equities | Reuters reported that the STOXX 600 closed 0.25% lower at 654.96 points. Vestas plunged 18.5% after a turbine-blade incident at the Hollandse Kust West offshore wind park in the Netherlands, its largest one-day decline since 2017. RENK fell 6.4% after JPMorgan downgraded it from overweight to neutral, citing a weaker long-term outlook for armoured-vehicle demand. Genmab lost 9.5% after Genmab and AbbVie flagged an expected delay in seeking expanded US approval for Epkinly. European technology stocks fell 0.8%; Infineon declined 3.5% and STMicroelectronics 4.9% as investors remained cautious on AI-linked shares and NVIDIA's delayed filing. Relevant to European equity indices, industrials, semiconductors and AI sentiment."
-        }
-      }
-    },
-    {
       "eventKey": "germany-vdma-investment-outlook-20261207",
       "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
       "publishedAtUtc": "2026-12-07T09:18:00Z",
@@ -802,5 +777,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T00:59:58Z"
+  "lastAttemptAtUtc": "2026-12-08T01:18:11Z"
 }
