@@ -55,31 +55,6 @@
       }
     },
     {
-      "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
-      "publishedAtUtc": "2026-12-07T15:35:19Z",
-      "publishedAtPrague": "07. 12. 2026, 16:35",
-      "time": "07. 12. 2026, 16:35",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
-      "importanceScore": 79,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
-          "en": "ECB | Candidate for the next ECB presidency Pablo Hernández de Cos endorsed gradual monetary tightening at his European Parliament hearing. Reuters reports that a third rate increase in six months is expected next week, not a decision already taken. De Cos noted that the labour market and initial policy stance differ from 2022, that stronger strategic resilience may put upward pressure on prices, and that AI could boost productivity. He did not take a definitive position on a potential increase in banks' minimum reserve requirements and will await ECB staff analysis. Relevant to rate expectations, bank liquidity and European equity valuations."
-        }
-      }
-    },
-    {
       "eventKey": "apple-europe-development-centre-berlin-20261208",
       "publishedAtUtc": "2026-12-08T11:03:00Z",
       "publishedAtPrague": "08. 12. 2026, 12:03",
@@ -101,6 +76,31 @@
         "title": {
           "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
           "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
+      "publishedAtUtc": "2026-12-07T15:35:19Z",
+      "publishedAtPrague": "07. 12. 2026, 16:35",
+      "time": "07. 12. 2026, 16:35",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
+      "importanceScore": 79,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
+          "en": "ECB | Candidate for the next ECB presidency Pablo Hernández de Cos endorsed gradual monetary tightening at his European Parliament hearing. Reuters reports that a third rate increase in six months is expected next week, not a decision already taken. De Cos noted that the labour market and initial policy stance differ from 2022, that stronger strategic resilience may put upward pressure on prices, and that AI could boost productivity. He did not take a definitive position on a potential increase in banks' minimum reserve requirements and will await ECB staff analysis. Relevant to rate expectations, bank liquidity and European equity valuations."
         }
       }
     },
@@ -132,5 +132,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T15:02:03Z"
+  "lastAttemptAtUtc": "2026-12-08T15:18:52Z"
 }
