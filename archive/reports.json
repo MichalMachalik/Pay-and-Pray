@@ -2,6 +2,42 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 07:03 CET",
+      "summary": "Kontrola 08. 12. 2026 07:03 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview zobrazuje 26 454,55 b. (rozdíl 0,37 b.). NQ=F 26 675,75 b. (+0,70 %), quote 05:12:56 UTC, při kontrole přibližně 50 minut starý a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. VXN 32,44 (+6,96 %) je opožděný close 7. 12., nikoli intradenní kotace; publikovaný modelový downside −6,1 až −10,8 % vychází z dřívějšího VXN 30,33 a nebyl přepočten. Reuters 8. 12. popsal křehkou důvěru v AI, tlak na NVIDIA a začátek zasedání Fedu. Makro sazby a HDP 6/6 ověřeny na oficiálních zdrojích; EU news kontrola zůstává partial. TOP10 blok selhává od 6. 12.; data/status.json naposledy generován 05:23:37 UTC, proto nelze potvrdit stav bloků k aktuální minutě.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance – NDX cash historical close, 7 Dec 2026",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Nasdaq – NDX Overview, 7 Dec 2026",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Asian shares and AI concerns, 8 Dec 2026",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        },
+        {
+          "label": "Reuters – NVIDIA filing delay report, 8 Dec 2026",
+          "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+        },
+        {
+          "label": "ECB – Key interest rates",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+        },
+        {
+          "label": "Eurostat – GDP Q3 2026, 7 Dec 2026",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 07:03 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview zobrazuje 26 454,55 b. (rozdíl 0,37 b.). NQ=F 26 675,75 b. (+0,70 %), quote 05:12:56 UTC, při kontrole přibližně 50 minut starý a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. VXN 32,44 (+6,96 %) je opožděný close 7. 12., nikoli intradenní kotace; publikovaný modelový downside −6,1 až −10,8 % vychází z dřívějšího VXN 30,33 a nebyl přepočten. Reuters 8. 12. popsal křehkou důvěru v AI, tlak na NVIDIA a začátek zasedání Fedu. Makro sazby a HDP 6/6 ověřeny na oficiálních zdrojích; EU news kontrola zůstává partial. TOP10 blok selhává od 6. 12.; data/status.json naposledy generován 05:23:37 UTC, proto nelze potvrdit stav bloků k aktuální minutě.",
+          "en": "Check at 07:03 CET on 8 December 2026: cash NDX retained at the last verified close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; Nasdaq Overview displays 26,454.55 (a 0.37-point difference). NQ=F at 26,675.75 (+0.70%), quote 05:12:56 UTC, approximately 50 minutes old at this check and outside the 5-minute limit. Daily technical blocks as of 7 December: RSI14 42.36; price 7.57% below MA50; MA50 breadth 48.5% (49/101); oversold score 82.3/100. VXN 32.44 (+6.96%) is a delayed 7 December close, not an intraday quote; the published model downside of −6.1% to −10.8% uses the earlier VXN of 30.33 and has not been recalculated. Reuters on 8 December described fragile confidence in AI, pressure on NVIDIA and the start of the Fed meeting. All six macro rate and GDP values were checked against official sources; the EU news check remains partial. The TOP10 block has been failing since 6 December; data/status.json was last generated at 05:23:37 UTC, so block health at the current minute cannot be confirmed."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 05:58 CET",
       "summary": "Kontrola 08. 12. 2026 05:58 CET: cash NDX zůstává na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview uvádí 26 454,55 b., diskrepance 0,37 b. NQ=F poslední interní snapshot 26 630,50 b. (+0,53 %), quote 04:30:38 UTC; při kontrole starý 28 min 14 s a bez nezávislého potvrzení aktuální hodnoty. RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12. Cboe VXN 32,44 (+6,96 %) je poslední dostupná opožděná kotace/close 7. 12. v 21:15:01 UTC; odlišit od VIX. Reuters 8. 12. popsal mírné zotavení asijských akcií při přetrvávajících obavách o AI a před rozhodnutími centrálních bank. Makro 6/6 znovu ověřeno na oficiálních zdrojích; Treasury 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. EU kontrola partial, checkedAtUtc zachován. Stavové bloky: futures poslední úspěch 04:40:45 UTC, risk-model 04:02:33, oversold 04:02:29, breadth 04:02:30, markets 04:02:26; TOP10 updater failed, poslední úspěch 6. 12. 10:02 UTC. Dosavadní modelový downside −6,1 až −10,8 % vychází z předchozího VXN 30,33 a nebyl po novém close 32,44 přepočten.",
       "sourceLinks": [
