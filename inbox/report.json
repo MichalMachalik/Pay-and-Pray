@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 10:59 CET",
-  "marketStatus": "Cash NDX: poslední ověřený pravidelný close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; pro 8. 12. nebyla ověřena nová časovaná cash kotace. NQ=F 26 729,75 b. (+0,90 %), quote 09:12:20 UTC; při reportu starý 46 min 43 s, delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 12:00 CET",
+  "marketStatus": "Cash NDX: poslední ověřený pravidelný close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; pro 8. 12. nebyla ověřena nová časovaná cash kotace. NQ=F 26 605,25 b. (+0,43 %), quote 10:06:17 UTC; při reportu starý 53 min 43 s, delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seancí klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 82,3/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný opožděný close 7. 12. v 21:15:01 UTC; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Bloomberg v ranním přehledu publikovaném 8. 12. (Swissinfo, 04:48) uvedl, že futures Nasdaq 100 po dvou dnech výprodeje obrátily směr a v daném okamžiku přidávaly 0,6 %; NVIDIA v nočním obchodování rostla přibližně o 2 %. WSJ dnes popsal růst amerických futures: Nasdaq futures +0,8 %, S&P 500 +0,5 % a Dow +0,2 %, NVIDIA v časném obchodování téměř +2 %. Jde o časované tržní snímky, nikoli o aktuální kotaci cash NDX nebo živou cenu NQ=F. Sentiment zůstává citlivý na odložené podání 10-Q NVIDIA, rozpory ve svědectví vedení o exportních kontrolách a rozhodnutí FOMC očekávané 9. 12. Trh podle WSJ oceňuje zvýšení sazby o 25 bb jako pravděpodobný scénář, nikoli jako již přijaté rozhodnutí. Evropské akcie ráno rostly; Reuters v ranním přehledu uvedl STOXX 600 +0,4 % do 08:16 GMT, zatímco Thyssenkrupp oslabil o 5 % po varování před záporným peněžním tokem v tomto fiskálním roce kvůli restrukturalizaci. Tyto zprávy popisují sentiment a rizika, nikoli ověřený dopad na dnešní cash NDX.",
+  "driver": "Reuters v globálním přehledu 8. 12. popsal odraz evropských a amerických akcií po pondělním výprodeji: STOXX 600 +0,5 %, futures S&P 500 +0,6 % a Nasdaq 100 +0,9 %. WSJ v ranním snímku uváděl Nasdaq futures +0,8 %, S&P 500 +0,5 %, Dow +0,2 % a NVIDIA téměř +2 %; jde o různé časované tržní snímky, nikoli o aktuální kotaci. Reuters v evropském přehledu uvedl STOXX 600 +0,46 % na 657,98 bodu k 09:24 GMT; Thyssenkrupp oslabil o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Odraz technologických akcií zůstává křehký: investoři dál zpochybňují návratnost kapitálových výdajů do AI a sledují odložené podání 10-Q NVIDIA; oznámení SEC z 4. 12. uvádí dodatečnou prověrku interních kontrol a dodržování exportních pravidel. FOMC rozhodne 9. 12.; očekávané zvýšení o 25 bb není přijaté rozhodnutí. Tyto zprávy popisují tržní kontext, nikoli novou ověřenou cash kotaci NDX.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -151,17 +151,17 @@
   "forecast": {
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % beze změny; indikátory k 7. 12. ukazují NDX 7,57 % pod MA50, RSI14 42,36 a MA50 breadth 48,5 %. Nový Cboe VXN close 32,44 je k 7. 12.; subjektivní odhad nebyl nově kalibrován.",
-    "downside": "−6,1 až −10,8 %",
-    "downsideReason": "Publikovaný rozsah −6,1 až −10,8 % vychází z předchozího modelového vstupu VXN 30,33 (close 4. 12.). Cboe nyní uvádí VXN 32,44 k 7. 12.; tento běh rozsah nepřepočítal, proto jde o poslední publikovaný scénář, nikoli nově kalibrovaný výsledek.",
+    "downside": "−6,5 až −11,5 %",
+    "downsideReason": "Přepočet podle nezměněné metodiky ndx-evidence-volatility-v1: VXN 32,44 (denní close 7. 12.), cash NDX 26 454,18 (close 7. 12.), lognormální terminální cena, nulový očekávaný jednoduchý výnos a 25. percentil. Orientační pokles činí 6,5 % za 1 měsíc (cílová hladina přibližně 24 726 b.) a 11,5 % za 3 měsíce (přibližně 23 403 b.). Nejde o směrovou předpověď, empirickou pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-12-04",
+      "vxnAsOf": "2026-12-07",
       "cashNdxReferenceAsOf": "2026-12-07",
       "modelQuantile": 0.25,
-      "month1Pct": 6.1,
-      "month3Pct": 10.8,
-      "warning": "Modelová 25% hladina koncové ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nikoli empiricky kalibrovaná pravděpodobnost ani záruka."
+      "month1Pct": 6.5,
+      "month3Pct": 11.5,
+      "warning": "Modelová 25% hladina terminální ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nejde o empiricky kalibrovanou pravděpodobnost, směrovou předpověď ani záruku."
     }
   },
   "catalyst": {
@@ -170,11 +170,35 @@
     "translations": {
       "event": {
         "cs": "USA | 8. 12. v 14:30 CET zveřejní BLS revizi produktivity a jednotkových nákladů práce za Q3 2026; ve stejný čas Census zveřejní obchodní bilanci zboží a služeb za říjen. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
-        "en": "USA | On 8 December at 14:30 CET, the BLS will release its revision of Q3 2026 productivity and unit labor costs; at the same time, the Census Bureau will publish the October trade balance in goods and services. The next major catalyst is the FOMC decision on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
+        "en": "USA | On 8 December at 14:30 CET, the BLS will release its revision of Q3 2026 productivity and unit labor costs; at the same time, the Census Bureau will publish the October goods and services trade balance. The next major catalyst is the FOMC decision on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
       }
     }
   },
   "archive": [
+    {
+      "time": "08. 12. 2026 12:00 CET",
+      "summary": "Kontrola 08. 12. 2026 12:00 CET: cash NDX zůstává na ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; k 12:00 CET nebyla ověřena nová časovaná cash kotace. NQ=F 26 605,25 (+0,43 %), quote 10:06:17 UTC, stáří 53 min 43 s; překračuje limit 5 min a není cash NDX. Denní technické bloky k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je denní close 7. 12., nikoli intradenní hodnota. Model ndx-evidence-volatility-v1 byl přepočten beze změny metodiky z VXN 32,44 a cash NDX 26 454,18: 25. percentil −6,5 % za 1 měsíc a −11,5 % za 3 měsíce (orientační terminální scénář, nikoli předpověď směru). Reuters/WSJ 8. 12. popsaly odraz futures po výprodeji, přetrvávající obavy o návratnost AI investic a pokles Thyssenkrupp o 6,2 % po varování před záporným cash flow. BLS produktivita Q3 a říjnová obchodní bilance jsou plánovány na 14:30 CET; FOMC rozhodne 9. 12. v 20:00 CET. Makro 6/6 nebylo znovu ověřeno; checkedAtUtc economy ponechán. EU kontrola zůstává partial a checkedAtUtc zachován. Stavové bloky: futures poslední fetch 10:16:18 UTC, ale kotace je stará; markets 10:00:42, risk-model 09:22:23, oversold/breadth 10:00:44 UTC; TOP10 selhává od 6. 12. kvůli nenalezené tabulce CompaniesMarketCap. Pages deployment skončil úspěšně 10:17:25 UTC; dostupnost veřejné URL nebyla nezávisle ověřena.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance – NDX cash close, 7 Dec 2026",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters – global markets, 8 Dec 2026",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        },
+        {
+          "label": "BLS – December 2026 release schedule",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 12:00 CET: cash NDX zůstává na ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; k 12:00 CET nebyla ověřena nová časovaná cash kotace. NQ=F 26 605,25 (+0,43 %), quote 10:06:17 UTC, stáří 53 min 43 s; překračuje limit 5 min a není cash NDX. Denní technické bloky k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je denní close 7. 12., nikoli intradenní hodnota. Model ndx-evidence-volatility-v1 byl přepočten beze změny metodiky z VXN 32,44 a cash NDX 26 454,18: 25. percentil −6,5 % za 1 měsíc a −11,5 % za 3 měsíce (orientační terminální scénář, nikoli předpověď směru). Reuters/WSJ 8. 12. popsaly odraz futures po výprodeji, přetrvávající obavy o návratnost AI investic a pokles Thyssenkrupp o 6,2 % po varování před záporným cash flow. BLS produktivita Q3 a říjnová obchodní bilance jsou plánovány na 14:30 CET; FOMC rozhodne 9. 12. v 20:00 CET. Makro 6/6 nebylo znovu ověřeno; checkedAtUtc economy ponechán. EU kontrola zůstává partial a checkedAtUtc zachován. Stavové bloky: futures poslední fetch 10:16:18 UTC, ale kotace je stará; markets 10:00:42, risk-model 09:22:23, oversold/breadth 10:00:44 UTC; TOP10 selhává od 6. 12. kvůli nenalezené tabulce CompaniesMarketCap. Pages deployment skončil úspěšně 10:17:25 UTC; dostupnost veřejné URL nebyla nezávisle ověřena.",
+          "en": "Check at 12:00 CET on 8 December 2026: cash NDX remains at the verified 7 December close of 26,454.18 points (−1.64%) at 22:15:59 UTC; no new timestamped cash quote had been verified by 12:00 CET. NQ=F was 26,605.25 (+0.43%), quoted at 10:06:17 UTC and 53 minutes 43 seconds old; it exceeds the 5-minute limit and is not cash NDX. Daily technical blocks as of 7 December: RSI14 42.36; NDX 7.57% below MA50; MA50 breadth 48.5% (49/101); the 82.3/100 oversold score is not RSI. VXN 32.44 (+6.96%) is the 7 December daily close, not an intraday value. The ndx-evidence-volatility-v1 model was recalculated without changing its methodology, using VXN 32.44 and cash NDX 26,454.18: 25th-percentile downside of 6.5% over one month and 11.5% over three months (an illustrative terminal scenario, not a directional forecast). Reuters/WSJ on 8 December described a futures rebound after the selloff, persistent concerns about AI investment returns and a 6.2% fall in Thyssenkrupp after its negative cash-flow warning. BLS Q3 productivity and the October trade balance are scheduled for 14:30 CET; the FOMC decision is due on 9 December at 20:00 CET. Macro six-of-six was not reverified; the economy checkedAtUtc was retained. EU coverage remains partial and checkedAtUtc is unchanged. Status blocks: futures last fetched at 10:16:18 UTC but its quote is stale; markets 10:00:42, risk-model 09:22:23, oversold/breadth 10:00:44 UTC; TOP10 has failed since 6 December because the CompaniesMarketCap table was not found. Pages deployment completed successfully at 10:17:25 UTC; public URL availability was not independently verified."
+        }
+      }
+    },
     {
       "time": "08. 12. 2026 10:59 CET",
       "summary": "Kontrola 08. 12. 2026 10:59 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 729,75 b. (+0,90 %), quote 09:12:20 UTC; při reportu starý 46 min 43 s a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. VXN 32,44 (+6,96 %) je denní close 7. 12.; modelový downside −6,1 až −10,8 % stále vychází ze staršího VXN 30,33 a nebyl přepočten. Bloomberg/WSJ 8. 12. popsaly zotavení futures Nasdaq a NVIDIA po dvoudenním výprodeji; Reuters uvedl evropský STOXX 600 +0,4 % do 08:16 GMT a pokles Thyssenkrupp o 5 % po varování před záporným cash flow. BLS produktivita Q3 a obchodní bilance zboží jsou plánovány dnes v 14:30 CET; FOMC rozhodnutí 9. 12. ve 20:00 CET. Makro 6/6 nebylo v tomto běhu znovu ověřeno; economy input ponechán. EU kontrola zůstává partial, checkedAtUtc zachován. Stavové bloky k 09:23:22 UTC: risk-model/futures OK při poslední kontrole, ale NQ kotace překračuje 5min limit; oversold/breadth/markets již přesahují limity čerstvosti; TOP10 selhává od 6. 12. Pages deployment proběhl úspěšně 09:23:51 UTC, dostupnost veřejné URL nebyla ověřena.",
@@ -3344,15 +3368,15 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T09:59:03Z",
+  "reportAtUtc": "2026-12-08T11:00:00Z",
   "translations": {
     "driver": {
-      "cs": "Bloomberg v ranním přehledu publikovaném 8. 12. (Swissinfo, 04:48) uvedl, že futures Nasdaq 100 po dvou dnech výprodeje obrátily směr a v daném okamžiku přidávaly 0,6 %; NVIDIA v nočním obchodování rostla přibližně o 2 %. WSJ dnes popsal růst amerických futures: Nasdaq futures +0,8 %, S&P 500 +0,5 % a Dow +0,2 %, NVIDIA v časném obchodování téměř +2 %. Jde o časované tržní snímky, nikoli o aktuální kotaci cash NDX nebo živou cenu NQ=F. Sentiment zůstává citlivý na odložené podání 10-Q NVIDIA, rozpory ve svědectví vedení o exportních kontrolách a rozhodnutí FOMC očekávané 9. 12. Trh podle WSJ oceňuje zvýšení sazby o 25 bb jako pravděpodobný scénář, nikoli jako již přijaté rozhodnutí. Evropské akcie ráno rostly; Reuters v ranním přehledu uvedl STOXX 600 +0,4 % do 08:16 GMT, zatímco Thyssenkrupp oslabil o 5 % po varování před záporným peněžním tokem v tomto fiskálním roce kvůli restrukturalizaci. Tyto zprávy popisují sentiment a rizika, nikoli ověřený dopad na dnešní cash NDX.",
-      "en": "In its morning report published on 8 December (Swissinfo, 04:48), Bloomberg said Nasdaq-100 futures reversed direction after two days of losses and were up 0.6% at that point; NVIDIA gained about 2% in overnight trading. The WSJ today described gains in US futures: Nasdaq futures +0.8%, S&P 500 +0.5% and Dow +0.2%, with NVIDIA up nearly 2% in early trading. These are timestamped market snapshots, not a current cash NDX quote or a live NQ=F price. Sentiment remains sensitive to NVIDIA's delayed 10-Q filing, conflicting management testimony on export controls and the FOMC decision expected on 9 December. According to the WSJ, markets price a 25 bp rate increase as a likely scenario, not as a decision already made. European equities rose in the morning; Reuters said in its morning report that the STOXX 600 was up 0.4% by 08:16 GMT, while Thyssenkrupp fell 5% after warning of negative cash flow in the current fiscal year due to restructuring. These reports describe sentiment and risks, not a verified impact on today's cash NDX."
+      "cs": "Reuters v globálním přehledu 8. 12. popsal odraz evropských a amerických akcií po pondělním výprodeji: STOXX 600 +0,5 %, futures S&P 500 +0,6 % a Nasdaq 100 +0,9 %. WSJ v ranním snímku uváděl Nasdaq futures +0,8 %, S&P 500 +0,5 %, Dow +0,2 % a NVIDIA téměř +2 %; jde o různé časované tržní snímky, nikoli o aktuální kotaci. Reuters v evropském přehledu uvedl STOXX 600 +0,46 % na 657,98 bodu k 09:24 GMT; Thyssenkrupp oslabil o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Odraz technologických akcií zůstává křehký: investoři dál zpochybňují návratnost kapitálových výdajů do AI a sledují odložené podání 10-Q NVIDIA; oznámení SEC z 4. 12. uvádí dodatečnou prověrku interních kontrol a dodržování exportních pravidel. FOMC rozhodne 9. 12.; očekávané zvýšení o 25 bb není přijaté rozhodnutí. Tyto zprávy popisují tržní kontext, nikoli novou ověřenou cash kotaci NDX.",
+      "en": "Reuters’ 8 December global markets report described a rebound in European and U.S. equities after Monday’s selloff: the STOXX 600 rose 0.5%, S&P 500 futures gained 0.6% and Nasdaq 100 futures gained 0.9%. In its morning snapshot, the WSJ cited Nasdaq futures up 0.8%, S&P 500 futures up 0.5%, Dow futures up 0.2% and NVIDIA nearly 2% higher; these are separate time-stamped market snapshots, not a current quote. Reuters’ European market report put the STOXX 600 up 0.46% at 657.98 points as of 09:24 GMT; Thyssenkrupp fell 6.2% after warning of negative cash flow this fiscal year. The technology rebound remains fragile: investors continue to question returns on AI capital expenditure and monitor NVIDIA’s delayed 10-Q filing; its 4 December SEC notice cites additional reviews of internal controls and compliance with export rules. The FOMC decision is due on 9 December; an expected 25-basis-point increase is not an adopted decision. These reports describe market context, not a newly verified cash NDX quote."
     },
     "macro": {
       "cs": "US Treasury CMT | 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 % (stejný den, oficiální Treasury). FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
-      "en": "US Treasury CMT | 7 Dec: 2Y 4.79%, 10Y 5.01%, 30Y 5.37% (same date, official Treasury). Fed target range 3.75–4.00% (effective 29 Oct), ECB deposit facility 2.50% (16 Sep), CNB 2-week repo 4.00% (6 Nov). Real GDP Q3 2026 y/y: US +2.3%, EU +1.5% (Eurostat, 7 Dec), Czechia +1.7% (CZSO, 1 Dec)."
+      "en": "U.S. Treasury CMT | 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37% (same date, official Treasury). FED 3.75–4.00% (effective 29 October), ECB deposit facility 2.50% (16 September), CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: USA +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December)."
     }
   }
 }
