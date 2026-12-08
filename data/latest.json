@@ -103,31 +103,6 @@
       "ndxRelevant": true
     },
     {
-      "eventKey": "megaspeed-foreign-agent-probe-20261207",
-      "title": "NVIDIA / Megaspeed | Investing.com s odkazem na CBS News informuje o samostatném vyšetřování bývalé vedoucí pracovnice Megaspeed Alice Huang americkým ministerstvem spravedlnosti a FBI pro možné porušení pravidel registrace zahraničních agentů. Jde o jiné vyšetřování než případ možného porušení vývozních kontrol AI technologií do Číny; Huang nebyla obviněna. Jensen Huang popřel předání citlivých informací a ministr spravedlnosti uvedl, že momentálně nejsou důkazy k obvinění šéfa NVIDIA ani kohokoli ze společnosti. Alice Huang a Megaspeed popírají protiprávní jednání. Jde o mediální informaci, nikoli závěr vyšetřování; relevantní pro regulatorní riziko NVIDIA.",
-      "publishedAtUtc": "2026-12-07T00:06:00Z",
-      "publishedAtPrague": "07. 12. 2026, 01:06",
-      "time": "07. 12. 2026, 01:06",
-      "importanceScore": 78,
-      "category": "corporate",
-      "source": "Investing.com (CBS News)",
-      "url": "https://ph.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-2738262",
-      "sourceLinks": [
-        {
-          "label": "Investing.com (CBS News)",
-          "url": "https://ph.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-2738262"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "NVIDIA / Megaspeed | Investing.com s odkazem na CBS News informuje o samostatném vyšetřování bývalé vedoucí pracovnice Megaspeed Alice Huang americkým ministerstvem spravedlnosti a FBI pro možné porušení pravidel registrace zahraničních agentů. Jde o jiné vyšetřování než případ možného porušení vývozních kontrol AI technologií do Číny; Huang nebyla obviněna. Jensen Huang popřel předání citlivých informací a ministr spravedlnosti uvedl, že momentálně nejsou důkazy k obvinění šéfa NVIDIA ani kohokoli ze společnosti. Alice Huang a Megaspeed popírají protiprávní jednání. Jde o mediální informaci, nikoli závěr vyšetřování; relevantní pro regulatorní riziko NVIDIA.",
-          "en": "NVIDIA / Megaspeed | Investing.com, citing CBS News, reports a separate US Justice Department and FBI investigation of former Megaspeed executive Alice Huang for possible violations of foreign-agent registration laws. This is separate from the probe of possible AI technology export-control violations involving China; Huang has not been charged. Jensen Huang denied sharing sensitive information, and the attorney general said there is currently no evidence to charge NVIDIA's CEO or anyone else at the company. Alice Huang and Megaspeed deny wrongdoing. This is a media report, not an investigative conclusion; relevant to NVIDIA's regulatory risk."
-        }
-      }
-    },
-    {
       "eventKey": "meta-ofcom-teen-safeguards-20261207",
       "title": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
       "publishedAtUtc": "2026-12-07T09:21:00Z",
