@@ -1,13 +1,13 @@
 {
-  "updatedAtPrague": "08. 12. 2026 04:02 CET",
-  "marketStatus": "Cash NDX: poslední ověřený denní close 26 454,18 b. (−1,64 %) z 7. 12. 22:15:59 UTC; Yahoo Finance, hodnota potvrzena Nasdaq Index Overview. Seance uzavřena. NQ=F 26 563,50 b. (+0,27 %), quote 02:08:15 UTC / 03:08:15 CET, delayed; k reportu stáří přibližně 54 min, limit 5 min překročen. Futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 05:01 CET",
+  "marketStatus": "Cash NDX: poslední ověřený denní close 26 454,18 b. (−1,64 %) za 7. 12.; Yahoo Finance a historické přehledy potvrzují hodnotu, avšak aktuální stránka Nasdaq Overview zobrazuje 26 454,55 b. (−440,84; −1,64 %), rozdíl 0,37 b. ponechán jako zdrojová diskrepance. Seance uzavřena. NQ=F 26 625,50 b. (+0,51 %), quote 03:08:21 UTC; delayed, při reportu starší než 5min limit. Futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
     "ath": 31361.37,
-    "asOf": "07. 12. 2026 17:15:59 EST / 22:15:59 UTC (denní close, Yahoo Finance; hodnotu 26 454,18 potvrzuje Nasdaq Index Overview)",
+    "asOf": "07. 12. 2026 17:15:59 EST / 22:15:59 UTC (denní close Yahoo Finance 26 454,18; Nasdaq Overview současně zobrazuje 26 454,55, rozdíl 0,37 b.)",
     "quotedAtUtc": "2026-12-07T22:15:59Z",
-    "source": "Yahoo Finance (cash ^NDX daily close)",
+    "source": "Yahoo Finance (cash ^NDX daily close; Nasdaq Overview vykazuje drobnou diskrepanci)",
     "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history/",
     "isDailyClose": true,
     "state": "closed"
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seanci klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technicky oversold score 82,3/100; nejde o RSI 82,3. VXN 30,33 (+14,63 %) je posledni denni close z 4. 12., nikoli aktualni intradenni hodnota. Sentiment zustava medvedi."
   },
-  "driver": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně růstu AI sektoru a před sérií jednání centrálních bank. Text uvádí, že americké technologické akcie předchozí seanci oslabily po ukončení jednání Tesla–SpaceX; NVIDIA klesla o 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Reuters dále uvádí pokles amerického 10Y výnosu o 1,65 bb na 4,987 % v asijském obchodování; nejde o oficiální Treasury close.",
+  "driver": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně návratnosti investic do AI; navázal na pondělní pokles Wall Street, kdy Nasdaq Composite ztratil 1,49 %, polovodičový index téměř 4 % a NVIDIA 5,7 %. Reuters uvádí, že Tesla klesla o 10,4 % po nedohodě se SpaceX o podmínkách možného spojení; výprodej odrážel obavy, zda výnosy z rozsáhlého dluhově financovaného AI CAPEX pokryjí kapitálové náklady. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Asijská seance 8. 12. pokračovala v poklesu technologických akcií; nejde o novou kotaci cash NDX.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -2404,11 +2404,11 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T03:02:00Z",
+  "reportAtUtc": "2026-12-08T04:01:00Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně růstu AI sektoru a před sérií jednání centrálních bank. Text uvádí, že americké technologické akcie předchozí seanci oslabily po ukončení jednání Tesla–SpaceX; NVIDIA klesla o 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Reuters dále uvádí pokles amerického 10Y výnosu o 1,65 bb na 4,987 % v asijském obchodování; nejde o oficiální Treasury close.",
-      "en": "Reuters reported on 8 December that Asian equities continued to fall amid uncertainty about AI-sector growth and ahead of a series of central-bank meetings. The article says US technology shares weakened in the previous session after Tesla–SpaceX merger talks ended; NVIDIA fell 5.7% after delaying its 10-Q and disclosing material weaknesses in internal controls. The Fed began a two-day meeting; expectations of a 25 bp rate increase are market expectations, not a decision. Reuters also reported a 1.65 bp decline in the US 10-year yield to 4.987% in Asian trading; this is not the official Treasury close."
+      "cs": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně návratnosti investic do AI; navázal na pondělní pokles Wall Street, kdy Nasdaq Composite ztratil 1,49 %, polovodičový index téměř 4 % a NVIDIA 5,7 %. Reuters uvádí, že Tesla klesla o 10,4 % po nedohodě se SpaceX o podmínkách možného spojení; výprodej odrážel obavy, zda výnosy z rozsáhlého dluhově financovaného AI CAPEX pokryjí kapitálové náklady. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Asijská seance 8. 12. pokračovala v poklesu technologických akcií; nejde o novou kotaci cash NDX.",
+      "en": "Reuters on 8 December described continued declines in Asian equities amid uncertainty about the returns on AI investment, following Monday's Wall Street decline, when the Nasdaq Composite fell 1.49%, the semiconductor index nearly 4%, and NVIDIA 5.7%. Reuters said Tesla fell 10.4% after it failed to agree with SpaceX on terms for a possible combination; the selloff reflected concerns about whether returns from large debt-financed AI capital expenditure will cover capital costs. The Fed began a two-day meeting; expectations of a 25-basis-point rate increase are market expectations, not a decision. Asian technology shares continued to decline in the 8 December session; this is not a new cash NDX quote."
     },
     "macro": {
       "cs": "US10Y | 7. 12.: 5,01 % | 3. 12.: 5,08 % | −7 bb (Treasury; změna za 4 kalendářní dny). FED 3,75–4,00 % (28. 10.), ECB 2,50 % (16. 9.), ČNB 4,00 % (účinné od 6. 11.); reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
