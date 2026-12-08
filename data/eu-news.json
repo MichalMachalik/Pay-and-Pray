@@ -459,31 +459,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "triton-tsm-iii-final-close-20261207",
-      "title": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-      "publishedAtUtc": "2026-12-07T08:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:02",
-      "time": "07. 12. 2026, 09:02",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Triton Partners / EQS",
-      "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/",
-      "sourceLinks": [
-        {
-          "label": "Triton Partners / EQS via TradingView",
-          "url": "https://www.tradingview.com/news/eqs:c40e11f05094b:0-triton-smaller-mid-cap-fund-iii-closes-at-1-35-billion-hard-cap/"
-        }
-      ],
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské investice | Triton Partners oznámila finální uzavření fondu TSM III na maximální částce 1,35 mld. EUR, nad cílem 1 mld. EUR a podle emitenta o 65 % více než u předchozího fondu (816 mil. EUR v roce 2021). Fond plánuje investovat do přibližně 15 společností s významným působením v Evropě v oblasti podnikových služeb, průmyslových technologií a zdravotnictví; cílová hodnota podniků 75–200 mil. EUR a kapitálový vklad 50–125 mil. EUR. Relevantní jako ukazatel dostupnosti soukromého kapitálu pro evropské středně velké podniky, nikoli oznámení konkrétní akvizice.",
-          "en": "European investment | Triton Partners announced the final close of TSM III at its EUR 1.35 billion hard cap, above the EUR 1 billion target and, according to the issuer, 65% larger than its predecessor (EUR 816 million in 2021). The fund plans to invest in around 15 companies with substantial European operations in business services, industrial technology and healthcare; target enterprise values are EUR 75–200 million and equity commitments EUR 50–125 million. Relevant as an indicator of private capital availability for European mid-sized companies, not an announcement of a specific acquisition."
-        }
-      }
-    },
-    {
       "eventKey": "gea-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T13:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 14:00",
