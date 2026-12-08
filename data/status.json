@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T18:25:30.536384Z",
+  "generatedAtUtc": "2026-12-08T19:00:49.356797Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T18:24:19.633206Z",
-      "lastAttemptAtUtc": "2026-12-08T18:24:19.511238Z",
+      "lastSuccessAtUtc": "2026-12-08T19:00:44.971912Z",
+      "lastAttemptAtUtc": "2026-12-08T19:00:44.818901Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T19:00:44.984886Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-08T18:24:19.644779Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -47,19 +47,23 @@
       "details": []
     },
     "report": {
-      "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T18:01:06Z",
-      "details": []
+      "status": "partial",
+      "lastSuccessAtUtc": "2026-12-08T18:57:51Z",
+      "details": [
+        "reuters-ai-rising-cost-of-money-20261208: invalid or future publication time"
+      ]
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
-      "details": [],
-      "lastAttemptAtUtc": "2026-12-08T18:23:25Z"
+      "details": [
+        "reuters-europe-shares-thyssenkrupp-negative-cashflow-20261208: invalid or future publication time"
+      ],
+      "lastAttemptAtUtc": "2026-12-08T18:57:51Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T18:01:06Z",
+      "lastSuccessAtUtc": "2026-12-08T18:57:51Z",
       "details": []
     }
   }
