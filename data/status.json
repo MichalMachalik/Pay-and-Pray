@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T09:23:22.434201Z",
+  "generatedAtUtc": "2026-12-08T10:00:48.633735Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T09:22:19.599044Z",
-      "lastAttemptAtUtc": "2026-12-08T09:22:19.495742Z",
+      "lastSuccessAtUtc": "2026-12-08T10:00:38.161426Z",
+      "lastAttemptAtUtc": "2026-12-08T10:00:38.069321Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T10:00:38.171246Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-08T09:22:19.608549Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T08:56:46.757257Z",
-      "lastAttemptAtUtc": "2026-12-08T08:56:46.611868Z",
+      "lastSuccessAtUtc": "2026-12-08T10:00:42.490944Z",
+      "lastAttemptAtUtc": "2026-12-08T10:00:42.390063Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T08:56:48.494005Z",
-      "lastAttemptAtUtc": "2026-12-08T08:56:48.348855Z",
+      "lastSuccessAtUtc": "2026-12-08T10:00:44.413960Z",
+      "lastAttemptAtUtc": "2026-12-08T10:00:44.312153Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T08:56:49.099679Z",
-      "lastAttemptAtUtc": "2026-12-08T08:56:48.682717Z",
+      "lastSuccessAtUtc": "2026-12-08T10:00:44.810607Z",
+      "lastAttemptAtUtc": "2026-12-08T10:00:44.527834Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T08:56:49.943764Z",
-      "lastAttemptAtUtc": "2026-12-08T08:56:49.534778Z",
+      "lastSuccessAtUtc": "2026-12-08T10:00:45.365631Z",
+      "lastAttemptAtUtc": "2026-12-08T10:00:45.077297Z",
       "details": []
     },
     "risk-model": {
@@ -48,7 +48,7 @@
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T08:55:29Z",
+      "lastSuccessAtUtc": "2026-12-08T09:59:03Z",
       "details": []
     },
     "eu-news": {
@@ -58,7 +58,7 @@
         "european-stoxx600-open-thyssenkrupp-negative-cashflow-20261208: invalid or future publication time",
         "totalenergies-german-offshore-wind-licences-20261208: invalid or future publication time"
       ],
-      "lastAttemptAtUtc": "2026-12-08T09:20:07Z"
+      "lastAttemptAtUtc": "2026-12-08T09:59:03Z"
     },
     "economy": {
       "status": "ok",

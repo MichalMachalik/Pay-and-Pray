@@ -80,31 +80,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-sentix-december-20261207",
-      "title": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-      "publishedAtUtc": "2026-12-07T09:35:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:35",
-      "time": "07. 12. 2026, 10:35",
-      "importanceScore": 74,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna | Prosincový index důvěry investorů Sentix klesl z 2,4 na 0,7 bodu, pod konsenzem 1,9 bodu (Reuters). Hodnocení současné situace kleslo na −4,8 bodu, očekávání o 2,0 bodu na 6,3; německý index klesl o 4,0 bodu na −7,3. Průzkum 1 188 investorů včetně 226 institucionálních proběhl 3.–5. 12. Relevantní pro výhled poptávky, evropské akcie a očekávání sazeb ECB.",
-          "en": "Euro area | The December Sentix investor confidence index fell from 2.4 to 0.7 points, below the 1.9-point consensus (Reuters). The current situation index fell to −4.8, expectations dropped 2.0 points to 6.3, and the German index fell 4.0 points to −7.3. The survey of 1,188 investors, including 226 institutional investors, took place on 3–5 December. Relevant to the demand outlook, European equities and ECB rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "heineken-buyback-completion-20261207",
       "publishedAtUtc": "2026-12-07T11:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 12:00",
@@ -330,31 +305,6 @@
       }
     },
     {
-      "eventKey": "gea-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T13:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 14:00",
-      "time": "07. 12. 2026, 14:00",
-      "source": "GEA Group / EQS",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en",
-      "sourceLinks": [
-        {
-          "label": "GEA Group / EQS",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-      "importanceScore": 47,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-          "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
-        }
-      }
-    },
-    {
       "eventKey": "scout24-buyback-20261130-20261204",
       "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
       "publishedAtUtc": "2026-12-07T12:08:00Z",
@@ -378,6 +328,31 @@
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
+    },
+    {
+      "eventKey": "gea-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T13:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 14:00",
+      "time": "07. 12. 2026, 14:00",
+      "source": "GEA Group / EQS",
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en",
+      "sourceLinks": [
+        {
+          "label": "GEA Group / EQS",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
+      "importanceScore": 47,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
+          "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
+        }
+      }
     },
     {
       "eventKey": "netcompany-buyback-20261130-20261204",
@@ -407,5 +382,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T09:20:07Z"
+  "lastAttemptAtUtc": "2026-12-08T09:59:03Z"
 }
