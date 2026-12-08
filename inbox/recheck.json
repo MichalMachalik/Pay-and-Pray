@@ -1,10 +1,14 @@
 {
-  "requestedAtUtc": "2026-12-08T13:19:40Z",
+  "requestedAtUtc": "2026-12-08T14:22:34Z",
   "blocks": [
     "top10",
     "membership",
     "futures",
     "eu-news",
-    "economy"
+    "futures-ath",
+    "markets",
+    "oversold",
+    "breadth",
+    "risk-model"
   ]
 }
