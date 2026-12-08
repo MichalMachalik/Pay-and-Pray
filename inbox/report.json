@@ -1,13 +1,13 @@
 {
-  "updatedAtPrague": "08. 12. 2026 04:02 CET",
-  "marketStatus": "Cash NDX: poslední ověřený denní close 26 454,18 b. (−1,64 %) z 7. 12. 22:15:59 UTC; Yahoo Finance, hodnota potvrzena Nasdaq Index Overview. Seance uzavřena. NQ=F 26 563,50 b. (+0,27 %), quote 02:08:15 UTC / 03:08:15 CET, delayed; k reportu stáří přibližně 54 min, limit 5 min překročen. Futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 05:01 CET",
+  "marketStatus": "Cash NDX: poslední ověřený denní close 26 454,18 b. (−1,64 %) za 7. 12.; Yahoo Finance a historické přehledy potvrzují hodnotu, avšak aktuální stránka Nasdaq Overview zobrazuje 26 454,55 b. (−440,84; −1,64 %), rozdíl 0,37 b. ponechán jako zdrojová diskrepance. Seance uzavřena. NQ=F 26 625,50 b. (+0,51 %), quote 03:08:21 UTC; delayed, při reportu starší než 5min limit. Futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
     "ath": 31361.37,
-    "asOf": "07. 12. 2026 17:15:59 EST / 22:15:59 UTC (denní close, Yahoo Finance; hodnotu 26 454,18 potvrzuje Nasdaq Index Overview)",
+    "asOf": "07. 12. 2026 17:15:59 EST / 22:15:59 UTC (denní close Yahoo Finance 26 454,18; Nasdaq Overview současně zobrazuje 26 454,55, rozdíl 0,37 b.)",
     "quotedAtUtc": "2026-12-07T22:15:59Z",
-    "source": "Yahoo Finance (cash ^NDX daily close)",
+    "source": "Yahoo Finance (cash ^NDX daily close; Nasdaq Overview vykazuje drobnou diskrepanci)",
     "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history/",
     "isDailyClose": true,
     "state": "closed"
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seanci klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technicky oversold score 82,3/100; nejde o RSI 82,3. VXN 30,33 (+14,63 %) je posledni denni close z 4. 12., nikoli aktualni intradenni hodnota. Sentiment zustava medvedi."
   },
-  "driver": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně růstu AI sektoru a před sérií jednání centrálních bank. Text uvádí, že americké technologické akcie předchozí seanci oslabily po ukončení jednání Tesla–SpaceX; NVIDIA klesla o 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Reuters dále uvádí pokles amerického 10Y výnosu o 1,65 bb na 4,987 % v asijském obchodování; nejde o oficiální Treasury close.",
+  "driver": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně návratnosti investic do AI; navázal na pondělní pokles Wall Street, kdy Nasdaq Composite ztratil 1,49 %, polovodičový index téměř 4 % a NVIDIA 5,7 %. Reuters uvádí, že Tesla klesla o 10,4 % po nedohodě se SpaceX o podmínkách možného spojení; výprodej odrážel obavy, zda výnosy z rozsáhlého dluhově financovaného AI CAPEX pokryjí kapitálové náklady. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Asijská seance 8. 12. pokračovala v poklesu technologických akcií; nejde o novou kotaci cash NDX.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -388,6 +388,42 @@
         "summary": {
           "cs": "Cash NDX: ověřen denní close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Yahoo Finance a Nasdaq Index Overview se shodují na hodnotě, trh je uzavřen. NQ=F 26 563,50 b. (+0,27 %), quote 02:08:15 UTC, delayed; stáří při reportu přibližně 54 min a limit 5 min překročen. Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je denní close 4. 12. Reuters 8. 12. popsal pokračující pokles asijských akcií při obavách o výhled AI a před rozhodnutími centrálních bank; NVIDIA −5,7 % v předchozí americké seanci po odkladu 10-Q a přiznání nedostatků interních kontrol. Makro 6/6 zachováno podle poslední úplné kontroly 01:59:05 UTC; nové hodnoty nebyly v tomto běhu znovu ověřeny. EU kontrola partial, checkedAtUtc beze změny; 28 kandidátů zůstává v 24h okně. Risk-model/oversold/breadth/markets naposledy uspěly 02:01 UTC; futures blok 02:18 UTC, ale kotace je starší než limit 5 min. TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS revize produktivity Q3 a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC 9. 12. v 20:00 CET.",
           "en": "Cash NDX: verified daily close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; Yahoo Finance and Nasdaq Index Overview agree on the value, and the market is closed. NQ=F 26,563.50 points (+0.27%), quote 02:08:15 UTC, delayed; approximately 54 minutes old at report time and beyond the 5-minute limit. Sentiment Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), oversold score 82.3/100 as of 7 December; VXN 30.33 is the 4 December daily close. Reuters on 8 December described continued declines in Asian equities amid concerns about the AI outlook and ahead of central-bank decisions; NVIDIA fell 5.7% in the previous US session after delaying its 10-Q and disclosing internal-control weaknesses. Macro six-of-six retained from the last complete check at 01:59:05 UTC; values were not reverified in this run. EU check partial, checkedAtUtc unchanged; 28 candidates remain within the 24-hour window. Risk-model/oversold/breadth/markets last succeeded around 02:01 UTC; futures block at 02:18 UTC, but its quote is older than the 5-minute limit. TOP10 updater failed, last success 6 December 10:02 UTC. BLS Q3 productivity revision and Census October trade balance are scheduled for 8 December at 14:30 CET; FOMC 9 December at 20:00 CET."
+        }
+      }
+    },
+    {
+      "time": "08. 12. 2026 05:01 CET",
+      "summary": "Kontrola 08. 12. 2026 05:01 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12.; Yahoo Finance a Nasdaq Overview se liší o 0,37 b. (Nasdaq zobrazuje 26 454,55). NQ=F 26 625,50 b. (+0,51 %), quote 03:08:21 UTC, delayed a starší než limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100; VXN 30,33 je close 4. 12., nikoli intradenní kotace. Reuters 8. 12. popsal pokračující tlak na AI/technologické akcie po pondělním poklesu Nasdaq Composite o 1,49 %, polovodičového indexu téměř o 4 % a NVIDIA o 5,7 %; Fed zahájil dvoudenní zasedání. EU kontrola zůstává partial; checkedAtUtc beze změny. Makro 6/6 nebylo v tomto běhu znovu ověřeno, proto economy input zůstává beze změny. Risk-model, oversold, breadth, futures a markets bloky mají poslední úspěch 03:04–03:18 UTC; futures kotace je přesto starší než 5min limit. TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS revize produktivity Q3 a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC rozhodnutí 9. 12. ve 20:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance – NDX historical close, 7 Dec 2026",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Nasdaq – NDX Overview, 7 Dec 2026",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Asian shares extend slump as AI jitters weigh, 8 Dec 2026",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        },
+        {
+          "label": "Reuters – Wall Street drops as AI growth worries mount, 7 Dec 2026",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        },
+        {
+          "label": "BLS – December 2026 release schedule",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        },
+        {
+          "label": "Federal Reserve – December 2026 calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 05:01 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12.; Yahoo Finance a Nasdaq Overview se liší o 0,37 b. (Nasdaq zobrazuje 26 454,55). NQ=F 26 625,50 b. (+0,51 %), quote 03:08:21 UTC, delayed a starší než limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100; VXN 30,33 je close 4. 12., nikoli intradenní kotace. Reuters 8. 12. popsal pokračující tlak na AI/technologické akcie po pondělním poklesu Nasdaq Composite o 1,49 %, polovodičového indexu téměř o 4 % a NVIDIA o 5,7 %; Fed zahájil dvoudenní zasedání. EU kontrola zůstává partial; checkedAtUtc beze změny. Makro 6/6 nebylo v tomto běhu znovu ověřeno, proto economy input zůstává beze změny. Risk-model, oversold, breadth, futures a markets bloky mají poslední úspěch 03:04–03:18 UTC; futures kotace je přesto starší než 5min limit. TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS revize produktivity Q3 a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC rozhodnutí 9. 12. ve 20:00 CET.",
+          "en": "Check at 05:01 CET on 8 December 2026: cash NDX retained at the last verified close of 26,454.18 points (−1.64%) for 7 December; Yahoo Finance and Nasdaq Overview differ by 0.37 points (Nasdaq displays 26,454.55). NQ=F 26,625.50 points (+0.51%), quote 03:08:21 UTC, delayed and older than the 5-minute limit. Daily technical blocks as of 7 December: RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), oversold score 82.3/100; VXN 30.33 is the 4 December close, not an intraday quote. Reuters on 8 December described continued pressure on AI and technology shares after Monday's declines of 1.49% in the Nasdaq Composite, nearly 4% in the semiconductor index and 5.7% in NVIDIA; the Fed began a two-day meeting. EU check remains partial; checkedAtUtc unchanged. Macro six-of-six was not reverified in this run, so the economy input remains unchanged. Risk-model, oversold, breadth, futures and markets blocks last succeeded between 03:04 and 03:18 UTC; the futures quote is nevertheless older than the 5-minute limit. The TOP10 updater failed; its last success was 6 December at 10:02 UTC. The BLS Q3 productivity revision and Census October trade balance are scheduled for 8 December at 14:30 CET; the FOMC decision is scheduled for 9 December at 20:00 CET."
         }
       }
     }
@@ -3144,11 +3180,11 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T03:02:00Z",
+  "reportAtUtc": "2026-12-08T04:01:00Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně růstu AI sektoru a před sérií jednání centrálních bank. Text uvádí, že americké technologické akcie předchozí seanci oslabily po ukončení jednání Tesla–SpaceX; NVIDIA klesla o 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Reuters dále uvádí pokles amerického 10Y výnosu o 1,65 bb na 4,987 % v asijském obchodování; nejde o oficiální Treasury close.",
-      "en": "Reuters reported on 8 December that Asian equities continued to fall amid uncertainty about AI-sector growth and ahead of a series of central-bank meetings. The article says US technology shares weakened in the previous session after Tesla–SpaceX merger talks ended; NVIDIA fell 5.7% after delaying its 10-Q and disclosing material weaknesses in internal controls. The Fed began a two-day meeting; expectations of a 25 bp rate increase are market expectations, not a decision. Reuters also reported a 1.65 bp decline in the US 10-year yield to 4.987% in Asian trading; this is not the official Treasury close."
+      "cs": "Reuters 8. 12. popsal pokračující pokles asijských akcií při nejistotě ohledně návratnosti investic do AI; navázal na pondělní pokles Wall Street, kdy Nasdaq Composite ztratil 1,49 %, polovodičový index téměř 4 % a NVIDIA 5,7 %. Reuters uvádí, že Tesla klesla o 10,4 % po nedohodě se SpaceX o podmínkách možného spojení; výprodej odrážel obavy, zda výnosy z rozsáhlého dluhově financovaného AI CAPEX pokryjí kapitálové náklady. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli rozhodnutí. Asijská seance 8. 12. pokračovala v poklesu technologických akcií; nejde o novou kotaci cash NDX.",
+      "en": "Reuters on 8 December described continued declines in Asian equities amid uncertainty about the returns on AI investment, following Monday's Wall Street decline, when the Nasdaq Composite fell 1.49%, the semiconductor index nearly 4%, and NVIDIA 5.7%. Reuters said Tesla fell 10.4% after it failed to agree with SpaceX on terms for a possible combination; the selloff reflected concerns about whether returns from large debt-financed AI capital expenditure will cover capital costs. The Fed began a two-day meeting; expectations of a 25-basis-point rate increase are market expectations, not a decision. Asian technology shares continued to decline in the 8 December session; this is not a new cash NDX quote."
     },
     "macro": {
       "cs": "US10Y | 7. 12.: 5,01 % | 3. 12.: 5,08 % | −7 bb (Treasury; změna za 4 kalendářní dny). FED 3,75–4,00 % (28. 10.), ECB 2,50 % (16. 9.), ČNB 4,00 % (účinné od 6. 11.); reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
