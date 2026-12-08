@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T21:04:51.778687Z",
+  "generatedAtUtc": "2026-12-08T21:20:08.267807Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T21:04:13.113935Z",
-      "lastAttemptAtUtc": "2026-12-08T21:04:12.872069Z",
+      "lastSuccessAtUtc": "2026-12-08T21:19:36.300776Z",
+      "lastAttemptAtUtc": "2026-12-08T21:19:36.064988Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T21:19:36.312050Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-08T21:04:13.127942Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T20:18:49.511236Z",
-      "lastAttemptAtUtc": "2026-12-08T20:18:49.358594Z",
+      "lastSuccessAtUtc": "2026-12-08T21:19:39.507764Z",
+      "lastAttemptAtUtc": "2026-12-08T21:19:39.387980Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T20:18:51.188344Z",
-      "lastAttemptAtUtc": "2026-12-08T20:18:51.046875Z",
+      "lastSuccessAtUtc": "2026-12-08T21:19:41.755006Z",
+      "lastAttemptAtUtc": "2026-12-08T21:19:41.454344Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T20:18:51.812267Z",
-      "lastAttemptAtUtc": "2026-12-08T20:18:51.383390Z",
+      "lastSuccessAtUtc": "2026-12-08T21:19:42.206372Z",
+      "lastAttemptAtUtc": "2026-12-08T21:19:41.888239Z",
       "details": []
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T21:19:42.673057Z",
       "lastSuccessAtUtc": "2026-12-08T18:24:25.317729Z",
-      "lastAttemptAtUtc": "2026-12-08T21:04:15.337813Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T20:18:52.371945Z",
-      "lastAttemptAtUtc": "2026-12-08T20:18:52.218551Z",
+      "lastSuccessAtUtc": "2026-12-08T21:19:44.708145Z",
+      "lastAttemptAtUtc": "2026-12-08T21:19:44.578700Z",
       "details": []
     },
     "report": {
@@ -61,7 +61,7 @@
       "details": [
         "reuters-europe-shares-thyssenkrupp-negative-cashflow-20261208: invalid or future publication time"
       ],
-      "lastAttemptAtUtc": "2026-12-08T21:02:58Z"
+      "lastAttemptAtUtc": "2026-12-08T21:18:25Z"
     },
     "economy": {
       "status": "ok",
