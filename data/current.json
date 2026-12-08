@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 13:03 CET",
-  "marketStatus": "Cash NDX: poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 639,50 b. (+0,56 %), quote 11:11:53 UTC, stáří 51 min 22 s; delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 14:02 CET",
+  "marketStatus": "Cash NDX: poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 683 b. (+0,73 %), quote 12:11:12 UTC, při reportu stáří 50 min 56 s; delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -19,35 +19,6 @@
   },
   "driver": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",
   "news": [
-    {
-      "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
-      "publishedAtUtc": "2026-12-07T12:38:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:38",
-      "time": "07. 12. 2026, 13:38",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters – reakce analytiků",
-          "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
-      "importanceScore": 88,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
-          "en": "Tesla / SpaceX | At 13:38 CET Reuters published analyst reactions to the termination of merger talks. The companies failed to agree on terms including valuation; at the previous close Tesla was valued at USD 1.62 trillion and SpaceX at USD 1.79 trillion. The potential combination of Tesla's energy, robotics and manufacturing operations with Starlink, space operations and xAI will not proceed under the terms discussed. A D.A. Davidson analyst allowed for the possibility of a negotiating tactic, not a confirmed resumption of talks. Relevant to TSLA and SPCX valuations and expectations of AI synergies."
-        }
-      }
-    },
     {
       "eventKey": "coreweave-jane-street-equity-financing-20261207",
       "title": "CoreWeave | Společnost ocenila nabídku akcií a warrantů za 3 mld. USD, kterou má od upisovatelů koupit Jane Street. Podle předběžného prospektu SEC jde o 7 mil. akcií a 43 mil. předplacených warrantů, každý s oddělitelným warrantem, za kombinovanou cenu 60 USD (přibližně 25 % nad pátečním závěrem); realizační cena oddělitelných warrantů je 95 USD. Uzavření se očekává 9. 12. při splnění podmínek. Firma očekává přes 1,5 mld. USD další zákaznické zálohy; společně s úvěrem 4,3 mld. USD a dalšími transakcemi uvádí kapitál přes 9,5 mld. USD a financování stávajících zakázek do konce 2027. Relevantní pro financování AI infrastruktury, poptávku po čipech a riziko ředění akcií.",
@@ -2405,7 +2376,7 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T12:03:15Z",
+  "reportAtUtc": "2026-12-08T13:02:08Z",
   "translations": {
     "driver": {
       "cs": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",

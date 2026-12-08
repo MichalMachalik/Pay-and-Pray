@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T12:21:53.049538Z",
+  "generatedAtUtc": "2026-12-08T13:04:02.829236Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T12:21:15.418020Z",
-      "lastAttemptAtUtc": "2026-12-08T12:21:15.295449Z",
+      "lastSuccessAtUtc": "2026-12-08T13:03:32.445741Z",
+      "lastAttemptAtUtc": "2026-12-08T13:03:32.282261Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T13:03:32.458754Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-08T12:21:15.430439Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T12:05:46.016467Z",
-      "lastAttemptAtUtc": "2026-12-08T12:05:45.894563Z",
+      "lastSuccessAtUtc": "2026-12-08T13:03:34.477539Z",
+      "lastAttemptAtUtc": "2026-12-08T13:03:34.328348Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T12:05:47.493435Z",
-      "lastAttemptAtUtc": "2026-12-08T12:05:47.337215Z",
+      "lastSuccessAtUtc": "2026-12-08T13:03:36.253673Z",
+      "lastAttemptAtUtc": "2026-12-08T13:03:36.093930Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T12:05:47.949064Z",
-      "lastAttemptAtUtc": "2026-12-08T12:05:47.627794Z",
+      "lastSuccessAtUtc": "2026-12-08T13:03:36.910452Z",
+      "lastAttemptAtUtc": "2026-12-08T13:03:36.486079Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T12:05:48.584372Z",
-      "lastAttemptAtUtc": "2026-12-08T12:05:48.261990Z",
+      "lastSuccessAtUtc": "2026-12-08T13:03:37.777597Z",
+      "lastAttemptAtUtc": "2026-12-08T13:03:37.360021Z",
       "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T12:05:50.132164Z",
-      "lastAttemptAtUtc": "2026-12-08T12:05:50.007069Z",
+      "lastSuccessAtUtc": "2026-12-08T13:03:39.393854Z",
+      "lastAttemptAtUtc": "2026-12-08T13:03:39.238104Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T12:03:15Z",
+      "lastSuccessAtUtc": "2026-12-08T13:02:08Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-08T12:20:19Z"
+      "lastAttemptAtUtc": "2026-12-08T13:02:08Z"
     },
     "economy": {
       "status": "ok",

@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 13:03 CET",
-  "marketStatus": "Cash NDX: poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 639,50 b. (+0,56 %), quote 11:11:53 UTC, stáří 51 min 22 s; delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 14:02 CET",
+  "marketStatus": "Cash NDX: poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 683 b. (+0,73 %), quote 12:11:12 UTC, při reportu stáří 50 min 56 s; delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -19,35 +19,6 @@
   },
   "driver": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",
   "news": [
-    {
-      "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
-      "publishedAtUtc": "2026-12-07T12:38:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:38",
-      "time": "07. 12. 2026, 13:38",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters – reakce analytiků",
-          "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
-      "importanceScore": 88,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Tesla / SpaceX | Reuters ve 13:38 CET zveřejnil reakce analytiků na ukončení jednání o fúzi. Společnosti se neshodly mimo jiné na ocenění; Tesla byla při předchozím závěru oceněna na 1,62 bil. USD a SpaceX na 1,79 bil. USD. Potenciální spojení energetiky, robotiky a výroby Tesly se Starlinkem, kosmickými aktivitami a xAI se neuskuteční za dosavadních podmínek. Analytik D.A. Davidson připouští možnost vyjednávací taktiky, nejde o potvrzené obnovení jednání. Relevantní pro ocenění TSLA a SPCX a očekávání synergií AI.",
-          "en": "Tesla / SpaceX | At 13:38 CET Reuters published analyst reactions to the termination of merger talks. The companies failed to agree on terms including valuation; at the previous close Tesla was valued at USD 1.62 trillion and SpaceX at USD 1.79 trillion. The potential combination of Tesla's energy, robotics and manufacturing operations with Starlink, space operations and xAI will not proceed under the terms discussed. A D.A. Davidson analyst allowed for the possibility of a negotiating tactic, not a confirmed resumption of talks. Relevant to TSLA and SPCX valuations and expectations of AI synergies."
-        }
-      }
-    },
     {
       "eventKey": "coreweave-jane-street-equity-financing-20261207",
       "title": "CoreWeave | Společnost ocenila nabídku akcií a warrantů za 3 mld. USD, kterou má od upisovatelů koupit Jane Street. Podle předběžného prospektu SEC jde o 7 mil. akcií a 43 mil. předplacených warrantů, každý s oddělitelným warrantem, za kombinovanou cenu 60 USD (přibližně 25 % nad pátečním závěrem); realizační cena oddělitelných warrantů je 95 USD. Uzavření se očekává 9. 12. při splnění podmínek. Firma očekává přes 1,5 mld. USD další zákaznické zálohy; společně s úvěrem 4,3 mld. USD a dalšími transakcemi uvádí kapitál přes 9,5 mld. USD a financování stávajících zakázek do konce 2027. Relevantní pro financování AI infrastruktury, poptávku po čipech a riziko ředění akcií.",
@@ -176,6 +147,30 @@
     }
   },
   "archive": [
+    {
+      "time": "08. 12. 2026 14:02 CET",
+      "summary": "Kontrola 08. 12. 2026 14:02 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 683 b. (+0,73 %), quote 12:11:12 UTC, při kontrole starý 50 min 56 s, delayed a mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je opožděný close 7. 12.; model ndx-evidence-volatility-v1 beze změny, 25. percentil terminální ceny −6,5 % za 1 měsíc a −11,5 % za 3 měsíce. Reuters v časovaném snímku 10:06 UTC uvádí Nasdaq 100 E-mini +0,44 %, NVIDIA +1,4 % před otevřením po ztrátě přes 16 % za čtyři seance; evropský STOXX 600 +0,46 % k 09:24 GMT, banky +1,6 %, technologie +1,3 %, Thyssenkrupp −6,2 % po varování před záporným cash flow. BLS revize produktivity Q3 je plánována dnes na 14:30 CET; FOMC rozhodne 9. 12. ve 20:00 CET. Makro sazby a GDP nebyly v tomto běhu kompletně znovu ověřeny, checkedAtUtc se neposouvá. EU kontrola partial; checkedAtUtc zachován. Stavové bloky z 12:21 UTC: futures, markets, futures-ath, oversold, breadth a risk-model OK, ale NQ kotace překračuje 5min limit; TOP10 failed, poslední úspěch 6. 12. 10:02 UTC kvůli nenalezené tabulce CompaniesMarketCap. Pages nasazení ani dostupnost nebyly v tomto běhu ověřeny.",
+      "sourceLinks": [
+        {
+          "label": "Reuters – U.S. futures and AI stocks, 8 Dec 2026",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "label": "Reuters – European shares and Thyssenkrupp, 8 Dec 2026",
+          "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/"
+        },
+        {
+          "label": "BLS – December 2026 release schedule",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 14:02 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 683 b. (+0,73 %), quote 12:11:12 UTC, při kontrole starý 50 min 56 s, delayed a mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je opožděný close 7. 12.; model ndx-evidence-volatility-v1 beze změny, 25. percentil terminální ceny −6,5 % za 1 měsíc a −11,5 % za 3 měsíce. Reuters v časovaném snímku 10:06 UTC uvádí Nasdaq 100 E-mini +0,44 %, NVIDIA +1,4 % před otevřením po ztrátě přes 16 % za čtyři seance; evropský STOXX 600 +0,46 % k 09:24 GMT, banky +1,6 %, technologie +1,3 %, Thyssenkrupp −6,2 % po varování před záporným cash flow. BLS revize produktivity Q3 je plánována dnes na 14:30 CET; FOMC rozhodne 9. 12. ve 20:00 CET. Makro sazby a GDP nebyly v tomto běhu kompletně znovu ověřeny, checkedAtUtc se neposouvá. EU kontrola partial; checkedAtUtc zachován. Stavové bloky z 12:21 UTC: futures, markets, futures-ath, oversold, breadth a risk-model OK, ale NQ kotace překračuje 5min limit; TOP10 failed, poslední úspěch 6. 12. 10:02 UTC kvůli nenalezené tabulce CompaniesMarketCap. Pages nasazení ani dostupnost nebyly v tomto běhu ověřeny.",
+          "en": "Check at 14:02 CET on 8 December 2026: cash NDX retained at the last verified close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; no new timestamped cash quote for 8 December was verified. NQ=F was 26,683 (+0.73%), quoted at 12:11:12 UTC and 50 minutes 56 seconds old at this check; delayed and outside the 5-minute limit. Daily indicators as of 7 December: RSI14 42.36; NDX 7.57% below MA50; MA50 breadth 48.5% (49/101); the 82.3/100 oversold score is not RSI. VXN 32.44 (+6.96%) is a delayed 7 December close; the ndx-evidence-volatility-v1 model is unchanged, with 25th-percentile terminal-price scenarios of −6.5% over one month and −11.5% over three months. In a timestamped Reuters snapshot at 10:06 UTC, Nasdaq 100 E-minis were up 0.44% and NVIDIA was up 1.4% premarket after losing more than 16% over four sessions; the European STOXX 600 was up 0.46% by 09:24 GMT, banks 1.6%, technology 1.3%, while Thyssenkrupp fell 6.2% after warning of negative cash flow. The BLS Q3 productivity revision is scheduled for today at 14:30 CET; the FOMC decision is due on 9 December at 20:00 CET. Macro rates and GDP were not fully reverified in this run, so checkedAtUtc was not advanced. EU check remains partial; checkedAtUtc is retained. Status blocks from 12:21 UTC: futures, markets, futures-ath, oversold, breadth and risk-model OK, but the NQ quote exceeds the 5-minute limit; TOP10 failed, last successful on 6 December at 10:02 UTC because the CompaniesMarketCap table could not be found. Pages deployment and availability were not verified in this run."
+        }
+      }
+    },
     {
       "time": "08. 12. 2026 13:03 CET",
       "summary": "Kontrola 08. 12. 2026 13:03 CET: cash NDX zůstává na ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; distance od ATH 31 361,37 b. činí 15,65 %. Nová časovaná cash kotace nebyla ověřena. NQ=F 26 639,50 (+0,56 %), quote 11:11:53 UTC, stáří přibližně 51 min; delayed a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI. VXN 32,44 (+6,96 %) je denní close 7. 12., nikoli intradenní hodnota. Model ndx-evidence-volatility-v1 beze změny metodiky: 25. percentil terminální ceny −6,5 % za 1 měsíc a −11,5 % za 3 měsíce, orientační scénář, nikoli směrová předpověď. Reuters 8. 12. v časovaném snímku 10:06 UTC uvádí Nasdaq 100 E-mini +0,44 %, NVIDIA +1,4 % před otevřením po ztrátě přes 16 % za čtyři seance; evropský STOXX 600 +0,46 % k 09:24 GMT a Thyssenkrupp −6,2 % po varování před záporným cash flow. BLS produktivita Q3 je plánována na 14:30 CET; FOMC rozhodne 9. 12. ve 20:00 CET. Makro sazby a GDP 6/6 byly ověřeny proti oficiálním zdrojům a checkedAtUtc aktualizován. EU kontrola zůstává partial; checkedAtUtc zachován, nově ověřený Reuters event Apple přidán. Stav: futures fetch 11:21:56 UTC, ale kotace stará; markets 11:04:27, futures-ath 11:04:29, oversold 11:04:30, breadth 11:04:31 a risk-model 11:04:33 UTC; TOP10 stále failed od 6. 12. kvůli nenalezené tabulce CompaniesMarketCap. Pages deployment run 48049141871 uspěl 11:23:00 UTC; dostupnost veřejné URL nebylo možné nezávisle potvrdit.",
@@ -543,30 +538,6 @@
           "en": "Cash NDX: the last timestamped WSJ quote remains 26,425.28 points (−1.75%, 7 December 19:50 CET / 18:50 UTC); the session is closed, and provider closing snapshots diverge, so they are not used as a replacement. NQ=F was 26,517.75 points (+0.10%, 23:15:43 UTC; delayed; 40 minutes old at report time, exceeding the 5-minute limit). Sentiment Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, breadth 48.5% (49/101), oversold score 82.3/100 as of 7 December; VXN 30.33 is the 4 December close. Reuters: Tesla −10.4%, NVIDIA −5.7%; a 25 bp Fed increase is an expectation. The first 23-hour US equity session saw approximately USD 19 billion in pre-market activity and 33.1 million shares / 132,000 EDGX trades; the SEC warned of lower liquidity. Macro six-reference check retained, last complete check at 23:24:48 UTC. Risk-model, oversold, breadth and markets last succeeded at 22:58 UTC; futures quote at 23:15 UTC. TOP10 is stale, last successful update 6 December 10:02 UTC. EU check partial; checkedAtUtc unchanged. New Pages publication not confirmed."
         }
       }
-    },
-    {
-      "time": "07. 12. 2026 23:57 CET",
-      "summary": "Cash NDX zustava posledni presne casovanou kotaci WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); seance uzavrena, pri reportu stari 247 min. Oficialni Nasdaq snapshot 26 454,18 b. nema konkretni cas a zobrazuje nekonzistentni zmenu (−443,26 b. vs. 0,00 %), proto nenahrazuje casovanou hodnotu. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET; stari 57 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), technicky oversold score 82,3/100, vse k 7. 12.; VXN 30,33 (+14,63 %) je denni close 4. 12. Reuters: Tesla >10 % niz po ukonceni jednani se SpaceX, NVIDIA >5 % niz pri odkladu 10-Q kvuli materialnim nedostatkum internich kontrol; Fed +25 bb je trzni ocekavani, nikoli rozhodnuti. STOXX 600 uzavrel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Makro hodnoty zachovany; posledni kontrola 6 referenci 22:20 UTC, nova kompletni sestice v tomto behu nepotvrzena. Risk-model, oversold, breadth a markets uspech 22:00 UTC; futures quote 21:59:59 UTC je stary 57 min; TOP10 updater selhal, posledni uspesny snapshot 6. 12. v 10:02 UTC. EU kontrola partial, checkedAtUtc nezmenen.",
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX zustava posledni presne casovanou kotaci WSJ 26 425,28 b. (−1,75 %, 19:50 CET / 18:50 UTC); seance uzavrena, pri reportu stari 247 min. Oficialni Nasdaq snapshot 26 454,18 b. nema konkretni cas a zobrazuje nekonzistentni zmenu (−443,26 b. vs. 0,00 %), proto nenahrazuje casovanou hodnotu. NQ=F 26 503,50 b. (−1,61 %, Yahoo delayed, 22:59 CET; stari 57 min, limit 5 min prekrocen). Sentiment Medvedi ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), technicky oversold score 82,3/100, vse k 7. 12.; VXN 30,33 (+14,63 %) je denni close 4. 12. Reuters: Tesla >10 % niz po ukonceni jednani se SpaceX, NVIDIA >5 % niz pri odkladu 10-Q kvuli materialnim nedostatkum internich kontrol; Fed +25 bb je trzni ocekavani, nikoli rozhodnuti. STOXX 600 uzavrel −0,25 % na 654,96; Vestas −18,5 %, RENK −6,4 %. Makro hodnoty zachovany; posledni kontrola 6 referenci 22:20 UTC, nova kompletni sestice v tomto behu nepotvrzena. Risk-model, oversold, breadth a markets uspech 22:00 UTC; futures quote 21:59:59 UTC je stary 57 min; TOP10 updater selhal, posledni uspesny snapshot 6. 12. v 10:02 UTC. EU kontrola partial, checkedAtUtc nezmenen.",
-          "en": "Cash NDX remains at the last precisely timestamped WSJ quote of 26,425.28 points (−1.75%, 19:50 CET / 18:50 UTC); the session is closed and the quote was 247 minutes old at report time. The official Nasdaq snapshot shows 26,454.18 points without a specific quote time and displays inconsistent change fields (−443.26 points versus 0.00%), so it does not replace the timestamped value. NQ=F was 26,503.50 points (−1.61%, Yahoo delayed, 22:59 CET; 57 minutes old, exceeding the 5-minute limit). Sentiment is Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), and technical oversold score 82.3/100, all as of 7 December; VXN 30.33 (+14.63%) is the 4 December daily close. Reuters: Tesla fell more than 10% after merger talks with SpaceX ended, and NVIDIA fell more than 5% amid a delayed 10-Q due to material weaknesses in internal controls; a 25 bp Fed increase is a market expectation, not a decision. STOXX 600 closed down 0.25% at 654.96; Vestas fell 18.5% and RENK 6.4%. Macro values retained; the last six-reference check was at 22:20 UTC, and a new complete six-reference check was not confirmed in this run. Risk-model, oversold, breadth and markets last succeeded at 22:00 UTC; the futures quote at 21:59:59 UTC is 57 minutes old; the TOP10 updater failed, with its last successful snapshot on 6 December at 10:02 UTC. EU check remains partial and checkedAtUtc is unchanged."
-        }
-      },
-      "sourceLinks": [
-        {
-          "label": "WSJ – Cash NDX, časovaná kotace",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "Nasdaq – oficiální NDX snapshot 7. 12.",
-          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
-        },
-        {
-          "label": "Reuters – evropské trhy a close STOXX 600",
-          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
-        }
-      ]
     }
   ],
   "history": [
@@ -3321,7 +3292,7 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T12:03:15Z",
+  "reportAtUtc": "2026-12-08T13:02:08Z",
   "translations": {
     "driver": {
       "cs": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",
