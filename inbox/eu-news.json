@@ -30,31 +30,6 @@
       }
     },
     {
-      "eventKey": "reuters-europe-shares-thyssenkrupp-negative-cashflow-20261208",
-      "title": "Evropské akcie / Thyssenkrupp | Reuters zveřejnil 8. 12. v 08:28:53 UTC závěrečný snímek evropské seance: STOXX 600 odepsal 0,3 % na 653,23 b. a klesl třetí den v řadě. Thyssenkrupp ztratil 11 % a byl největším propadlíkem indexu poté, co firma oznámila očekávaný záporný cash flow v tomto fiskálním roce kvůli nákladům restrukturalizace automobilové a ocelářské divize. Stellantis klesl o 5,6 % na rekordní minimum; Renault odepsal 2,2 % po snížení doporučení Bank of America na underperform. Evropské automobilky čelí čínské konkurenci, tlaku na ceny a vyšším nákladům surovin; analytici očekávají výraznější obnovu ziskovosti velkých výrobců až v roce 2028. Evropské technologie naopak přidaly 0,5 %, Soitec a Capgemini přibližně 2,6 %. Relevantní pro evropské průmyslové akcie, automobilky, technologický sektor a rizikový sentiment před rozhodnutím Fedu.",
-      "translations": {
-        "title": {
-          "cs": "Evropské akcie / Thyssenkrupp | Reuters zveřejnil 8. 12. v 08:28:53 UTC závěrečný snímek evropské seance: STOXX 600 odepsal 0,3 % na 653,23 b. a klesl třetí den v řadě. Thyssenkrupp ztratil 11 % a byl největším propadlíkem indexu poté, co firma oznámila očekávaný záporný cash flow v tomto fiskálním roce kvůli nákladům restrukturalizace automobilové a ocelářské divize. Stellantis klesl o 5,6 % na rekordní minimum; Renault odepsal 2,2 % po snížení doporučení Bank of America na underperform. Evropské automobilky čelí čínské konkurenci, tlaku na ceny a vyšším nákladům surovin; analytici očekávají výraznější obnovu ziskovosti velkých výrobců až v roce 2028. Evropské technologie naopak přidaly 0,5 %, Soitec a Capgemini přibližně 2,6 %. Relevantní pro evropské průmyslové akcie, automobilky, technologický sektor a rizikový sentiment před rozhodnutím Fedu.",
-          "en": "European equities / Thyssenkrupp | At 08:28:53 UTC on 8 December, Reuters published the closing snapshot of the European session: the STOXX 600 lost 0.3% to 653.23, its third consecutive daily decline. Thyssenkrupp fell 11%, the index's biggest decliner, after the company forecast negative cash flow in the current fiscal year due to restructuring costs in its automotive and steel divisions. Stellantis fell 5.6% to a record low; Renault lost 2.2% after Bank of America downgraded it to underperform. European automakers face Chinese competition, pricing pressure and higher raw-material costs; analysts expect a meaningful earnings recovery for major manufacturers only in 2028. European technology stocks, by contrast, gained 0.5%, with Soitec and Capgemini up about 2.6%. Relevant to European industrial equities, automakers, the technology sector and risk sentiment ahead of the Fed decision."
-        }
-      },
-      "publishedAtUtc": "2026-12-08T08:28:53Z",
-      "publishedAtPrague": "08. 12. 2026, 09:28:53",
-      "time": "08. 12. 2026, 09:28:53",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "importanceScore": 80,
-      "category": "market",
-      "euRelevant": true
-    },
-    {
       "eventKey": "eu-critical-supply-diversification-trade-tool-20261208",
       "title": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
       "translations": {
@@ -107,5 +82,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T21:59:57Z"
+  "lastAttemptAtUtc": "2026-12-08T22:17:17Z"
 }
