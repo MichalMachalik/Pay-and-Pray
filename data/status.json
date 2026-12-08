@@ -1,17 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T23:04:33.195747Z",
+  "generatedAtUtc": "2026-12-08T23:05:15.886878Z",
   "blocks": {
     "futures": {
-      "status": "ok",
+      "status": "partial",
       "lastSuccessAtUtc": "2026-12-08T23:04:28.903382Z",
       "lastAttemptAtUtc": "2026-12-08T23:04:28.716067Z",
-      "details": []
+      "details": [
+        "Last futures quote is older than 65 minutes; session open or calendar unavailable"
+      ]
     },
     "top10": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-08T23:04:28.914416Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
+      "lastAttemptAtUtc": "2026-12-08T23:04:28.914416Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
