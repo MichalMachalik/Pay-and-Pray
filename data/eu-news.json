@@ -155,31 +155,6 @@
       }
     },
     {
-      "eventKey": "basf-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T13:05:00Z",
-      "publishedAtPrague": "07. 12. 2026, 14:05",
-      "title": "BASF | Od 30. 11. do 4. 12. odkoupil chemický koncern 311 516 vlastních akcií za přibližně 15,85 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen). Od zahájení programu 3. 8. do 4. 12. odkoupil celkem 11 185 715 akcií. Relevantní pro kapitálovou alokaci evropského chemického průmyslu.",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/basf-se-release-of-a-capital-market-information/8e0f42ff-7e47-4a97-a05d-ee172d8328a4_en",
-      "importanceScore": 53,
-      "time": "07. 12. 2026, 14:05",
-      "source": "EQS",
-      "sourceLinks": [
-        {
-          "label": "EQS – oznámení emitenta",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/basf-se-release-of-a-capital-market-information/8e0f42ff-7e47-4a97-a05d-ee172d8328a4_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "BASF | Od 30. 11. do 4. 12. odkoupil chemický koncern 311 516 vlastních akcií za přibližně 15,85 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen). Od zahájení programu 3. 8. do 4. 12. odkoupil celkem 11 185 715 akcií. Relevantní pro kapitálovou alokaci evropského chemického průmyslu.",
-          "en": "BASF | From 30 November to 4 December, the chemical group repurchased 311,516 of its own shares for approximately EUR 15.85 million (calculated using the reported volumes and rounded weighted-average prices). From the start of the programme on 3 August through 4 December, it repurchased a total of 11,185,715 shares. Relevant to capital allocation in the European chemical industry."
-        }
-      }
-    },
-    {
       "eventKey": "flatexdegiro-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T16:02:00Z",
       "publishedAtPrague": "07. 12. 2026, 17:02",
@@ -207,5 +182,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T13:02:08Z"
+  "lastAttemptAtUtc": "2026-12-08T13:19:40Z"
 }
