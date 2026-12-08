@@ -1,6 +1,8 @@
 {
-  "requestedAtUtc": "2026-12-08T01:20:43Z",
+  "requestedAtUtc": "2026-12-08T02:17:22Z",
   "blocks": [
-    "top10"
+    "top10",
+    "futures",
+    "membership"
   ]
 }
