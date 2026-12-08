@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 04:02 CET",
+      "summary": "Cash NDX: ověřen denní close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Yahoo Finance a Nasdaq Index Overview se shodují na hodnotě, trh je uzavřen. NQ=F 26 563,50 b. (+0,27 %), quote 02:08:15 UTC, delayed; stáří při reportu přibližně 54 min a limit 5 min překročen. Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je denní close 4. 12. Reuters 8. 12. popsal pokračující pokles asijských akcií při obavách o výhled AI a před rozhodnutími centrálních bank; NVIDIA −5,7 % v předchozí americké seanci po odkladu 10-Q a přiznání nedostatků interních kontrol. Makro 6/6 zachováno podle poslední úplné kontroly 01:59:05 UTC; nové hodnoty nebyly v tomto běhu znovu ověřeny. EU kontrola partial, checkedAtUtc beze změny; 28 kandidátů zůstává v 24h okně. Risk-model/oversold/breadth/markets naposledy uspěly 02:01 UTC; futures blok 02:18 UTC, ale kotace je starší než limit 5 min. TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS revize produktivity Q3 a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC 9. 12. v 20:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Overview, 7 Dec 2026",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Yahoo Finance – ^NDX historical close, 7 Dec 2026",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters – Asian shares extend slump, 8 Dec 2026",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX: ověřen denní close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Yahoo Finance a Nasdaq Index Overview se shodují na hodnotě, trh je uzavřen. NQ=F 26 563,50 b. (+0,27 %), quote 02:08:15 UTC, delayed; stáří při reportu přibližně 54 min a limit 5 min překročen. Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je denní close 4. 12. Reuters 8. 12. popsal pokračující pokles asijských akcií při obavách o výhled AI a před rozhodnutími centrálních bank; NVIDIA −5,7 % v předchozí americké seanci po odkladu 10-Q a přiznání nedostatků interních kontrol. Makro 6/6 zachováno podle poslední úplné kontroly 01:59:05 UTC; nové hodnoty nebyly v tomto běhu znovu ověřeny. EU kontrola partial, checkedAtUtc beze změny; 28 kandidátů zůstává v 24h okně. Risk-model/oversold/breadth/markets naposledy uspěly 02:01 UTC; futures blok 02:18 UTC, ale kotace je starší než limit 5 min. TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS revize produktivity Q3 a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC 9. 12. v 20:00 CET.",
+          "en": "Cash NDX: verified daily close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; Yahoo Finance and Nasdaq Index Overview agree on the value, and the market is closed. NQ=F 26,563.50 points (+0.27%), quote 02:08:15 UTC, delayed; approximately 54 minutes old at report time and beyond the 5-minute limit. Sentiment Bearish ↓; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), oversold score 82.3/100 as of 7 December; VXN 30.33 is the 4 December daily close. Reuters on 8 December described continued declines in Asian equities amid concerns about the AI outlook and ahead of central-bank decisions; NVIDIA fell 5.7% in the previous US session after delaying its 10-Q and disclosing internal-control weaknesses. Macro six-of-six retained from the last complete check at 01:59:05 UTC; values were not reverified in this run. EU check partial, checkedAtUtc unchanged; 28 candidates remain within the 24-hour window. Risk-model/oversold/breadth/markets last succeeded around 02:01 UTC; futures block at 02:18 UTC, but its quote is older than the 5-minute limit. TOP10 updater failed, last success 6 December 10:02 UTC. BLS Q3 productivity revision and Census October trade balance are scheduled for 8 December at 14:30 CET; FOMC 9 December at 20:00 CET."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 02:59 CET",
       "summary": "Cash NDX beze změny: poslední přesně časovaná WSJ kotace 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET), bez nového ověřeného cash snapshotu; NQ=F 26 450,00 b. (−0,15 %, quote 01:09:47 UTC, delayed; stáří 49 min 18 s). Medvědí režim zachován; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je denní close 4. 12. Reuters 7. 12. popsal pokles evropských akcií (STOXX 600 −0,25 %) a tlak na Vestas −18,5 %, RENK −6,4 % a Genmab −9,5 %; asijské trhy 8. 12. pokračovaly v poklesu při obavách o AI a před rozhodnutími centrálních bank. Makro 6/6 ověřeno z oficiálních zdrojů; US10Y 5,01 % k 7. 12. EU kontrola částečná, checkedAtUtc zachován. Risk-model/oversold/breadth/markets poslední úspěch 01:01 UTC, futures 01:19:49 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS produktivita Q3 revize a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC 9. 12. v 20:00 CET.",
       "sourceLinks": [
