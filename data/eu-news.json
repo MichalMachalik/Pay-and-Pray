@@ -105,31 +105,6 @@
       }
     },
     {
-      "eventKey": "germany-vdma-investment-outlook-20261207",
-      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-      "publishedAtUtc": "2026-12-07T09:18:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:18",
-      "time": "07. 12. 2026, 10:18",
-      "importanceScore": 68,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
-        }
-      }
-    },
-    {
       "eventKey": "heineken-buyback-completion-20261207",
       "publishedAtUtc": "2026-12-07T11:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 12:00",
@@ -226,31 +201,6 @@
         "title": {
           "cs": "Sartorius Stedim Biotech | Francouzský dodavatel biofarmaceutických technologií rozšíří spolupráci s americkým startupem Enquyst Technologies v oblasti kontinuální purifikace biologických molekul (IPP). Investuje až 13 mil. USD do menšinového podílu a podpoří technologii od vývoje po komercializaci; cílem je vyšší čistota produktu při nižších výrobních nákladech. Relevantní pro evropské biotechnologie a produktové portfolio společnosti.",
           "en": "Sartorius Stedim Biotech | The French biopharmaceutical technology supplier will expand its collaboration with US startup Enquyst Technologies on continuous purification of biological molecules (IPP). It will invest up to USD 13 million in a minority stake and support the technology from development to commercialization, aiming for higher product purity at lower manufacturing costs. Relevant to European biotechnology and the company's product portfolio."
-        }
-      }
-    },
-    {
-      "eventKey": "daimler-truck-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T09:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:08",
-      "importanceScore": 60,
-      "category": "corporate",
-      "source": "Daimler Truck / EQS News",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/daimler-truck-holding-ag-release-of-a-capital-market-information/433c77c0-828a-4850-aaa5-b70395d9a5c5_en",
-      "title": "Daimler Truck | Od 30. 11. do 4. 12. odkoupil výrobce 150 000 vlastních akcií na Xetře za celkem 6 653 942 EUR (součet vykázaných denních transakcí). Od zahájení programu 16. 3. do 4. 12. odkoupil 15 078 672 akcií. Relevantní pro kapitálovou politiku evropského automobilového průmyslu.",
-      "time": "07. 12. 2026, 10:08",
-      "sourceLinks": [
-        {
-          "label": "Daimler Truck / EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/daimler-truck-holding-ag-release-of-a-capital-market-information/433c77c0-828a-4850-aaa5-b70395d9a5c5_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Daimler Truck | Od 30. 11. do 4. 12. odkoupil výrobce 150 000 vlastních akcií na Xetře za celkem 6 653 942 EUR (součet vykázaných denních transakcí). Od zahájení programu 16. 3. do 4. 12. odkoupil 15 078 672 akcií. Relevantní pro kapitálovou politiku evropského automobilového průmyslu.",
-          "en": "Daimler Truck | From 30 November to 4 December, the manufacturer repurchased 150,000 of its own shares on Xetra for a total of EUR 6,653,942 (sum of reported daily transactions). From the start of the programme on 16 March through 4 December, it repurchased 15,078,672 shares. Relevant to capital allocation in the European automotive industry."
         }
       }
     },
@@ -355,31 +305,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "flatexdegiro-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T16:02:00Z",
       "publishedAtPrague": "07. 12. 2026, 17:02",
@@ -430,6 +355,31 @@
       }
     },
     {
+      "eventKey": "scout24-buyback-20261130-20261204",
+      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+      "publishedAtUtc": "2026-12-07T12:08:00Z",
+      "publishedAtPrague": "07. 12. 2026, 13:08",
+      "importanceScore": 49,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
+      "translations": {
+        "title": {
+          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
+          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
+        }
+      },
+      "time": "07. 12. 2026, 13:08",
+      "category": "corporate",
+      "source": "EQS News",
+      "sourceLinks": [
+        {
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "netcompany-buyback-20261130-20261204",
       "title": "Netcompany | Dánská IT skupina od 30. 11. do 4. 12. odkoupila 33 550 vlastních akcií za 13 004 175 DKK. Od začátku programu odkoupila 1 952 953 akcií za 658 151 881 DKK; limit programu je 750 mil. DKK a 3 250 000 akcií, konec nejpozději 29. 1. 2027. Po transakcích a vypořádání omezených akciových jednotek drží 2 295 554 vlastních akcií (4,99 % kapitálu). Program upravuje kapitálovou strukturu a kryje akciové pobídky. Relevantní pro kapitálovou alokaci evropského IT sektoru.",
       "translations": {
@@ -457,5 +407,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T08:55:29Z"
+  "lastAttemptAtUtc": "2026-12-08T09:20:07Z"
 }

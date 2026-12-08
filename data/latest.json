@@ -101,31 +101,6 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true
-    },
-    {
-      "eventKey": "meta-ofcom-teen-safeguards-20261207",
-      "title": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
-      "publishedAtUtc": "2026-12-07T09:21:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:21",
-      "time": "07. 12. 2026, 10:21",
-      "importanceScore": 55,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Meta | Britský regulátor Ofcom 7. 12. oznámil, že Meta souhlasila se zavedením dalších ochranných opatření na Facebooku a Instagramu pro britské uživatele ve věku 13–17 let, aby omezila nevyžádaný kontakt a riziko groomingu. Finanční dopad nebyl vyčíslen; relevantní pro regulatorní riziko a náklady na dodržování pravidel společnosti Meta.",
-          "en": "Meta | On 7 December UK regulator Ofcom announced that Meta had agreed to introduce further protections on Facebook and Instagram for UK users aged 13–17 to reduce unwanted contact and grooming risks. The financial impact was not quantified; relevant to Meta’s regulatory risk and compliance costs."
-        }
-      }
     }
   ],
   "leaders": [
