@@ -188,31 +188,6 @@
       }
     },
     {
-      "eventKey": "germany-vdma-investment-outlook-20261207",
-      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-      "publishedAtUtc": "2026-12-07T09:18:00Z",
-      "publishedAtPrague": "07. 12. 2026, 10:18",
-      "time": "07. 12. 2026, 10:18",
-      "importanceScore": 68,
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
-          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
-        }
-      }
-    },
-    {
       "eventKey": "heineken-buyback-completion-20261207",
       "publishedAtUtc": "2026-12-07T11:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 12:00",
@@ -236,6 +211,31 @@
       "publicationTimeVerified": true,
       "euRelevant": true,
       "category": "corporate"
+    },
+    {
+      "eventKey": "germany-vdma-investment-outlook-20261207",
+      "title": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+      "publishedAtUtc": "2026-12-07T09:18:00Z",
+      "publishedAtPrague": "07. 12. 2026, 10:18",
+      "time": "07. 12. 2026, 10:18",
+      "importanceScore": 68,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/german-machinery-makers-shift-investment-abroad-reforms-lag-says-vdma-2026-12-07/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo | VDMA na základě průzkumu 800 strojírenských firem uvádí, že investice v letech 2026–2027 porostou nejrychleji mimo Evropu, zatímco domácí výdaje směřují hlavně do náhrad stávajících zařízení. Stav zahraničních přímých investic německých strojíren dosáhl 62 mld. EUR proti 19,6 mld. EUR příchozích investic. VDMA potvrdila prognózu reálné produkce −2 % v roce 2026 a +3 % v roce 2027; jde o výhled. Relevantní pro evropský průmysl, investice a zaměstnanost.",
+          "en": "Germany | Based on a survey of 800 engineering firms, VDMA says investment in 2026–2027 will rise fastest outside Europe, while domestic spending is mostly replacement investment. German machinery makers’ outward FDI stock reached EUR 62 billion versus EUR 19.6 billion of inward FDI. VDMA reaffirmed its forecast of real output −2% in 2026 and +3% in 2027; these are projections. Relevant to European industry, investment and employment."
+        }
+      }
     },
     {
       "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
