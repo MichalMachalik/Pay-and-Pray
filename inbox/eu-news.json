@@ -5,54 +5,29 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "totalenergies-german-offshore-wind-licences-20261208",
-      "publishedAtUtc": "2026-12-08T05:55:00Z",
-      "publishedAtPrague": "08. 12. 2026, 06:55",
-      "time": "08. 12. 2026, 06:55",
+      "eventKey": "eu-critical-supply-diversification-trade-tool-20261208",
+      "title": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
+      "translations": {
+        "title": {
+          "cs": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
+          "en": "EU / critical supplies | At 07:04:36 UTC on 8 December, Reuters reported that the European Commission will present proposals on 9 December to reduce EU dependence on critical supplies, particularly from China. A diversification tool would encourage companies sourcing at least 40% of certain supplies from one country to find at least two alternatives; the EU could support supplier changes, joint purchasing and recycling. The Commission identified 204 strategic products with high dependence on a single country, with China accounting for more than half of the cases. A second proposal would enable a rapid trade response, including market-access restrictions and tariffs, when a country threatens critical supplies or infrastructure. These are proposals under preparation, not measures already in force; relevant to European semiconductors, batteries, critical raw materials and industrial supply chains."
+        }
+      },
+      "publishedAtUtc": "2026-12-08T07:04:36Z",
+      "publishedAtPrague": "08. 12. 2026, 08:04",
+      "time": "08. 12. 2026, 08:04",
+      "importanceScore": 80,
+      "category": "trade-policy",
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/totalenergies-may-freeze-german-wind-licences-sue-state-over-planned-wind-rules-2026-12-08/",
+      "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/totalenergies-may-freeze-german-wind-licences-sue-state-over-planned-wind-rules-2026-12-08/"
+          "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
-      "importanceScore": 77,
-      "category": "energy-policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
-          "en": "TotalEnergies / Germany | Reuters published a report on Euronext on 8 December at 06:55 CET saying CEO Patrick Pouyanné is considering freezing three German offshore wind licences and taking legal action against the German state over planned rule changes. TotalEnergies says it has spent EUR 800 million on the North Sea and Baltic Sea licences; it wants either to be allowed to compete in auctions for state-backed contracts or to return the licences without penalties. Pouyanné also cited delays in grid connections. This is a conditional threat, not an announced suspension of the projects. Relevant to European energy regulation and capital expenditure."
-        }
-      }
-    },
-    {
-      "eventKey": "flatexdegiro-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T16:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 17:02",
-      "time": "07. 12. 2026, 17:02",
-      "source": "EQS",
-      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
-      "sourceLinks": [
-        {
-          "label": "EQS (TradingView)",
-          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
-        }
-      }
+      "euRelevant": true
     },
     {
       "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
@@ -130,129 +105,29 @@
       "euRelevant": true
     },
     {
-      "eventKey": "alzchem-buyback-completion-20261207",
-      "publishedAtUtc": "2026-12-07T13:50:00Z",
-      "publishedAtPrague": "07. 12. 2026, 14:50",
-      "time": "07. 12. 2026, 14:50",
-      "source": "Alzchem Group / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/disclosure-according-to-article-51b-of-the-eu-regulation-no-596-2014-and-article-23-of-the-delegated-eu-regulation-no-20161052-5th-interim-report-and-final-report/086e5708-4adb-46e8-98ed-563118da5305_en",
+      "eventKey": "totalenergies-german-offshore-wind-licences-20261208",
+      "publishedAtUtc": "2026-12-08T05:55:00Z",
+      "publishedAtPrague": "08. 12. 2026, 06:55",
+      "time": "08. 12. 2026, 06:55",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/totalenergies-may-freeze-german-wind-licences-sue-state-over-planned-wind-rules-2026-12-08/",
       "sourceLinks": [
         {
-          "label": "Alzchem Group / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/disclosure-according-to-article-51b-of-the-eu-regulation-no-596-2014-and-article-23-of-the-delegated-eu-regulation-no-20161052-5th-interim-report-and-final-report/086e5708-4adb-46e8-98ed-563118da5305_en"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/totalenergies-may-freeze-german-wind-licences-sue-state-over-planned-wind-rules-2026-12-08/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Alzchem Group | Německá společnost v období 30. 11.–4. 12. odkoupila 30 852 vlastních akcií na Xetře za 4 695 961,80 EUR bez nákladů na pořízení, při vážené průměrné ceně 152,45 EUR. Dne 4. 12. dosáhla maximálního počtu akcií a dokončila program 2026/2027: od 3. 11. odkoupila celkem 125 000 akcií za 18 272 251,20 EUR, při průměrné ceně 146,18 EUR. Relevantní pro kapitálovou alokaci evropského chemického průmyslu.",
-      "importanceScore": 53,
-      "category": "corporate",
+      "title": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
+      "importanceScore": 77,
+      "category": "energy-policy",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Alzchem Group | Německá společnost v období 30. 11.–4. 12. odkoupila 30 852 vlastních akcií na Xetře za 4 695 961,80 EUR bez nákladů na pořízení, při vážené průměrné ceně 152,45 EUR. Dne 4. 12. dosáhla maximálního počtu akcií a dokončila program 2026/2027: od 3. 11. odkoupila celkem 125 000 akcií za 18 272 251,20 EUR, při průměrné ceně 146,18 EUR. Relevantní pro kapitálovou alokaci evropského chemického průmyslu.",
-          "en": "Alzchem Group | The German company repurchased 30,852 own shares on Xetra between 30 November and 4 December for EUR 4,695,961.80 excluding acquisition costs, at a weighted average price of EUR 152.45. On 4 December it reached the maximum number of shares and completed the 2026/2027 programme: since 3 November it repurchased 125,000 shares for EUR 18,272,251.20, at an average price of EUR 146.18. Relevant to capital allocation in the European chemical industry."
+          "cs": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
+          "en": "TotalEnergies / Germany | Reuters published a report on Euronext on 8 December at 06:55 CET saying CEO Patrick Pouyanné is considering freezing three German offshore wind licences and taking legal action against the German state over planned rule changes. TotalEnergies says it has spent EUR 800 million on the North Sea and Baltic Sea licences; it wants either to be allowed to compete in auctions for state-backed contracts or to return the licences without penalties. Pouyanné also cited delays in grid connections. This is a conditional threat, not an announced suspension of the projects. Relevant to European energy regulation and capital expenditure."
         }
       }
-    },
-    {
-      "eventKey": "basf-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T13:05:00Z",
-      "publishedAtPrague": "07. 12. 2026, 14:05",
-      "title": "BASF | Od 30. 11. do 4. 12. odkoupil chemický koncern 311 516 vlastních akcií za přibližně 15,85 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen). Od zahájení programu 3. 8. do 4. 12. odkoupil celkem 11 185 715 akcií. Relevantní pro kapitálovou alokaci evropského chemického průmyslu.",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/basf-se-release-of-a-capital-market-information/8e0f42ff-7e47-4a97-a05d-ee172d8328a4_en",
-      "importanceScore": 53,
-      "time": "07. 12. 2026, 14:05",
-      "source": "EQS",
-      "sourceLinks": [
-        {
-          "label": "EQS – oznámení emitenta",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/basf-se-release-of-a-capital-market-information/8e0f42ff-7e47-4a97-a05d-ee172d8328a4_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "BASF | Od 30. 11. do 4. 12. odkoupil chemický koncern 311 516 vlastních akcií za přibližně 15,85 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen). Od zahájení programu 3. 8. do 4. 12. odkoupil celkem 11 185 715 akcií. Relevantní pro kapitálovou alokaci evropského chemického průmyslu.",
-          "en": "BASF | From 30 November to 4 December, the chemical group repurchased 311,516 of its own shares for approximately EUR 15.85 million (calculated using the reported volumes and rounded weighted-average prices). From the start of the programme on 3 August through 4 December, it repurchased a total of 11,185,715 shares. Relevant to capital allocation in the European chemical industry."
-        }
-      }
-    },
-    {
-      "eventKey": "gea-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T13:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 14:00",
-      "time": "07. 12. 2026, 14:00",
-      "source": "GEA Group / EQS",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en",
-      "sourceLinks": [
-        {
-          "label": "GEA Group / EQS",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-      "importanceScore": 47,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-          "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
-        }
-      }
-    },
-    {
-      "eventKey": "fresenius-medical-care-first-tranche-buyback-completion-20261207",
-      "publishedAtUtc": "2026-12-07T12:59:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:59",
-      "title": "Fresenius Medical Care | Od 30. 11. do 3. 12. odkoupila společnost 1 833 969 vlastních akcií za přibližně 68,54 mil. EUR (součet vykázaných transakcí). První tranše programu oznámeného 26. 5. byla dokončena celkovým odkupem 15 367 102 akcií. Relevantní pro kapitálovou politiku evropského zdravotnického sektoru.",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/fresenius-medical-care-ag-release-of-a-capital-market-information/d9ceae02-8251-41bc-a453-1d7cd6df2318_en",
-      "importanceScore": 60,
-      "time": "07. 12. 2026, 13:59",
-      "source": "EQS",
-      "sourceLinks": [
-        {
-          "label": "EQS – oznámení emitenta",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/fresenius-medical-care-ag-release-of-a-capital-market-information/d9ceae02-8251-41bc-a453-1d7cd6df2318_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Fresenius Medical Care | Od 30. 11. do 3. 12. odkoupila společnost 1 833 969 vlastních akcií za přibližně 68,54 mil. EUR (součet vykázaných transakcí). První tranše programu oznámeného 26. 5. byla dokončena celkovým odkupem 15 367 102 akcií. Relevantní pro kapitálovou politiku evropského zdravotnického sektoru.",
-          "en": "Fresenius Medical Care | From 30 November to 3 December, the company repurchased 1,833,969 of its own shares for approximately EUR 68.54 million (sum of reported transactions). The first tranche of the programme announced on 26 May was completed with a total repurchase of 15,367,102 shares. Relevant to capital policy in the European healthcare sector."
-        }
-      }
-    },
-    {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "eventKey": "apple-europe-development-centre-berlin-20261208",
@@ -278,9 +153,34 @@
           "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
         }
       }
+    },
+    {
+      "eventKey": "flatexdegiro-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T16:02:00Z",
+      "publishedAtPrague": "07. 12. 2026, 17:02",
+      "time": "07. 12. 2026, 17:02",
+      "source": "EQS",
+      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
+      "sourceLinks": [
+        {
+          "label": "EQS (TradingView)",
+          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+      "importanceScore": 45,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
+          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T13:19:40Z"
+  "lastAttemptAtUtc": "2026-12-08T13:59:06Z"
 }
