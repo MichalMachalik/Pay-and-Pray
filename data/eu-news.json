@@ -55,31 +55,6 @@
       }
     },
     {
-      "eventKey": "apple-europe-development-centre-berlin-20261208",
-      "publishedAtUtc": "2026-12-08T11:03:00Z",
-      "publishedAtPrague": "08. 12. 2026, 12:03",
-      "time": "08. 12. 2026, 12:03",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-      "importanceScore": 53,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
-        }
-      }
-    },
-    {
       "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
       "publishedAtUtc": "2026-12-07T15:35:19Z",
       "publishedAtPrague": "07. 12. 2026, 16:35",
@@ -105,29 +80,29 @@
       }
     },
     {
-      "eventKey": "meta-muse-eu-launch-20261207",
-      "title": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
-      "translations": {
-        "title": {
-          "cs": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
-          "en": "Meta | On 7 December it launched its personal AI agent Muse in the EU for users aged 18 and over on iOS, Android and the web. Basic use is free, with subscriptions for higher usage; EU AI glasses support is planned in the coming months. According to the company, conversations and virtual machine data are not shared with advertising systems. The app has seen millions of downloads since its September launch; last week Meta began a limited sale of the USD 299 Muse Charm device. Relevant to AI monetization and META's competitive position in the EU."
-        }
-      },
-      "publishedAtUtc": "2026-12-07T14:29:00Z",
-      "publishedAtPrague": "07. 12. 2026, 15:29",
-      "time": "07. 12. 2026, 15:29",
-      "importanceScore": 78,
-      "category": "corporate",
+      "eventKey": "apple-europe-development-centre-berlin-20261208",
+      "publishedAtUtc": "2026-12-08T11:03:00Z",
+      "publishedAtPrague": "08. 12. 2026, 12:03",
+      "time": "08. 12. 2026, 12:03",
       "source": "Reuters",
-      "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/"
+          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
         }
       ],
       "publicationTimeVerified": true,
-      "euRelevant": true
+      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
+        }
+      }
     },
     {
       "eventKey": "flatexdegiro-buyback-20261130-20261204",
@@ -157,5 +132,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T14:22:34Z"
+  "lastAttemptAtUtc": "2026-12-08T15:02:03Z"
 }
