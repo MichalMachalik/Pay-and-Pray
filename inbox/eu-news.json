@@ -5,35 +5,10 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "european-stoxx600-open-thyssenkrupp-negative-cashflow-20261208",
-      "publishedAtUtc": "2026-12-08T08:28:53Z",
-      "publishedAtPrague": "08. 12. 2026, 09:28:53",
-      "time": "08. 12. 2026, 09:28:53",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropské akcie / Thyssenkrupp | Reuters v ranním přehledu uvedl, že STOXX 600 vzrostl do 08:16 GMT o 0,4 % na 657,58 bodu a evropské banky přidaly 1,1 %, zatímco Brent klesal čtvrtou seanci v řadě o 0,3 %. Akcie Thyssenkrupp oslabily o 5 % poté, co průmyslová skupina varovala před záporným peněžním tokem v aktuálním fiskálním roce kvůli nákladům na restrukturalizaci automobilové a ocelářské divize. BNP Paribas přidala 1,8 %, Société Générale 2,6 % a Dassault Aviation 3,2 % po zvýšení doporučení JPMorgan na Overweight. Investoři současně čekali na rozhodnutí Fedu později v týdnu. Jde o časovaný ranní tržní snímek, nikoli o aktuální kotaci po 08:16 GMT.",
-      "importanceScore": 76,
-      "category": "market",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské akcie / Thyssenkrupp | Reuters v ranním přehledu uvedl, že STOXX 600 vzrostl do 08:16 GMT o 0,4 % na 657,58 bodu a evropské banky přidaly 1,1 %, zatímco Brent klesal čtvrtou seanci v řadě o 0,3 %. Akcie Thyssenkrupp oslabily o 5 % poté, co průmyslová skupina varovala před záporným peněžním tokem v aktuálním fiskálním roce kvůli nákladům na restrukturalizaci automobilové a ocelářské divize. BNP Paribas přidala 1,8 %, Société Générale 2,6 % a Dassault Aviation 3,2 % po zvýšení doporučení JPMorgan na Overweight. Investoři současně čekali na rozhodnutí Fedu později v týdnu. Jde o časovaný ranní tržní snímek, nikoli o aktuální kotaci po 08:16 GMT.",
-          "en": "European equities / Thyssenkrupp | Reuters' morning market report said the STOXX 600 had risen 0.4% to 657.58 by 08:16 GMT and European banks had gained 1.1%, while Brent was down 0.3% for a fourth consecutive session. Thyssenkrupp shares fell 5% after the industrial group warned of negative cash flow in the current fiscal year because of restructuring costs in its automotive and steel divisions. BNP Paribas rose 1.8%, Societe Generale 2.6%, and Dassault Aviation 3.2% after JPMorgan upgraded it to Overweight. Investors were also awaiting the Federal Reserve decision later in the week. This is a timestamped morning market snapshot, not a live quote after 08:16 GMT."
-        }
-      }
-    },
-    {
       "eventKey": "totalenergies-german-offshore-wind-licences-20261208",
-      "publishedAtUtc": "2026-12-08T05:55:29Z",
-      "publishedAtPrague": "08. 12. 2026, 06:55:29",
-      "time": "08. 12. 2026, 06:55:29",
+      "publishedAtUtc": "2026-12-08T05:55:00Z",
+      "publishedAtPrague": "08. 12. 2026, 06:55",
+      "time": "08. 12. 2026, 06:55",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/litigation/totalenergies-may-freeze-german-wind-licences-sue-state-over-planned-wind-rules-2026-12-08/",
       "sourceLinks": [
@@ -43,14 +18,14 @@
         }
       ],
       "publicationTimeVerified": true,
-      "title": "TotalEnergies / Německo | Generální ředitel Patrick Pouyanné uvedl, že TotalEnergies může zmrazit tři německé licence na offshore větrné parky a žalovat německý stát kvůli plánované změně zákona o offshore větrné energetice. Reforma by nové licence přidělovala prostřednictvím státem podporovaných kontraktů rozdílových cen, což podle firmy znevýhodňuje její dříve získané projekty bez dotací; současně by penalizovala vrácení licencí a vyloučila takové developery z budoucích aukcí. TotalEnergies za tři licence v Severním a Baltském moři získala v letech 2023–2024 utratila 800 mil. EUR a požaduje možnost soutěžit o nové kontrakty nebo licence vrátit bez sankce. Pouyanné uvedl také zpoždění připojení k síti; tři další lokality sloučené s RWE zůstávají podle něj ekonomicky životaschopné díky nižší pořizovací ceně. Spor představuje regulatorní a kapitálové riziko pro evropské offshore projekty a TTE.",
+      "title": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
       "importanceScore": 77,
       "category": "energy-policy",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "TotalEnergies / Německo | Generální ředitel Patrick Pouyanné uvedl, že TotalEnergies může zmrazit tři německé licence na offshore větrné parky a žalovat německý stát kvůli plánované změně zákona o offshore větrné energetice. Reforma by nové licence přidělovala prostřednictvím státem podporovaných kontraktů rozdílových cen, což podle firmy znevýhodňuje její dříve získané projekty bez dotací; současně by penalizovala vrácení licencí a vyloučila takové developery z budoucích aukcí. TotalEnergies za tři licence v Severním a Baltském moři získala v letech 2023–2024 utratila 800 mil. EUR a požaduje možnost soutěžit o nové kontrakty nebo licence vrátit bez sankce. Pouyanné uvedl také zpoždění připojení k síti; tři další lokality sloučené s RWE zůstávají podle něj ekonomicky životaschopné díky nižší pořizovací ceně. Spor představuje regulatorní a kapitálové riziko pro evropské offshore projekty a TTE.",
-          "en": "TotalEnergies / Germany | CEO Patrick Pouyanné said TotalEnergies may freeze three German offshore wind licences and sue the German state over planned changes to the Offshore Wind Energy Act. The reform would allocate new licences through state-backed contracts for difference, which the company says disadvantages its existing unsubsidised projects; it would also penalise licence returns and exclude those developers from future auctions. TotalEnergies spent €800 million acquiring the three North Sea and Baltic Sea licences in 2023–2024 and wants either to compete for the new contracts or to return the licences without penalties. Pouyanné also cited grid-connection delays; three other sites combined with RWE remain viable, in his view, because they were acquired more cheaply. The dispute creates regulatory and capital-allocation risk for European offshore projects and TTE."
+          "cs": "TotalEnergies / Německo | Reuters na Euronextu zveřejnil 8. 12. v 06:55 CET zprávu, že generální ředitel Patrick Pouyanné zvažuje zmrazení tří německých offshore větrných licencí a soudní spor s německým státem kvůli plánované změně pravidel. TotalEnergies uvádí, že za licence v Severním a Baltském moři utratila 800 mil. EUR; požaduje možnost účastnit se aukcí státem podporovaných kontraktů, nebo vrátit licence bez sankcí. Pouyanné také zmínil zpoždění připojení k síti. Jde o podmíněnou hrozbu, nikoli oznámené zastavení projektů. Relevantní pro evropskou energetickou regulaci a kapitálové výdaje.",
+          "en": "TotalEnergies / Germany | Reuters published a report on Euronext on 8 December at 06:55 CET saying CEO Patrick Pouyanné is considering freezing three German offshore wind licences and taking legal action against the German state over planned rule changes. TotalEnergies says it has spent EUR 800 million on the North Sea and Baltic Sea licences; it wants either to be allowed to compete in auctions for state-backed contracts or to return the licences without penalties. Pouyanné also cited delays in grid connections. This is a conditional threat, not an announced suspension of the projects. Relevant to European energy regulation and capital expenditure."
         }
       }
     },
@@ -457,5 +432,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T09:59:03Z"
+  "lastAttemptAtUtc": "2026-12-08T10:15:16Z"
 }
