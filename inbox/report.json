@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 19:01 CET",
-  "marketStatus": "Cash NDX: zachován poslední nezávisle ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace NDX nebyla potvrzena. NQ=F 26 589,50 b. (+0,37 %), quote 17:10:15 UTC; v 18:01:06 UTC stáří 50 min 51 s, delayed a mimo limit 5 min. NQ futures nejsou cash NDX; Reuters snapshot Nasdaq Composite není náhradou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 19:57 CET",
+  "marketStatus": "Cash NDX: poslední plně časově ověřený close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq Index Overview již zobrazuje denní snapshot 8. 12. 26 656,02 b. (+0,76 %), předchozí close 26 454,18 b., high 26 785,72 a low 26 456,17; přesný čas kotace však není uveden, proto snapshot nenahrazuje časově ověřenou kotaci v poli ndx. NQ=F 26 714,00 b. (+0,84 %), quote 18:14:17 UTC; delayed, v 18:57:51 UTC stáří 43 min 34 s, mimo limit 5 min. NQ futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seancí klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 82,3/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný opožděný close 7. 12. v 21:15:01 UTC; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Reuters 8. 12. v článku aktualizovaném během seance zachytil v 11:42 ET (16:42 UTC) Dow −0,03 %, S&P 500 −0,07 % a Nasdaq Composite +0,11 %. NVIDIA klesala o 1,1 % a za čtyři seance ztratila přes 16 %; polovodičový index SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 % a Meta +1,7 %. Trh čeká na středeční rozhodnutí FOMC; Reuters uvádí očekávání zvýšení sazeb o 25 bb. Jde o snapshot širokých indexů, nikoli o kotaci cash NDX. FOMC zasedá 8.–9. 12.; oficiální kalendář potvrzuje rozhodnutí 9. 12. ve 20:00 CET a tiskovou konferenci ve 20:30 CET.",
+  "driver": "Nasdaq Index Overview při kontrole 8. 12. vykazuje cash NDX 26 656,02 b. (+0,76 %) k datu 8. 12.; předchozí close 26 454,18 b., denní maximum 26 785,72 b. a minimum 26 456,17 b. Stránka nezobrazuje přesný čas kotace, proto zůstává hlavní časově ověřenou hodnotou NDX close 7. 12. (26 454,18 b.; 22:15:59 UTC). Reuters v 16:42 UTC uvedl Dow −0,03 %, S&P 500 −0,07 % a Nasdaq Composite +0,11 %; NVIDIA −1,1 %, SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 % a Meta +1,7 %. Reuters v komentáři publikovaném 14:00:30 UTC upozornil, že vyšší náklady financování a dluh hyperscalerů zvyšují tlak na návratnost AI CAPEX; historické výnosové úrovně v komentáři nejsou aktuální kotací. FOMC rozhodne 9. 12. ve 20:00 CET, tisková konference je ve 20:30 CET.",
   "news": [
     {
       "eventKey": "reuters-us-futures-ai-selloff-fed-20261208",
@@ -94,6 +94,31 @@
           "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
         }
       }
+    },
+    {
+      "eventKey": "reuters-ai-rising-cost-of-money-20261208",
+      "title": "AI / financování | Reuters 8. 12. ve 14:00:30 UTC publikoval komentář, podle něhož zdražování financování a růst dluhu hyperscalerů zvyšují tlak na návratnost rekordních AI kapitálových výdajů. Článek uvádí, že 10letý a 30letý výnos amerických státních dluhopisů se na začátku října dostaly nad 5,36 % a 5,73 %; reálný 10letý výnos nedávno dosáhl přibližně 2,90 % a jeho maximum bylo 2,999 %. Nvidia ztratila téměř polovinu tržní hodnoty od vrcholu 6. 10. a vývoj jednání Tesla–SpaceX ukázal citlivost velkých transakcí na ocenění. Jde o komentář a historická výnosová pozorování, nikoli o aktuální kotaci dluhopisů; relevantní pro diskontní sazby, valuace AI a financování datacenter.",
+      "translations": {
+        "title": {
+          "cs": "AI / financování | Reuters 8. 12. ve 14:00:30 UTC publikoval komentář, podle něhož zdražování financování a růst dluhu hyperscalerů zvyšují tlak na návratnost rekordních AI kapitálových výdajů. Článek uvádí, že 10letý a 30letý výnos amerických státních dluhopisů se na začátku října dostaly nad 5,36 % a 5,73 %; reálný 10letý výnos nedávno dosáhl přibližně 2,90 % a jeho maximum bylo 2,999 %. Nvidia ztratila téměř polovinu tržní hodnoty od vrcholu 6. 10. a vývoj jednání Tesla–SpaceX ukázal citlivost velkých transakcí na ocenění. Jde o komentář a historická výnosová pozorování, nikoli o aktuální kotaci dluhopisů; relevantní pro diskontní sazby, valuace AI a financování datacenter.",
+          "en": "AI / financing | At 14:00:30 UTC on 8 December, Reuters published commentary arguing that rising financing costs and growing hyperscaler debt are increasing scrutiny of returns on record AI capital expenditure. The article says U.S. 10-year and 30-year Treasury yields moved above 5.36% and 5.73% in early October; the real 10-year yield recently reached about 2.90%, with a peak of 2.999%. Nvidia has lost nearly half its market value since its 6 October peak, while the Tesla–SpaceX talks highlighted the sensitivity of large transactions to valuation. This is commentary and refers to historical yield observations, not live bond quotes; relevant to discount rates, AI valuations and data-centre financing."
+        }
+      },
+      "publishedAtUtc": "2026-12-08T14:00:30Z",
+      "publishedAtPrague": "08. 12. 2026, 15:00:30",
+      "time": "08. 12. 2026, 15:00:30",
+      "importanceScore": 74,
+      "category": "market-commentary",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters – AI meets its match: The rising cost of money",
+          "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true
     }
   ],
   "leaders": [
@@ -110,7 +135,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:01 UTC.",
+  "macro": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:57:51 UTC.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -724,6 +749,30 @@
         "summary": {
           "cs": "Kontrola 08. 12. 2026 19:01 CET: cash NDX zůstává na posledním ověřeném close 26 454,18 b. (−1,64 %) z 7. 12. 22:15:59 UTC; nová časovaná cash kotace nebyla potvrzena. NQ=F 26 589,50 (+0,37 %), quote 17:10:15 UTC, delayed; stáří 50 min 51 s, mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; breadth 48,5 % (49/101); oversold score 82,3/100 není RSI; VXN 32,44 je denní close 7. 12., nikoli intradenní kotace. Reuters v 11:42 ET (16:42 UTC) uvedl Dow −0,03 %, S&P 500 −0,07 %, Nasdaq Composite +0,11 %; NVIDIA −1,1 %, Microsoft +2,2 %, Amazon +1,5 %, Meta +1,7 %, SOX −0,9 %. EU: Reuters STOXX 600 +0,46 % na 657,98 b.; Thyssenkrupp −6,2 % po varování před záporným cash flow. Všech šest oficiálních sazebních a GDP údajů ověřeno; economy checkedAtUtc posunut. EU kontrola zůstává partial, checkedAtUtc beze změny. Status bloků k 17:21:21 UTC: futures/markets/futures-ath/oversold/breadth/risk-model OK, TOP10 failed (poslední úspěch 6. 12.; tabulka CompaniesMarketCap nenalezena), report stale; Pages dostupnost se nepodařilo nezávisle ověřit.",
           "en": "Check at 19:01 CET on 8 December 2026: cash NDX remains at the last independently verified close of 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC; no new timestamped cash quote was confirmed. NQ=F was 26,589.50 (+0.37%), quoted at 17:10:15 UTC and delayed; age 50 minutes 51 seconds, outside the 5-minute limit. Daily indicators dated 7 December: RSI14 42.36; NDX 7.57% below MA50; breadth 48.5% (49/101); oversold score 82.3/100 is not RSI; VXN 32.44 is the 7 December daily close, not an intraday quote. Reuters reported at 11:42 ET (16:42 UTC) Dow −0.03%, S&P 500 −0.07%, Nasdaq Composite +0.11%; NVIDIA −1.1%, Microsoft +2.2%, Amazon +1.5%, Meta +1.7%, SOX −0.9%. In Europe, Reuters reported the STOXX 600 +0.46% at 657.98; Thyssenkrupp −6.2% after warning of negative cash flow. All six official rate and GDP figures were verified; economy checkedAtUtc was advanced. EU review remains partial, and checkedAtUtc is unchanged. Blocks in status.json at 17:21:21 UTC: futures/markets/futures-ath/oversold/breadth/risk-model OK; TOP10 failed (last success 6 December; CompaniesMarketCap table not found); report stale; Pages availability could not be independently verified."
+        }
+      }
+    },
+    {
+      "time": "08. 12. 2026 19:57 CET",
+      "summary": "Kontrola 08. 12. 2026 19:57 CET: poslední plně časově ověřený cash NDX close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq Index Overview uvádí snapshot 8. 12. 26 656,02 b. (+0,76 %), high 26 785,72 a low 26 456,17, ale bez přesného času kotace; proto není převzat do časově ověřeného pole ndx. NQ=F 26 714,00 (+0,84 %), quote 18:14:17 UTC, delayed; stáří 43 min 34 s, mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI; VXN 32,44 je denní close 7. 12. Reuters v 16:42 UTC uvedl Dow −0,03 %, S&P 500 −0,07 %, Nasdaq Composite +0,11 %; NVIDIA −1,1 %, SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 %, Meta +1,7 %. Reuters komentář 14:00:30 UTC popsal tlak vyšších nákladů financování a dluhu hyperscalerů na návratnost AI CAPEX. EU: Reuters 8. 12. v 08:28:53 UTC uvedl STOXX 600 −0,3 % na 653,23 b., Thyssenkrupp −11 %, Stellantis −5,6 % na rekordním minimu a Renault −2,2 % po snížení doporučení; technologie +0,5 %. Všech šest oficiálních sazebních a GDP údajů znovu ověřeno; economy checkedAtUtc posunut na 18:57:51 UTC. EU kontrola zůstává partial a checkedAtUtc beze změny. Stavové bloky dle data/status.json (18:25:30 UTC): futures/markets/futures-ath/oversold/breadth/risk-model OK, ale futures kotace je stará; TOP10 failed, poslední úspěch 6. 12. kvůli nenalezené tabulce CompaniesMarketCap; report blok poslední úspěch 18:01:06 UTC. GitHub Pages deployment run 48130031338 skončil success v 18:26:05 UTC; veřejná Pages URL se nepodařila nezávisle načíst.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Index Overview, 8 Dec 2026",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – AI meets its match: The rising cost of money, 8 Dec 2026",
+          "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/"
+        },
+        {
+          "label": "Reuters – European shares end lower, 8 Dec 2026",
+          "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 19:57 CET: poslední plně časově ověřený cash NDX close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq Index Overview uvádí snapshot 8. 12. 26 656,02 b. (+0,76 %), high 26 785,72 a low 26 456,17, ale bez přesného času kotace; proto není převzat do časově ověřeného pole ndx. NQ=F 26 714,00 (+0,84 %), quote 18:14:17 UTC, delayed; stáří 43 min 34 s, mimo limit 5 min. Denní indikátory k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100 není RSI; VXN 32,44 je denní close 7. 12. Reuters v 16:42 UTC uvedl Dow −0,03 %, S&P 500 −0,07 %, Nasdaq Composite +0,11 %; NVIDIA −1,1 %, SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 %, Meta +1,7 %. Reuters komentář 14:00:30 UTC popsal tlak vyšších nákladů financování a dluhu hyperscalerů na návratnost AI CAPEX. EU: Reuters 8. 12. v 08:28:53 UTC uvedl STOXX 600 −0,3 % na 653,23 b., Thyssenkrupp −11 %, Stellantis −5,6 % na rekordním minimu a Renault −2,2 % po snížení doporučení; technologie +0,5 %. Všech šest oficiálních sazebních a GDP údajů znovu ověřeno; economy checkedAtUtc posunut na 18:57:51 UTC. EU kontrola zůstává partial a checkedAtUtc beze změny. Stavové bloky dle data/status.json (18:25:30 UTC): futures/markets/futures-ath/oversold/breadth/risk-model OK, ale futures kotace je stará; TOP10 failed, poslední úspěch 6. 12. kvůli nenalezené tabulce CompaniesMarketCap; report blok poslední úspěch 18:01:06 UTC. GitHub Pages deployment run 48130031338 skončil success v 18:26:05 UTC; veřejná Pages URL se nepodařila nezávisle načíst.",
+          "en": "Check at 19:57 CET on 8 December 2026: the last fully time-verified cash NDX close remains 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC. Nasdaq Index Overview shows an 8 December snapshot of 26,656.02 (+0.76%), a high of 26,785.72 and a low of 26,456.17, but no exact quote time; it is therefore not substituted into the time-verified ndx field. NQ=F was 26,714.00 (+0.84%), quoted at 18:14:17 UTC and delayed; age 43 minutes 34 seconds, outside the 5-minute limit. Daily indicators dated 7 December: RSI14 42.36; NDX 7.57% below MA50; MA50 breadth 48.5% (49/101); oversold score 82.3/100 is not RSI; VXN 32.44 is the 7 December daily close. At 16:42 UTC, Reuters reported Dow −0.03%, S&P 500 −0.07%, Nasdaq Composite +0.11%; NVIDIA −1.1%, SOX −0.9%, Microsoft +2.2%, Amazon +1.5%, Meta +1.7%. A Reuters commentary at 14:00:30 UTC described how higher financing costs and hyperscaler debt are pressuring returns on AI capital expenditure. In Europe, Reuters reported at 08:28:53 UTC on 8 December that the STOXX 600 fell 0.3% to 653.23, Thyssenkrupp fell 11%, Stellantis fell 5.6% to a record low and Renault fell 2.2% after a downgrade; technology gained 0.5%. All six official rate and GDP figures were reverified; economy checkedAtUtc was advanced to 18:57:51 UTC. EU coverage remains partial and checkedAtUtc is unchanged. Blocks in data/status.json (18:25:30 UTC): futures/markets/futures-ath/oversold/breadth/risk-model OK, but the futures quote is stale; TOP10 failed, last success 6 December, because the CompaniesMarketCap table was not found; report block last succeeded at 18:01:06 UTC. GitHub Pages deployment run 48130031338 completed successfully at 18:26:05 UTC; the public Pages URL could not be independently loaded."
         }
       }
     }
@@ -3480,15 +3529,15 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T18:01:06Z",
+  "reportAtUtc": "2026-12-08T18:57:51Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 8. 12. v článku aktualizovaném během seance zachytil v 11:42 ET (16:42 UTC) Dow −0,03 %, S&P 500 −0,07 % a Nasdaq Composite +0,11 %. NVIDIA klesala o 1,1 % a za čtyři seance ztratila přes 16 %; polovodičový index SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 % a Meta +1,7 %. Trh čeká na středeční rozhodnutí FOMC; Reuters uvádí očekávání zvýšení sazeb o 25 bb. Jde o snapshot širokých indexů, nikoli o kotaci cash NDX. FOMC zasedá 8.–9. 12.; oficiální kalendář potvrzuje rozhodnutí 9. 12. ve 20:00 CET a tiskovou konferenci ve 20:30 CET.",
-      "en": "Reuters' 8 December article reported the following intraday snapshot at 11:42 ET (16:42 UTC): Dow −0.03%, S&P 500 −0.07% and Nasdaq Composite +0.11%. NVIDIA was down 1.1% and had lost more than 16% over four sessions; the SOX semiconductor index was down 0.9%, while Microsoft gained 2.2%, Amazon 1.5% and Meta 1.7%. Markets are awaiting Wednesday's FOMC decision; Reuters reported expectations of a 25 bp rate increase. This is a broad-index snapshot, not a cash NDX quote. The FOMC meets on 8–9 December; the official calendar confirms the decision on 9 December at 20:00 CET and the press conference at 20:30 CET."
+      "cs": "Nasdaq Index Overview při kontrole 8. 12. vykazuje cash NDX 26 656,02 b. (+0,76 %) k datu 8. 12.; předchozí close 26 454,18 b., denní maximum 26 785,72 b. a minimum 26 456,17 b. Stránka nezobrazuje přesný čas kotace, proto zůstává hlavní časově ověřenou hodnotou NDX close 7. 12. (26 454,18 b.; 22:15:59 UTC). Reuters v 16:42 UTC uvedl Dow −0,03 %, S&P 500 −0,07 % a Nasdaq Composite +0,11 %; NVIDIA −1,1 %, SOX −0,9 %, Microsoft +2,2 %, Amazon +1,5 % a Meta +1,7 %. Reuters v komentáři publikovaném 14:00:30 UTC upozornil, že vyšší náklady financování a dluh hyperscalerů zvyšují tlak na návratnost AI CAPEX; historické výnosové úrovně v komentáři nejsou aktuální kotací. FOMC rozhodne 9. 12. ve 20:00 CET, tisková konference je ve 20:30 CET.",
+      "en": "At its 8 December check, the Nasdaq Index Overview showed cash NDX at 26,656.02 points (+0.76%) for 8 December; the previous close was 26,454.18, the day's high 26,785.72 and low 26,456.17. The page does not display an exact quote time, so the main time-verified NDX observation remains the 7 December close (26,454.18 at 22:15:59 UTC). At 16:42 UTC, Reuters reported the Dow −0.03%, S&P 500 −0.07% and Nasdaq Composite +0.11%; NVIDIA −1.1%, SOX −0.9%, Microsoft +2.2%, Amazon +1.5% and Meta +1.7%. In commentary published at 14:00:30 UTC, Reuters noted that higher financing costs and hyperscaler debt are increasing scrutiny of returns on AI capital expenditure; the historical yield levels cited in the commentary are not live quotes. The FOMC decision is due on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
     },
     "macro": {
-      "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:01 UTC.",
-      "en": "U.S. Treasury CMT | latest verified observations for 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37%. Fed 3.75–4.00% (effective 29 October); ECB deposit facility 2.50% (16 September); CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December). All six official rate and GDP figures were rechecked on 8 December at 18:01 UTC."
+      "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:57:51 UTC.",
+      "en": "U.S. Treasury CMT | latest verified observations for 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37%. Fed 3.75–4.00% (effective 29 October); ECB deposit facility 2.50% (16 September); CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December). All six official rate and GDP figures were reverified on 8 December at 18:57:51 UTC."
     }
   }
 }
