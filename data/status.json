@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T21:20:08.267807Z",
+  "generatedAtUtc": "2026-12-08T21:20:56.650155Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -10,8 +10,8 @@
     },
     "top10": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-08T21:19:36.312050Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
+      "lastAttemptAtUtc": "2026-12-08T21:19:36.312050Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -29,16 +29,19 @@
       "details": []
     },
     "oversold": {
-      "status": "ok",
+      "status": "partial",
       "lastSuccessAtUtc": "2026-12-08T21:19:42.206372Z",
       "lastAttemptAtUtc": "2026-12-08T21:19:41.888239Z",
-      "details": []
+      "details": [
+        "Daily observation differs from last completed Nasdaq session 2026-12-08"
+      ]
     },
     "breadth": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-08T21:19:42.673057Z",
       "lastSuccessAtUtc": "2026-12-08T18:24:25.317729Z",
+      "lastAttemptAtUtc": "2026-12-08T21:19:42.673057Z",
       "details": [
+        "Daily observation differs from last completed Nasdaq session 2026-12-08",
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
     },
