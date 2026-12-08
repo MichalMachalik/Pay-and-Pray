@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T22:01:23.746407Z",
+  "generatedAtUtc": "2026-12-08T22:02:00.694468Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -10,8 +10,8 @@
     },
     "top10": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-08T22:01:19.101591Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
+      "lastAttemptAtUtc": "2026-12-08T22:01:19.101591Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -38,9 +38,10 @@
     },
     "breadth": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-08T22:01:23.241134Z",
       "lastSuccessAtUtc": "2026-12-08T18:24:25.317729Z",
+      "lastAttemptAtUtc": "2026-12-08T22:01:23.241134Z",
       "details": [
+        "Daily observation differs from last completed Nasdaq session 2026-12-08",
         "source updater exit 1:    main()"
       ]
     },
