@@ -30,6 +30,31 @@
       }
     },
     {
+      "eventKey": "apple-europe-development-centre-berlin-20261208",
+      "publishedAtUtc": "2026-12-08T11:03:00Z",
+      "publishedAtPrague": "08. 12. 2026, 12:03",
+      "time": "08. 12. 2026, 12:03",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
       "publishedAtUtc": "2026-12-07T15:35:19Z",
       "publishedAtPrague": "07. 12. 2026, 16:35",
@@ -180,56 +205,6 @@
       }
     },
     {
-      "eventKey": "iss-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T12:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:00",
-      "importanceScore": 53,
-      "source": "ISS / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html",
-      "title": "ISS | Dánská skupina od 30. 11. do 4. 12. odkoupila 198 730 vlastních akcií za přibližně 60,97 mil. DKK (rozdíl zveřejněných kumulativních hodnot). Od začátku programu odkoupila 8 554 273 akcií za 2,322 mld. DKK; limit činí 3,1 mld. DKK do 22. 2. 2027. Po transakcích drží 8 302 648 vlastních akcií, tedy 5,19 % kapitálu. Cílem programu je snížit základní kapitál a pokrýt závazky z akciových motivačních programů. Relevantní pro kapitálovou alokaci evropského sektoru služeb.",
-      "translations": {
-        "title": {
-          "cs": "ISS | Dánská skupina od 30. 11. do 4. 12. odkoupila 198 730 vlastních akcií za přibližně 60,97 mil. DKK (rozdíl zveřejněných kumulativních hodnot). Od začátku programu odkoupila 8 554 273 akcií za 2,322 mld. DKK; limit činí 3,1 mld. DKK do 22. 2. 2027. Po transakcích drží 8 302 648 vlastních akcií, tedy 5,19 % kapitálu. Cílem programu je snížit základní kapitál a pokrýt závazky z akciových motivačních programů. Relevantní pro kapitálovou alokaci evropského sektoru služeb.",
-          "en": "ISS | The Danish group repurchased 198,730 own shares from 30 November to 4 December for approximately DKK 60.97 million (difference between disclosed cumulative totals). Since the programme began it has repurchased 8,554,273 shares for DKK 2.322 billion; the limit is DKK 3.1 billion through 22 February 2027. Following the transactions it holds 8,302,648 treasury shares, or 5.19% of share capital. The programme aims to reduce share capital and meet obligations under share-based incentive schemes. Relevant to capital allocation in the European services sector."
-        }
-      },
-      "time": "07. 12. 2026, 13:00",
-      "sourceLinks": [
-        {
-          "label": "ISS / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "category": "corporate"
-    },
-    {
-      "eventKey": "dhl-buyback-20261201-20261204",
-      "title": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-      "publishedAtUtc": "2026-12-07T11:57:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:57",
-      "importanceScore": 53,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en",
-      "translations": {
-        "title": {
-          "cs": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-          "en": "DHL | From 1 to 4 December, it repurchased 620,680 of its own shares for EUR 36,912,984.98 at an average price of EUR 59.4718 per share across four European trading venues. Relevant to capital allocation and shareholders of the European logistics group."
-        }
-      },
-      "time": "07. 12. 2026, 12:57",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "flatexdegiro-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T16:02:00Z",
       "publishedAtPrague": "07. 12. 2026, 17:02",
@@ -251,31 +226,6 @@
         "title": {
           "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
           "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
-        }
-      }
-    },
-    {
-      "eventKey": "gea-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T13:00:00Z",
-      "publishedAtPrague": "07. 12. 2026, 14:00",
-      "time": "07. 12. 2026, 14:00",
-      "source": "GEA Group / EQS",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en",
-      "sourceLinks": [
-        {
-          "label": "GEA Group / EQS",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-      "importanceScore": 47,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
-          "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
         }
       }
     },
@@ -303,9 +253,34 @@
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
+    },
+    {
+      "eventKey": "gea-buyback-20261130-20261204",
+      "publishedAtUtc": "2026-12-07T13:00:00Z",
+      "publishedAtPrague": "07. 12. 2026, 14:00",
+      "time": "07. 12. 2026, 14:00",
+      "source": "GEA Group / EQS",
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en",
+      "sourceLinks": [
+        {
+          "label": "GEA Group / EQS",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/gea-group-aktiengesellschaft-release-of-a-capital-market-information/90a584ae-9956-46ec-87c8-136dee5747f9_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
+      "importanceScore": 47,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "GEA Group | Německý dodavatel průmyslových technologií od 30. 11. do 4. 12. odkoupil 20 700 vlastních akcií na Xetře za přibližně 1,45 mil. EUR (výpočet z vykázaných objemů a zaokrouhlených vážených cen), v rámci první tranše programu 2026/2027 oznámené 10. 8. Odkupy provádí pověřená nezávislá úvěrová instituce. Relevantní pro kapitálovou alokaci evropského strojírenského sektoru.",
+          "en": "GEA Group | The German industrial technology supplier repurchased 20,700 of its own shares on Xetra from 30 November to 4 December for approximately EUR 1.45 million (calculated from reported volumes and rounded weighted average prices), as part of the first tranche of the 2026/2027 programme announced on 10 August. The repurchases are executed by an appointed independent credit institution. Relevant to capital allocation in the European mechanical engineering sector."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T11:20:24Z"
+  "lastAttemptAtUtc": "2026-12-08T12:03:15Z"
 }

@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 12:00 CET",
-  "marketStatus": "Cash NDX: poslední ověřený pravidelný close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; pro 8. 12. nebyla ověřena nová časovaná cash kotace. NQ=F 26 605,25 b. (+0,43 %), quote 10:06:17 UTC; při reportu starý 53 min 43 s, delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
+  "updatedAtPrague": "08. 12. 2026 13:03 CET",
+  "marketStatus": "Cash NDX: poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla ověřena. NQ=F 26 639,50 b. (+0,56 %), quote 11:11:53 UTC, stáří 51 min 22 s; delayed a mimo limit 5 min. NQ futures nejsou cash NDX.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seancí klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 82,3/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný opožděný close 7. 12. v 21:15:01 UTC; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Reuters v globálním přehledu 8. 12. popsal odraz evropských a amerických akcií po pondělním výprodeji: STOXX 600 +0,5 %, futures S&P 500 +0,6 % a Nasdaq 100 +0,9 %. WSJ v ranním snímku uváděl Nasdaq futures +0,8 %, S&P 500 +0,5 %, Dow +0,2 % a NVIDIA téměř +2 %; jde o různé časované tržní snímky, nikoli o aktuální kotaci. Reuters v evropském přehledu uvedl STOXX 600 +0,46 % na 657,98 bodu k 09:24 GMT; Thyssenkrupp oslabil o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Odraz technologických akcií zůstává křehký: investoři dál zpochybňují návratnost kapitálových výdajů do AI a sledují odložené podání 10-Q NVIDIA; oznámení SEC z 4. 12. uvádí dodatečnou prověrku interních kontrol a dodržování exportních pravidel. FOMC rozhodne 9. 12.; očekávané zvýšení o 25 bb není přijaté rozhodnutí. Tyto zprávy popisují tržní kontext, nikoli novou ověřenou cash kotaci NDX.",
+  "driver": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -76,6 +76,32 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true
+    },
+    {
+      "eventKey": "apple-europe-development-centre-berlin-20261208",
+      "publishedAtUtc": "2026-12-08T11:03:00Z",
+      "publishedAtPrague": "08. 12. 2026, 12:03",
+      "time": "08. 12. 2026, 12:03",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
+        }
+      }
     },
     {
       "eventKey": "meta-muse-eu-launch-20261207",
@@ -140,12 +166,12 @@
     }
   },
   "catalyst": {
-    "event": "USA | 8. 12. v 14:30 CET zveřejní BLS revizi produktivity a jednotkových nákladů práce za Q3 2026; ve stejný čas Census zveřejní obchodní bilanci zboží a služeb za říjen. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
+    "event": "USA | BLS zveřejní revizi produktivity a jednotkových nákladů práce za Q3 2026 dne 8. 12. v 14:30 CET (08:30 ET). Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
     "timePrague": "08. 12. 2026 14:30 CET",
     "translations": {
       "event": {
-        "cs": "USA | 8. 12. v 14:30 CET zveřejní BLS revizi produktivity a jednotkových nákladů práce za Q3 2026; ve stejný čas Census zveřejní obchodní bilanci zboží a služeb za říjen. Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
-        "en": "USA | On 8 December at 14:30 CET, the BLS will release its revision of Q3 2026 productivity and unit labor costs; at the same time, the Census Bureau will publish the October goods and services trade balance. The next major catalyst is the FOMC decision on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
+        "cs": "USA | BLS zveřejní revizi produktivity a jednotkových nákladů práce za Q3 2026 dne 8. 12. v 14:30 CET (08:30 ET). Další hlavní katalyzátor: rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET.",
+        "en": "USA | The BLS will release its revision of Q3 2026 productivity and unit labor costs on 8 December at 14:30 CET (08:30 ET). The next major catalyst is the FOMC decision on 9 December at 20:00 CET, followed by the press conference at 20:30 CET."
       }
     }
   },
@@ -2379,11 +2405,11 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T11:00:00Z",
+  "reportAtUtc": "2026-12-08T12:03:15Z",
   "translations": {
     "driver": {
-      "cs": "Reuters v globálním přehledu 8. 12. popsal odraz evropských a amerických akcií po pondělním výprodeji: STOXX 600 +0,5 %, futures S&P 500 +0,6 % a Nasdaq 100 +0,9 %. WSJ v ranním snímku uváděl Nasdaq futures +0,8 %, S&P 500 +0,5 %, Dow +0,2 % a NVIDIA téměř +2 %; jde o různé časované tržní snímky, nikoli o aktuální kotaci. Reuters v evropském přehledu uvedl STOXX 600 +0,46 % na 657,98 bodu k 09:24 GMT; Thyssenkrupp oslabil o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Odraz technologických akcií zůstává křehký: investoři dál zpochybňují návratnost kapitálových výdajů do AI a sledují odložené podání 10-Q NVIDIA; oznámení SEC z 4. 12. uvádí dodatečnou prověrku interních kontrol a dodržování exportních pravidel. FOMC rozhodne 9. 12.; očekávané zvýšení o 25 bb není přijaté rozhodnutí. Tyto zprávy popisují tržní kontext, nikoli novou ověřenou cash kotaci NDX.",
-      "en": "Reuters’ 8 December global markets report described a rebound in European and U.S. equities after Monday’s selloff: the STOXX 600 rose 0.5%, S&P 500 futures gained 0.6% and Nasdaq 100 futures gained 0.9%. In its morning snapshot, the WSJ cited Nasdaq futures up 0.8%, S&P 500 futures up 0.5%, Dow futures up 0.2% and NVIDIA nearly 2% higher; these are separate time-stamped market snapshots, not a current quote. Reuters’ European market report put the STOXX 600 up 0.46% at 657.98 points as of 09:24 GMT; Thyssenkrupp fell 6.2% after warning of negative cash flow this fiscal year. The technology rebound remains fragile: investors continue to question returns on AI capital expenditure and monitor NVIDIA’s delayed 10-Q filing; its 4 December SEC notice cites additional reviews of internal controls and compliance with export rules. The FOMC decision is due on 9 December; an expected 25-basis-point increase is not an adopted decision. These reports describe market context, not a newly verified cash NDX quote."
+      "cs": "Reuters 8. 12. popsal opatrný odraz amerických futures po výprodeji taženém obavami o návratnost AI investic. V časovaném snímku v 10:06 UTC byly Nasdaq 100 E-mini futures +0,44 %, S&P 500 E-mini +0,30 % a Dow E-mini +0,12 %; NVIDIA v předobchodní fázi +1,4 % po ztrátě přes 16 % za předchozí čtyři seance, Intel +2,2 %, AMD +2,6 % a Micron +1,8 %. Jde o časovaný futures/akciový snímek, nikoli aktuální kotaci cash NDX. Reuters uvádí jako přetrvávající rizika trajektorii AI CAPEX, monetizaci, kybernetickou bezpečnost a sazby; FOMC zahajuje dvoudenní zasedání 8. 12. a rozhodne 9. 12. Evropský STOXX 600 vzrostl k 09:24 GMT o 0,46 % na 657,98 bodu; banky +1,6 %, technologie +1,3 %. Thyssenkrupp klesl o 6,2 % po varování před záporným cash flow v tomto fiskálním roce. Evropská komise má 10. 12. představit opatření ke snížení závislosti na kritických dodávkách z Číny.",
+      "en": "Reuters described a cautious rebound in U.S. futures on 8 December after a selloff driven by concerns about returns on AI investment. In a timestamped snapshot at 10:06 UTC, Nasdaq 100 E-mini futures were up 0.44%, S&P 500 E-minis 0.30% and Dow E-minis 0.12%; NVIDIA was up 1.4% premarket after losing more than 16% over the previous four sessions, while Intel gained 2.2%, AMD 2.6% and Micron 1.8%. This is a timed futures/equity snapshot, not a current cash NDX quote. Reuters identified AI capital-expenditure trajectories, monetization, cybersecurity and interest rates as continuing risks; the FOMC begins its two-day meeting on 8 December and decides on 9 December. The European STOXX 600 rose 0.46% to 657.98 by 09:24 GMT; banks gained 1.6% and technology 1.3%. Thyssenkrupp fell 6.2% after warning of negative cash flow in the current fiscal year. The European Commission is due to present measures on 10 December to reduce dependence on critical supplies from China."
     },
     "macro": {
       "cs": "US Treasury CMT | 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 % (stejný den, oficiální Treasury). FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
