@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 22:59 CET",
+      "summary": "Kontrola 08. 12. 2026 22:59 CET: cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; dnešní veřejné zdroje poskytují rozporné nečasované/intradenní hodnoty, proto nebyl přepsán close. NQ=F 26 702,25 (+0,80 %), quote 21:09:32 UTC, delayed; v 21:59:57 UTC stáří 50 min 25 s, mimo limit 5 min. Reutersův závěrečný snímek: Nasdaq Composite +0,84 %, S&P 500 +0,48 %, Dow +0,63 %, Microsoft +4 %, NVIDIA −0,8 %; tržní šíře negativní. Denní indikátory zůstávají k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; breadth poslední úspěšná 48,5 % (49/101), poslední pokus failed; oversold score 82,3/100 není RSI; VXN 32,44 je close 7. 12. Makro všech šest údajů nebylo v tomto běhu znovu ověřeno; checkedAtUtc zůstává 20:17:04 UTC. EU kontrola zůstává partial; checkedAtUtc 30. 11. beze změny. data/status.json z 21:20:56 UTC: futures/markets/futures-ath/risk-model OK, ale NQ kotace stará; oversold partial, breadth failed (poslední úspěch 18:24:25 UTC), TOP10 failed (poslední úspěch 6. 12.; CompaniesMarketCap tabulka nenalezena), report partial a EU partial kvůli validaci publikace. Veřejné Pages nasazení nebylo v tomto běhu ověřeno.",
+      "sourceLinks": [
+        {
+          "label": "Reuters – Wall Street indexes advance as tech rebounds, 8 Dec 2026",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "label": "Yahoo Finance – NQ=F delayed quote",
+          "url": "https://finance.yahoo.com/quote/NQ=F/"
+        },
+        {
+          "label": "Federal Reserve – December 2026 calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 22:59 CET: cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; dnešní veřejné zdroje poskytují rozporné nečasované/intradenní hodnoty, proto nebyl přepsán close. NQ=F 26 702,25 (+0,80 %), quote 21:09:32 UTC, delayed; v 21:59:57 UTC stáří 50 min 25 s, mimo limit 5 min. Reutersův závěrečný snímek: Nasdaq Composite +0,84 %, S&P 500 +0,48 %, Dow +0,63 %, Microsoft +4 %, NVIDIA −0,8 %; tržní šíře negativní. Denní indikátory zůstávají k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; breadth poslední úspěšná 48,5 % (49/101), poslední pokus failed; oversold score 82,3/100 není RSI; VXN 32,44 je close 7. 12. Makro všech šest údajů nebylo v tomto běhu znovu ověřeno; checkedAtUtc zůstává 20:17:04 UTC. EU kontrola zůstává partial; checkedAtUtc 30. 11. beze změny. data/status.json z 21:20:56 UTC: futures/markets/futures-ath/risk-model OK, ale NQ kotace stará; oversold partial, breadth failed (poslední úspěch 18:24:25 UTC), TOP10 failed (poslední úspěch 6. 12.; CompaniesMarketCap tabulka nenalezena), report partial a EU partial kvůli validaci publikace. Veřejné Pages nasazení nebylo v tomto běhu ověřeno.",
+          "en": "Check at 08. 12. 2026 22:59 CET: cash NDX remains at the last precisely time-verified close of 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC; public sources for today provide conflicting untimed or intraday values, so the close was not overwritten. NQ=F was 26,702.25 (+0.80%), quoted at 21:09:32 UTC and delayed; at 21:59:57 UTC it was 50 minutes 25 seconds old, outside the five-minute limit. Reuters' closing snapshot: Nasdaq Composite +0.84%, S&P 500 +0.48%, Dow +0.63%, Microsoft +4%, NVIDIA −0.8%; market breadth was negative. Daily indicators remain dated 7 December: RSI14 42.36; NDX 7.57% below MA50; last successful breadth 48.5% (49/101), latest attempt failed; oversold score 82.3/100 is not RSI; VXN 32.44 is the 7 December close. The six macro figures were not reverified in this run; checkedAtUtc remains 20:17:04 UTC. EU coverage remains partial; checkedAtUtc 30 November is unchanged. data/status.json from 21:20:56 UTC: futures/markets/futures-ath/risk-model OK, but the NQ quote is stale; oversold partial, breadth failed (last success 18:24:25 UTC), TOP10 failed (last success 6 December; CompaniesMarketCap table not found), report partial and EU partial due to publication validation. Public Pages deployment was not verified in this run."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 22:03 CET",
       "summary": "Kontrola 08. 12. 2026 22:03 CET: cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; nová časovaná cash kotace pro 8. 12. nebyla potvrzena. NQ=F 26 736,25 (+0,93 %), quote 20:08:11 UTC, delayed; v 21:02:58 UTC stáří 54 min 47 s, mimo limit 5 min. Reutersův závěrečný snímek 8. 12.: S&P 500 +0,47 % (7 255,63), Nasdaq Composite +0,85 % (24 028,19), Dow +0,62 % (50 734,02); technologický sektor vedl růst, trh vyčkává na Fed 9. 12. Reuters výslovně neuvádí čas publikace závěrečného článku. BLS oficiálně revidoval Q3 2026: nonfarm productivity +4,9 % q/q anualizovaně a +2,4 % y/y; unit labor costs −2,0 % q/q anualizovaně a +1,8 % y/y. Denní technické indikátory zůstávají k 7. 12.: RSI14 42,36; NDX 7,57 % pod MA50; breadth poslední úspěšná 48,5 % (49/101), poslední pokus failed; oversold score 82,3/100 není RSI; VXN 32,44 je close 7. 12. Stavové bloky dle data/status.json 20:19:15 UTC: futures/markets/futures-ath/oversold/risk-model OK, TOP10 failed (poslední úspěch 6. 12.; tabulka CompaniesMarketCap nenalezena), breadth failed (poslední úspěch 18:24:25 UTC); report partial a EU partial kvůli validaci publikace. Makro zůstává posledně ověřené v 20:17:04 UTC; v tomto běhu nebylo všech šest údajů znovu kontrolováno. EU monitoring zůstává partial; checkedAtUtc 30. 11. beze změny.",
       "sourceLinks": [
