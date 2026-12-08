@@ -130,31 +130,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "audi-us-factory-neckarsulm-20261207",
-      "title": "Audi / Volkswagen | Dozorčí rada Audi jednomyslně schválila plán první americké továrny za 4 mld. USD; stále vyžaduje souhlas dozorčí rady Volkswagen, jejíž jednání se očekává ve čtvrtek. Vedení a zástupci zaměstnanců se dohodli na perspektivě výroby velkoobjemového elektromobilu v Neckarsulmu podmíněné trvalým významným snížením výrobních a mzdových nákladů. IG Metall namítá, že dotčený model Q4 e-tron byl slíben závodu ve Zwickau. Relevantní pro evropskou výrobu automobilů, kapitálové výdaje a tarifní riziko.",
-      "translations": {
-        "title": {
-          "cs": "Audi / Volkswagen | Dozorčí rada Audi jednomyslně schválila plán první americké továrny za 4 mld. USD; stále vyžaduje souhlas dozorčí rady Volkswagen, jejíž jednání se očekává ve čtvrtek. Vedení a zástupci zaměstnanců se dohodli na perspektivě výroby velkoobjemového elektromobilu v Neckarsulmu podmíněné trvalým významným snížením výrobních a mzdových nákladů. IG Metall namítá, že dotčený model Q4 e-tron byl slíben závodu ve Zwickau. Relevantní pro evropskou výrobu automobilů, kapitálové výdaje a tarifní riziko.",
-          "en": "Audi / Volkswagen | Audi's supervisory board unanimously approved plans for its first US factory, a USD 4 billion investment; Volkswagen supervisory board approval remains necessary, with its meeting expected on Thursday. Management and labour representatives agreed on prospects for high-volume electric vehicle production in Neckarsulm conditional on substantial lasting reductions in manufacturing and labour costs. IG Metall objects that the Q4 e-tron model in question had been promised to the Zwickau plant. Relevant to European auto production, capital expenditure and tariff risk."
-        }
-      },
-      "publishedAtUtc": "2026-12-07T14:23:00Z",
-      "publishedAtPrague": "07. 12. 2026, 15:23",
-      "time": "07. 12. 2026, 15:23",
-      "importanceScore": 78,
-      "category": "corporate",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "flatexdegiro-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T16:02:00Z",
       "publishedAtPrague": "07. 12. 2026, 17:02",
@@ -182,5 +157,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T13:59:06Z"
+  "lastAttemptAtUtc": "2026-12-08T14:22:34Z"
 }
