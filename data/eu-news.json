@@ -103,31 +103,6 @@
           "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
         }
       }
-    },
-    {
-      "eventKey": "flatexdegiro-buyback-20261130-20261204",
-      "publishedAtUtc": "2026-12-07T16:02:00Z",
-      "publishedAtPrague": "07. 12. 2026, 17:02",
-      "time": "07. 12. 2026, 17:02",
-      "source": "EQS",
-      "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/",
-      "sourceLinks": [
-        {
-          "label": "EQS (TradingView)",
-          "url": "https://www.tradingview.com/news/eqs:1661815bc094b:0-flatexdegiro-se-release-of-a-capital-market-information/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "flatexDEGIRO | Společnost 7. 12. oznámila, že v období 30. 11.–4. 12. odkoupila 213 168 vlastních akcií za přibližně 5,23 mil. EUR (výpočet z denních průměrných cen). Od zahájení programu 23. 11. do 4. 12. odkoupila celkem 467 918 akcií. Odkupy realizovala pověřená investiční banka. Relevantní pro alokaci kapitálu a počet vlastních akcií evropského poskytovatele investičních služeb.",
-          "en": "flatexDEGIRO | On 7 December the company announced that it had repurchased 213,168 of its own shares between 30 November and 4 December for approximately EUR 5.23 million (calculated from daily average prices). From the start of the programme on 23 November through 4 December it repurchased 467,918 shares in total. The purchases were executed by a commissioned investment bank. Relevant to capital allocation and treasury share holdings at the European investment services provider."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
