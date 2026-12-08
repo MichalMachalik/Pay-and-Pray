@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T01:02:34.640662Z",
+  "generatedAtUtc": "2026-12-08T01:19:51.236669Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-08T01:01:17.046506Z",
-      "lastAttemptAtUtc": "2026-12-08T01:01:16.887562Z",
+      "lastSuccessAtUtc": "2026-12-08T01:19:49.153655Z",
+      "lastAttemptAtUtc": "2026-12-08T01:19:49.014072Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-08T01:19:49.167305Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-08T01:01:17.058281Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -54,14 +54,12 @@
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
-      "details": [
-        "european-shares-close-renk-vestas-20261207: invalid or future publication time"
-      ],
-      "lastAttemptAtUtc": "2026-12-08T00:59:58Z"
+      "details": [],
+      "lastAttemptAtUtc": "2026-12-08T01:18:11Z"
     },
     "economy": {
-      "status": "stale",
-      "lastSuccessAtUtc": "2026-12-07T23:24:48Z",
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-08T01:18:11Z",
       "details": []
     }
   }
