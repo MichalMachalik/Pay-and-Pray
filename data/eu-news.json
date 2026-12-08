@@ -205,35 +205,6 @@
       }
     },
     {
-      "eventKey": "eu-opening-ai-weakness-20261207",
-      "title": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii. Reuters následně uvedl, že v 10:39 CET index STOXX 600 vzrostl o 0,11 % na 657,33 bodu, protože zisky bank vyrovnaly ztráty průmyslových akcií; investoři čekali na revizi HDP a rozhodnutí Fedu. Jde o intradenní pozorování. Reuters následně oznámil závěr STOXX 600 na 654,96 bodu (−0,25 %); Vestas klesla o 18,5 % po incidentu s lopatkou větrné turbíny v nizozemském parku Hollandse Kust West, RENK o 6,4 % po snížení doporučení JPMorgan kvůli dlouhodobému výhledu poptávky po obrněných vozidlech a Genmab o 9,5 % po oznámeném odkladu žádosti o rozšíření amerického schválení léku Epkinly. Technologický sektor oslabil o 0,8 %.",
-      "publishedAtUtc": "2026-12-07T08:18:00Z",
-      "publishedAtPrague": "07. 12. 2026, 09:18",
-      "time": "07. 12. 2026, 09:18",
-      "source": "Dow Jones / WSJ",
-      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a",
-      "sourceLinks": [
-        {
-          "label": "Dow Jones / WSJ",
-          "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
-        }
-      ],
-      "importanceScore": 65,
-      "category": "markets",
-      "euRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Evropské trhy | Dow Jones / WSJ v 09:18 CET 7. 12. uvedl, že po zahájení obchodování klesl STOXX 600 o 0,15 %, DAX o 0,4 %, CAC 40 o 0,1 % a FTSE MIB o 0,2 %; IBEX 35 stagnoval, AEX vzrostl o 0,2 %. Infineon oslabil o 2 %, ASML o 0,8 % a Siemens Energy o 0,95 %. Slabost akcií spojených s AI a průmyslu přispěla k poklesu. Jde o časově omezený obraz z úvodu seance, nikoli závěry indexů. Relevantní pro evropské technologické akcie a globální rizikovou prémii. Reuters následně uvedl, že v 10:39 CET index STOXX 600 vzrostl o 0,11 % na 657,33 bodu, protože zisky bank vyrovnaly ztráty průmyslových akcií; investoři čekali na revizi HDP a rozhodnutí Fedu. Jde o intradenní pozorování. Reuters následně oznámil závěr STOXX 600 na 654,96 bodu (−0,25 %); Vestas klesla o 18,5 % po incidentu s lopatkou větrné turbíny v nizozemském parku Hollandse Kust West, RENK o 6,4 % po snížení doporučení JPMorgan kvůli dlouhodobému výhledu poptávky po obrněných vozidlech a Genmab o 9,5 % po oznámeném odkladu žádosti o rozšíření amerického schválení léku Epkinly. Technologický sektor oslabil o 0,8 %.",
-          "en": "European markets | Dow Jones / WSJ reported at 09:18 CET on 7 December that in early trading the STOXX 600 fell 0.15%, DAX 0.4%, CAC 40 0.1% and FTSE MIB 0.2%; IBEX 35 was flat and AEX rose 0.2%. Infineon fell 2%, ASML 0.8% and Siemens Energy 0.95%. Weakness in AI-linked equities and industrials contributed to declines. This is a time-specific early-session snapshot, not index closing levels. Relevant to European technology stocks and the global risk premium. Reuters subsequently reported that at 10:39 CET the STOXX 600 rose 0.11% to 657.33 points as bank gains offset industrial stock losses; investors awaited the GDP revision and Fed decision. This is an intraday observation. Reuters subsequently reported the STOXX 600 closing at 654.96 points (−0.25%); Vestas fell 18.5% following a turbine blade incident at the Dutch Hollandse Kust West wind park, RENK fell 6.4% after a JPMorgan downgrade citing the long-term outlook for armoured vehicle demand, and Genmab fell 9.5% after an announced delay in seeking expanded US approval for Epkinly. Technology shares fell 0.8%."
-        }
-      }
-    },
-    {
       "eventKey": "mercedes-buyback-20261130-20261204",
       "title": "Mercedes-Benz | Automobilka od 30. 11. do 4. 12. odkoupila 935 000 vlastních akcií na Xetře za přibližně 35,73 mil. EUR (výpočet z vykázaných denních objemů a zaokrouhlených vážených cen). Od zahájení programu 1. 9. do 4. 12. odkoupila celkem 11 329 690 akcií. Relevantní pro kapitálovou politiku evropského automobilového sektoru.",
       "publishedAtUtc": "2026-12-07T10:30:00Z",
@@ -511,5 +482,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T07:59:12Z"
+  "lastAttemptAtUtc": "2026-12-08T08:23:59Z"
 }
