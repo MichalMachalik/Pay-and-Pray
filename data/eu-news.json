@@ -467,31 +467,6 @@
       "category": "corporate"
     },
     {
-      "eventKey": "dhl-buyback-20261201-20261204",
-      "title": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-      "publishedAtUtc": "2026-12-07T11:57:00Z",
-      "publishedAtPrague": "07. 12. 2026, 12:57",
-      "importanceScore": 53,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en",
-      "translations": {
-        "title": {
-          "cs": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
-          "en": "DHL | From 1 to 4 December, it repurchased 620,680 of its own shares for EUR 36,912,984.98 at an average price of EUR 59.4718 per share across four European trading venues. Relevant to capital allocation and shareholders of the European logistics group."
-        }
-      },
-      "time": "07. 12. 2026, 12:57",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "reuters-nvidia-filing-fed-week-20261207",
       "publishedAtUtc": "2026-12-07T01:12:00Z",
       "publishedAtPrague": "07. 12. 2026, 02:12",
@@ -548,6 +523,31 @@
           "en": "Energy / oil | Reuters reported on 7 December that at 00:24 UTC Brent futures fell USD 0.03 to USD 91.60 per barrel and WTI fell USD 0.05 to USD 83.10 per barrel. November Middle Eastern oil loadings exceeded 80% of prewar levels; the IEA expects a supply surplus in the fourth quarter. Saudi Aramco cut January crude prices for Asian buyers to their lowest level in decades. The risk of shipping disruptions persists. These are timestamped quotes from the article, not current prices. Relevant to EU import costs, inflation and European energy equities."
         }
       }
+    },
+    {
+      "eventKey": "dhl-buyback-20261201-20261204",
+      "title": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
+      "publishedAtUtc": "2026-12-07T11:57:00Z",
+      "publishedAtPrague": "07. 12. 2026, 12:57",
+      "importanceScore": 53,
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en",
+      "translations": {
+        "title": {
+          "cs": "DHL | Od 1. do 4. 12. odkoupila 620 680 vlastních akcií za 36 912 984,98 EUR při průměrné ceně 59,4718 EUR na akcii na čtyřech evropských obchodních platformách. Relevantní pro kapitálovou alokaci a akcionáře evropské logistické skupiny.",
+          "en": "DHL | From 1 to 4 December, it repurchased 620,680 of its own shares for EUR 36,912,984.98 at an average price of EUR 59.4718 per share across four European trading venues. Relevant to capital allocation and shareholders of the European logistics group."
+        }
+      },
+      "time": "07. 12. 2026, 12:57",
+      "category": "corporate",
+      "source": "EQS News",
+      "sourceLinks": [
+        {
+          "label": "EQS News",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/dhl-ag-release-of-a-capital-market-information/8c452b88-4a5c-4631-a36f-7c5da592ef16_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
     },
     {
       "eventKey": "reuters-dollar-fed-euro-20261207",
