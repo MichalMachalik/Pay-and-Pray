@@ -7,7 +7,7 @@
       "instrument": "FFR target",
       "lowerPercent": 3.75,
       "upperPercent": 4,
-      "effectiveDate": "2026-09-17",
+      "effectiveDate": "2026-10-29",
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
     },
@@ -57,5 +57,5 @@
       "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
     }
   ],
-  "checkedAtUtc": "2026-12-08T03:17:06Z"
+  "checkedAtUtc": "2026-12-08T04:20:56Z"
 }
