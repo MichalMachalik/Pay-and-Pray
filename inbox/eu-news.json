@@ -5,6 +5,56 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "apple-europe-development-centre-berlin-20261208",
+      "publishedAtUtc": "2026-12-08T11:03:00Z",
+      "publishedAtPrague": "08. 12. 2026, 12:03",
+      "time": "08. 12. 2026, 12:03",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
+          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
+        }
+      }
+    },
+    {
+      "eventKey": "reuters-europe-shares-thyssenkrupp-negative-cashflow-20261208",
+      "title": "Evropské akcie / Thyssenkrupp | Reuters zveřejnil 8. 12. v 08:28 UTC, že STOXX 600 v 09:24 GMT rostl o 0,46 % na 657,98 b. Banky přidaly 1,6 %, průmysl 0,8 % a technologie 1,3 %, včetně růstu evropských polovodičových titulů. Thyssenkrupp klesl o 6,2 % poté, co upozornil na očekávaný záporný cash flow v tomto fiskálním roce kvůli nákladům restrukturalizace automobilové a ocelářské divize. Investoři sledovali rozhodnutí Fedu; ECB prezident-designate Pablo Hernández de Cos podpořil postupné zpřísňování. Relevantní pro evropské průmyslové akcie, banky, polovodiče a sazební výhled.",
+      "translations": {
+        "title": {
+          "cs": "Evropské akcie / Thyssenkrupp | Reuters zveřejnil 8. 12. v 08:28 UTC, že STOXX 600 v 09:24 GMT rostl o 0,46 % na 657,98 b. Banky přidaly 1,6 %, průmysl 0,8 % a technologie 1,3 %, včetně růstu evropských polovodičových titulů. Thyssenkrupp klesl o 6,2 % poté, co upozornil na očekávaný záporný cash flow v tomto fiskálním roce kvůli nákladům restrukturalizace automobilové a ocelářské divize. Investoři sledovali rozhodnutí Fedu; ECB prezident-designate Pablo Hernández de Cos podpořil postupné zpřísňování. Relevantní pro evropské průmyslové akcie, banky, polovodiče a sazební výhled.",
+          "en": "European equities / Thyssenkrupp | Reuters reported at 08:28 UTC on 8 December that the STOXX 600 was up 0.46% at 657.98 points by 09:24 GMT. Banks gained 1.6%, industrials 0.8% and technology 1.3%, including advances in European semiconductor stocks. Thyssenkrupp fell 6.2% after warning of negative cash flow in the current fiscal year due to restructuring costs in its automotive and steel divisions. Investors were watching the Fed decision; ECB president-designate Pablo Hernández de Cos supported gradual tightening. Relevant to European industrial equities, banks, semiconductors and the interest-rate outlook."
+        }
+      },
+      "publishedAtUtc": "2026-12-08T08:28:00Z",
+      "publishedAtPrague": "08. 12. 2026, 09:28",
+      "time": "08. 12. 2026, 09:28",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "importanceScore": 72,
+      "category": "market",
+      "euRelevant": true
+    },
+    {
       "eventKey": "eu-critical-supply-diversification-trade-tool-20261208",
       "title": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
       "translations": {
@@ -24,81 +74,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "ecb-de-cos-confirmation-hearing-20261207",
-      "publishedAtUtc": "2026-12-07T15:35:19Z",
-      "publishedAtPrague": "07. 12. 2026, 16:35",
-      "time": "07. 12. 2026, 16:35",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecbs-next-boss-de-cos-backs-measured-tightening-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
-      "importanceScore": 79,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Kandidát na příštího prezidenta ECB Pablo Hernández de Cos při slyšení v Evropském parlamentu podpořil postupné zpřísňování měnové politiky. Podle Reuters se příští týden očekává třetí zvýšení sazeb za šest měsíců, nikoli již přijaté rozhodnutí. De Cos upozornil na odlišnou situaci trhu práce a výchozí nastavení politiky oproti roku 2022, možné cenové tlaky z posilování strategické odolnosti a potenciál AI zvýšit produktivitu. K případnému zvýšení povinných minimálních rezerv bank se nevyjádřil definitivně; vyčká na analýzu zaměstnanců ECB. Relevantní pro očekávání sazeb, likviditu bank a ocenění evropských akcií.",
-          "en": "ECB | Candidate for the next ECB presidency Pablo Hernández de Cos endorsed gradual monetary tightening at his European Parliament hearing. Reuters reports that a third rate increase in six months is expected next week, not a decision already taken. De Cos noted that the labour market and initial policy stance differ from 2022, that stronger strategic resilience may put upward pressure on prices, and that AI could boost productivity. He did not take a definitive position on a potential increase in banks' minimum reserve requirements and will await ECB staff analysis. Relevant to rate expectations, bank liquidity and European equity valuations."
-        }
-      }
-    },
-    {
-      "eventKey": "meta-muse-eu-launch-20261207",
-      "title": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
-      "translations": {
-        "title": {
-          "cs": "Meta | Dne 7. 12. uvedla osobního AI agenta Muse v EU pro uživatele od 18 let na iOS, Androidu a webu. Základní používání je zdarma, vyšší limity nabízejí předplatná; rozšíření na AI brýle v EU je plánováno v dalších měsících. Podle společnosti konverzace a data virtuálního stroje nejsou sdílena s reklamními systémy. Od zářijového uvedení aplikace zaznamenala miliony stažení; Meta minulý týden zahájila limitovaný prodej zařízení Muse Charm za 299 USD. Relevantní pro monetizaci AI a konkurenční postavení META v EU.",
-          "en": "Meta | On 7 December it launched its personal AI agent Muse in the EU for users aged 18 and over on iOS, Android and the web. Basic use is free, with subscriptions for higher usage; EU AI glasses support is planned in the coming months. According to the company, conversations and virtual machine data are not shared with advertising systems. The app has seen millions of downloads since its September launch; last week Meta began a limited sale of the USD 299 Muse Charm device. Relevant to AI monetization and META's competitive position in the EU."
-        }
-      },
-      "publishedAtUtc": "2026-12-07T14:29:00Z",
-      "publishedAtPrague": "07. 12. 2026, 15:29",
-      "time": "07. 12. 2026, 15:29",
-      "importanceScore": 78,
-      "category": "corporate",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "audi-us-factory-neckarsulm-20261207",
-      "title": "Audi / Volkswagen | Dozorčí rada Audi jednomyslně schválila plán první americké továrny za 4 mld. USD; stále vyžaduje souhlas dozorčí rady Volkswagen, jejíž jednání se očekává ve čtvrtek. Vedení a zástupci zaměstnanců se dohodli na perspektivě výroby velkoobjemového elektromobilu v Neckarsulmu podmíněné trvalým významným snížením výrobních a mzdových nákladů. IG Metall namítá, že dotčený model Q4 e-tron byl slíben závodu ve Zwickau. Relevantní pro evropskou výrobu automobilů, kapitálové výdaje a tarifní riziko.",
-      "translations": {
-        "title": {
-          "cs": "Audi / Volkswagen | Dozorčí rada Audi jednomyslně schválila plán první americké továrny za 4 mld. USD; stále vyžaduje souhlas dozorčí rady Volkswagen, jejíž jednání se očekává ve čtvrtek. Vedení a zástupci zaměstnanců se dohodli na perspektivě výroby velkoobjemového elektromobilu v Neckarsulmu podmíněné trvalým významným snížením výrobních a mzdových nákladů. IG Metall namítá, že dotčený model Q4 e-tron byl slíben závodu ve Zwickau. Relevantní pro evropskou výrobu automobilů, kapitálové výdaje a tarifní riziko.",
-          "en": "Audi / Volkswagen | Audi's supervisory board unanimously approved plans for its first US factory, a USD 4 billion investment; Volkswagen supervisory board approval remains necessary, with its meeting expected on Thursday. Management and labour representatives agreed on prospects for high-volume electric vehicle production in Neckarsulm conditional on substantial lasting reductions in manufacturing and labour costs. IG Metall objects that the Q4 e-tron model in question had been promised to the Zwickau plant. Relevant to European auto production, capital expenditure and tariff risk."
-        }
-      },
-      "publishedAtUtc": "2026-12-07T14:23:00Z",
-      "publishedAtPrague": "07. 12. 2026, 15:23",
-      "time": "07. 12. 2026, 15:23",
-      "importanceScore": 78,
-      "category": "corporate",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/"
         }
       ],
       "publicationTimeVerified": true,
@@ -130,31 +105,6 @@
       }
     },
     {
-      "eventKey": "apple-europe-development-centre-berlin-20261208",
-      "publishedAtUtc": "2026-12-08T11:03:00Z",
-      "publishedAtPrague": "08. 12. 2026, 12:03",
-      "time": "08. 12. 2026, 12:03",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-      "importanceScore": 53,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
-        }
-      }
-    },
-    {
       "eventKey": "flatexdegiro-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T16:02:00Z",
       "publishedAtPrague": "07. 12. 2026, 17:02",
@@ -182,5 +132,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T15:18:52Z"
+  "lastAttemptAtUtc": "2026-12-08T15:58:31Z"
 }
