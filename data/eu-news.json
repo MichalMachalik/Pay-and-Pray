@@ -55,6 +55,31 @@
       }
     },
     {
+      "eventKey": "reuters-europe-shares-thyssenkrupp-negative-cashflow-20261208",
+      "title": "Evropské akcie / Thyssenkrupp | Reuters zveřejnil 8. 12. v 08:28 UTC, že STOXX 600 v 09:24 GMT rostl o 0,46 % na 657,98 b. Banky přidaly 1,6 %, průmysl 0,8 % a technologie 1,3 %, včetně růstu evropských polovodičových titulů. Thyssenkrupp klesl o 6,2 % poté, co upozornil na očekávaný záporný cash flow v tomto fiskálním roce kvůli nákladům restrukturalizace automobilové a ocelářské divize. Investoři sledovali rozhodnutí Fedu; ECB prezident-designate Pablo Hernández de Cos podpořil postupné zpřísňování. Relevantní pro evropské průmyslové akcie, banky, polovodiče a sazební výhled.",
+      "translations": {
+        "title": {
+          "cs": "Evropské akcie / Thyssenkrupp | Reuters zveřejnil 8. 12. v 08:28 UTC, že STOXX 600 v 09:24 GMT rostl o 0,46 % na 657,98 b. Banky přidaly 1,6 %, průmysl 0,8 % a technologie 1,3 %, včetně růstu evropských polovodičových titulů. Thyssenkrupp klesl o 6,2 % poté, co upozornil na očekávaný záporný cash flow v tomto fiskálním roce kvůli nákladům restrukturalizace automobilové a ocelářské divize. Investoři sledovali rozhodnutí Fedu; ECB prezident-designate Pablo Hernández de Cos podpořil postupné zpřísňování. Relevantní pro evropské průmyslové akcie, banky, polovodiče a sazební výhled.",
+          "en": "European equities / Thyssenkrupp | Reuters reported at 08:28 UTC on 8 December that the STOXX 600 was up 0.46% at 657.98 points by 09:24 GMT. Banks gained 1.6%, industrials 0.8% and technology 1.3%, including advances in European semiconductor stocks. Thyssenkrupp fell 6.2% after warning of negative cash flow in the current fiscal year due to restructuring costs in its automotive and steel divisions. Investors were watching the Fed decision; ECB president-designate Pablo Hernández de Cos supported gradual tightening. Relevant to European industrial equities, banks, semiconductors and the interest-rate outlook."
+        }
+      },
+      "publishedAtUtc": "2026-12-08T08:28:00Z",
+      "publishedAtPrague": "08. 12. 2026, 09:28",
+      "time": "08. 12. 2026, 09:28",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "importanceScore": 72,
+      "category": "market",
+      "euRelevant": true
+    },
+    {
       "eventKey": "apple-europe-development-centre-berlin-20261208",
       "publishedAtUtc": "2026-12-08T11:03:00Z",
       "publishedAtPrague": "08. 12. 2026, 12:03",
@@ -107,5 +132,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T15:18:52Z"
+  "lastAttemptAtUtc": "2026-12-08T15:58:31Z"
 }
