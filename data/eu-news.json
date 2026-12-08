@@ -230,31 +230,6 @@
       }
     },
     {
-      "eventKey": "scout24-buyback-20261130-20261204",
-      "title": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-      "publishedAtUtc": "2026-12-07T12:08:00Z",
-      "publishedAtPrague": "07. 12. 2026, 13:08",
-      "importanceScore": 49,
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en",
-      "translations": {
-        "title": {
-          "cs": "Scout24 | V období 30. 11.–4. 12. odkoupila 103 085 vlastních akcií na Xetře za denní vážené průměrné ceny 82,0911–87,1228 EUR na akcii. Od začátku programu 1. 6. do 4. 12. odkoupila celkem 3 056 595 vlastních akcií. Relevantní pro kapitálovou alokaci a akcionáře evropské digitální realitní platformy.",
-          "en": "Scout24 | Between 30 November and 4 December it repurchased 103,085 of its own shares on Xetra at daily weighted-average prices of EUR 82.0911–87.1228 per share. From the start of the programme on 1 June through 4 December it repurchased a total of 3,056,595 of its own shares. Relevant to capital allocation and shareholders of the European digital real estate platform."
-        }
-      },
-      "time": "07. 12. 2026, 13:08",
-      "category": "corporate",
-      "source": "EQS News",
-      "sourceLinks": [
-        {
-          "label": "EQS News",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/scout24-se-release-of-a-capital-market-information/1122b6d9-c3ea-43a3-bd57-efb43328d788_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "gea-buyback-20261130-20261204",
       "publishedAtUtc": "2026-12-07T13:00:00Z",
       "publishedAtPrague": "07. 12. 2026, 14:00",
@@ -282,5 +257,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-08T12:03:15Z"
+  "lastAttemptAtUtc": "2026-12-08T12:20:19Z"
 }
