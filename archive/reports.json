@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 02:59 CET",
+      "summary": "Cash NDX beze změny: poslední přesně časovaná WSJ kotace 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET), bez nového ověřeného cash snapshotu; NQ=F 26 450,00 b. (−0,15 %, quote 01:09:47 UTC, delayed; stáří 49 min 18 s). Medvědí režim zachován; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je denní close 4. 12. Reuters 7. 12. popsal pokles evropských akcií (STOXX 600 −0,25 %) a tlak na Vestas −18,5 %, RENK −6,4 % a Genmab −9,5 %; asijské trhy 8. 12. pokračovaly v poklesu při obavách o AI a před rozhodnutími centrálních bank. Makro 6/6 ověřeno z oficiálních zdrojů; US10Y 5,01 % k 7. 12. EU kontrola částečná, checkedAtUtc zachován. Risk-model/oversold/breadth/markets poslední úspěch 01:01 UTC, futures 01:19:49 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS produktivita Q3 revize a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC 9. 12. v 20:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Reuters – evropské akcie, 7. 12.",
+          "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/"
+        },
+        {
+          "label": "Treasury – Daily Treasury Par Yield Curve, 7. 12.",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+        },
+        {
+          "label": "BLS – Productivity and Costs schedule",
+          "url": "https://www.bls.gov/schedule/news_release/prod2.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX beze změny: poslední přesně časovaná WSJ kotace 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET), bez nového ověřeného cash snapshotu; NQ=F 26 450,00 b. (−0,15 %, quote 01:09:47 UTC, delayed; stáří 49 min 18 s). Medvědí režim zachován; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je denní close 4. 12. Reuters 7. 12. popsal pokles evropských akcií (STOXX 600 −0,25 %) a tlak na Vestas −18,5 %, RENK −6,4 % a Genmab −9,5 %; asijské trhy 8. 12. pokračovaly v poklesu při obavách o AI a před rozhodnutími centrálních bank. Makro 6/6 ověřeno z oficiálních zdrojů; US10Y 5,01 % k 7. 12. EU kontrola částečná, checkedAtUtc zachován. Risk-model/oversold/breadth/markets poslední úspěch 01:01 UTC, futures 01:19:49 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. BLS produktivita Q3 revize a Census obchodní bilance za říjen jsou plánovány 8. 12. v 14:30 CET; FOMC 9. 12. v 20:00 CET.",
+          "en": "Cash NDX unchanged: the last precisely timestamped WSJ quote remains 26,425.28 points (−1.75%, 7 Dec 19:50 CET), with no new verified cash snapshot; NQ=F 26,450.00 (−0.15%, quote 01:09:47 UTC, delayed; 49 minutes 18 seconds old). Bearish regime retained; RSI14 42.36, distance to MA50 −7.57%, MA50 breadth 48.5% (49/101), oversold score 82.3/100 as of 7 Dec; VXN 30.33 is the 4 Dec daily close. Reuters on 7 Dec reported lower European equities (STOXX 600 −0.25%) and pressure on Vestas −18.5%, RENK −6.4% and Genmab −9.5%; Asian markets continued falling on 8 Dec amid AI concerns and central-bank decisions. Macro six of six checked against official sources; US10Y 5.01% as of 7 Dec. EU check partial; checkedAtUtc retained. Risk-model/oversold/breadth/markets last succeeded around 01:01 UTC, futures at 01:19:49 UTC; TOP10 updater failed, last success 6 Dec 10:02 UTC. BLS Q3 productivity revision and Census October trade balance are scheduled for 8 Dec at 14:30 CET; FOMC 9 Dec at 20:00 CET."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 01:59 CET",
       "summary": "Cash NDX zůstává na poslední přesně časované kotaci WSJ 26 425,28 b. (−1,75 %, 7. 12. 19:50 CET); denní historické přehledy uvádějí close 26 454,18 b., ale bez ověřeného času a Nasdaq snapshoty se rozcházejí. NQ=F 26 479,75 b. (−0,04 %, 00:13:23 UTC, delayed; stáří přibližně 47 min, limit 5 min překročen). Sentiment Medvědí ↓; RSI14 42,36, MA50 distance −7,57 %, MA50 breadth 48,5 % (49/101), oversold score 82,3/100 k 7. 12.; VXN 30,33 je close 4. 12. Reuters: Tesla −10,4 %, NVIDIA −5,7 % před FOMC; Fed +25 bb je očekávání. Risk-model, oversold, breadth a markets naposledy uspěly 23:57 UTC; futures 00:23 UTC; TOP10 updater selhal, poslední úspěch 6. 12. 10:02 UTC. Makro 6/6 beze změny, poslední úplná kontrola 23:24:48 UTC. EU kontrola zůstává partial; checkedAtUtc beze změny. Další makro: BLS produktivita a Census obchodní bilance 8. 12. 14:30 CET; FOMC 9. 12. 20:00 CET.",
       "sourceLinks": [
