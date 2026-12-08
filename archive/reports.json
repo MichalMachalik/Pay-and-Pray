@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "08. 12. 2026 07:57 CET",
+      "summary": "Kontrola 08. 12. 2026 07:57 CET: cash NDX zůstává na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview 26 454,55 b. (rozdíl 0,37 b.). NQ=F snapshot 26 717,75 b. (+0,86 %), quote 06:14:17 UTC, při kontrole starý 43 min 20 s a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. VXN 32,44 (+6,96 %) je opožděný close 7. 12.; modelový downside −6,1 až −10,8 % nebyl přepočten. Reuters 8. 12. uvádí růst asijských indexů (MSCI Asia ex-Japan +0,51 %, Nikkei +0,56 %, KOSPI +1,49 %) a NQ futures +0,77 % v čase článku; nejde o cash NDX ani aktuální kotaci. Makro 6/6 beze změny podle posledního ověření 06:03:05 UTC; nové úplné ověření všech šesti údajů v tomto běhu neprovedeno. EU kontrola partial, checkedAtUtc zachován. Stavové bloky generovány 06:24:21 UTC: futures/risk-model/oversold/breadth/markets ok při posledním úspěchu; TOP10 failed, poslední úspěch 6. 12. 10:02 UTC.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance – NDX cash close, 7 Dec 2026",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters – Asian shares and central banks, 8 Dec 2026",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        },
+        {
+          "label": "Cboe – VXN delayed quote",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 08. 12. 2026 07:57 CET: cash NDX zůstává na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview 26 454,55 b. (rozdíl 0,37 b.). NQ=F snapshot 26 717,75 b. (+0,86 %), quote 06:14:17 UTC, při kontrole starý 43 min 20 s a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. VXN 32,44 (+6,96 %) je opožděný close 7. 12.; modelový downside −6,1 až −10,8 % nebyl přepočten. Reuters 8. 12. uvádí růst asijských indexů (MSCI Asia ex-Japan +0,51 %, Nikkei +0,56 %, KOSPI +1,49 %) a NQ futures +0,77 % v čase článku; nejde o cash NDX ani aktuální kotaci. Makro 6/6 beze změny podle posledního ověření 06:03:05 UTC; nové úplné ověření všech šesti údajů v tomto běhu neprovedeno. EU kontrola partial, checkedAtUtc zachován. Stavové bloky generovány 06:24:21 UTC: futures/risk-model/oversold/breadth/markets ok při posledním úspěchu; TOP10 failed, poslední úspěch 6. 12. 10:02 UTC.",
+          "en": "Check at 07:57 CET on 8 December 2026: cash NDX remains at the last verified close of 26,454.18 points (−1.64%) for 7 December at 22:15:59 UTC; Nasdaq Overview shows 26,454.55 (a 0.37-point difference). NQ=F snapshot 26,717.75 (+0.86%), quote 06:14:17 UTC, 43 minutes 20 seconds old at this check and outside the 5-minute limit. Daily technical blocks as of 7 December: RSI14 42.36; price 7.57% below MA50; MA50 breadth 48.5% (49/101); oversold score 82.3/100. VXN 32.44 (+6.96%) is a delayed 7 December close; the model downside of −6.1% to −10.8% has not been recalculated. Reuters on 8 December reported gains in Asian indexes (MSCI Asia ex-Japan +0.51%, Nikkei +0.56%, KOSPI +1.49%) and Nasdaq futures +0.77% at article time; this is neither cash NDX nor a current quote. Macro 6/6 unchanged from the last check at 06:03:05 UTC; a new complete verification of all six values was not performed in this run. EU check partial; checkedAtUtc retained. Status blocks generated at 06:24:21 UTC: futures/risk-model/oversold/breadth/markets were ok at their last successful checks; TOP10 failed, last success 6 December 10:02 UTC."
+        }
+      }
+    },
+    {
       "time": "08. 12. 2026 07:03 CET",
       "summary": "Kontrola 08. 12. 2026 07:03 CET: cash NDX ponechán na posledním ověřeném close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview zobrazuje 26 454,55 b. (rozdíl 0,37 b.). NQ=F 26 675,75 b. (+0,70 %), quote 05:12:56 UTC, při kontrole přibližně 50 minut starý a mimo limit 5 min. Denní technické bloky k 7. 12.: RSI14 42,36; cena 7,57 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 82,3/100. VXN 32,44 (+6,96 %) je opožděný close 7. 12., nikoli intradenní kotace; publikovaný modelový downside −6,1 až −10,8 % vychází z dřívějšího VXN 30,33 a nebyl přepočten. Reuters 8. 12. popsal křehkou důvěru v AI, tlak na NVIDIA a začátek zasedání Fedu. Makro sazby a HDP 6/6 ověřeny na oficiálních zdrojích; EU news kontrola zůstává partial. TOP10 blok selhává od 6. 12.; data/status.json naposledy generován 05:23:37 UTC, proto nelze potvrdit stav bloků k aktuální minutě.",
       "sourceLinks": [

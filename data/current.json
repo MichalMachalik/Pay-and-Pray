@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "08. 12. 2026 07:03 CET",
-  "marketStatus": "Cash NDX: poslední ověřený denní close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview zobrazuje 26 454,55 b. (diskrepance 0,37 b.). Seance uzavřena. NQ=F snapshot 26 675,75 b. (+0,70 %), quote 05:12:56 UTC; při kontrole starý přibližně 50 min, mimo limit 5 min, proto není prezentován jako aktuální.",
+  "updatedAtPrague": "08. 12. 2026 07:57 CET",
+  "marketStatus": "Cash NDX: trh před otevřením; zachován poslední ověřený close 26 454,18 b. (−1,64 %) za 7. 12. v 22:15:59 UTC; Nasdaq Overview 26 454,55 b. (rozdíl 0,37 b.). NQ=F snapshot 26 717,75 b. (+0,86 %), quote 06:14:17 UTC; v 06:57 UTC starý 43 min 20 s, mimo limit 5 min, nepovažovat za aktuální. Futures blok naposledy úspěšný 06:24:19 UTC; status bloků generován 06:24:21 UTC.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 7. 12.: cash NDX RSI14 42,36; cena 7,57 % pod MA50 a MA50 za 5 seancí klesla o 1,17 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 82,3/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný opožděný close 7. 12. v 21:15:01 UTC; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Reuters 8. 12. popsal mírné zotavení asijských akcií po dvoudenním poklesu, ale důvěra v AI sektor zůstává křehká a investoři sledují sérii rozhodnutí centrálních bank. MSCI Asia-Pacific mimo Japonsko přidal 0,4 %, Nikkei 225 0,2 % a Kospi 0,8 %. Wall Street předtím oslabila po ukončení jednání Tesla–SpaceX; NVIDIA klesla o 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. Reuters uvádí, že část členů správní rady NVIDIA nechce uspěchat podání 10-Q do středeční lhůty; zprávu Semaforu Reuters nezávisle neověřil a NVIDIA bezprostředně nereagovala. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli přijaté rozhodnutí. Reuters v době článku uváděl NQ futures +0,54 %; nejde o cash NDX ani o aktuální kotaci.",
+  "driver": "Reuters 8. 12. v ranním přehledu popsal růst asijských akcií při přetrvávající nejistotě kolem monetizace AI a před sérií rozhodnutí centrálních bank. MSCI Asia ex-Japan +0,51 %, Nikkei 225 +0,56 %, KOSPI +1,49 % a Hang Seng +1,07 %. Reuters uvádí NQ futures +0,77 % a Euro Stoxx 50 futures +0,76 % v čase publikace; nejde o cash NDX ani o aktuální kotaci. NVIDIA předchozí noc ztratila 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. RBA ponechala sazbu 4,85 %. Tržní očekávání zvýšení sazby Fedu o 25 bb ve středu zůstává očekáváním, nikoli rozhodnutím. Zdroj: Reuters, 8. 12. 2026; článek neuvádí přesný čas publikace.",
   "news": [
     {
       "eventKey": "tesla-spacex-merger-talks-terminated-20261207",
@@ -2404,11 +2404,11 @@
       "url": "https://www.federalreserve.gov/Releases/G19/Current/default.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T06:03:05Z",
+  "reportAtUtc": "2026-12-08T06:57:37Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 8. 12. popsal mírné zotavení asijských akcií po dvoudenním poklesu, ale důvěra v AI sektor zůstává křehká a investoři sledují sérii rozhodnutí centrálních bank. MSCI Asia-Pacific mimo Japonsko přidal 0,4 %, Nikkei 225 0,2 % a Kospi 0,8 %. Wall Street předtím oslabila po ukončení jednání Tesla–SpaceX; NVIDIA klesla o 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. Reuters uvádí, že část členů správní rady NVIDIA nechce uspěchat podání 10-Q do středeční lhůty; zprávu Semaforu Reuters nezávisle neověřil a NVIDIA bezprostředně nereagovala. Fed zahájil dvoudenní zasedání; očekávání zvýšení sazeb o 25 bb je tržní očekávání, nikoli přijaté rozhodnutí. Reuters v době článku uváděl NQ futures +0,54 %; nejde o cash NDX ani o aktuální kotaci.",
-      "en": "Reuters on 8 December reported a modest recovery in Asian equities after a two-day decline, but confidence in the AI sector remained fragile as investors focused on a series of central-bank decisions. MSCI Asia-Pacific excluding Japan rose 0.4%, the Nikkei 225 gained 0.2% and the Kospi advanced 0.8%. Wall Street had fallen after the termination of Tesla–SpaceX merger talks; NVIDIA declined 5.7% after delaying its 10-Q and disclosing material weaknesses in internal controls. Reuters reported that some NVIDIA board members did not want to rush the 10-Q filing by Wednesday's deadline; Reuters could not independently verify the Semafor report and NVIDIA did not immediately comment. The Fed began a two-day meeting; an expected 25-basis-point rate increase is a market expectation, not an adopted decision. Reuters quoted NQ futures up 0.54% at the time of its article; this is neither cash NDX nor a current quote."
+      "cs": "Reuters 8. 12. v ranním přehledu popsal růst asijských akcií při přetrvávající nejistotě kolem monetizace AI a před sérií rozhodnutí centrálních bank. MSCI Asia ex-Japan +0,51 %, Nikkei 225 +0,56 %, KOSPI +1,49 % a Hang Seng +1,07 %. Reuters uvádí NQ futures +0,77 % a Euro Stoxx 50 futures +0,76 % v čase publikace; nejde o cash NDX ani o aktuální kotaci. NVIDIA předchozí noc ztratila 5,7 % po odkladu 10-Q a zveřejnění významných nedostatků interních kontrol. RBA ponechala sazbu 4,85 %. Tržní očekávání zvýšení sazby Fedu o 25 bb ve středu zůstává očekáváním, nikoli rozhodnutím. Zdroj: Reuters, 8. 12. 2026; článek neuvádí přesný čas publikace.",
+      "en": "Reuters' morning market report on 8 December described gains in Asian equities amid continued uncertainty about AI monetization and ahead of several central-bank decisions. MSCI Asia ex-Japan rose 0.51%, the Nikkei 225 0.56%, the KOSPI 1.49% and the Hang Seng 1.07%. Reuters quoted Nasdaq futures up 0.77% and Euro Stoxx 50 futures up 0.76% at publication; these are neither cash NDX nor current quotes. NVIDIA lost 5.7% the previous night after delaying its 10-Q and disclosing material weaknesses in internal controls. The RBA kept its rate at 4.85%. Market expectations of a 25-basis-point Fed rate increase on Wednesday remain expectations, not a decision. Source: Reuters, 8 December 2026; the article does not state an exact publication time."
     },
     "macro": {
       "cs": "US Treasury CMT | 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 % (stejný den, oficiální Treasury). FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.).",
