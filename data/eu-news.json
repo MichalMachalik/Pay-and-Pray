@@ -5,31 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "thyssenkrupp-negative-free-cash-flow-outlook-20261208",
-      "title": "Thyssenkrupp / Německo | Reuters 8. 12. v 08:28:53 UTC uvedl, že skupina očekává ve fiskálním roce 2026/27 záporný volný peněžní tok před fúzemi a akvizicemi 400–700 mil. EUR, včetně restrukturalizačních nákladů až 400 mil. EUR; v předchozím fiskálním roce činil záporný tok 398 mil. EUR. Výhled upraveného provozního zisku 600 mil. až 1 mld. EUR zaostal za konsenzem analytiků LSEG 1,17 mld. EUR a akcie po zveřejnění klesly o 11 %. Automobiloví zákazníci představují přibližně třetinu ročních tržeb 32,8 mld. EUR; automobilová divize vykázala ve čtvrtém čtvrtletí pokles tržeb o 2 % na 1,74 mld. EUR a zaměstnává přes 26 000 lidí. Firma uvedla, že automobilová divize projde dalšími strukturálními úpravami a přezkumem strategických možností. Výhled odráží náklady restrukturalizace, slabou automobilovou poptávku, čínskou konkurenci a obchodní bariéry; jde o firemní výhled, nikoli potvrzený budoucí výsledek.",
-      "translations": {
-        "title": {
-          "cs": "Thyssenkrupp / Německo | Reuters 8. 12. v 08:28:53 UTC uvedl, že skupina očekává ve fiskálním roce 2026/27 záporný volný peněžní tok před fúzemi a akvizicemi 400–700 mil. EUR, včetně restrukturalizačních nákladů až 400 mil. EUR; v předchozím fiskálním roce činil záporný tok 398 mil. EUR. Výhled upraveného provozního zisku 600 mil. až 1 mld. EUR zaostal za konsenzem analytiků LSEG 1,17 mld. EUR a akcie po zveřejnění klesly o 11 %. Automobiloví zákazníci představují přibližně třetinu ročních tržeb 32,8 mld. EUR; automobilová divize vykázala ve čtvrtém čtvrtletí pokles tržeb o 2 % na 1,74 mld. EUR a zaměstnává přes 26 000 lidí. Firma uvedla, že automobilová divize projde dalšími strukturálními úpravami a přezkumem strategických možností. Výhled odráží náklady restrukturalizace, slabou automobilovou poptávku, čínskou konkurenci a obchodní bariéry; jde o firemní výhled, nikoli potvrzený budoucí výsledek.",
-          "en": "Thyssenkrupp / Germany | Reuters reported at 08:28:53 UTC on 8 December that the group expects negative free cash flow before mergers and acquisitions of EUR 400–700 million in fiscal 2026/27, including up to EUR 400 million in restructuring costs; the negative cash flow in the previous fiscal year was EUR 398 million. Its adjusted operating profit outlook of EUR 600 million to EUR 1 billion fell short of the LSEG analyst consensus of EUR 1.17 billion, and the shares fell 11% after the outlook was released. Automotive customers account for approximately one-third of annual sales of EUR 32.8 billion; the automotive division reported a 2% decline in fourth-quarter sales to EUR 1.74 billion and employs more than 26,000 people. The company said the automotive division will undergo further structural adjustments and a review of strategic options. The outlook reflects restructuring costs, weak automotive demand, Chinese competition and trade barriers; it is company guidance, not a confirmed future result."
-        }
-      },
-      "publishedAtUtc": "2026-12-08T08:28:53Z",
-      "publishedAtPrague": "08. 12. 2026, 09:28",
-      "time": "08. 12. 2026, 09:28",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/thyssenkrupp-flags-automotive-restructuring-sector-crisis-bites-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/thyssenkrupp-flags-automotive-restructuring-sector-crisis-bites-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "importanceScore": 78,
-      "category": "corporate",
-      "euRelevant": true
-    },
-    {
       "eventKey": "eu-commission-19-external-critical-mineral-projects-20261208",
       "publishedAtUtc": "2026-12-08T12:59:00Z",
       "publishedAtPrague": "08. 12. 2026, 13:59",
@@ -81,6 +56,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-09T07:57:11Z"
+  "contentCommittedAtUtc": "2026-12-09T09:03:56Z",
+  "lastAttemptAtUtc": "2026-12-09T09:03:56Z"
 }
