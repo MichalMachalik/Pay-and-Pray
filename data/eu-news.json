@@ -30,31 +30,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-critical-supply-diversification-trade-tool-20261208",
-      "title": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
-      "translations": {
-        "title": {
-          "cs": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
-          "en": "EU / critical supplies | At 07:04:36 UTC on 8 December, Reuters reported that the European Commission will present proposals on 9 December to reduce EU dependence on critical supplies, particularly from China. A diversification tool would encourage companies sourcing at least 40% of certain supplies from one country to find at least two alternatives; the EU could support supplier changes, joint purchasing and recycling. The Commission identified 204 strategic products with high dependence on a single country, with China accounting for more than half of the cases. A second proposal would enable a rapid trade response, including market-access restrictions and tariffs, when a country threatens critical supplies or infrastructure. These are proposals under preparation, not measures already in force; relevant to European semiconductors, batteries, critical raw materials and industrial supply chains."
-        }
-      },
-      "publishedAtUtc": "2026-12-08T07:04:36Z",
-      "publishedAtPrague": "08. 12. 2026, 08:04",
-      "time": "08. 12. 2026, 08:04",
-      "importanceScore": 80,
-      "category": "trade-policy",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "eu-commission-19-external-critical-mineral-projects-20261208",
       "publishedAtUtc": "2026-12-08T12:59:00Z",
       "publishedAtPrague": "08. 12. 2026, 13:59",
@@ -107,5 +82,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-09T06:56:20Z"
+  "lastAttemptAtUtc": "2026-12-09T07:22:00Z"
 }
