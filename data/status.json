@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-09T05:20:33.420568Z",
+  "generatedAtUtc": "2026-12-09T05:58:53.132638Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-09T05:19:31.825944Z",
-      "lastAttemptAtUtc": "2026-12-09T05:19:31.679230Z",
+      "lastSuccessAtUtc": "2026-12-09T05:58:48.921960Z",
+      "lastAttemptAtUtc": "2026-12-09T05:58:48.776522Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-09T05:58:48.933605Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-09T05:19:31.859503Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -48,17 +48,17 @@
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-09T04:58:46Z",
+      "lastSuccessAtUtc": "2026-12-09T05:57:46Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-09T05:18:24Z"
+      "lastAttemptAtUtc": "2026-12-09T05:57:46Z"
     },
     "economy": {
-      "status": "ok",
+      "status": "stale",
       "lastSuccessAtUtc": "2026-12-09T04:16:46Z",
       "details": []
     }

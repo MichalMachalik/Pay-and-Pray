@@ -2,6 +2,34 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 06:57 CET",
+      "summary": "Kontrola 09. 12. 2026 06:57 CET: cash NDX reference ponechána na 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; pro 8. 12. přetrvává rozdíl Nasdaq History 26 586,55 (+0,50 %) vs Yahoo 26 691,38 (+0,90 %), proto nebyla reference změněna. NQ=F 26 448,75, quote 05:09:28 UTC, delayed; stáří 48 min 18 s, mimo limit 5 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Data/status.json z 05:20:33 UTC: hlavní bloky OK kromě TOP10 failed; poslední úspěch TOP10 6. 12. 10:02:10 UTC. Makro poslední úplná kontrola 04:16:46 UTC. EU kontrola partial; checkedAtUtc zachován. Reuters potvrzuje připravované návrhy EU k diverzifikaci kritických dodávek; úplná kontrola EU nebyla dokončena. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Index History",
+          "url": "https://indexes.nasdaq.com/Index/History/NDX"
+        },
+        {
+          "label": "Yahoo Finance – NDX historical data",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters – EU critical supplies",
+          "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/"
+        },
+        {
+          "label": "Federal Reserve – December 2026 calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 06:57 CET: cash NDX reference ponechána na 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; pro 8. 12. přetrvává rozdíl Nasdaq History 26 586,55 (+0,50 %) vs Yahoo 26 691,38 (+0,90 %), proto nebyla reference změněna. NQ=F 26 448,75, quote 05:09:28 UTC, delayed; stáří 48 min 18 s, mimo limit 5 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Data/status.json z 05:20:33 UTC: hlavní bloky OK kromě TOP10 failed; poslední úspěch TOP10 6. 12. 10:02:10 UTC. Makro poslední úplná kontrola 04:16:46 UTC. EU kontrola partial; checkedAtUtc zachován. Reuters potvrzuje připravované návrhy EU k diverzifikaci kritických dodávek; úplná kontrola EU nebyla dokončena. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
+          "en": "Check at 06:57 CET on 9 December 2026: the cash NDX reference remains 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC; the 8 December Nasdaq History value of 26,586.55 (+0.50%) still differs from Yahoo at 26,691.38 (+0.90%), so the reference was not changed. NQ=F was 26,448.75, quoted at 05:09:28 UTC and delayed; age 48 minutes 18 seconds, outside the five-minute limit. RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101); the 77.2/100 oversold score is not RSI. VXN 30.50 is the 8 December daily close. data/status.json generated at 05:20:33 UTC: main blocks OK except TOP10 failed; TOP10 last succeeded on 6 December at 10:02:10 UTC. Last complete macro check at 04:16:46 UTC. EU check partial; checkedAtUtc retained. Reuters confirms proposed EU measures to diversify critical supplies; the EU check was not completed. FOMC decision on 9 December at 20:00 CET, press conference at 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 05:58 CET",
       "summary": "Kontrola 09. 12. 2026 05:58 CET: cash NDX reference zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; Nasdaq History pro 8. 12. uvádí 26 586,55 (+0,50 %), Yahoo 26 691,38 (+0,90 %), rozpor trvá. NQ=F 26 442,00, quote 04:08:24 UTC, delayed; stáří přibližně 50 min 22 s, mimo limit 5 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Šest oficiálních makro údajů beze změny, úplná kontrola 04:16:46 UTC. EU kontrola partial, checkedAtUtc 30. 11. beze změny. data/status.json z 04:19:35 UTC: všechny hlavní bloky OK kromě TOP10 failed; poslední úspěch TOP10 6. 12. 10:02:10 UTC. Reuters 9. 12. informuje o poklesu asijských akcií pod tlakem technologických titulů, obav z AI výdajů a před rozhodnutím Fedu; přesný čas publikace nebyl ověřen. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
       "sourceLinks": [
