@@ -5,31 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "eu-critical-supply-diversification-trade-tool-20261208",
-      "title": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
-      "translations": {
-        "title": {
-          "cs": "EU / kritické dodávky | Reuters 8. 12. v 07:04:36 UTC uvedl, že Evropská komise 9. 12. představí návrhy na snížení závislosti EU na kritických dodávkách, zejména z Číny. Diverzifikační nástroj má motivovat firmy závislé alespoň ze 40 % na jednom dodavatelském státu k nalezení nejméně dvou alternativ; EU může podpořit změnu dodavatelů, společné nákupy a recyklaci. Komise identifikovala 204 strategických produktů s vysokou závislostí na jediném státu, ve více než polovině případů jde o Čínu. Druhý návrh má umožnit rychlou obchodní reakci včetně omezení přístupu na trh a cel, pokud stát ohrožuje kritické dodávky či infrastrukturu. Jde o připravované návrhy, nikoli platná opatření; relevantní pro evropské polovodiče, baterie, kritické suroviny a průmyslové dodavatelské řetězce.",
-          "en": "EU / critical supplies | At 07:04:36 UTC on 8 December, Reuters reported that the European Commission will present proposals on 9 December to reduce EU dependence on critical supplies, particularly from China. A diversification tool would encourage companies sourcing at least 40% of certain supplies from one country to find at least two alternatives; the EU could support supplier changes, joint purchasing and recycling. The Commission identified 204 strategic products with high dependence on a single country, with China accounting for more than half of the cases. A second proposal would enable a rapid trade response, including market-access restrictions and tariffs, when a country threatens critical supplies or infrastructure. These are proposals under preparation, not measures already in force; relevant to European semiconductors, batteries, critical raw materials and industrial supply chains."
-        }
-      },
-      "publishedAtUtc": "2026-12-08T07:04:36Z",
-      "publishedAtPrague": "08. 12. 2026, 08:04",
-      "time": "08. 12. 2026, 08:04",
-      "importanceScore": 80,
-      "category": "trade-policy",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "thyssenkrupp-negative-free-cash-flow-outlook-20261208",
       "title": "Thyssenkrupp / Německo | Reuters 8. 12. v 08:28:53 UTC uvedl, že skupina očekává ve fiskálním roce 2026/27 záporný volný peněžní tok před fúzemi a akvizicemi 400–700 mil. EUR, včetně restrukturalizačních nákladů až 400 mil. EUR; v předchozím fiskálním roce činil záporný tok 398 mil. EUR. Výhled upraveného provozního zisku 600 mil. až 1 mld. EUR zaostal za konsenzem analytiků LSEG 1,17 mld. EUR a akcie po zveřejnění klesly o 11 %. Automobiloví zákazníci představují přibližně třetinu ročních tržeb 32,8 mld. EUR; automobilová divize vykázala ve čtvrtém čtvrtletí pokles tržeb o 2 % na 1,74 mld. EUR a zaměstnává přes 26 000 lidí. Firma uvedla, že automobilová divize projde dalšími strukturálními úpravami a přezkumem strategických možností. Výhled odráží náklady restrukturalizace, slabou automobilovou poptávku, čínskou konkurenci a obchodní bariéry; jde o firemní výhled, nikoli potvrzený budoucí výsledek.",
       "translations": {
@@ -107,5 +82,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-09T06:56:20Z"
+  "lastAttemptAtUtc": "2026-12-09T07:22:00Z"
 }
