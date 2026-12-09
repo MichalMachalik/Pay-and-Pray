@@ -2,6 +2,34 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 08:57 CET",
+      "summary": "Kontrola 09. 12. 2026 08:57 CET: cash NDX zachován na posledním nesporném close 26 454,18 b. (−1,64 %) ze 7. 12.; hodnoty za 8. 12. se rozcházejí mezi Nasdaq 26 586,55 (+0,50 %), Yahoo 26 691,38 (+0,90 %) a Nasdaq Overview 26 669,99. NQ=F 26 501,25, quote 07:14:50 UTC, delayed; stáří 42 min 21 s, limit 5 min nesplněn. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Data/status.json z 07:26:10 UTC: futures fetch a ostatní bloky kromě TOP10 OK; markets 32 min 10 s staré, TOP10 failed od 6. 12. 10:02:10 UTC. Makro všech šest oficiálních údajů ověřeno 07:57:11 UTC, hodnoty beze změny. EU kontrola partial, checkedAtUtc zachován; Reuters popsal slabost asijských technologií před Fedem, avšak původní čas článku nebyl jednoznačně ověřen a zpráva nebyla zařazena do časově ověřeného poolu. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Index History, 8 Dec 2026",
+          "url": "https://indexes.nasdaq.com/Index/History/NDX"
+        },
+        {
+          "label": "Yahoo Finance – NDX historical data, 8 Dec 2026",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters – Asian shares, technology and Fed",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+        },
+        {
+          "label": "Federal Reserve – October 2026 FOMC minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 08:57 CET: cash NDX zachován na posledním nesporném close 26 454,18 b. (−1,64 %) ze 7. 12.; hodnoty za 8. 12. se rozcházejí mezi Nasdaq 26 586,55 (+0,50 %), Yahoo 26 691,38 (+0,90 %) a Nasdaq Overview 26 669,99. NQ=F 26 501,25, quote 07:14:50 UTC, delayed; stáří 42 min 21 s, limit 5 min nesplněn. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Data/status.json z 07:26:10 UTC: futures fetch a ostatní bloky kromě TOP10 OK; markets 32 min 10 s staré, TOP10 failed od 6. 12. 10:02:10 UTC. Makro všech šest oficiálních údajů ověřeno 07:57:11 UTC, hodnoty beze změny. EU kontrola partial, checkedAtUtc zachován; Reuters popsal slabost asijských technologií před Fedem, avšak původní čas článku nebyl jednoznačně ověřen a zpráva nebyla zařazena do časově ověřeného poolu. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
+          "en": "Check at 08:57 CET on 9 December 2026: cash NDX remains at the last undisputed close of 26,454.18 points (−1.64%) from 7 December; the 8 December values disagree across Nasdaq at 26,586.55 (+0.50%), Yahoo at 26,691.38 (+0.90%) and Nasdaq Overview at 26,669.99. NQ=F was 26,501.25, quoted at 07:14:50 UTC and delayed; age 42 minutes 21 seconds, outside the five-minute limit. RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101); the 77.2/100 oversold score is not RSI. VXN 30.50 is the 8 December daily close. data/status.json from 07:26:10 UTC shows the futures fetch and all blocks except TOP10 OK; markets data was 32 minutes 10 seconds old, while TOP10 has failed since 6 December at 10:02:10 UTC. All six official macro figures were checked at 07:57:11 UTC and remain unchanged. The EU check is partial and checkedAtUtc was retained; Reuters reported weakness in Asian technology shares ahead of the Fed, but the article's original publication time was not unambiguously verified and it was not added to the time-verified pool. FOMC decision on 9 December at 20:00 CET, press conference at 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 08:22 CET",
       "summary": "Kontrola 09. 12. 2026 08:22 CET: cash NDX zůstává na posledním nesporném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; hodnoty za 8. 12. se stále rozcházejí mezi Nasdaq 26 586,55 (+0,50 %) a Yahoo 26 691,38 (+0,90 %). NQ=F 26 407,50, quote 06:47:35 UTC, delayed; při kontrole starý 34 min 25 s. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Treasury CMT k 8. 12.: 2Y 4,83 %, 10Y 5,01 %, 30Y 5,38 %. Data/status.json z 06:58:11 UTC uvádí futures fetch OK, ale zdrojová kotace je opožděná; markets překročily limit 55 min a TOP10 zůstává failed od 6. 12. Makro šest oficiálních údajů ověřeno 06:23:41 UTC. EU kontrola partial, checkedAtUtc zachován; Reuters 9. 12. popsal slabost asijských technologických akcií před FOMC, ale bez ověřeného původního času nebyla zpráva zařazena do časově ověřeného poolu. Rozhodnutí FOMC je v kalendáři Fedu na 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
       "sourceLinks": [
