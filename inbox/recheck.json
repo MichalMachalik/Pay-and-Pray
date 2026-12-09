@@ -1,8 +1,10 @@
 {
-  "requestedAtUtc": "2026-12-08T23:21:05Z",
+  "requestedAtUtc": "2026-12-09T00:16:41Z",
   "blocks": [
     "futures",
     "top10",
-    "markets"
+    "markets",
+    "report",
+    "risk-model"
   ]
 }
