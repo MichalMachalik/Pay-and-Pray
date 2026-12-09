@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-09T16:08:19.025299Z",
+  "generatedAtUtc": "2026-12-09T16:22:58.718467Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-09T16:06:57.644831Z",
-      "lastAttemptAtUtc": "2026-12-09T16:06:57.303819Z",
+      "lastSuccessAtUtc": "2026-12-09T16:22:55.477112Z",
+      "lastAttemptAtUtc": "2026-12-09T16:22:55.344422Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-09T16:22:55.489291Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-09T16:06:57.655310Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
