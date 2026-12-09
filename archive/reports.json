@@ -2,6 +2,38 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 03:59 CET",
+      "summary": "Kontrola 09. 12. 2026 03:59 CET: cash NDX referenční close ponechán na 26 454,18 b. ze 7. 12. v 22:15:59 UTC, protože Nasdaq pro 8. 12. zobrazuje 26 586,55 (+0,50 %) a Yahoo Finance 26 691,38 (+0,90 %); rozdíl 104,83 b. a nejednotná snapshotová data neumožňují bezpečnou změnu reference. NQ=F 26 617,50 (−0,36 %), quote 02:11:20 UTC, delayed; stáří 47 min 48 s, mimo limit 5 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. Risk-model VXN 30,50 pro 8. 12.; Cboe delayed quote 30,52. Makro hodnoty beze změny, jejich poslední úplná kontrola 02:18:15 UTC. EU kontrola partial, checkedAtUtc 30. 11. beze změny. data/status.json naposledy vygenerován 02:22:38 UTC: TOP10 failed, poslední úspěch 6. 12. 10:02:10 UTC; ostatní hlavní bloky OK při poslední kontrole. Nejnovější GitHub Pages deployment run 48212583879 skončil success v 02:23:10 UTC; aktuální hodina však zatím nemá nový publisher snapshot. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Index History",
+          "url": "https://indexes.nasdaq.com/Index/History/NDX"
+        },
+        {
+          "label": "Yahoo Finance – NDX historical close",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Cboe – VXN quotes",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Reuters – Asian markets and Fed outlook, 9 Dec",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+        },
+        {
+          "label": "Euronext / Reuters – EU critical minerals projects",
+          "url": "https://live.euronext.com/en/financial-news/eu-earmarks-19-strategic-critical-mineral-projects-outside-bloc"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 03:59 CET: cash NDX referenční close ponechán na 26 454,18 b. ze 7. 12. v 22:15:59 UTC, protože Nasdaq pro 8. 12. zobrazuje 26 586,55 (+0,50 %) a Yahoo Finance 26 691,38 (+0,90 %); rozdíl 104,83 b. a nejednotná snapshotová data neumožňují bezpečnou změnu reference. NQ=F 26 617,50 (−0,36 %), quote 02:11:20 UTC, delayed; stáří 47 min 48 s, mimo limit 5 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. Risk-model VXN 30,50 pro 8. 12.; Cboe delayed quote 30,52. Makro hodnoty beze změny, jejich poslední úplná kontrola 02:18:15 UTC. EU kontrola partial, checkedAtUtc 30. 11. beze změny. data/status.json naposledy vygenerován 02:22:38 UTC: TOP10 failed, poslední úspěch 6. 12. 10:02:10 UTC; ostatní hlavní bloky OK při poslední kontrole. Nejnovější GitHub Pages deployment run 48212583879 skončil success v 02:23:10 UTC; aktuální hodina však zatím nemá nový publisher snapshot. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
+          "en": "Check at 09. 12. 2026 03:59 CET: the cash NDX reference close remains 26,454.18 points from 7 December at 22:15:59 UTC because Nasdaq displays 26,586.55 (+0.50%) for 8 December while Yahoo Finance reports 26,691.38 (+0.90%); the 104.83-point discrepancy and inconsistent snapshots do not support safely changing the reference. NQ=F was 26,617.50 (−0.36%), quoted at 02:11:20 UTC and delayed; age 47 minutes 48 seconds, outside the five-minute limit. RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101); the 77.2/100 oversold score is not RSI. Risk-model VXN 30.50 for 8 December; Cboe delayed quote 30.52. Macro values unchanged, with the last complete check at 02:18:15 UTC. EU check partial; checkedAtUtc remains 30 November. data/status.json was last generated at 02:22:38 UTC: TOP10 failed, last success 6 December at 10:02:10 UTC; other main blocks were OK at their last check. The latest GitHub Pages deployment run 48212583879 completed successfully at 02:23:10 UTC; no newer publisher snapshot is yet available for this hour. FOMC decision: 9 December at 20:00 CET, press conference at 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 02:59 CET",
       "summary": "Kontrola 09. 12. 2026 02:59 CET: cash NDX ponechán na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq Index Overview a Yahoo zobrazují pro 8. 12. 26 691,38 b., avšak Nasdaq uvádí současně Previous Close 26 691,38 a 0,00 %, zatímco Yahoo obsahuje i snapshot 26 646,23; bez jednoznačné přesné časové kotace referenční pole NDX neměním. NQ=F 26 564,75 (−0,55 %), quote 9. 12. 01:32:55 UTC, delayed; při kontrole starý 26 min 55 s, mimo limit 5 min. Denní indikátory k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 32,44 (+6,96 %) zůstává denním close k 7. 12. Šest oficiálních makro údajů (FED, ECB, ČNB a GDP USA, EU, ČR) znovu ověřeno; hodnoty beze změny. EU kontrola zůstává partial, protože nové nalezené zprávy nemají ověřený původní čas publikace; checkedAtUtc zůstává 30. 11. Data/status.json z 01:43:01 UTC: futures, markets, futures-ath, oversold, breadth a risk-model OK; TOP10 failed, poslední úspěch 6. 12. 10:02:10 UTC. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
       "sourceLinks": [
