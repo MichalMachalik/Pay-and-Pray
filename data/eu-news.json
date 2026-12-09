@@ -5,6 +5,31 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "reuters-european-shares-tui-fed-focus-20261209",
+      "publishedAtUtc": "2026-12-09T08:27:00Z",
+      "publishedAtPrague": "09. 12. 2026, 09:27",
+      "time": "09. 12. 2026, 09:27",
+      "source": "Reuters (syndikováno Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-defence-banks-fed-focus-5075601",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-defence-banks-fed-focus-5075601"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropa / akcie a sazby | Reuters 9. 12. v 03:27 ET (08:27 UTC) uvedl, že STOXX 600 vzrostl do 08:17 GMT o 0,38 % na 655,68 bodu před rozhodnutím Fedu. TUI posílila o 13,4 % po zveřejnění celoročního provozního zisku mírně nad očekáváním a výhledu dalšího růstu zisku v roce 2027. Evropské technologie klesly o 0,5 % kvůli obavám kolem NVIDIE před opožděným kvartálním výkazem; ASML a BE Semiconductor ztratily 2,8 %, respektive 3 %. Obranné akcie přidaly 1,1 % a banky 0,7 %. Reuters uvádí, že trh očekává zvýšení sazeb Fedu o 25 bazických bodů a ECB o čtvrt bodu v následujícím týdnu; jde o tržní očekávání, nikoli oznámené rozhodnutí.",
+      "importanceScore": 73,
+      "category": "equities-macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropa / akcie a sazby | Reuters 9. 12. v 03:27 ET (08:27 UTC) uvedl, že STOXX 600 vzrostl do 08:17 GMT o 0,38 % na 655,68 bodu před rozhodnutím Fedu. TUI posílila o 13,4 % po zveřejnění celoročního provozního zisku mírně nad očekáváním a výhledu dalšího růstu zisku v roce 2027. Evropské technologie klesly o 0,5 % kvůli obavám kolem NVIDIE před opožděným kvartálním výkazem; ASML a BE Semiconductor ztratily 2,8 %, respektive 3 %. Obranné akcie přidaly 1,1 % a banky 0,7 %. Reuters uvádí, že trh očekává zvýšení sazeb Fedu o 25 bazických bodů a ECB o čtvrt bodu v následujícím týdnu; jde o tržní očekávání, nikoli oznámené rozhodnutí.",
+          "en": "Europe / equities and rates | Reuters reported at 03:27 ET (08:27 UTC) on 9 December that the STOXX 600 had risen 0.38% to 655.68 by 08:17 GMT ahead of the Fed decision. TUI gained 13.4% after reporting full-year underlying operating earnings slightly above expectations and forecasting further profit growth in 2027. European technology shares fell 0.5% amid concerns about NVIDIA ahead of its delayed quarterly filing; ASML and BE Semiconductor lost 2.8% and 3%, respectively. Defence shares gained 1.1% and banks 0.7%. Reuters said markets expected a 25-basis-point Fed rate increase and a quarter-point ECB increase the following week; these were market expectations, not announced decisions."
+        }
+      }
+    },
+    {
       "eventKey": "eu-commission-19-external-critical-mineral-projects-20261208",
       "publishedAtUtc": "2026-12-08T12:59:00Z",
       "publishedAtPrague": "08. 12. 2026, 13:59",
@@ -32,5 +57,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-09T09:03:56Z",
-  "lastAttemptAtUtc": "2026-12-09T11:23:34Z"
+  "lastAttemptAtUtc": "2026-12-09T11:56:37Z"
 }
