@@ -78,9 +78,34 @@
           "en": "TotalEnergies / Germany | Reuters published a report on Euronext on 8 December at 06:55 CET saying CEO Patrick Pouyanné is considering freezing three German offshore wind licences and taking legal action against the German state over planned rule changes. TotalEnergies says it has spent EUR 800 million on the North Sea and Baltic Sea licences; it wants either to be allowed to compete in auctions for state-backed contracts or to return the licences without penalties. Pouyanné also cited delays in grid connections. This is a conditional threat, not an announced suspension of the projects. Relevant to European energy regulation and capital expenditure."
         }
       }
+    },
+    {
+      "eventKey": "eu-commission-19-external-critical-mineral-projects-20261208",
+      "publishedAtUtc": "2026-12-08T12:59:00Z",
+      "publishedAtPrague": "08. 12. 2026, 13:59",
+      "time": "08. 12. 2026, 13:59",
+      "source": "Reuters (syndikováno Euronext)",
+      "url": "https://live.euronext.com/en/financial-news/eu-earmarks-19-strategic-critical-mineral-projects-outside-bloc",
+      "sourceLinks": [
+        {
+          "label": "Euronext / Reuters",
+          "url": "https://live.euronext.com/en/financial-news/eu-earmarks-19-strategic-critical-mineral-projects-outside-bloc"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / kritické suroviny | Evropská komise 8. 12. označila 19 strategických projektů kritických surovin mimo EU, které doplňují 46 projektů vybraných uvnitř Unie v říjnu. Projekty v devíti zemích mohou získat finanční podporu EU a pomoc při hledání odběratelů; osm projektů je v Kanadě. Mezi vybrané patří E3 Lithium, Focus Graphite, soukromá Rare Earths Norway, Los Azules v Argentině, Nolans v Austrálii a projekt manganu MMC v Jižní Africe. Opatření má diverzifikovat dodávky lithia, grafitu, vzácných zemin a dalších materiálů využívaných v bateriích, obraně, letectví, automobilovém průmyslu a obnovitelné energetice; oznámení výběru samo o sobě neznamená, že projekty již získaly financování nebo uzavřely odběratelské smlouvy.",
+      "importanceScore": 69,
+      "category": "critical-raw-materials",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / kritické suroviny | Evropská komise 8. 12. označila 19 strategických projektů kritických surovin mimo EU, které doplňují 46 projektů vybraných uvnitř Unie v říjnu. Projekty v devíti zemích mohou získat finanční podporu EU a pomoc při hledání odběratelů; osm projektů je v Kanadě. Mezi vybrané patří E3 Lithium, Focus Graphite, soukromá Rare Earths Norway, Los Azules v Argentině, Nolans v Austrálii a projekt manganu MMC v Jižní Africe. Opatření má diverzifikovat dodávky lithia, grafitu, vzácných zemin a dalších materiálů využívaných v bateriích, obraně, letectví, automobilovém průmyslu a obnovitelné energetice; oznámení výběru samo o sobě neznamená, že projekty již získaly financování nebo uzavřely odběratelské smlouvy.",
+          "en": "EU / critical raw materials | On 8 December, the European Commission designated 19 strategic critical raw-material projects outside the EU, supplementing 46 projects selected within the Union in October. Projects in nine countries may receive EU financial support and help identifying customers; eight projects are in Canada. Selected projects include E3 Lithium, Focus Graphite, privately held Rare Earths Norway, Los Azules in Argentina, Nolans in Australia and the MMC manganese project in South Africa. The measure is intended to diversify supplies of lithium, graphite, rare earths and other materials used in batteries, defence, aerospace, automotive manufacturing and renewable energy; designation alone does not mean that projects have already received funding or signed customer contracts."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-06T18:58:17Z",
-  "lastAttemptAtUtc": "2026-12-09T02:18:15Z"
+  "lastAttemptAtUtc": "2026-12-09T02:59:08Z"
 }
