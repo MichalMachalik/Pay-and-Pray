@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 15:02 CET",
+      "summary": "Kontrola 09. 12. 2026 15:02 CET: zachován poslední nesporný cash NDX close 26 454,18 b. z 7. 12.; rozporné hodnoty pro 8. 12. nepřebrány. NQ=F 26 594,00 (−0,45 %) z 13:31:38 UTC je delayed a 30 min 38 s starý. RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 13:42:09 UTC: TOP10 FAILED, ostatní sledované bloky OK. Reuters popisuje slabší futures a tlak na polovodiče před Fedem, ale přesný čas publikace nebyl ověřen, proto bez zařazení do NDX poolu. EU kontrola zůstává partial; FOMC 20:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX Overview",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Wall Street futures and Fed",
+          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+        },
+        {
+          "label": "Federal Reserve – calendar",
+          "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 15:02 CET: zachován poslední nesporný cash NDX close 26 454,18 b. z 7. 12.; rozporné hodnoty pro 8. 12. nepřebrány. NQ=F 26 594,00 (−0,45 %) z 13:31:38 UTC je delayed a 30 min 38 s starý. RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 13:42:09 UTC: TOP10 FAILED, ostatní sledované bloky OK. Reuters popisuje slabší futures a tlak na polovodiče před Fedem, ale přesný čas publikace nebyl ověřen, proto bez zařazení do NDX poolu. EU kontrola zůstává partial; FOMC 20:00 CET.",
+          "en": "Check at 15:02 CET on 9 December 2026: retained the last undisputed cash NDX close of 26,454.18 points from 7 December; conflicting 8 December values were not adopted. NQ=F 26,594.00 (−0.45%) quoted at 13:31:38 UTC is delayed and 30 minutes 38 seconds old. RSI14 44.38, MA50 distance −6.50%, MA50 five-session slope −1.21%, MA50 breadth 48.5% (49/101), oversold score 77.2/100; VXN 30.50 is the 8 December close. Status snapshot at 13:42:09 UTC: TOP10 FAILED, other monitored blocks OK. Reuters described weaker futures and pressure on semiconductor shares ahead of the Fed, but the exact publication time was not verified, so the item was not added to the NDX pool. EU check remains partial; FOMC at 20:00 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 14:03 CET",
       "summary": "Kontrola 09. 12. 2026 14:03 CET: cash NDX ponechán na posledním nesporném close 26 454,18 b. ze 7. 12. 22:15:59 UTC kvůli rozporným oficiálním hodnotám Nasdaq pro 8. 12. NQ=F 26 456,25 (−0,96 %) z 12:15:26 UTC je delayed a při reportu 48 min 29 s starý. Denní RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status bloky k 12:26:36 UTC: futures, markets, futures-ath, oversold, breadth a risk-model OK; TOP10 failed kvůli nenalezené tabulce CompaniesMarketCap. Makro ponecháno na posledních ověřených hodnotách; nová úplná kontrola 6/6 nebyla provedena. EU kontrola partial; checkedAtUtc 30. 11. beze změny. Reuters 9. 12. uvádí STOXX 600 +0,42 % na 655,97 bodu v 09:41 GMT, TUI +9 %, Melrose +23,4 % po nabídce převzetí za £8,79 mld. a evropské technologie −0,2 %; přesný původní čas publikace článku není uveden, proto novou položku nepřidávám do časově ověřeného EU poolu. FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
       "sourceLinks": [
