@@ -1,6 +1,7 @@
 {
   "requestedAtUtc": "2026-12-09T11:23:34Z",
   "blocks": [
+    "futures",
     "top10",
     "markets",
     "futures-ath",
