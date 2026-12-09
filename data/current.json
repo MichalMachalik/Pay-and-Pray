@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "09. 12. 2026 01:58 CET",
-  "marketStatus": "Cash NDX: bez nové přesně časované kotace; poslední ověřená reference 26 454,18 b. (7. 12. 22:15:59 UTC). Nasdaq 26 669,99 a Yahoo 26 691,38 pro 8. 12. se rozcházejí o 21,39 b. NQ=F 26 576,50 (−0,51 %) z 00:10:07 UTC je delayed a při reportu starý 48 min 51 s.",
+  "updatedAtPrague": "09. 12. 2026 02:59 CET",
+  "marketStatus": "Cash NDX: poslední přesně časově ověřená reference 26 454,18 b. (7. 12. 22:15:59 UTC). Pro 8. 12. Nasdaq a Yahoo zobrazují 26 691,38 b., avšak Nasdaq má rozporné Previous Close/0,00 % a Yahoo také odlišný snapshot 26 646,23; bez přesného ověřeného času referenční pole NDX neměním. NQ=F 26 564,75 (−0,55 %), quote 01:32:55 UTC, delayed; při reportu stáří 26 min 55 s.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 8. 12.: cash NDX RSI14 44,38; cena 6,50 % pod MA50 a MA50 za 5 seancí klesla o 1,21 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 77,2/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný denní close k 7. 12.; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq Index Overview nyní uvádí data as of 8. 12. a hodnotu 26 669,99 (+0,82 %), ale bez přesného času; Yahoo historická stránka ukazuje denní close 26 691,38 (+0,90 %), tedy rozdíl 21,39 b. mezi poskytovateli. Novou přesně časovanou cash kotaci proto nepotvrzuji a původní referenci nepřepisuji. NQ=F 26 576,50 (−0,51 %), quote 9. 12. 00:10:07 UTC, delayed; při reportu starý 48 min 51 s, mimo limit 5 min. Denní technické bloky k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101). Oversold score 77,2/100 není RSI. VXN 32,44 (+6,96 %) je poslední denní close k 7. 12., nikoli intradenní hodnota.",
+  "driver": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Pro 8. 12. Nasdaq Index Overview nyní zobrazuje 26 691,38 b. a historická data Yahoo rovněž 26 691,38 b.; stránka Nasdaq však současně zobrazuje Previous Close 26 691,38 a 0,00 % a neuvádí přesný čas kotace. Yahoo historická stránka obsahuje také odlišný snapshot 26 646,23; novou časovanou referenci proto nepotvrzuji a původní pole NDX nepřepisuji. NQ=F 26 564,75 (−0,55 %), quote 9. 12. 01:32:55 UTC, delayed; při reportu starý 26 min 55 s, mimo limit 5 min. Denní technické bloky k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101). Oversold score 77,2/100 není RSI. VXN 32,44 (+6,96 %) je poslední denní close k 7. 12., nikoli intradenní hodnota.",
   "news": [
     {
       "eventKey": "reuters-us-futures-ai-selloff-fed-20261208",
@@ -110,7 +110,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 9. 12. v 00:16:41 UTC.",
+  "macro": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 9. 12. v 01:59:50 UTC.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -2380,15 +2380,15 @@
       "url": "https://www.bls.gov/news.release/prod2.htm"
     }
   ],
-  "reportAtUtc": "2026-12-09T00:58:58Z",
+  "reportAtUtc": "2026-12-09T01:59:50Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq Index Overview nyní uvádí data as of 8. 12. a hodnotu 26 669,99 (+0,82 %), ale bez přesného času; Yahoo historická stránka ukazuje denní close 26 691,38 (+0,90 %), tedy rozdíl 21,39 b. mezi poskytovateli. Novou přesně časovanou cash kotaci proto nepotvrzuji a původní referenci nepřepisuji. NQ=F 26 576,50 (−0,51 %), quote 9. 12. 00:10:07 UTC, delayed; při reportu starý 48 min 51 s, mimo limit 5 min. Denní technické bloky k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101). Oversold score 77,2/100 není RSI. VXN 32,44 (+6,96 %) je poslední denní close k 7. 12., nikoli intradenní hodnota.",
-      "en": "Cash NDX: the last precisely time-verified close remains 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC. Nasdaq Index Overview now reports data as of 8 December at 26,669.99 (+0.82%), but without an exact time; Yahoo's historical page shows a daily close of 26,691.38 (+0.90%), a 21.39-point difference between providers. A new precisely timestamped cash quote is therefore unconfirmed and the prior reference is not overwritten. NQ=F was 26,576.50 (−0.51%), quoted at 00:10:07 UTC on 9 December and delayed; it was 48 minutes 51 seconds old at report time, outside the five-minute limit. Daily technical blocks for 8 December: RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101). The 77.2/100 oversold score is not RSI. VXN 32.44 (+6.96%) is the latest daily close for 7 December, not an intraday value."
+      "cs": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Pro 8. 12. Nasdaq Index Overview nyní zobrazuje 26 691,38 b. a historická data Yahoo rovněž 26 691,38 b.; stránka Nasdaq však současně zobrazuje Previous Close 26 691,38 a 0,00 % a neuvádí přesný čas kotace. Yahoo historická stránka obsahuje také odlišný snapshot 26 646,23; novou časovanou referenci proto nepotvrzuji a původní pole NDX nepřepisuji. NQ=F 26 564,75 (−0,55 %), quote 9. 12. 01:32:55 UTC, delayed; při reportu starý 26 min 55 s, mimo limit 5 min. Denní technické bloky k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101). Oversold score 77,2/100 není RSI. VXN 32,44 (+6,96 %) je poslední denní close k 7. 12., nikoli intradenní hodnota.",
+      "en": "Cash NDX: the last precisely time-verified close remains 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC. For 8 December, Nasdaq Index Overview now displays 26,691.38 points and Yahoo historical data also displays 26,691.38; however, the Nasdaq page simultaneously shows Previous Close of 26,691.38 and 0.00%, and provides no exact quote time. Yahoo's historical page also contains a conflicting snapshot of 26,646.23; therefore, a new timestamped reference is not confirmed and the existing NDX field is not overwritten. NQ=F was 26,564.75 (−0.55%), quoted on 9 December at 01:32:55 UTC and delayed; it was 26 minutes 55 seconds old at report time, outside the five-minute limit. Daily technical blocks for 8 December: RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101). The 77.2/100 oversold score is not RSI. VXN 32.44 (+6.96%) is the latest daily close for 7 December, not an intraday value."
     },
     "macro": {
-      "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 9. 12. v 00:16:41 UTC.",
-      "en": "U.S. Treasury CMT | latest verified observations for 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37%. Fed 3.75–4.00% (effective 29 October); ECB deposit facility 2.50% (16 September); CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December). All six official rate and GDP figures were reverified on 9 December at 00:16:41 UTC."
+      "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 9. 12. v 01:59:50 UTC.",
+      "en": "U.S. Treasury CMT | latest verified observations for 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37%. Fed 3.75–4.00% (effective 29 October); ECB deposit facility 2.50% (16 September); CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December). All six official rate and GDP figures were reverified on 9 December at 01:59:50 UTC."
     }
   }
 }
