@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "09. 12. 2026 01:01 CET",
-  "marketStatus": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq uvádí pro 8. 12. hodnotu 26 669,99 (+0,82 %) bez přesného času; data/oversold.json uvádí 26 691,38, proto nový close nepotvrzuji. NQ=F 26 634,25 (−0,29 %), quote 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min.",
+  "updatedAtPrague": "09. 12. 2026 01:16 CET",
+  "marketStatus": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; novou přesnou cash kotaci se nepodařilo potvrdit. NQ=F: poslední uložená ověřená kotace 26 564,25 (−0,56 %) z 8. 12. v 23:53:48 UTC, delayed; při kontrole 9. 12. v 00:16:41 UTC byla stará 22 min 53 s, mimo limit 5 min.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 8. 12.: cash NDX RSI14 44,38; cena 6,50 % pod MA50 a MA50 za 5 seancí klesla o 1,21 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 77,2/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný denní close k 7. 12.; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Oficiální Nasdaq zobrazuje pro 8. 12. cash NDX snapshot 26 669,99 (+0,82 %), avšak bez přesného času; interní technický blok oversold uvádí 26 691,38, takže hodnoty nejsou sjednocené a pole cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Široké americké indexy 8. 12. uzavřely výše: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal přibližně 4 %, NVIDIA klesla o 0,8 %. Jde o široké indexy a jednotlivé akcie, nikoli náhradu kotace cash NDX. NQ=F 26 634,25 (−0,29 %), quote 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min.",
+  "driver": "Cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; nová přesná cash kotace není potvrzena. Denní blok oversold uvádí pro 8. 12. close 26 691,38, který není slučitelný s dosavadním časovaným close, proto hodnoty neslučuji. NQ=F 26 564,25 (−0,56 %), quote 8. 12. 23:53:48 UTC, delayed; při kontrole starý 22 min 53 s, mimo limit 5 min. Denní technické indikátory k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50 a MA50 za 5 seancí klesla o 1,21 %; MA50 breadth 48,5 % (49/101). Technický oversold score 77,2/100 není RSI. Cboe VXN 32,44 (+6,96 %) je denní close k 7. 12., nikoli VIX.",
   "news": [
     {
       "eventKey": "reuters-us-futures-ai-selloff-fed-20261208",
@@ -110,7 +110,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:57:51 UTC.",
+  "macro": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 9. 12. v 00:16:41 UTC.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -2380,15 +2380,15 @@
       "url": "https://www.bls.gov/news.release/prod2.htm"
     }
   ],
-  "reportAtUtc": "2026-12-09T00:01:24Z",
+  "reportAtUtc": "2026-12-09T00:16:41Z",
   "translations": {
     "driver": {
-      "cs": "Oficiální Nasdaq zobrazuje pro 8. 12. cash NDX snapshot 26 669,99 (+0,82 %), avšak bez přesného času; interní technický blok oversold uvádí 26 691,38, takže hodnoty nejsou sjednocené a pole cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Široké americké indexy 8. 12. uzavřely výše: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal přibližně 4 %, NVIDIA klesla o 0,8 %. Jde o široké indexy a jednotlivé akcie, nikoli náhradu kotace cash NDX. NQ=F 26 634,25 (−0,29 %), quote 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min.",
-      "en": "Nasdaq's official page shows a cash NDX snapshot of 26,669.99 (+0.82%) for 8 December, but without an exact time; the internal oversold technical block reports 26,691.38, so the values are not reconciled and the cash NDX field remains at the last precisely time-verified close of 26,454.18 (−1.64%) from 7 December at 22:15:59 UTC. Broad U.S. indexes closed higher on 8 December: the Nasdaq Composite gained 0.84%, the S&P 500 0.48% and the Dow 0.63%; Microsoft rose about 4%, while NVIDIA fell 0.8%. These are broad-index and individual-stock figures, not a substitute for a cash NDX quote. NQ=F was 26,634.25 (−0.29%), quoted at 23:12:28 UTC and delayed; it was 48 minutes 56 seconds old at this check, outside the five-minute limit."
+      "cs": "Cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; nová přesná cash kotace není potvrzena. Denní blok oversold uvádí pro 8. 12. close 26 691,38, který není slučitelný s dosavadním časovaným close, proto hodnoty neslučuji. NQ=F 26 564,25 (−0,56 %), quote 8. 12. 23:53:48 UTC, delayed; při kontrole starý 22 min 53 s, mimo limit 5 min. Denní technické indikátory k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50 a MA50 za 5 seancí klesla o 1,21 %; MA50 breadth 48,5 % (49/101). Technický oversold score 77,2/100 není RSI. Cboe VXN 32,44 (+6,96 %) je denní close k 7. 12., nikoli VIX.",
+      "en": "Cash NDX remains at the last precisely time-verified close of 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC; no new precisely timed cash quote has been confirmed. The daily oversold block reports a 26,691.38 close for 8 December, which does not reconcile with the prior timestamped close, so the values are not combined. NQ=F was 26,564.25 (−0.56%), quoted at 23:53:48 UTC on 8 December and delayed; at the 00:16:41 UTC check on 9 December it was 22 minutes 53 seconds old, outside the five-minute limit. Daily technical indicators for 8 December: RSI14 44.38; NDX 6.50% below MA50 and the MA50 fell 1.21% over five sessions; MA50 breadth was 48.5% (49/101). The technical oversold score of 77.2/100 is not RSI. Cboe VXN 32.44 (+6.96%) is the 7 December daily close, not VIX."
     },
     "macro": {
-      "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:57:51 UTC.",
-      "en": "U.S. Treasury CMT | latest verified observations for 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37%. Fed 3.75–4.00% (effective 29 October); ECB deposit facility 2.50% (16 September); CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December). All six official rate and GDP figures were reverified on 8 December at 18:57:51 UTC."
+      "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 9. 12. v 00:16:41 UTC.",
+      "en": "U.S. Treasury CMT | latest verified observations for 7 December: 2Y 4.79%, 10Y 5.01%, 30Y 5.37%. Fed 3.75–4.00% (effective 29 October); ECB deposit facility 2.50% (16 September); CNB 2-week repo 4.00% (6 November). Real GDP Q3 2026 y/y: U.S. +2.3%, EU +1.5% (Eurostat, 7 December), Czechia +1.7% (CZSO, 1 December). All six official rate and GDP figures were reverified on 9 December at 00:16:41 UTC."
     }
   }
 }
