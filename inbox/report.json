@@ -158,10 +158,6 @@
         {
           "label": "Yahoo Finance – NQ=F delayed futures quote",
           "url": "https://finance.yahoo.com/quote/NQ=F/"
-        },
-        {
-          "label": "Federal Reserve – December 2026 calendar",
-          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
         }
       ],
       "translations": {
