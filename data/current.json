@@ -18,33 +18,7 @@
     "reason": "Denní indikátory k 8. 12.: cash NDX RSI14 44,38; cena 6,50 % pod MA50 a MA50 za 5 seancí klesla o 1,21 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 77,2/100 není RSI. Risk-model eviduje VXN 30,50 pro 8. 12.; Cboe delayed quote 30,52 v 16:05:01 ET. Jde o VXN, nikoli VIX."
   },
   "driver": "Cash NDX: zachovávám poslední nesporný close 26 454,18 b. ze 7. 12. v 22:15:59 UTC (−1,64 %). Oficiální Nasdaq pro 8. 12. vrací rozporné výsledky: Overview 26 669,99 (+0,82 %), History 26 691,38 (+0,90 %) a jiný načtený History snapshot 26 586,55 (+0,50 %); beta Overview ukazuje 26 608,19 (+0,58 %). Yahoo History uvádí 26 691,38. Nový cash close proto nepřebírám. NQ=F 26 456,25 (−0,96 %), quote 12:15:26 UTC, delayed; při reportu starý 48 min 29 s, limit 5 min nesplněn. Denní technika k 8. 12.: cash NDX RSI14 44,38; cena 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; MA50 breadth 48,5 % (49/101). Oversold score 77,2/100 není RSI. Risk-model VXN 30,50 je daily close k 8. 12.; VXN není VIX. Data/status.json z 12:26:36 UTC: futures, markets, futures-ath, oversold, breadth a risk-model OK; TOP10 FAILED (poslední úspěch 6. 12. 10:02:10 UTC). Makro hodnoty ponechány beze změny; poslední textově doložená úplná kontrola sazeb a HDP je 9. 12. v 09:03:56 UTC. Reuters 9. 12. popisuje pokles amerických futures o 0,98 % pro Nasdaq 100 v 06:45 ET, tlak na NVIDII a další polovodiče před rozhodnutím Fedu; přesný čas původní publikace článku nebyl na stránce uveden, proto událost nezařazuji do časově ověřeného NDX poolu. FOMC dnes 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
-  "news": [
-    {
-      "eventKey": "bls-productivity-revision-q3-2026-20261208",
-      "title": "USA / produktivita | BLS 8. 12. v 08:30 ET (13:30 UTC) zveřejnil revizi za Q3 2026: produktivita mimo zemědělství vzrostla mezičtvrtletně anualizovaně o 4,9 % a meziročně o 2,4 %; jednotkové náklady práce klesly mezičtvrtletně anualizovaně o 2,0 %, ale meziročně vzrostly o 1,8 %. Revize zvýšila kvartální anualizovaný růst produktivity z předběžných 3,6 % na 4,9 % a snížila odpovídající změnu jednotkových nákladů práce z −0,7 % na −2,0 %. Údaj je relevantní pro výhled mezd, marží a měnové politiky; kvartální anualizované hodnoty nejsou meziročními tempy.",
-      "translations": {
-        "title": {
-          "cs": "USA / produktivita | BLS 8. 12. v 08:30 ET (13:30 UTC) zveřejnil revizi za Q3 2026: produktivita mimo zemědělství vzrostla mezičtvrtletně anualizovaně o 4,9 % a meziročně o 2,4 %; jednotkové náklady práce klesly mezičtvrtletně anualizovaně o 2,0 %, ale meziročně vzrostly o 1,8 %. Revize zvýšila kvartální anualizovaný růst produktivity z předběžných 3,6 % na 4,9 % a snížila odpovídající změnu jednotkových nákladů práce z −0,7 % na −2,0 %. Údaj je relevantní pro výhled mezd, marží a měnové politiky; kvartální anualizované hodnoty nejsou meziročními tempy.",
-          "en": "U.S. / productivity | At 08:30 ET (13:30 UTC) on 8 December, the BLS published its Q3 2026 revision: nonfarm business productivity rose 4.9% quarter on quarter at an annualized rate and 2.4% year on year; unit labor costs fell 2.0% quarter on quarter at an annualized rate but rose 1.8% year on year. The revision raised annualized quarterly productivity growth from the preliminary 3.6% to 4.9% and lowered the corresponding change in unit labor costs from −0.7% to −2.0%. The release is relevant to the outlook for wages, margins and monetary policy; annualized quarterly rates are not year-on-year rates."
-        }
-      },
-      "publishedAtUtc": "2026-12-08T13:30:00Z",
-      "publishedAtPrague": "08. 12. 2026, 14:30",
-      "time": "08. 12. 2026, 14:30",
-      "importanceScore": 63,
-      "category": "macro",
-      "source": "U.S. Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
-      "sourceLinks": [
-        {
-          "label": "BLS – Productivity and Costs, Q3 2026 revised",
-          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true
-    }
-  ],
+  "news": [],
   "leaders": [
     {
       "ticker": "TSLA",
