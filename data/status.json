@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-09T13:06:19.188396Z",
+  "generatedAtUtc": "2026-12-09T13:18:47.250768Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-09T13:05:39.639970Z",
-      "lastAttemptAtUtc": "2026-12-09T13:05:39.451129Z",
+      "lastSuccessAtUtc": "2026-12-09T13:18:47.087566Z",
+      "lastAttemptAtUtc": "2026-12-09T13:18:23.056063Z",
       "details": []
     },
     "top10": {
@@ -55,7 +55,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-09T13:03:55Z"
+      "lastAttemptAtUtc": "2026-12-09T13:15:51Z"
     },
     "economy": {
       "status": "ok",
