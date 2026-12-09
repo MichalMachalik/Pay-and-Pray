@@ -1,8 +1,7 @@
 {
-  "requestedAtUtc": "2026-12-09T15:15:40Z",
+  "requestedAtUtc": "2026-12-09T16:21:41Z",
   "blocks": [
     "futures",
-    "top10",
-    "eu-news"
+    "top10"
   ]
 }
