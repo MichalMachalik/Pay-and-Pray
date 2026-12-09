@@ -34,6 +34,39 @@
       }
     },
     {
+      "eventKey": "eu-diversifyeu-supply-resilience-20261209",
+      "publishedAtUtc": "2026-12-09T06:04:00Z",
+      "publishedAtPrague": "09. 12. 2026, 07:04",
+      "time": "09. 12. 2026, 07:04",
+      "source": "Reuters / Euronext; Evropská komise",
+      "url": "https://live.euronext.com/en/financial-news/eu-propose-diversification-trade-strike-back-tools-protect-critical-supplies",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/eu-propose-diversification-trade-strike-back-tools-protect-critical-supplies"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/eu-to-propose-diversification-trade-strikeback-tools-to-protect-critical-supplies-5075433"
+        },
+        {
+          "label": "European Commission",
+          "url": "https://policy.trade.ec.europa.eu/economic-security_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / DiversifyEU | Komise 9. 12. předložila balíček pro diverzifikaci kritických dodávek, rychlejší obchodní obranu a reakci na ekonomický nátlak. Reuters v původní zprávě uvedl 204 strategických produktů s vysokou závislostí na jediném dodavatelském státu; ve více než polovině případů jde o Čínu. Navrhované nástroje zahrnují podporu změny dodavatelů, společné nákupy, recyklaci a rychlejší omezení přístupu na trh. Jde o legislativní návrhy, nikoli již platná omezení; relevance pro evropské průmyslové a technologické dodavatelské řetězce.",
+      "importanceScore": 83,
+      "category": "trade-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / DiversifyEU | Komise 9. 12. předložila balíček pro diverzifikaci kritických dodávek, rychlejší obchodní obranu a reakci na ekonomický nátlak. Reuters v původní zprávě uvedl 204 strategických produktů s vysokou závislostí na jediném dodavatelském státu; ve více než polovině případů jde o Čínu. Navrhované nástroje zahrnují podporu změny dodavatelů, společné nákupy, recyklaci a rychlejší omezení přístupu na trh. Jde o legislativní návrhy, nikoli již platná omezení; relevance pro evropské průmyslové a technologické dodavatelské řetězce.",
+          "en": "EU / DiversifyEU | On 9 December the Commission presented a package for diversifying critical supplies, accelerating trade defence and responding to economic coercion. Reuters initially reported 204 strategic products heavily dependent on a single supplier country; China accounts for more than half of those cases. Proposed tools include support for switching suppliers, joint purchases, recycling and faster restrictions on market access. These are legislative proposals, not restrictions already in force; relevant to European industrial and technology supply chains."
+        }
+      }
+    },
+    {
       "eventKey": "stroeer-i-squared-infravia-takeover-20261209",
       "publishedAtUtc": "2026-12-09T12:42:00Z",
       "publishedAtPrague": "09. 12. 2026, 13:42",
@@ -181,5 +214,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-09T16:06:08Z",
-  "lastAttemptAtUtc": "2026-12-09T23:50:35.215Z"
+  "lastAttemptAtUtc": "2026-12-09T23:51:11Z"
 }
