@@ -28,34 +28,9 @@
           "en": "Europe / equities and rates | Reuters reported at 03:27 ET (08:27 UTC) on 9 December that the STOXX 600 had risen 0.38% to 655.68 by 08:17 GMT ahead of the Fed decision. TUI gained 13.4% after reporting full-year underlying operating earnings slightly above expectations and forecasting further profit growth in 2027. European technology shares fell 0.5% amid concerns about NVIDIA ahead of its delayed quarterly filing; ASML and BE Semiconductor lost 2.8% and 3%, respectively. Defence shares gained 1.1% and banks 0.7%. Reuters said markets expected a 25-basis-point Fed rate increase and a quarter-point ECB increase the following week; these were market expectations, not announced decisions."
         }
       }
-    },
-    {
-      "eventKey": "eu-commission-19-external-critical-mineral-projects-20261208",
-      "publishedAtUtc": "2026-12-08T12:59:00Z",
-      "publishedAtPrague": "08. 12. 2026, 13:59",
-      "time": "08. 12. 2026, 13:59",
-      "source": "Reuters (syndikováno Euronext)",
-      "url": "https://live.euronext.com/en/financial-news/eu-earmarks-19-strategic-critical-mineral-projects-outside-bloc",
-      "sourceLinks": [
-        {
-          "label": "Euronext / Reuters",
-          "url": "https://live.euronext.com/en/financial-news/eu-earmarks-19-strategic-critical-mineral-projects-outside-bloc"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / kritické suroviny | Evropská komise 8. 12. označila 19 strategických projektů kritických surovin mimo EU, které doplňují 46 projektů vybraných uvnitř Unie v říjnu. Projekty v devíti zemích mohou získat finanční podporu EU a pomoc při hledání odběratelů; osm projektů je v Kanadě. Mezi vybrané patří E3 Lithium, Focus Graphite, soukromá Rare Earths Norway, Los Azules v Argentině, Nolans v Austrálii a projekt manganu MMC v Jižní Africe. Opatření má diverzifikovat dodávky lithia, grafitu, vzácných zemin a dalších materiálů využívaných v bateriích, obraně, letectví, automobilovém průmyslu a obnovitelné energetice; oznámení výběru samo o sobě neznamená, že projekty již získaly financování nebo uzavřely odběratelské smlouvy.",
-      "importanceScore": 69,
-      "category": "critical-raw-materials",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / kritické suroviny | Evropská komise 8. 12. označila 19 strategických projektů kritických surovin mimo EU, které doplňují 46 projektů vybraných uvnitř Unie v říjnu. Projekty v devíti zemích mohou získat finanční podporu EU a pomoc při hledání odběratelů; osm projektů je v Kanadě. Mezi vybrané patří E3 Lithium, Focus Graphite, soukromá Rare Earths Norway, Los Azules v Argentině, Nolans v Austrálii a projekt manganu MMC v Jižní Africe. Opatření má diverzifikovat dodávky lithia, grafitu, vzácných zemin a dalších materiálů využívaných v bateriích, obraně, letectví, automobilovém průmyslu a obnovitelné energetice; oznámení výběru samo o sobě neznamená, že projekty již získaly financování nebo uzavřely odběratelské smlouvy.",
-          "en": "EU / critical raw materials | On 8 December, the European Commission designated 19 strategic critical raw-material projects outside the EU, supplementing 46 projects selected within the Union in October. Projects in nine countries may receive EU financial support and help identifying customers; eight projects are in Canada. Selected projects include E3 Lithium, Focus Graphite, privately held Rare Earths Norway, Los Azules in Argentina, Nolans in Australia and the MMC manganese project in South Africa. The measure is intended to diversify supplies of lithium, graphite, rare earths and other materials used in batteries, defence, aerospace, automotive manufacturing and renewable energy; designation alone does not mean that projects have already received funding or signed customer contracts."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-09T09:03:56Z",
-  "lastAttemptAtUtc": "2026-12-09T12:24:09Z"
+  "lastAttemptAtUtc": "2026-12-09T13:03:55Z"
 }
