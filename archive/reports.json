@@ -2,6 +2,38 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 11:57 CET",
+      "summary": "Kontrola 09. 12. 2026 11:57 CET: cash NDX ponechán na posledním nesporném close 26 454,18 b. ze 7. 12.; Nasdaq History uvádí pro 8. 12. 26 586,55 (+0,50 %), Overview 26 669,99 (+0,82 %), proto reference zůstává beze změny. NQ=F 26 434,25 (−1,04 %), quote 10:07:18 UTC, delayed; stáří 50 min 17 s, limit 5 min nesplněn. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Data/status.json z 10:17:56 UTC: futures fetch OK, kotace opožděná; ostatní hlavní datové bloky kromě TOP10 uspěly mezi 10:04:39–10:04:44 UTC; TOP10 FAILED od 6. 12. Makro všech šest údajů naposledy ověřeno 09:03:56 UTC, nikoli znovu v tomto běhu. Reuters uvádí Nasdaq futures −0,8 % před Fedem; STOXX 600 +0,42 % na 655,97 bodu v 09:41 GMT, TUI +9 %, Melrose +23,4 % a evropské technologie −0,2 %; přesné časy publikace článků nebyly ověřeny, proto bez nových ranking položek. FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Index History",
+          "url": "https://indexes.nasdaq.com/Index/History/NDX"
+        },
+        {
+          "label": "Nasdaq – NDX Overview",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Global stocks ahead of Fed",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+        },
+        {
+          "label": "Reuters – European shares",
+          "url": "https://www.reuters.com/markets/europe/european-shares-open-higher-strength-defence-banks-fed-focus-2026-12-09/"
+        },
+        {
+          "label": "Federal Reserve – calendar",
+          "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 11:57 CET: cash NDX ponechán na posledním nesporném close 26 454,18 b. ze 7. 12.; Nasdaq History uvádí pro 8. 12. 26 586,55 (+0,50 %), Overview 26 669,99 (+0,82 %), proto reference zůstává beze změny. NQ=F 26 434,25 (−1,04 %), quote 10:07:18 UTC, delayed; stáří 50 min 17 s, limit 5 min nesplněn. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Data/status.json z 10:17:56 UTC: futures fetch OK, kotace opožděná; ostatní hlavní datové bloky kromě TOP10 uspěly mezi 10:04:39–10:04:44 UTC; TOP10 FAILED od 6. 12. Makro všech šest údajů naposledy ověřeno 09:03:56 UTC, nikoli znovu v tomto běhu. Reuters uvádí Nasdaq futures −0,8 % před Fedem; STOXX 600 +0,42 % na 655,97 bodu v 09:41 GMT, TUI +9 %, Melrose +23,4 % a evropské technologie −0,2 %; přesné časy publikace článků nebyly ověřeny, proto bez nových ranking položek. FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
+          "en": "Check at 11:57 CET on 9 December 2026: cash NDX remains at the last undisputed close of 26,454.18 points from 7 December; Nasdaq History reports 26,586.55 (+0.50%) for 8 December, while Overview reports 26,669.99 (+0.82%), so the reference remains unchanged. NQ=F was 26,434.25 (−1.04%), quoted at 10:07:18 UTC and delayed; age 50 minutes 17 seconds, outside the five-minute limit. RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101); the 77.2/100 oversold score is not RSI. VXN 30.50 is the 8 December daily close. data/status.json generated at 10:17:56 UTC: futures fetch succeeded but the quote is delayed; all other principal data blocks except TOP10 succeeded between 10:04:39 and 10:04:44 UTC; TOP10 has FAILED since 6 December. All six macro figures were last verified at 09:03:56 UTC and were not rechecked in this run. Reuters reports Nasdaq futures −0.8% ahead of the Fed; STOXX 600 +0.42% at 655.97 at 09:41 GMT, TUI +9%, Melrose +23.4% and European technology −0.2%; the articles' exact publication times were not verified, so no new ranking entries are added. FOMC on 9 December at 20:00 CET, press conference at 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 11:03 CET",
       "summary": "Kontrola 09. 12. 2026 11:03 CET: cash NDX zůstává na posledním nesporném close 26 454,18 b. ze 7. 12.; oficiální stránky Nasdaq a Yahoo vykazují pro 8. 12. rozdílné hodnoty, proto reference zůstává beze změny. NQ=F 26 509,00 (−0,76 %), quote 09:06:16 UTC, delayed; stáří 56 min 50 s. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Data/status.json z 09:17:08 UTC: futures fetch OK, ale kotace opožděná; markets a technické bloky překračují limity čerstvosti; TOP10 FAILED od 6. 12. Makro šest oficiálních údajů naposledy ověřeno 09:03:56 UTC, nikoli znovu v tomto běhu. Reuters uvádí STOXX 600 +0,38 %, TUI +13,4 % a evropské technologie −0,5 %; původní čas publikace nebyl ověřen, zpráva není v časově ověřeném poolu. FOMC 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
       "sourceLinks": [
