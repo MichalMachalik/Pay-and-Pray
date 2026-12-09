@@ -9,13 +9,13 @@
     "ndxClose": 25028.98,
     "ndxCloseAsOf": "2026-11-20",
     "ndxAth": 31361.37,
-    "vxnPct": 30.5,
-    "vxnAsOf": "2026-12-08",
+    "vxnPct": 28.87,
+    "vxnAsOf": "2026-12-09",
     "vxnSource": "https://finance.yahoo.com/quote/%5EVXN/",
-    "treasury2yPct": 4.83,
-    "treasury10yPct": 5.01,
-    "treasury30yPct": 5.38,
-    "treasuryAsOf": "2026-12-08",
+    "treasury2yPct": 4.78,
+    "treasury10yPct": 4.92,
+    "treasury30yPct": 5.31,
+    "treasuryAsOf": "2026-12-09",
     "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
     "fedLowerPct": 3.75,
     "fedUpperPct": 4,
@@ -34,13 +34,13 @@
     "citadelNasdaqForwardPE": 19.1,
     "citadelNasdaqForwardPEAsOf": "2026-11-04",
     "citadelSource": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/november-the-setup-improves/?series=global-market-intelligence",
-    "vxnCheckedAtUtc": "2026-12-09T17:03:37.487394Z",
-    "treasuryCheckedAtUtc": "2026-12-09T17:03:37.487394Z",
-    "vxnRetrievedAtUtc": "2026-12-09T17:03:37.487394Z",
-    "treasuryRetrievedAtUtc": "2026-12-08T21:19:44.708145Z",
-    "vxnChangePercent": -5.98,
-    "vxnPreviousClose": 32.44,
-    "vxnPreviousCloseAsOf": "2026-12-07",
+    "vxnCheckedAtUtc": "2026-12-09T23:51:52.198312Z",
+    "treasuryCheckedAtUtc": "2026-12-09T23:51:52.198312Z",
+    "vxnRetrievedAtUtc": "2026-12-09T23:51:52.198312Z",
+    "treasuryRetrievedAtUtc": "2026-12-09T23:51:52.198312Z",
+    "vxnChangePercent": -5.34,
+    "vxnPreviousClose": 30.5,
+    "vxnPreviousCloseAsOf": "2026-12-08",
     "vxnQuoteKind": "daily-close",
     "treasurySourceLinks": [
       {
@@ -160,5 +160,5 @@
     ],
     "stalePolicy": "If VXN update is unavailable or older than 7 calendar days, keep the report's last authored scenario and display a stale-data warning. Never relabel an old VXN figure as current."
   },
-  "checkedAtUtc": "2026-12-09T17:03:37.487394Z"
+  "checkedAtUtc": "2026-12-09T23:51:52.198312Z"
 }

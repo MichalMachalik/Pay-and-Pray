@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "10. 12. 2026 00:49 CET",
+      "summary": "Fed zvýšil sazby o 25 bb na 4,00–4,25 %. Broadcom Q4 tržby 35,44 mld. USD, výhled Q1 38,7 mld. USD; Adobe Q4 tržby 6,87 mld. USD. Cash NDX poslední potvrzený close 8. 12. 26 691,38 b.; 9. 12. close neověřen. EU partial, TOP10 failed, Pages neověřeny.",
+      "sourceLinks": [
+        {
+          "label": "Fed",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters Broadcom",
+          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Fed zvýšil sazby o 25 bb na 4,00–4,25 %. Broadcom Q4 tržby 35,44 mld. USD, výhled Q1 38,7 mld. USD; Adobe Q4 tržby 6,87 mld. USD. Cash NDX poslední potvrzený close 8. 12. 26 691,38 b.; 9. 12. close neověřen. EU partial, TOP10 failed, Pages neověřeny.",
+          "en": "The Fed raised rates by 25 bp to 4.00–4.25%. Broadcom Q4 revenue USD 35.44bn, Q1 guidance USD 38.7bn; Adobe Q4 revenue USD 6.87bn. Latest confirmed cash NDX close on 8 December: 26,691.38 points; 9 December close unverified. EU partial, TOP10 failed, Pages unverified."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 18:03 CET",
       "summary": "Kontrola 09. 12. 2026 18:03 CET: cash NDX 26 824,92 b. (+0,50 %) v 16:26:24 UTC, intradenní. Apollo upozornil na závislost financování AI infrastruktury na Nvidii. Denní RSI14 44,38, MA50 gap −6,50 %, breadth 48,5 %, VXN 30,50 k 8. 12. EU partial; TOP10 FAILED; futures opožděné. FOMC ve 20:00 CET, tisková konference 20:30 CET.",
       "sourceLinks": [

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "id": "ndx-ma50-breadth",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "sourceUpdatedAt": null,
-  "sourceReportedPct": 48.51,
+  "sourceReportedPct": 44.55,
   "eligibleSecurities": 101,
-  "aboveCount": 49,
-  "atOrBelowCount": 52,
-  "abovePct": 48.5,
-  "belowPct": 51.5,
+  "aboveCount": 45,
+  "atOrBelowCount": 56,
+  "abovePct": 44.6,
+  "belowPct": 55.4,
   "countedSecurityClasses": true,
   "source": "StockCurry · Nasdaq100 Timeline, > SMA50",
   "sourceUrl": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent",
@@ -17,6 +17,6 @@
   "feedStatus": "published",
   "constituentsSourceUrl": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
   "constituentsCheckedAtUtc": "2026-12-06T10:02:10.692639Z",
-  "collectedAtUtc": "2026-12-08T22:18:52.481063Z",
-  "checkedAtUtc": "2026-12-09T17:03:34.982467Z"
+  "collectedAtUtc": "2026-12-09T23:51:50.776367Z",
+  "checkedAtUtc": "2026-12-09T23:51:50.776367Z"
 }

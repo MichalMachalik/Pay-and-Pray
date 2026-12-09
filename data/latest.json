@@ -1,24 +1,53 @@
 {
-  "updatedAtPrague": "09. 12. 2026 18:03 CET",
-  "marketStatus": "Cash NDX: běžná americká seance; kotace 26 824,92 b. (+0,50 %) z 16:26:24 UTC, stáří 36 min, nikoli close. NQ=F 26 908,25 (+0,73 %) z 16:12:53 UTC dle datového bloku, delayed, stáří 50 min.",
+  "updatedAtPrague": "10. 12. 2026 00:49 CET",
+  "marketStatus": "Cash NDX: uzavřeno; poslední nezávisle potvrzený denní close 8. 12. 2026, 26 691,38 b. Závěr 9. 12. nelze časově jednoznačně potvrdit; poslední dříve uložená intradenní kotace 26 824,92 b. (+0,50 %) z 9. 12. 16:26:24 UTC není close. NQ=F 26 786,50 (+0,28 %) z 9. 12. 16:53:24 UTC, delayed, aktuální kotace nepotvrzena.",
   "ndx": {
-    "value": 26824.92,
-    "changePercent": 0.5,
+    "value": 26691.38,
+    "changePercent": 0.9,
     "ath": 31361.37,
-    "asOf": "09. 12. 2026 11:26:24 EST / 16:26:24 UTC",
-    "quotedAtUtc": "2026-12-09T16:26:24Z",
-    "source": "Yahoo Finance / Nasdaq GIDS – cash ^NDX",
-    "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/?.tsrc=fin-srch&p=%5ENDX",
-    "isDailyClose": false,
-    "state": "open"
+    "asOf": "08. 12. 2026, denní close (konec řádné seance 21:00 UTC)",
+    "quotedAtUtc": "2026-12-08T21:00:00Z",
+    "source": "FRED / Nasdaq – NASDAQ100 daily close",
+    "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQ100",
+    "isDailyClose": true,
+    "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Denní indikátory k 8. 12.: RSI14 44,38, cash NDX 6,50 % pod MA50, MA50 za pět seancí −1,21 %, MA50 breadth 48,5 % (49/101). Oversold score 77,2/100 je samostatný indikátor. VXN 30,50 (−5,98 %) je denní close 8. 12. Intradenní růst není potvrzením změny střednědobého trendu."
+    "reason": "Poslední uložené RSI14 44,38, MA50 gap −6,50 %, MA50 za 5 seancí −1,21 % a oversold 77,2/100 k 8. 12.; nový RSI neověřen. StockCurry 9. 12. uvádí MA50 breadth 44,55 % (45/101), proti 47,52 % (48/101) k 8. 12.; rozpor s uloženým breadth 48,5 %. FRED VXN 30,50 potvrzen k 8. 12.; nový close nedostupný. Fed zvýšil sazby."
   },
-  "driver": "Cash NDX 26 824,92 b. (+0,50 %) z 16:26:24 UTC, stáří 36 min; intradenní kotace. Nasdaq Overview uvádí 26 768,11 b. (+0,29 %) bez přesného času; předchozí close 26 691,38 b. Reuters během seance 9. 12. popsal růst polovodičů a slabost části megacap titulů před rozhodnutím Fedu. Apollo varuje před závislostí AI infrastruktury na financování Nvidie. Tribunál EU zamítl žalobu Meta ohledně dřívějšího právního základu cílené reklamy; přesný původní čas Reuters není jednoznačný, proto zpráva není v časově ověřeném poolu. Status snapshot 16:23:37 UTC, stáří 39 min. Limit čerstvosti překročily: markets. Futures kotace z 16:12:53 UTC je stará 50 min, limit 5 min nesplněn. TOP10 FAILED od 6. 12.: zdroj CompaniesMarketCap nevrátil tabulku. EU kontrola partial.",
+  "driver": "Fed 9. 12. zvýšil sazby o 25 bb. Broadcom za Q4 FY2026 vykázal tržby 35,44 mld. USD proti 34,89 mld. (+1,6 %), upravené EPS 3,91 USD proti 3,83 (+2,1 %), tržby AI čipů 22,3 mld. USD (+245 % y/y), výhled Q1 38,7 mld. proti 37,14 mld. (+4,2 %), AI čipy 26 mld. USD; autorizoval odkupy až 20 mld. USD do konce 2027 a zvýšil kvartální dividendu na 0,72 USD z 0,65 USD (WSJ). Adobe Q4 tržby 6,87 mld. USD proti 6,83 (+0,6 %), upravené EPS 6,38 USD proti 6,33 (+0,8 %); výhled FY27 tržby 27,9–28,1 mld. proti 29,05 mld. USD, EPS 28,00–28,20 USD. Přesné původní časy výsledkových zpráv se nepodařilo ověřit, proto nejsou v poolu. Cash close 9. 12. nepotvrzen; Nasdaq uvádí 26 852,44 b. bez přesného času, FRED poslední close 8. 12. Status 9. 12. 17:04 UTC je zastaralý; TOP10 failed od 6. 12., futures, FX/komodity, RSI, futures ATH a nový VXN neúplně ověřeny, breadth se liší, EU partial, Pages nedostupné ověření.",
   "news": [
+    {
+      "eventKey": "fomc-december-2026-rate-increase-20261209",
+      "publishedAtUtc": "2026-12-09T19:00:00Z",
+      "publishedAtPrague": "09. 12. 2026, 20:00",
+      "time": "09. 12. 2026, 20:00",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "sourceLinks": [
+        {
+          "label": "FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "label": "Implementation note",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Fed | FOMC 9. 12. jednomyslně (12–0) zvýšil cílové pásmo sazby o 25 bb na 4,00–4,25 %, účinné od 10. 12. Fed uvádí silný hospodářský růst, odolnou domácí poptávku, vysokou inflaci a robustní kapitálové investice; vyšší diskontní sazby představují riziko pro ocenění růstových akcií NDX.",
+      "importanceScore": 98,
+      "category": "monetary-policy",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Fed | FOMC 9. 12. jednomyslně (12–0) zvýšil cílové pásmo sazby o 25 bb na 4,00–4,25 %, účinné od 10. 12. Fed uvádí silný hospodářský růst, odolnou domácí poptávku, vysokou inflaci a robustní kapitálové investice; vyšší diskontní sazby představují riziko pro ocenění růstových akcií NDX.",
+          "en": "Fed | On 9 December the FOMC unanimously (12–0) raised the target range by 25 bp to 4.00–4.25%, effective 10 December. The Fed cited strong economic growth, resilient domestic demand, elevated inflation and robust capital investment; higher discount rates pose a risk to NDX growth-stock valuations."
+        }
+      }
+    },
     {
       "eventKey": "apollo-ai-financing-nvidia-dependency-20261209",
       "publishedAtUtc": "2026-12-09T15:50:00Z",
@@ -47,56 +76,23 @@
           "en": "Apollo / AI financing | On 9 December CEO Marc Rowan warned that the AI infrastructure buildout depends on Nvidia both as a chip supplier and as a source of capital. According to Reuters, the USD 500 billion AI financing platform Nvidia unveiled in August with six partners including Apollo and Blackstone has not yet announced any transaction. Apollo expects most large transactions, including Broadcom and SpaceX, to be recognized next year. NDX relevance: a potential Nvidia financing pullback could reduce capital available to AI chip customers; no financing reduction has been announced."
         }
       }
-    },
-    {
-      "eventKey": "synopsys-fy2026-q4-earnings-20261208",
-      "publishedAtUtc": "2026-12-08T21:05:00Z",
-      "publishedAtPrague": "08. 12. 2026, 22:05",
-      "time": "08. 12. 2026, 22:05",
-      "source": "Synopsys / PRNewswire",
-      "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
-      "sourceLinks": [
-        {
-          "label": "Synopsys / PRNewswire – official results",
-          "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html"
-        },
-        {
-          "label": "SEC – exhibit 99.1",
-          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm"
-        },
-        {
-          "label": "Investing.com – consensus",
-          "url": "https://uk.investing.com/news/earnings/synopsys-earnings-beat-by-030-revenue-topped-estimates-5025734"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Synopsys (SNPS) | Za Q4 FY2026 vykázal výrobce softwaru pro návrh čipů tržby 2,612 mld. USD proti konsenzu 2,560 mld. (+2,0 %) a upravený EPS 4,42 USD proti 4,12 USD (+7,3 %). Tržby za FY2026 dosáhly 9,774 mld. USD a objem nevyřízených objednávek přibližně 14 mld. USD, o více než 3 mld. vyšší proti předchozímu kvartálu. Výhled Q1 FY2027: tržby 2,825–2,875 mld. USD a upravený EPS 5,24–5,30 USD; pro FY2027 tržby 11,10–11,20 mld. USD a upravený EPS 19,04–19,12 USD. Konsenzus podle Investing.com: Q1 tržby 2,64 mld. USD a EPS 4,47 USD, celý FY2027 tržby 10,96 mld. USD a EPS 18,80 USD. Relevance pro NDX: poptávka po nástrojích pro vývoj polovodičů a AI čipů.",
-      "importanceScore": 86,
-      "category": "earnings-semiconductors",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Synopsys (SNPS) | Za Q4 FY2026 vykázal výrobce softwaru pro návrh čipů tržby 2,612 mld. USD proti konsenzu 2,560 mld. (+2,0 %) a upravený EPS 4,42 USD proti 4,12 USD (+7,3 %). Tržby za FY2026 dosáhly 9,774 mld. USD a objem nevyřízených objednávek přibližně 14 mld. USD, o více než 3 mld. vyšší proti předchozímu kvartálu. Výhled Q1 FY2027: tržby 2,825–2,875 mld. USD a upravený EPS 5,24–5,30 USD; pro FY2027 tržby 11,10–11,20 mld. USD a upravený EPS 19,04–19,12 USD. Konsenzus podle Investing.com: Q1 tržby 2,64 mld. USD a EPS 4,47 USD, celý FY2027 tržby 10,96 mld. USD a EPS 18,80 USD. Relevance pro NDX: poptávka po nástrojích pro vývoj polovodičů a AI čipů.",
-          "en": "Synopsys (SNPS) | The chip design software maker reported Q4 FY2026 revenue of USD 2.612 billion versus consensus of USD 2.560 billion (+2.0%) and adjusted EPS of USD 4.42 versus USD 4.12 (+7.3%). FY2026 revenue reached USD 9.774 billion and backlog reached approximately USD 14 billion, up more than USD 3 billion quarter on quarter. Q1 FY2027 guidance: revenue of USD 2.825–2.875 billion and adjusted EPS of USD 5.24–5.30; FY2027 revenue of USD 11.10–11.20 billion and adjusted EPS of USD 19.04–19.12. Consensus according to Investing.com: Q1 revenue of USD 2.64 billion and EPS of USD 4.47; full FY2027 revenue of USD 10.96 billion and EPS of USD 18.80. NDX relevance: demand for semiconductor and AI chip development tools."
-        }
-      }
     }
   ],
   "leaders": [
     {
-      "ticker": "NVDA",
-      "changePercent": 1.8,
-      "impact": "Reuters, průběh seance 9. 12.; individuální čas kotace neuveden, nejde o živou kotaci.",
-      "sourceUrl": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+      "ticker": "AVGO",
+      "changePercent": 1,
+      "impact": "Reuters 9. 12., přibližná změna v prodlouženém obchodování, přesný čas neudán; nikoli denní close.",
+      "sourceUrl": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
     },
     {
-      "ticker": "MSFT",
-      "changePercent": -2.2,
-      "impact": "Reuters, průběh seance 9. 12.; individuální čas kotace neuveden, nejde o živou kotaci.",
-      "sourceUrl": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+      "ticker": "ADBE",
+      "changePercent": -6.9,
+      "impact": "WSJ 9. 12., prodloužené obchodování, přesný čas neudán; nikoli denní close.",
+      "sourceUrl": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
     }
   ],
-  "macro": "FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 %; Eurostat 7. 12., ČSÚ 1. 12. Všech šest údajů ověřeno 9. 12. v 17:03:06 UTC, beze změny. Treasury CMT k 8. 12.: 2Y 4,83 %, 10Y 5,01 %, 30Y 5,38 %.",
+  "macro": "Fed 4,00–4,25 % (+25 bb, rozhodnutí 9. 12. účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 % (Q2 +1,7 %). Všech šest oficiálních údajů ověřeno 9. 12. v 23:49 UTC. Treasury poslední uložená pozorování 8. 12.: 2Y 4,83 %, 10Y 5,01 %, 30Y 5,38 %; nový údaj neověřen.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -104,14 +100,14 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní šestiměsíční odhad 16 % beze změny; denní indikátory k 8. 12. ukazují NDX 6,50 % pod MA50, RSI14 44,38 a MA50 breadth 48,5 %. VXN 30,50 je poslední dostupný daily close k 8. 12.; subjektivní odhad nebyl nově kalibrován.",
+    "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nová kalibrace neprovedena, technické podklady neúplné.",
     "downside": "−6,1 až −10,8 %",
-    "downsideReason": "Nezměněná metodika ndx-evidence-volatility-v1, VXN 30,50 (close 8. 12.), cash NDX 26 824,92 (intradenní 9. 12. v 16:26:24 UTC), 25. percentil terminální ceny při nulovém očekávaném jednoduchém výnosu: orientačně 25189 b. za 1 měsíc a 23928 b. za 3 měsíce. Nejde o směrovou předpověď, empirickou pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "Nezměněný 25. percentil terminální ceny, VXN 30,50 k 8. 12., cash NDX poslední ověřený close 26691.38 k 8. 12.: orientačně 25055 b. za 1 měsíc a 23804 b. za 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
       "vxnAsOf": "2026-12-08",
-      "cashNdxReferenceAsOf": "2026-12-09",
+      "cashNdxReferenceAsOf": "2026-12-08",
       "modelQuantile": 0.25,
       "month1Pct": 6.1,
       "month3Pct": 10.8,
@@ -119,16 +115,40 @@
     }
   },
   "catalyst": {
-    "event": "USA | Rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET; tržní očekávání zvýšení sazby o 25 bazických bodů dle Reuters není oznámené rozhodnutí. Výsledky Broadcom a Adobe se očekávají po uzavření americké seance.",
-    "timePrague": "09. 12. 2026 20:00 CET",
+    "event": "USA | BLS zveřejní listopadový CPI 10. 12. 2026 ve 14:30 CET (08:30 EST).",
+    "timePrague": "10. 12. 2026 14:30 CET",
     "translations": {
       "event": {
-        "cs": "USA | Rozhodnutí FOMC 9. 12. ve 20:00 CET a tisková konference ve 20:30 CET; tržní očekávání zvýšení sazby o 25 bazických bodů dle Reuters není oznámené rozhodnutí. Výsledky Broadcom a Adobe se očekávají po uzavření americké seance.",
-        "en": "U.S. | FOMC decision on 9 December at 20:00 CET and press conference at 20:30 CET; market expectations of a 25-basis-point rate increase according to Reuters are not an announced decision. Broadcom and Adobe results are expected after the U.S. cash session closes."
+        "cs": "USA | BLS zveřejní listopadový CPI 10. 12. 2026 ve 14:30 CET (08:30 EST).",
+        "en": "U.S. | BLS releases November CPI on 10 December 2026 at 14:30 CET (08:30 EST)."
       }
     }
   },
   "archive": [
+    {
+      "time": "10. 12. 2026 00:49 CET",
+      "summary": "Fed zvýšil sazby o 25 bb na 4,00–4,25 %. Broadcom Q4 tržby 35,44 mld. USD, výhled Q1 38,7 mld. USD; Adobe Q4 tržby 6,87 mld. USD. Cash NDX poslední potvrzený close 8. 12. 26 691,38 b.; 9. 12. close neověřen. EU partial, TOP10 failed, Pages neověřeny.",
+      "sourceLinks": [
+        {
+          "label": "Fed",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters Broadcom",
+          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Fed zvýšil sazby o 25 bb na 4,00–4,25 %. Broadcom Q4 tržby 35,44 mld. USD, výhled Q1 38,7 mld. USD; Adobe Q4 tržby 6,87 mld. USD. Cash NDX poslední potvrzený close 8. 12. 26 691,38 b.; 9. 12. close neověřen. EU partial, TOP10 failed, Pages neověřeny.",
+          "en": "The Fed raised rates by 25 bp to 4.00–4.25%. Broadcom Q4 revenue USD 35.44bn, Q1 guidance USD 38.7bn; Adobe Q4 revenue USD 6.87bn. Latest confirmed cash NDX close on 8 December: 26,691.38 points; 9 December close unverified. EU partial, TOP10 failed, Pages unverified."
+        }
+      }
+    },
     {
       "time": "09. 12. 2026 18:03 CET",
       "summary": "Kontrola 09. 12. 2026 18:03 CET: cash NDX 26 824,92 b. (+0,50 %) v 16:26:24 UTC, intradenní. Apollo upozornil na závislost financování AI infrastruktury na Nvidii. Denní RSI14 44,38, MA50 gap −6,50 %, breadth 48,5 %, VXN 30,50 k 8. 12. EU partial; TOP10 FAILED; futures opožděné. FOMC ve 20:00 CET, tisková konference 20:30 CET.",
@@ -510,34 +530,6 @@
         "summary": {
           "cs": "Kontrola 09. 12. 2026 05:58 CET: cash NDX reference zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; Nasdaq History pro 8. 12. uvádí 26 586,55 (+0,50 %), Yahoo 26 691,38 (+0,90 %), rozpor trvá. NQ=F 26 442,00, quote 04:08:24 UTC, delayed; stáří přibližně 50 min 22 s, mimo limit 5 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je daily close k 8. 12. Šest oficiálních makro údajů beze změny, úplná kontrola 04:16:46 UTC. EU kontrola partial, checkedAtUtc 30. 11. beze změny. data/status.json z 04:19:35 UTC: všechny hlavní bloky OK kromě TOP10 failed; poslední úspěch TOP10 6. 12. 10:02:10 UTC. Reuters 9. 12. informuje o poklesu asijských akcií pod tlakem technologických titulů, obav z AI výdajů a před rozhodnutím Fedu; přesný čas publikace nebyl ověřen. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
           "en": "Check at 05:58 CET on 9 December 2026: the cash NDX reference remains 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC; Nasdaq History reports 26,586.55 (+0.50%) for 8 December, while Yahoo reports 26,691.38 (+0.90%), so the discrepancy persists. NQ=F was 26,442.00, quoted at 04:08:24 UTC and delayed; approximately 50 minutes 22 seconds old, outside the five-minute limit. RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101); the 77.2/100 oversold score is not RSI. VXN 30.50 is the 8 December daily close. All six official macro figures unchanged, complete check at 04:16:46 UTC. EU check partial; checkedAtUtc remains 30 November. data/status.json generated at 04:19:35 UTC: all main blocks OK except TOP10 failed; TOP10 last succeeded on 6 December at 10:02:10 UTC. Reuters reported on 9 December that Asian equities fell under pressure from technology shares and AI-spending concerns ahead of the Fed decision; the exact publication time was not verified. FOMC decision on 9 December at 20:00 CET, press conference at 20:30 CET."
-        }
-      }
-    },
-    {
-      "time": "09. 12. 2026 05:02 CET",
-      "summary": "Kontrola 09. 12. 2026 05:02 CET: cash NDX reference ponechán na posledním jednoznačně časově ověřeném close 26 454,18 b. ze 7. 12. v 22:15:59 UTC. Pro 8. 12. Nasdaq Index Overview uvádí 26 669,99 (+0,82 %), Nasdaq Index History 26 586,55 (+0,50 %) a Yahoo Finance 26 691,38 (+0,90 %); rozpor trvá. NQ=F 26 462,25 (−0,94 %), quote 03:10:36 UTC, delayed a při kontrole starý přibližně 51 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je denní close k 8. 12. Makro poslední úplná kontrola 02:18:15 UTC, hodnoty beze změny. EU kontrola partial; checkedAtUtc zachován. data/status.json z 03:21:55 UTC: TOP10 failed, poslední úspěch 6. 12. 10:02:10 UTC; ostatní hlavní datové bloky OK při poslední kontrole. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq – NDX Overview (8 Dec 2026)",
-          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
-        },
-        {
-          "label": "Nasdaq – NDX History (8 Dec 2026)",
-          "url": "https://indexes.nasdaq.com/Index/History/NDX"
-        },
-        {
-          "label": "Yahoo Finance – NDX historical data",
-          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
-        },
-        {
-          "label": "Federal Reserve – December 2026 calendar / FOMC",
-          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Kontrola 09. 12. 2026 05:02 CET: cash NDX reference ponechán na posledním jednoznačně časově ověřeném close 26 454,18 b. ze 7. 12. v 22:15:59 UTC. Pro 8. 12. Nasdaq Index Overview uvádí 26 669,99 (+0,82 %), Nasdaq Index History 26 586,55 (+0,50 %) a Yahoo Finance 26 691,38 (+0,90 %); rozpor trvá. NQ=F 26 462,25 (−0,94 %), quote 03:10:36 UTC, delayed a při kontrole starý přibližně 51 min. RSI14 44,38; NDX 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 30,50 je denní close k 8. 12. Makro poslední úplná kontrola 02:18:15 UTC, hodnoty beze změny. EU kontrola partial; checkedAtUtc zachován. data/status.json z 03:21:55 UTC: TOP10 failed, poslední úspěch 6. 12. 10:02:10 UTC; ostatní hlavní datové bloky OK při poslední kontrole. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
-          "en": "Check at 05:02 CET on 9 December 2026: the cash NDX reference remains at the last unambiguously time-verified close of 26,454.18 points from 7 December at 22:15:59 UTC. For 8 December, Nasdaq Index Overview reports 26,669.99 (+0.82%), Nasdaq Index History 26,586.55 (+0.50%), and Yahoo Finance 26,691.38 (+0.90%); the discrepancy persists. NQ=F was 26,462.25 (−0.94%), quoted at 03:10:36 UTC, delayed and approximately 51 minutes old at this check. RSI14 44.38; NDX 6.50% below MA50; MA50 down 1.21% over five sessions; breadth 48.5% (49/101); the 77.2/100 oversold score is not RSI. VXN 30.50 is the 8 December daily close. Last complete macro check at 02:18:15 UTC; values unchanged. EU check partial; checkedAtUtc retained. data/status.json generated at 03:21:55 UTC: TOP10 failed, last success 6 December at 10:02:10 UTC; other main data blocks were OK at their last check. FOMC decision on 9 December at 20:00 CET, press conference at 20:30 CET."
         }
       }
     }
@@ -3328,17 +3320,49 @@
     {
       "name": "Reuters – Meta EU",
       "url": "https://www.reuters.com/business/media-telecom/eu-court-dismisses-meta-challenge-against-eu-ban-targeted-advertising-2026-12-09/"
+    },
+    {
+      "name": "Fed",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "name": "Fed implementation",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+      "name": "Reuters Broadcom",
+      "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+    },
+    {
+      "name": "WSJ Broadcom",
+      "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16"
+    },
+    {
+      "name": "Adobe Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261209515451/en/Adobe-Closes-FY26-With-Record-Revenue-and-Operating-Cash-Flow"
+    },
+    {
+      "name": "Adobe consensus",
+      "url": "https://www.investing.com/equities/adobe-sys-inc-earnings"
+    },
+    {
+      "name": "WSJ Adobe",
+      "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
+    },
+    {
+      "name": "BLS CPI",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
     }
   ],
-  "reportAtUtc": "2026-12-09T17:03:10Z",
+  "reportAtUtc": "2026-12-09T23:49:17Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX 26 824,92 b. (+0,50 %) z 16:26:24 UTC, stáří 36 min; intradenní kotace. Nasdaq Overview uvádí 26 768,11 b. (+0,29 %) bez přesného času; předchozí close 26 691,38 b. Reuters během seance 9. 12. popsal růst polovodičů a slabost části megacap titulů před rozhodnutím Fedu. Apollo varuje před závislostí AI infrastruktury na financování Nvidie. Tribunál EU zamítl žalobu Meta ohledně dřívějšího právního základu cílené reklamy; přesný původní čas Reuters není jednoznačný, proto zpráva není v časově ověřeném poolu. Status snapshot 16:23:37 UTC, stáří 39 min. Limit čerstvosti překročily: markets. Futures kotace z 16:12:53 UTC je stará 50 min, limit 5 min nesplněn. TOP10 FAILED od 6. 12.: zdroj CompaniesMarketCap nevrátil tabulku. EU kontrola partial.",
-      "en": "Cash NDX 26,824.92 points (+0.50%) from 16:26:24 UTC, 36 minutes old; intraday quote. Nasdaq Overview shows 26,768.11 points (+0.29%) without an exact timestamp; previous close 26,691.38 points. During the 9 December session Reuters described semiconductor gains and weakness in some megacaps ahead of the Fed decision. Apollo warns of AI infrastructure dependence on Nvidia financing. The EU General Court dismissed Meta's challenge over the former legal basis for targeted advertising; the exact original Reuters publication time is ambiguous, so the story is not in the time-verified pool. Status snapshot 16:23:37 UTC, 39 minutes old. Freshness limit exceeded: markets. The futures quote from 16:12:53 UTC is 50 minutes old, exceeding the five-minute limit. TOP10 FAILED since 6 December: CompaniesMarketCap did not return the table. EU check partial."
+      "cs": "Fed 9. 12. zvýšil sazby o 25 bb. Broadcom za Q4 FY2026 vykázal tržby 35,44 mld. USD proti 34,89 mld. (+1,6 %), upravené EPS 3,91 USD proti 3,83 (+2,1 %), tržby AI čipů 22,3 mld. USD (+245 % y/y), výhled Q1 38,7 mld. proti 37,14 mld. (+4,2 %), AI čipy 26 mld. USD; autorizoval odkupy až 20 mld. USD do konce 2027 a zvýšil kvartální dividendu na 0,72 USD z 0,65 USD (WSJ). Adobe Q4 tržby 6,87 mld. USD proti 6,83 (+0,6 %), upravené EPS 6,38 USD proti 6,33 (+0,8 %); výhled FY27 tržby 27,9–28,1 mld. proti 29,05 mld. USD, EPS 28,00–28,20 USD. Přesné původní časy výsledkových zpráv se nepodařilo ověřit, proto nejsou v poolu. Cash close 9. 12. nepotvrzen; Nasdaq uvádí 26 852,44 b. bez přesného času, FRED poslední close 8. 12. Status 9. 12. 17:04 UTC je zastaralý; TOP10 failed od 6. 12., futures, FX/komodity, RSI, futures ATH a nový VXN neúplně ověřeny, breadth se liší, EU partial, Pages nedostupné ověření.",
+      "en": "On 9 December the Fed raised rates by 25 bp. Broadcom Q4 FY2026 revenue was USD 35.44bn vs 34.89bn (+1.6%), adjusted EPS USD 3.91 vs 3.83 (+2.1%), AI chip revenue USD 22.3bn (+245% y/y), Q1 revenue guidance USD 38.7bn vs 37.14bn (+4.2%), AI chips USD 26bn; it authorised up to USD 20bn in buybacks through end-2027 and raised the quarterly dividend to USD 0.72 from 0.65 (WSJ). Adobe Q4 revenue was USD 6.87bn vs 6.83bn (+0.6%), adjusted EPS USD 6.38 vs 6.33 (+0.8%); FY27 revenue guidance USD 27.9–28.1bn vs 29.05bn, EPS USD 28.00–28.20. Exact original publication times of the earnings releases could not be verified, so they are excluded from the pool. The 9 December cash close is unconfirmed; Nasdaq shows 26,852.44 points without an exact time, and FRED's latest close is 8 December. Status from 9 December 17:04 UTC is stale; TOP10 failed since 6 December, futures, FX/commodities, RSI, futures ATH and new VXN incompletely verified, breadth differs, EU partial, Pages verification unavailable."
     },
     "macro": {
-      "cs": "FED 3,75–4,00 % (účinné od 29. 10.), ECB depozitní sazba 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 %; Eurostat 7. 12., ČSÚ 1. 12. Všech šest údajů ověřeno 9. 12. v 17:03:06 UTC, beze změny. Treasury CMT k 8. 12.: 2Y 4,83 %, 10Y 5,01 %, 30Y 5,38 %.",
-      "en": "Fed 3.75–4.00% (effective 29 October), ECB deposit facility 2.50% (16 September), CNB two-week repo 4.00% (6 November). Real Q3 2026 GDP y/y: U.S. +2.3% (Q2 +2.2%), EU +1.5% (Q2 +1.4%), Czechia +1.7%; Eurostat 7 December, CZSO 1 December. All six figures verified on 9 December at 17:03:06 UTC, unchanged. Treasury CMT observations for 8 December: 2Y 4.83%, 10Y 5.01%, 30Y 5.38%."
+      "cs": "Fed 4,00–4,25 % (+25 bb, rozhodnutí 9. 12. účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 % (Q2 +1,7 %). Všech šest oficiálních údajů ověřeno 9. 12. v 23:49 UTC. Treasury poslední uložená pozorování 8. 12.: 2Y 4,83 %, 10Y 5,01 %, 30Y 5,38 %; nový údaj neověřen.",
+      "en": "Fed 4.00–4.25% (+25 bp, decision on 9 December effective 10 December), ECB deposit rate 2.50% (16 September), CNB two-week repo 4.00% (6 November). Q3 2026 GDP y/y: U.S. +2.3% (Q2 +2.2%), EU +1.5% (Q2 +1.4%), Czechia +1.7% (Q2 +1.7%). All six official figures verified on 9 December at 23:49 UTC. Last stored Treasury observations on 8 December: 2Y 4.83%, 10Y 5.01%, 30Y 5.38%; new observations unverified."
     }
   }
 }
