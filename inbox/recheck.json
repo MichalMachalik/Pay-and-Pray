@@ -1,16 +1,7 @@
 {
-  "requestedAtUtc": "2026-12-09T08:22:17Z",
+  "requestedAtUtc": "2026-12-09T09:15:13Z",
   "blocks": [
-    "report",
-    "eu-news",
-    "economy",
     "futures",
-    "futures-ath",
-    "markets",
-    "top10",
-    "oversold",
-    "breadth",
-    "risk-model",
-    "treasury"
+    "top10"
   ]
 }
