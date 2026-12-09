@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 18:03 CET",
+      "summary": "Kontrola 09. 12. 2026 18:03 CET: cash NDX 26 824,92 b. (+0,50 %) v 16:26:24 UTC, intradenní. Apollo upozornil na závislost financování AI infrastruktury na Nvidii. Denní RSI14 44,38, MA50 gap −6,50 %, breadth 48,5 %, VXN 30,50 k 8. 12. EU partial; TOP10 FAILED; futures opožděné. FOMC ve 20:00 CET, tisková konference 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance / Nasdaq GIDS – cash NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/?.tsrc=fin-srch&p=%5ENDX"
+        },
+        {
+          "label": "Reuters – AI financing",
+          "url": "https://www.reuters.com/business/apollo-ceo-warns-some-risks-ai-ecosystem-if-dominant-player-pulls-back-2026-12-09/"
+        },
+        {
+          "label": "Fed calendar",
+          "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 18:03 CET: cash NDX 26 824,92 b. (+0,50 %) v 16:26:24 UTC, intradenní. Apollo upozornil na závislost financování AI infrastruktury na Nvidii. Denní RSI14 44,38, MA50 gap −6,50 %, breadth 48,5 %, VXN 30,50 k 8. 12. EU partial; TOP10 FAILED; futures opožděné. FOMC ve 20:00 CET, tisková konference 20:30 CET.",
+          "en": "Check 09. 12. 2026 18:03 CET: cash NDX 26,824.92 points (+0.50%) at 16:26:24 UTC, intraday. Apollo warned of dependence on Nvidia for AI infrastructure financing. Daily RSI14 44.38, MA50 gap -6.50%, breadth 48.5%, VXN 30.50 for 8 December. EU partial; TOP10 FAILED; futures delayed. FOMC at 20:00 CET, press conference at 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 17:07 CET",
       "summary": "Kontrola 09. 12. 2026 17:07 CET: cash NDX 26 868,73 b. (+0,66 %, od ATH −14,33 %) z 15:05:37 UTC, intradenní, stáří 62 min; předchozí close 26 691,38 potvrzují Yahoo a Nasdaq. Synopsys překonal konsenzus tržeb a upraveného EPS a oznámil výhled nad konsenzem. Polovodiče před Fedem posílily. NQ=F 26 897,25 (+0,69 %) z 15:07:11 UTC, delayed, stáří 60 min. Denní RSI14 44,38, breadth 48,5 %, VXN 30,50 k 8. 12. Makro 6/6 ověřeno v 16:05:40 UTC; EU partial; TOP10 FAILED. FOMC 20:00 CET, tisková konference 20:30 CET.",
       "sourceLinks": [

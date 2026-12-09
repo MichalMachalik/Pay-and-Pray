@@ -34,6 +34,35 @@
       }
     },
     {
+      "eventKey": "stroeer-i-squared-infravia-takeover-20261209",
+      "publishedAtUtc": "2026-12-09T12:42:00Z",
+      "publishedAtPrague": "09. 12. 2026, 13:42",
+      "time": "09. 12. 2026, 13:42",
+      "source": "Ströer / EQS",
+      "url": "https://www.eqs-news.com/de/news/ad-hoc/stroeer-se-oeffentliches-uebernahmeangebot-angekuendigt/1256f42b-9e90-4b5e-8b28-35bf0df6bf8e_de",
+      "sourceLinks": [
+        {
+          "label": "Ströer ad hoc / EQS",
+          "url": "https://www.eqs-news.com/de/news/ad-hoc/stroeer-se-oeffentliches-uebernahmeangebot-angekuendigt/1256f42b-9e90-4b5e-8b28-35bf0df6bf8e_de"
+        },
+        {
+          "label": "Lighthouse BidCo / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/i-squared-capital-and-infravia-announce-public-takeover-offer-for-stroer-se-co-kgaa-and-enter-into-investment-agreement/0caf3e33-578f-4707-85f2-906bb9aa9c3b_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / M&A | Ströer uzavřel investiční dohodu s investory I Squared Capital a InfraVia, kteří oznámili dobrovolnou nabídku převzetí za 44,75 EUR v hotovosti za akcii, což odpovídá hodnotě vlastního kapitálu přibližně 2,5 mld. EUR a prémii 39 % k neovlivněnému závěru Xetra z 8. 4. 2026. Podmínkou je přijetí alespoň 65 % kapitálu a regulatorní souhlasy; dohody s hlavními akcionáři pokrývají přibližně 44 % akcií. Vypořádání se očekává ve Q2 2027, po dokončení je možné stažení z burzy. Relevance pro EU: ocenění a konsolidace německé digitální reklamní infrastruktury; transakce zatím není dokončena.",
+      "importanceScore": 75,
+      "category": "mergers-acquisitions",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / M&A | Ströer uzavřel investiční dohodu s investory I Squared Capital a InfraVia, kteří oznámili dobrovolnou nabídku převzetí za 44,75 EUR v hotovosti za akcii, což odpovídá hodnotě vlastního kapitálu přibližně 2,5 mld. EUR a prémii 39 % k neovlivněnému závěru Xetra z 8. 4. 2026. Podmínkou je přijetí alespoň 65 % kapitálu a regulatorní souhlasy; dohody s hlavními akcionáři pokrývají přibližně 44 % akcií. Vypořádání se očekává ve Q2 2027, po dokončení je možné stažení z burzy. Relevance pro EU: ocenění a konsolidace německé digitální reklamní infrastruktury; transakce zatím není dokončena.",
+          "en": "Germany / M&A | Ströer signed an investment agreement with I Squared Capital and InfraVia, which announced a voluntary takeover offer of EUR 44.75 per share in cash, implying an equity valuation of approximately EUR 2.5 billion and a 39% premium to the unaffected Xetra close of 8 April 2026. The offer requires acceptance by at least 65% of share capital and regulatory approvals; agreements with major shareholders cover approximately 44% of shares. Settlement is expected in Q2 2027, with possible delisting after completion. EU relevance: valuation and consolidation of German digital advertising infrastructure; the transaction has not yet closed."
+        }
+      }
+    },
+    {
       "eventKey": "france-gdp-fiscal-outlook-20261209",
       "publishedAtUtc": "2026-12-09T07:09:00Z",
       "publishedAtPrague": "09. 12. 2026, 08:09",
@@ -152,5 +181,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-09T16:06:08Z",
-  "lastAttemptAtUtc": "2026-12-09T16:21:41Z"
+  "lastAttemptAtUtc": "2026-12-09T17:03:02Z"
 }
