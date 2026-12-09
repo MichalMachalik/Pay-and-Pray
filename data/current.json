@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "09. 12. 2026 00:03 CET",
-  "marketStatus": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Oficiální stránka Nasdaq zobrazuje pro 8. 12. snímek 26 485,53 (+0,12 %), ale bez přesného času; kvůli nejednoznačnému časování nepřepisuji pole cash close. NQ=F poslední uložená kotace 26 685,25 (+0,73 %) z 8. 12. 21:59:59 UTC je opožděná a při kontrole stará 63 min 20 s, mimo limit 5 min.",
+  "updatedAtPrague": "09. 12. 2026 01:01 CET",
+  "marketStatus": "Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq uvádí pro 8. 12. hodnotu 26 669,99 (+0,82 %) bez přesného času; data/oversold.json uvádí 26 691,38, proto nový close nepotvrzuji. NQ=F 26 634,25 (−0,29 %), quote 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min.",
   "ndx": {
     "value": 26454.18,
     "changePercent": -1.64,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Denní indikátory k 8. 12.: cash NDX RSI14 44,38; cena 6,50 % pod MA50 a MA50 za 5 seancí klesla o 1,21 %. MA50 breadth 48,5 % (49/101; StockCurry). Technický oversold score 77,2/100 není RSI. Cboe VXN 32,44 (+6,96 %) je poslední dostupný denní close k 7. 12.; nejde o VIX ani intradenní kotaci."
   },
-  "driver": "Reutersův závěrečný snímek z 8. 12. potvrzuje růst širokých amerických indexů: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal 4 %, NVIDIA klesla o 0,8 % a ztrátu prodloužila na pět seancí. Tržní šíře zůstala negativní, poklesové tituly převážily na NYSE i Nasdaqu. Tyto údaje nejsou kotací cash NDX. Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; veřejné zdroje pro 8. 12. ukazují rozdílné neuzavřené či nečasované hodnoty, proto nový close není potvrzen. NQ=F 26 702,25 (+0,80 %), quote 21:09:32 UTC, delayed; k 21:59:57 UTC stáří 50 min 25 s, mimo limit 5 min.",
+  "driver": "Oficiální Nasdaq zobrazuje pro 8. 12. cash NDX snapshot 26 669,99 (+0,82 %), avšak bez přesného času; interní technický blok oversold uvádí 26 691,38, takže hodnoty nejsou sjednocené a pole cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Široké americké indexy 8. 12. uzavřely výše: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal přibližně 4 %, NVIDIA klesla o 0,8 %. Jde o široké indexy a jednotlivé akcie, nikoli náhradu kotace cash NDX. NQ=F 26 634,25 (−0,29 %), quote 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min.",
   "news": [
     {
       "eventKey": "reuters-us-futures-ai-selloff-fed-20261208",
@@ -2380,11 +2380,11 @@
       "url": "https://www.bls.gov/news.release/prod2.htm"
     }
   ],
-  "reportAtUtc": "2026-12-08T23:03:19Z",
+  "reportAtUtc": "2026-12-09T00:01:24Z",
   "translations": {
     "driver": {
-      "cs": "Reutersův závěrečný snímek z 8. 12. potvrzuje růst širokých amerických indexů: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal 4 %, NVIDIA klesla o 0,8 % a ztrátu prodloužila na pět seancí. Tržní šíře zůstala negativní, poklesové tituly převážily na NYSE i Nasdaqu. Tyto údaje nejsou kotací cash NDX. Cash NDX: poslední přesně časově ověřený close zůstává 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC; veřejné zdroje pro 8. 12. ukazují rozdílné neuzavřené či nečasované hodnoty, proto nový close není potvrzen. NQ=F 26 702,25 (+0,80 %), quote 21:09:32 UTC, delayed; k 21:59:57 UTC stáří 50 min 25 s, mimo limit 5 min.",
-      "en": "Reuters' 8 December closing snapshot confirms gains in broad U.S. indexes: the Nasdaq Composite rose 0.84%, the S&P 500 0.48% and the Dow 0.63%; Microsoft gained 4%, while NVIDIA fell 0.8%, extending its losing streak to five sessions. Market breadth remained negative, with decliners outnumbering advancers on both the NYSE and Nasdaq. These figures are not a cash NDX quote. The last precisely time-verified cash NDX close remains 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC; public sources for 8 December show conflicting intraday or untimed values, so a new close is not confirmed. NQ=F was 26,702.25 (+0.80%), quoted at 21:09:32 UTC and delayed; at 21:59:57 UTC it was 50 minutes 25 seconds old, outside the five-minute limit."
+      "cs": "Oficiální Nasdaq zobrazuje pro 8. 12. cash NDX snapshot 26 669,99 (+0,82 %), avšak bez přesného času; interní technický blok oversold uvádí 26 691,38, takže hodnoty nejsou sjednocené a pole cash NDX zůstává na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Široké americké indexy 8. 12. uzavřely výše: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %; Microsoft přidal přibližně 4 %, NVIDIA klesla o 0,8 %. Jde o široké indexy a jednotlivé akcie, nikoli náhradu kotace cash NDX. NQ=F 26 634,25 (−0,29 %), quote 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min.",
+      "en": "Nasdaq's official page shows a cash NDX snapshot of 26,669.99 (+0.82%) for 8 December, but without an exact time; the internal oversold technical block reports 26,691.38, so the values are not reconciled and the cash NDX field remains at the last precisely time-verified close of 26,454.18 (−1.64%) from 7 December at 22:15:59 UTC. Broad U.S. indexes closed higher on 8 December: the Nasdaq Composite gained 0.84%, the S&P 500 0.48% and the Dow 0.63%; Microsoft rose about 4%, while NVIDIA fell 0.8%. These are broad-index and individual-stock figures, not a substitute for a cash NDX quote. NQ=F was 26,634.25 (−0.29%), quoted at 23:12:28 UTC and delayed; it was 48 minutes 56 seconds old at this check, outside the five-minute limit."
     },
     "macro": {
       "cs": "US Treasury CMT | poslední ověřená data 7. 12.: 2Y 4,79 %, 10Y 5,01 %, 30Y 5,37 %. FED 3,75–4,00 % (účinné od 29. 10.); ECB depozitní sazba 2,50 % (16. 9.); ČNB 2W repo 4,00 % (6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 % (Eurostat 7. 12.), ČR +1,7 % (ČSÚ 1. 12.). Všech šest oficiálních sazebních a GDP údajů znovu ověřeno 8. 12. v 18:57:51 UTC.",

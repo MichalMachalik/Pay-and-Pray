@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 01:01 CET",
+      "summary": "Kontrola 09. 12. 2026 01:01 CET: cash NDX ponechán na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq oficiálně uvádí pro 8. 12. hodnotu 26 669,99 (+0,82 %), ale bez přesného času; data/oversold.json současně uvádí denní close 26 691,38, takže nový časovaný cash close není potvrzen a pole NDX neměním. NQ=F 26 634,25 (−0,29 %), quote 8. 12. 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min. Denní indikátory k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 32,44 (+6,96 %) zůstává denním close k 7. 12., nikoli VIX. Data/status.json z 8. 12. 23:23:02 UTC: futures, markets, futures-ath, oversold, breadth a risk-model posledně OK; TOP10 failed, poslední úspěch 6. 12. 10:02:10 UTC. Makro 6/6 nebylo znovu ověřeno; checkedAtUtc zůstává 22:17:17 UTC. EU kontrola partial, checkedAtUtc 30. 11. beze změny. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX official index overview, data as of 8 Dec 2026",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Wall Street futures and technology shares, 8 Dec 2026",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "label": "Federal Reserve – December 2026 calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 01:01 CET: cash NDX ponechán na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Nasdaq oficiálně uvádí pro 8. 12. hodnotu 26 669,99 (+0,82 %), ale bez přesného času; data/oversold.json současně uvádí denní close 26 691,38, takže nový časovaný cash close není potvrzen a pole NDX neměním. NQ=F 26 634,25 (−0,29 %), quote 8. 12. 23:12:28 UTC, delayed; při kontrole starý 48 min 56 s, mimo limit 5 min. Denní indikátory k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 32,44 (+6,96 %) zůstává denním close k 7. 12., nikoli VIX. Data/status.json z 8. 12. 23:23:02 UTC: futures, markets, futures-ath, oversold, breadth a risk-model posledně OK; TOP10 failed, poslední úspěch 6. 12. 10:02:10 UTC. Makro 6/6 nebylo znovu ověřeno; checkedAtUtc zůstává 22:17:17 UTC. EU kontrola partial, checkedAtUtc 30. 11. beze změny. FOMC rozhodnutí 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
+          "en": "Check at 01:01 CET on 9 December 2026: cash NDX retained at the last precisely time-verified close of 26,454.18 points (−1.64%) from 7 December at 22:15:59 UTC. Nasdaq officially reports 26,669.99 (+0.82%) for 8 December, but gives no exact time; data/oversold.json simultaneously reports a daily close of 26,691.38, so a new timestamped cash close is not confirmed and the NDX field is unchanged. NQ=F was 26,634.25 (−0.29%), quoted at 23:12:28 UTC on 8 December and delayed; it was 48 minutes 56 seconds old at this check, outside the five-minute limit. Daily indicators for 8 December: RSI14 44.38; NDX 6.50% below MA50; MA50 breadth 48.5% (49/101); the 77.2/100 oversold score is not RSI. VXN 32.44 (+6.96%) remains the 7 December daily close, not VIX. data/status.json generated at 23:23:02 UTC on 8 December: futures, markets, futures-ath, oversold, breadth and risk-model last succeeded; TOP10 failed, last success 6 December at 10:02:10 UTC. Macro six-of-six was not reverified; checkedAtUtc remains 22:17:17 UTC. EU check remains partial; checkedAtUtc 30 November is unchanged. FOMC decision: 9 December at 20:00 CET; press conference at 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 00:03 CET",
       "summary": "Kontrola 09. 12. 2026 00:03 CET: cash NDX ponechán na posledním přesně časově ověřeném close 26 454,18 b. (−1,64 %) ze 7. 12. v 22:15:59 UTC. Oficiální Nasdaq zobrazuje pro 8. 12. hodnotu 26 485,53 (+0,12 %), avšak bez přesného času; nejde proto o potvrzení časované uzavírací kotace. NQ=F poslední uložená kotace 26 685,25 (+0,73 %) z 21:59:59 UTC je při kontrole stará 63 min 20 s a mimo limit 5 min. Denní indikátory k 8. 12.: RSI14 44,38; NDX 6,50 % pod MA50; MA50 breadth 48,5 % (49/101); oversold score 77,2/100 není RSI. VXN 32,44 je denní close k 7. 12. Makro všech šest údajů nebylo v tomto běhu znovu ověřeno; checkedAtUtc zůstává 22:17:17 UTC. EU kontrola zůstává partial; checkedAtUtc 30. 11. beze změny. Poslední data/status.json (22:19:56 UTC) hlásí TOP10 failed, ostatní technické bloky OK; report a EU stav vyžadují novou validaci publisherem. FOMC rozhodnutí je podle kalendáře Fedu naplánováno na 9. 12. ve 20:00 CET, tisková konference ve 20:30 CET.",
       "sourceLinks": [
