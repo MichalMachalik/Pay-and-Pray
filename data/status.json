@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-09T01:18:37.081165Z",
+  "generatedAtUtc": "2026-12-09T01:43:01.574120Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-09T01:17:28.476231Z",
-      "lastAttemptAtUtc": "2026-12-09T01:17:28.314585Z",
+      "lastSuccessAtUtc": "2026-12-09T01:42:58.358514Z",
+      "lastAttemptAtUtc": "2026-12-09T01:42:58.257285Z",
       "details": []
     },
     "top10": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-09T01:42:58.368151Z",
       "lastSuccessAtUtc": "2026-12-06T10:02:10.692639Z",
-      "lastAttemptAtUtc": "2026-12-09T01:17:28.486191Z",
       "details": [
         "source updater exit 1: Top10 update FAILED; previous snapshot preserved: CompaniesMarketCap global ranking table was not found"
       ]
@@ -58,7 +58,7 @@
       "lastAttemptAtUtc": "2026-12-09T01:15:45Z"
     },
     "economy": {
-      "status": "ok",
+      "status": "stale",
       "lastSuccessAtUtc": "2026-12-09T00:16:41Z",
       "details": []
     }
