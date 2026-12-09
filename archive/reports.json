@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 17:07 CET",
+      "summary": "Kontrola 09. 12. 2026 17:07 CET: cash NDX 26 868,73 b. (+0,66 %, od ATH −14,33 %) z 15:05:37 UTC, intradenní, stáří 62 min; předchozí close 26 691,38 potvrzují Yahoo a Nasdaq. Synopsys překonal konsenzus tržeb a upraveného EPS a oznámil výhled nad konsenzem. Polovodiče před Fedem posílily. NQ=F 26 897,25 (+0,69 %) z 15:07:11 UTC, delayed, stáří 60 min. Denní RSI14 44,38, breadth 48,5 %, VXN 30,50 k 8. 12. Makro 6/6 ověřeno v 16:05:40 UTC; EU partial; TOP10 FAILED. FOMC 20:00 CET, tisková konference 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance – Nasdaq GIDS cash NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/?p=%5ENDX"
+        },
+        {
+          "label": "Synopsys – results",
+          "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html"
+        },
+        {
+          "label": "Federal Reserve – December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 17:07 CET: cash NDX 26 868,73 b. (+0,66 %, od ATH −14,33 %) z 15:05:37 UTC, intradenní, stáří 62 min; předchozí close 26 691,38 potvrzují Yahoo a Nasdaq. Synopsys překonal konsenzus tržeb a upraveného EPS a oznámil výhled nad konsenzem. Polovodiče před Fedem posílily. NQ=F 26 897,25 (+0,69 %) z 15:07:11 UTC, delayed, stáří 60 min. Denní RSI14 44,38, breadth 48,5 %, VXN 30,50 k 8. 12. Makro 6/6 ověřeno v 16:05:40 UTC; EU partial; TOP10 FAILED. FOMC 20:00 CET, tisková konference 20:30 CET.",
+          "en": "Check at 09. 12. 2026 17:07 CET: cash NDX 26,868.73 points (+0.66%, 14.33% below ATH) from 15:05:37 UTC, intraday, 62 minutes old; Yahoo and Nasdaq confirm the previous close of 26,691.38. Synopsys beat revenue and adjusted EPS consensus and announced guidance above consensus. Semiconductor stocks rose ahead of the Fed decision. NQ=F 26,897.25 (+0.69%) from 15:07:11 UTC, delayed, 60 minutes old. Daily RSI14 44.38, breadth 48.5%, VXN 30.50 as of 8 December. All six macro observations verified at 16:05:40 UTC; EU partial; TOP10 FAILED. FOMC 20:00 CET, press conference 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 16:03 CET",
       "summary": "Kontrola 09. 12. 2026 16:03 CET: cash NDX ponechán na posledním nesporném close 26 454,18 b. ze 7. 12. v 22:15:59 UTC; pro 8. 12. přetrvává rozpor mezi oficiálním Nasdaq Overview a dalšími historickými snapshoty. NQ=F 26 615,75 (−0,36 %) z 14:07:33 UTC je delayed a 55 min 51 s starý. Denní RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 14:18:12 UTC je starý 44 min 48 s a je v limitu 65 minut; bloky markets, futures-ath, oversold, breadth a risk-model z 13:41 UTC již limit překračují, zatímco futures blok byl obnoven v 14:17 UTC, ale jeho kotace je stará 55 min 51 s. TOP10 FAILED od 6. 12. AP popisuje opatrné obchodování před Fedem, ale bez ověřeného původního času publikace, proto bez zařazení do NDX poolu. Makro ponecháno podle poslední kompletní kontroly; EU rešerše zůstává partial. FOMC rozhodnutí 20:00 CET, tisková konference 20:30 CET.",
       "sourceLinks": [
