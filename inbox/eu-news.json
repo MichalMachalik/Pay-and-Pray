@@ -5,6 +5,35 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "ecb-december-march-reuters-poll-20261209",
+      "publishedAtUtc": "2026-12-09T12:22:33Z",
+      "publishedAtPrague": "09. 12. 2026, 13:22",
+      "time": "09. 12. 2026, 13:22",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/ecb-hike-rates-december-17-again-next-quarter-economists-say-2026-12-09/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/ecb-hike-rates-december-17-again-next-quarter-economists-say-2026-12-09/"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ECB / průzkum sazeb | Všech 73 ekonomů v průzkumu Reuters ze 7.–9. 12. očekává 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %; 38 z 73 očekává další zvýšení v Q1 2027, nejspíše v březnu, na 3,00 %, zatímco 34 předpokládá ukončení cyklu v prosinci. Listopadová inflace činila 3,7 % y/y; medián odhadu inflace pro rok 2027 vzrostl na 2,9 %, zásobníky plynu jsou přibližně z 61 % naplněny. Jde o výhled ekonomů, nikoli rozhodnutí ECB; vyšší očekávané sazby jsou relevantní pro ocenění evropských akcií a náklady financování.",
+      "importanceScore": 85,
+      "category": "monetary-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB / průzkum sazeb | Všech 73 ekonomů v průzkumu Reuters ze 7.–9. 12. očekává 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %; 38 z 73 očekává další zvýšení v Q1 2027, nejspíše v březnu, na 3,00 %, zatímco 34 předpokládá ukončení cyklu v prosinci. Listopadová inflace činila 3,7 % y/y; medián odhadu inflace pro rok 2027 vzrostl na 2,9 %, zásobníky plynu jsou přibližně z 61 % naplněny. Jde o výhled ekonomů, nikoli rozhodnutí ECB; vyšší očekávané sazby jsou relevantní pro ocenění evropských akcií a náklady financování.",
+          "en": "ECB / rate survey | All 73 economists in the Reuters poll conducted 7–9 December expect a 25 bp increase in the deposit rate to 2.75% on 17 December; 38 of 73 expect another increase in Q1 2027, most likely in March, to 3.00%, while 34 expect the cycle to end in December. November inflation was 3.7% y/y; the median 2027 inflation forecast rose to 2.9%, and gas storage is around 61% full. These are economists’ forecasts, not ECB decisions; higher expected rates are relevant to European equity valuations and financing costs."
+        }
+      }
+    },
+    {
       "eventKey": "france-gdp-fiscal-outlook-20261209",
       "publishedAtUtc": "2026-12-09T07:09:00Z",
       "publishedAtPrague": "09. 12. 2026, 08:09",
@@ -38,6 +67,35 @@
       }
     },
     {
+      "eventKey": "germany-october-2026-exports-20261209",
+      "publishedAtUtc": "2026-12-09T07:07:36Z",
+      "publishedAtPrague": "09. 12. 2026, 08:07",
+      "time": "09. 12. 2026, 08:07",
+      "source": "Reuters / Destatis",
+      "url": "https://www.reuters.com/world/china/german-exports-fall-more-than-expected-october-2026-12-09/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/german-exports-fall-more-than-expected-october-2026-12-09/"
+        },
+        {
+          "label": "Destatis",
+          "url": "https://www.destatis.de/EN/Press/2026/12/PE26_427_51.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / zahraniční obchod | Říjnový vývoz zboží meziměsíčně klesl o 2,1 % proti konsenzu Reuters −0,1 %, na 138,2 mld. EUR; meziročně vzrostl o 4,9 %. Dovoz dosáhl 126,3 mld. EUR (+0,4 % m/m, +10,3 % y/y); obchodní přebytek činil 11,9 mld. EUR. Vývoz do EU klesl o 2,5 % m/m, do Číny o 3,0 %, do USA vzrostl o 0,5 %. Slabší export po poklesu průmyslové výroby a objednávek zvyšuje riziko slabšího růstu německé ekonomiky ve Q4.",
+      "importanceScore": 79,
+      "category": "macro-trade",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / zahraniční obchod | Říjnový vývoz zboží meziměsíčně klesl o 2,1 % proti konsenzu Reuters −0,1 %, na 138,2 mld. EUR; meziročně vzrostl o 4,9 %. Dovoz dosáhl 126,3 mld. EUR (+0,4 % m/m, +10,3 % y/y); obchodní přebytek činil 11,9 mld. EUR. Vývoz do EU klesl o 2,5 % m/m, do Číny o 3,0 %, do USA vzrostl o 0,5 %. Slabší export po poklesu průmyslové výroby a objednávek zvyšuje riziko slabšího růstu německé ekonomiky ve Q4.",
+          "en": "Germany / foreign trade | October goods exports fell 2.1% month on month versus the Reuters consensus of −0.1%, to EUR 138.2 billion; they rose 4.9% year on year. Imports reached EUR 126.3 billion (+0.4% m/m, +10.3% y/y); the trade surplus was EUR 11.9 billion. Exports to the EU fell 2.5% m/m and to China 3.0%, while exports to the U.S. rose 0.5%. Weaker exports following declines in industrial output and orders increase the risk of weaker German economic growth in Q4."
+        }
+      }
+    },
+    {
       "eventKey": "reuters-european-shares-tui-fed-focus-20261209",
       "publishedAtUtc": "2026-12-09T08:27:00Z",
       "publishedAtPrague": "09. 12. 2026, 09:27",
@@ -65,9 +123,34 @@
           "en": "Europe / equities and rates | Reuters published the original report on 9 December at 08:27 UTC (09:27 CET); its updated text says the STOXX 600 had risen 0.42% to 655.97 points by 09:41 GMT. TUI gained 9% after full-year underlying operating earnings came in slightly above expectations and the company forecast further profit growth in 2027. UK-listed Melrose rose 23.4% after receiving an £8.79 billion takeover proposal from a consortium led by Advent International and Bain Capital; Germany’s Renk added 4.5% after reaffirming its 2030 targets. European banks rose 0.8%, with Commerzbank up 2.2%. European technology shares fell 0.2%; ASML and BE Semiconductor each lost 2.6%. Volkswagen gained 1.5% after estimating costs related to accelerated job cuts at €3.5 billion. Nexans plunged 20.5% after announcing the acquisition of Mexico’s ViaKable for $4.4 billion. France’s finance minister said French economic growth would be slower than previously expected. Reuters also described market expectations for a 25-basis-point Fed rate increase and an ECB rate increase the following week; these were not announced policy decisions."
         }
       }
+    },
+    {
+      "eventKey": "ecograf-epanko-eu-strategic-status-20261209",
+      "publishedAtUtc": "2026-12-09T10:10:00Z",
+      "publishedAtPrague": "09. 12. 2026, 11:10",
+      "time": "09. 12. 2026, 11:10",
+      "source": "EcoGraf / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/european-union-grants-strategic-project-status-to-epanko/d1fb08df-4227-4e98-8e6b-5e794d3e87f1_en",
+      "sourceLinks": [
+        {
+          "label": "EcoGraf / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/european-union-grants-strategic-project-status-to-epanko/d1fb08df-4227-4e98-8e6b-5e794d3e87f1_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / kritické suroviny | EcoGraf oznámil, že Evropská komise přiznala jeho projektu těžby přírodního grafitu Epanko v Tanzanii status strategického projektu dle CRMA; Komise 8. 12. vybrala 19 projektů mimo EU z 68 úplných žádostí. Status má podpořit diverzifikaci dodávek grafitu pro evropské výrobce baterií a jednání o financování a odběru. EcoGraf současně posuzuje německou lokalitu pro výrobu vysoce čistého anodového materiálu a recyklaci; oznámení není potvrzením nového financování ani zahájení výroby.",
+      "importanceScore": 65,
+      "category": "critical-materials",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / kritické suroviny | EcoGraf oznámil, že Evropská komise přiznala jeho projektu těžby přírodního grafitu Epanko v Tanzanii status strategického projektu dle CRMA; Komise 8. 12. vybrala 19 projektů mimo EU z 68 úplných žádostí. Status má podpořit diverzifikaci dodávek grafitu pro evropské výrobce baterií a jednání o financování a odběru. EcoGraf současně posuzuje německou lokalitu pro výrobu vysoce čistého anodového materiálu a recyklaci; oznámení není potvrzením nového financování ani zahájení výroby.",
+          "en": "EU / critical raw materials | EcoGraf announced that the European Commission granted its Epanko natural graphite mining project in Tanzania strategic project status under the CRMA; on 8 December the Commission selected 19 projects outside the EU from 68 complete applications. The status is intended to support diversification of graphite supplies for European battery manufacturers and financing and offtake discussions. EcoGraf is also assessing a German site for high-purity anode material production and recycling; the announcement does not confirm new financing or the start of production."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-09T16:06:08Z",
-  "lastAttemptAtUtc": "2026-12-09T16:06:08Z"
+  "lastAttemptAtUtc": "2026-12-09T16:21:41Z"
 }
