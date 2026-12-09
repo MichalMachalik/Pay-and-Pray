@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "09. 12. 2026 16:03 CET",
+      "summary": "Kontrola 09. 12. 2026 16:03 CET: cash NDX ponechán na posledním nesporném close 26 454,18 b. ze 7. 12. v 22:15:59 UTC; pro 8. 12. přetrvává rozpor mezi oficiálním Nasdaq Overview a dalšími historickými snapshoty. NQ=F 26 615,75 (−0,36 %) z 14:07:33 UTC je delayed a 55 min 51 s starý. Denní RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 14:18:12 UTC je starý 44 min 48 s a je v limitu 65 minut; bloky markets, futures-ath, oversold, breadth a risk-model z 13:41 UTC již limit překračují, zatímco futures blok byl obnoven v 14:17 UTC, ale jeho kotace je stará 55 min 51 s. TOP10 FAILED od 6. 12. AP popisuje opatrné obchodování před Fedem, ale bez ověřeného původního času publikace, proto bez zařazení do NDX poolu. Makro ponecháno podle poslední kompletní kontroly; EU rešerše zůstává partial. FOMC rozhodnutí 20:00 CET, tisková konference 20:30 CET.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX Index Overview",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "AP – U.S. stocks ahead of Fed decision",
+          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
+        },
+        {
+          "label": "Federal Reserve – December 2026 calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Kontrola 09. 12. 2026 16:03 CET: cash NDX ponechán na posledním nesporném close 26 454,18 b. ze 7. 12. v 22:15:59 UTC; pro 8. 12. přetrvává rozpor mezi oficiálním Nasdaq Overview a dalšími historickými snapshoty. NQ=F 26 615,75 (−0,36 %) z 14:07:33 UTC je delayed a 55 min 51 s starý. Denní RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 14:18:12 UTC je starý 44 min 48 s a je v limitu 65 minut; bloky markets, futures-ath, oversold, breadth a risk-model z 13:41 UTC již limit překračují, zatímco futures blok byl obnoven v 14:17 UTC, ale jeho kotace je stará 55 min 51 s. TOP10 FAILED od 6. 12. AP popisuje opatrné obchodování před Fedem, ale bez ověřeného původního času publikace, proto bez zařazení do NDX poolu. Makro ponecháno podle poslední kompletní kontroly; EU rešerše zůstává partial. FOMC rozhodnutí 20:00 CET, tisková konference 20:30 CET.",
+          "en": "Check at 16:03 CET on 9 December 2026: cash NDX remains at the last undisputed close of 26,454.18 points from 7 December at 22:15:59 UTC; a discrepancy persists between the official Nasdaq Overview and other historical snapshots for 8 December. NQ=F is 26,615.75 (−0.36%) from 14:07:33 UTC, delayed and 55 minutes 51 seconds old. Daily RSI14 44.38, distance from MA50 −6.50%, five-session MA50 slope −1.21%, MA50 breadth 48.5% (49/101), oversold score 77.2/100; VXN 30.50 is the 8 December close. The 14:18:12 UTC status snapshot is 44 minutes 48 seconds old and remains within the 65-minute limit; the markets, futures-ath, oversold, breadth and risk-model blocks from 13:41 UTC are beyond the limit, while the futures block was refreshed at 14:17 UTC but its quote is 55 minutes 51 seconds old. TOP10 has FAILED since 6 December. AP describes cautious trading ahead of the Fed decision, but the original publication time is not verified, so the item is excluded from the NDX pool. Macro data are retained from the last complete check; EU research remains partial. FOMC decision at 20:00 CET, press conference at 20:30 CET."
+        }
+      }
+    },
+    {
       "time": "09. 12. 2026 15:02 CET",
       "summary": "Kontrola 09. 12. 2026 15:02 CET: zachován poslední nesporný cash NDX close 26 454,18 b. z 7. 12.; rozporné hodnoty pro 8. 12. nepřebrány. NQ=F 26 594,00 (−0,45 %) z 13:31:38 UTC je delayed a 30 min 38 s starý. RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 13:42:09 UTC: TOP10 FAILED, ostatní sledované bloky OK. Reuters popisuje slabší futures a tlak na polovodiče před Fedem, ale přesný čas publikace nebyl ověřen, proto bez zařazení do NDX poolu. EU kontrola zůstává partial; FOMC 20:00 CET.",
       "sourceLinks": [
