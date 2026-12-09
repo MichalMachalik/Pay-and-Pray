@@ -28,34 +28,9 @@
           "en": "EU / critical raw materials | On 8 December, the European Commission designated 19 strategic critical raw-material projects outside the EU, supplementing 46 projects selected within the Union in October. Projects in nine countries may receive EU financial support and help identifying customers; eight projects are in Canada. Selected projects include E3 Lithium, Focus Graphite, privately held Rare Earths Norway, Los Azules in Argentina, Nolans in Australia and the MMC manganese project in South Africa. The measure is intended to diversify supplies of lithium, graphite, rare earths and other materials used in batteries, defence, aerospace, automotive manufacturing and renewable energy; designation alone does not mean that projects have already received funding or signed customer contracts."
         }
       }
-    },
-    {
-      "eventKey": "apple-europe-development-centre-berlin-20261208",
-      "publishedAtUtc": "2026-12-08T11:03:00Z",
-      "publishedAtPrague": "08. 12. 2026, 12:03",
-      "time": "08. 12. 2026, 12:03",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-      "importanceScore": 53,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-09T09:03:56Z",
-  "lastAttemptAtUtc": "2026-12-09T10:57:35Z"
+  "lastAttemptAtUtc": "2026-12-09T11:23:34Z"
 }

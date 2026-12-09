@@ -20,31 +20,6 @@
   "driver": "Cash NDX: poslední nesporný close zůstává 26 454,18 b. ze 7. 12. v 22:15:59 UTC. Nasdaq History nyní uvádí pro 8. 12. 26 586,55 (+0,50 %), zatímco Nasdaq Overview uvádí 26 669,99 (+0,82 %); rozdíl mezi oficiálními pohledy trvá, proto referenční close nepřepisuji. NQ=F 26 434,25 (−1,04 %), quote 10:07:18 UTC, delayed; při kontrole starý 50 min 17 s, limit 5 min nesplněn. Denní technika k 8. 12.: cash NDX RSI14 44,38; cena 6,50 % pod MA50; MA50 za 5 seancí −1,21 %; MA50 breadth 48,5 % (49/101). Oversold score 77,2/100 není RSI. Risk-model VXN 30,50 je daily close k 8. 12.; VXN není VIX. Data/status.json z 10:17:56 UTC: futures fetch OK, ale kotace je opožděná; markets, futures-ath, oversold, breadth a risk-model naposledy uspěly mezi 10:04:39–10:04:44 UTC; TOP10 FAILED, poslední úspěch 6. 12. v 10:02:10 UTC (zdrojový ranking nenalezen). Makro: FED 3,75–4,00 %, ECB depozitní sazba 2,50 %, ČNB 2W repo 4,00 %; reálný HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %. Všech šest údajů bylo naposledy ověřeno 09. 12. v 09:03:56 UTC; nyní nebyly znovu kompletně ověřeny. Reuters 9. 12. popisuje pokles Nasdaq futures o 0,8 % před rozhodnutím Fedu a přetrvávající obavy z AI; samostatný čas původního vydání nebyl v článku ověřen, proto událost nezařazuji do časově ověřeného poolu. Reuters evropský přehled uvádí STOXX 600 +0,42 % na 655,97 bodu v 09:41 GMT, TUI +9 %, Melrose +23,4 % po nabídce na převzetí a evropské technologie −0,2 %; přesný čas publikace článku chybí, zpráva není zařazena do ranking poolu. FOMC dnes 9. 12. ve 20:00 CET, tisková konference 20:30 CET.",
   "news": [
     {
-      "eventKey": "reuters-us-futures-ai-selloff-fed-20261208",
-      "title": "USA / AI | Reuters 8. 12. v 11:02:31 UTC publikoval zprávu o odrazu amerických futures a aktualizoval ji závěrečným snímkem: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %. Microsoft přidal 4 %, NVIDIA klesla o 0,8 % a prodloužila ztrátovou sérii na pět seancí. Tržní šíře zůstala negativní; poklesové tituly převážily na NYSE i Nasdaqu. Investoři vyčkávají na rozhodnutí FOMC 9. 12. a aktualizované projekce sazeb. Závěrečné údaje se týkají širokých indexů, nikoli cash NDX.",
-      "translations": {
-        "title": {
-          "cs": "USA / AI | Reuters 8. 12. v 11:02:31 UTC publikoval zprávu o odrazu amerických futures a aktualizoval ji závěrečným snímkem: Nasdaq Composite +0,84 %, S&P 500 +0,48 % a Dow +0,63 %. Microsoft přidal 4 %, NVIDIA klesla o 0,8 % a prodloužila ztrátovou sérii na pět seancí. Tržní šíře zůstala negativní; poklesové tituly převážily na NYSE i Nasdaqu. Investoři vyčkávají na rozhodnutí FOMC 9. 12. a aktualizované projekce sazeb. Závěrečné údaje se týkají širokých indexů, nikoli cash NDX.",
-          "en": "U.S. / AI | Reuters published a report on the rebound in U.S. futures at 11:02:31 UTC on 8 December and updated it with the closing snapshot: the Nasdaq Composite rose 0.84%, the S&P 500 0.48% and the Dow 0.63%. Microsoft gained 4%, while NVIDIA fell 0.8%, extending its losing streak to five sessions. Market breadth remained negative, with decliners outnumbering advancers on both the NYSE and Nasdaq. Investors are awaiting the FOMC decision on 9 December and updated rate projections. The closing figures refer to broad indexes, not the cash NDX."
-        }
-      },
-      "publishedAtUtc": "2026-12-08T11:02:31Z",
-      "publishedAtPrague": "08. 12. 2026, 12:02",
-      "time": "08. 12. 2026, 12:02",
-      "importanceScore": 82,
-      "category": "market",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true
-    },
-    {
       "eventKey": "bls-productivity-revision-q3-2026-20261208",
       "title": "USA / produktivita | BLS 8. 12. v 08:30 ET (13:30 UTC) zveřejnil revizi za Q3 2026: produktivita mimo zemědělství vzrostla mezičtvrtletně anualizovaně o 4,9 % a meziročně o 2,4 %; jednotkové náklady práce klesly mezičtvrtletně anualizovaně o 2,0 %, ale meziročně vzrostly o 1,8 %. Revize zvýšila kvartální anualizovaný růst produktivity z předběžných 3,6 % na 4,9 % a snížila odpovídající změnu jednotkových nákladů práce z −0,7 % na −2,0 %. Údaj je relevantní pro výhled mezd, marží a měnové politiky; kvartální anualizované hodnoty nejsou meziročními tempy.",
       "translations": {
@@ -68,32 +43,6 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true
-    },
-    {
-      "eventKey": "apple-europe-development-centre-berlin-20261208",
-      "publishedAtUtc": "2026-12-08T11:03:00Z",
-      "publishedAtPrague": "08. 12. 2026, 12:03",
-      "time": "08. 12. 2026, 12:03",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-      "importanceScore": 53,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Apple | Dne 8. 12. otevřela v Berlíně své první evropské vývojářské centrum. Vývojáři aplikací zde získají přístup k expertům, akcím a nástrojům Apple; společnost současně rozšiřuje mnichovské technické centrum a staví zde výzkumnou budovu. Německo má přes 4 700 zaměstnanců Apple a stovky dodavatelů komponent. Událost posiluje evropskou vývojářskou přítomnost společnosti, sama o sobě však nedokládá změnu výhledu tržeb ani investičních výdajů.",
-          "en": "Apple | On 8 December, it opened its first European development centre in Berlin. App developers will have access to Apple experts, events and tools; the company is also expanding its Munich engineering hub and constructing a research building there. Germany has more than 4,700 Apple employees and hundreds of component suppliers. The move strengthens Apple's European developer presence, but does not by itself establish a change in revenue or capital-spending guidance."
-        }
-      }
     }
   ],
   "leaders": [
