@@ -30,35 +30,6 @@
       }
     },
     {
-      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
-      "publishedAtUtc": "2026-12-10T01:54:46Z",
-      "publishedAtPrague": "10. 12. 2026, 02:54",
-      "time": "10. 12. 2026, 02:54",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
-        },
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-      "importanceScore": 85,
-      "category": "eu-policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
-        }
-      }
-    },
-    {
       "eventKey": "germany-final-november-inflation-20261210",
       "publishedAtUtc": "2026-12-10T07:07:33Z",
       "publishedAtPrague": "10. 12. 2026, 08:07",
@@ -88,6 +59,35 @@
       }
     },
     {
+      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
+      "publishedAtUtc": "2026-12-10T01:54:46Z",
+      "publishedAtPrague": "10. 12. 2026, 02:54",
+      "time": "10. 12. 2026, 02:54",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
+        },
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+      "importanceScore": 85,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
+        }
+      }
+    },
+    {
       "eventKey": "european-shares-fed-ai-20261210",
       "publishedAtUtc": "2026-12-10T08:18:39Z",
       "publishedAtPrague": "10. 12. 2026, 09:18",
@@ -109,31 +109,6 @@
         "title": {
           "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
           "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
-        }
-      }
-    },
-    {
-      "eventKey": "tf1-bouygues-rtl-m6-acquisition-mou-20261209",
-      "publishedAtUtc": "2026-12-09T23:01:30Z",
-      "publishedAtPrague": "10. 12. 2026, 00:01",
-      "time": "10. 12. 2026, 00:01",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
-      "importanceScore": 79,
-      "category": "mergers-acquisitions",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
-          "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
         }
       }
     },
@@ -188,6 +163,56 @@
       }
     },
     {
+      "eventKey": "tf1-bouygues-rtl-m6-acquisition-mou-20261209",
+      "publishedAtUtc": "2026-12-09T23:01:30Z",
+      "publishedAtPrague": "10. 12. 2026, 00:01",
+      "time": "10. 12. 2026, 00:01",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
+      "importanceScore": 79,
+      "category": "mergers-acquisitions",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
+          "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
+        }
+      }
+    },
+    {
+      "eventKey": "austrian-post-seven-senders-20261210",
+      "publishedAtUtc": "2026-12-10T16:49:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:49",
+      "time": "10. 12. 2026, 17:49",
+      "source": "EQS / Austrian Post",
+      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
+      "sourceLinks": [
+        {
+          "label": "EQS / Austrian Post",
+          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
+        }
+      }
+    },
+    {
       "eventKey": "eu-budget-italy-objections-20261210",
       "publishedAtUtc": "2026-12-10T08:47:51Z",
       "publishedAtPrague": "10. 12. 2026, 09:47",
@@ -236,34 +261,9 @@
           "en": "Getlink | Successfully priced a EUR 528m secured European green bond issue through CLEF to refinance Eurotunnel's equally sized C2B tranche. Fixed annual coupon of 4.6413% until June 2033, then floating rate; legal maturity June 2050. Expected settlement on 18 December 2026; the transaction refinances long-term infrastructure debt."
         }
       }
-    },
-    {
-      "eventKey": "austrian-post-seven-senders-20261210",
-      "publishedAtUtc": "2026-12-10T16:49:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:49",
-      "time": "10. 12. 2026, 17:49",
-      "source": "EQS / Austrian Post",
-      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
-      "sourceLinks": [
-        {
-          "label": "EQS / Austrian Post",
-          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
-        }
-      }
     }
   ],
-  "checkStatus": "complete",
+  "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T18:01:00.811Z"
+  "lastAttemptAtUtc": "2026-12-10T18:02:24Z"
 }
