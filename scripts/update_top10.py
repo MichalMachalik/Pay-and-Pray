@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
 """Rank verified Nasdaq-100 constituents by company market cap, across all sectors.
-Membership: Nasdaq's current index endpoint, never a hand-maintained ticker list.
-Quotes: CompaniesMarketCap's global ranking, never the technology-only category.
+Membership: independently verified official Nasdaq snapshot.
+Quotes: official Nasdaq constituent table; global CompaniesMarketCap ranking as backup.
 Fail closed on stale membership, incomplete coverage or ambiguous quote signs.
 """
-import json
 import math
 import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.error import URLError
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 
-MEMBERS_URL = 'https://api.nasdaq.com/api/quote/list-type/nasdaq100'
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from engine.calendar import last_completed_session
+from engine.core import atomic_json, iso_utc, parse_utc, read_json
+from engine.providers import nasdaq
+
+MEMBERS_URL = nasdaq.MEMBERS_URL
 SOURCE_URL = 'https://companiesmarketcap.com/'
 OUT = Path('data/top10.json')
 MEMBERS_OUT = Path('data/ndx-constituents.json')
@@ -26,49 +29,11 @@ HEADERS = {'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.9',
 
 def fetch(url, accept='text/html'):
     request = Request(url, headers={**HEADERS, 'Accept': accept})
-    with urlopen(request, timeout=30) as response:
-        return response.read().decode('utf-8')
-
-
-def parse_date(value):
-    text = str(value or '').strip()
-    for form in ('%b %d, %Y', '%b %d, %Y %I:%M %p', '%B %d, %Y', '%Y-%m-%d', '%m/%d/%Y'):
-        try:
-            return datetime.strptime(text, form).date()
-        except ValueError:
-            pass
-    raise ValueError('Unrecognized membership date: '+repr(value))
-
-
-def validate_members(symbols, source_date, now):
-    if not 99 <= len(symbols) <= 110 or not all(re.fullmatch(r'[A-Z][A-Z0-9.\-]{0,9}', t) for t in symbols):
-        raise ValueError('Nasdaq membership is incomplete or malformed: '+str(len(symbols)))
-    age = (now.astimezone(ZoneInfo('America/New_York')).date()-source_date).days
-    if age < -1 or age > 7:
-        raise ValueError('Stale Nasdaq membership date: '+source_date.isoformat())
-
-
-def current_members(now):
-    try:
-        payload = json.loads(fetch(MEMBERS_URL, 'application/json'))
-    except (URLError, TimeoutError):
-        if not MEMBERS_OUT.exists():
-            raise
-        saved = json.loads(MEMBERS_OUT.read_text(encoding='utf-8'))
-        if saved.get('sourceUrl') != MEMBERS_URL or saved.get('index') != 'NDX':
-            raise ValueError('Cached membership source is unverified')
-        symbols = set(saved['symbols'])
-        source_date = parse_date(saved['sourceDate'])
-        validate_members(symbols, source_date, now)
-        return symbols, source_date.isoformat(), False
-    data = payload.get('data') or {}
-    rows = (data.get('data') or {}).get('rows') or []
-    if data.get('totalrecords') is not None and int(data['totalrecords']) != len(rows):
-        raise ValueError('Nasdaq membership response is paginated or truncated')
-    symbols = {str(row.get('symbol', '')).strip().upper() for row in rows}
-    source_date = parse_date(data.get('date'))
-    validate_members(symbols, source_date, now)
-    return symbols, source_date.isoformat(), True
+    with urlopen(request, timeout=25) as response:
+        raw = response.read(5_000_001)
+        if len(raw) > 5_000_000:
+            raise ValueError('CompaniesMarketCap response too large')
+        return raw.decode('utf-8')
 
 
 def money(text):
@@ -94,8 +59,8 @@ def daily_change(cell):
     if value == 0 or match.group(1).startswith(('+', '-')):
         return value
     tokens = ' '.join(' '.join(node.get('class', [])) for node in [cell, *cell.find_all(True)]).lower()
-    down = any(word in tokens for word in ('red','negative','down')) or any(c in text for c in ('▼','▾','↘'))
-    up = any(word in tokens for word in ('green','positive','up')) or any(c in text for c in ('▲','▴','↗'))
+    down = bool(re.search(r'(?:^|[ _-])(?:red|negative|down)(?:$|[ _-])', tokens)) or any(c in text for c in ('▼','▾','↘'))
+    up = bool(re.search(r'(?:^|[ _-])(?:green|positive|up)(?:$|[ _-])', tokens)) or any(c in text for c in ('▲','▴','↗'))
     if down == up:
         raise ValueError('Ambiguous daily percentage sign')
     return -value if down else value
@@ -106,32 +71,81 @@ def company_key(ticker):
     return 'ALPHABET' if ticker in ('GOOG', 'GOOGL') else ticker
 
 
+# The site changed its visible headers to include responsive abbreviations.
+HEADER_ALIASES = {
+    'rank': {'rank', 'rank#', 'rank #', '#'},
+    'name': {'name', 'company', 'company name'},
+    'market cap': {'market cap', 'market cap m. cap', 'm. cap', 'market capitalization'},
+    'price': {'price'},
+    'today': {'today', 'today 1d', '1d', 'daily change', 'change (1d)'},
+}
+
+
+def header_positions(table):
+    labels = [' '.join(th.get_text(' ', strip=True).lower().split())
+              for th in table.select('thead th')]
+    positions = {}
+    for key, aliases in HEADER_ALIASES.items():
+        matches = [i for i, label in enumerate(labels) if label in aliases]
+        if len(matches) != 1:
+            return None, labels
+        positions[key] = matches[0]
+    return positions, labels
+
+
+def rank_number(cell):
+    for attr in ('data-sort', 'data-order'):
+        value = cell.get(attr, '')
+        if re.fullmatch(r'\d+', value):
+            return int(value)
+    # A change-in-rank badge precedes the actual rank in the new layout.
+    text = cell.get_text(' ', strip=True).replace(',', '')
+    match = re.search(r'(\d+)$', text)
+    if not match:
+        raise ValueError('CompaniesMarketCap: missing numeric global rank')
+    return int(match.group(1))
+
+
+def price_value(cell):
+    price_node = cell.select_one('.price')
+    text = (price_node if price_node is not None else cell).get_text(' ', strip=True)
+    # Mobile markup can repeat the daily return after the price.
+    match = re.fullmatch(r'(\$?\s*[\d,.]+)(?:\s+[+−-]?[\d.,]+\s*%)?', text)
+    if not match:
+        raise ValueError('CompaniesMarketCap: unparseable price cell: '+repr(text))
+    return money(match.group(1))
+
+
 def ranked_page(html, eligible):
     soup = BeautifulSoup(html, 'html.parser')
+    observed_headers = []
     for table in soup.select('table'):
-        headers = [node.get_text(' ', strip=True).lower() for node in table.select('thead th')]
-        if not {'rank','name','market cap','price','today'}.issubset(headers):
+        positions, headers = header_positions(table)
+        observed_headers.append(headers)
+        if positions is None:
             continue
-        positions = {key: headers.index(key) for key in ('rank','name','market cap','price','today')}
         all_rows, included = [], {}
         for tr in table.select('tbody tr'):
             cells = tr.find_all('td', recursive=False)
             if len(cells) < len(headers):
                 continue
-            rank_text = cells[positions['rank']].get_text('', strip=True).replace(',', '')
-            if not rank_text.isdigit():
-                continue
-            rank = int(rank_text)
+            rank = rank_number(cells[positions['rank']])
             name_cell = cells[positions['name']]
             ticker_node = name_cell.select_one('.company-code')
             if ticker_node is None:
                 raise ValueError('Missing exact ticker field at global rank '+str(rank))
+            # Responsive CMC markup embeds a mobile rank badge inside
+            # .company-code; remove only that explicit decoration.
+            for badge in ticker_node.select('.rank'):
+                badge.decompose()
             ticker = ticker_node.get_text('', strip=True).strip()
+            if not re.fullmatch(r'[A-Z0-9][A-Z0-9.\-]{0,19}', ticker):
+                raise ValueError('Invalid exact ticker at global rank '+str(rank))
             cap = money(cells[positions['market cap']].get_text(' ', strip=True))
             all_rows.append((rank,cap))
             if ticker not in eligible:
                 continue
-            price = money(cells[positions['price']].get_text(' ', strip=True))
+            price = price_value(cells[positions['price']])
             change = daily_change(cells[positions['today']])
             name_node = name_cell.select_one('.company-name')
             name = name_node.get_text(' ', strip=True) if name_node else ticker
@@ -155,45 +169,100 @@ def ranked_page(html, eligible):
         if len(top) != 10 or top[-1]['marketCapUsd'] <= caps[-1]:
             raise ValueError('Insufficient global ranking coverage for the full Top 10')
         return top, len(all_rows), len(included)
-    raise ValueError('CompaniesMarketCap global ranking table was not found')
+    raise ValueError('CompaniesMarketCap: global ranking headers not found; observed ' + repr(observed_headers)[:160])
 
 
-def atomic_json(path, data):
-    path.parent.mkdir(parents=True,exist_ok=True)
-    temp = path.with_suffix('.json.tmp')
-    temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    temp.replace(path)
+def nasdaq_ranked(rows, eligible):
+    """Full constituent coverage; one company per ticker except Alphabet."""
+    if {str(row['symbol']).strip().upper() for row in rows} != set(eligible):
+        raise ValueError('Nasdaq ranking membership differs from independently verified snapshot')
+    included = {}
+    for row in rows:
+        ticker = str(row['symbol']).strip().upper()
+        try:
+            cap = money(str(row['marketCap']))
+            price = money(str(row['lastSalePrice']))
+            if cap < 1e6 or not re.fullmatch(r'[+−-]?\d+(?:\.\d+)?%', str(row['percentageChange'])):
+                raise ValueError('invalid market cap or daily change')
+            change = float(str(row['percentageChange']).replace('−', '-').rstrip('%'))
+            if not math.isfinite(change) or abs(change) > 100:
+                raise ValueError('invalid daily change')
+            if change and row.get('deltaIndicator') != ('up' if change > 0 else 'down'):
+                raise ValueError('daily change sign conflicts with deltaIndicator')
+            name = row['companyName'].strip()
+            if not name:
+                raise ValueError('missing company name')
+        except (KeyError, TypeError, AttributeError, ValueError) as exc:
+            raise ValueError(f'Nasdaq ranking: invalid quote for {ticker}: {exc}') from exc
+        item = {'ticker': ticker, 'name': name, 'marketCapUsd': round(cap),
+                'priceUsd': round(price, 2), 'changePercent': round(change, 2),
+                'sourceUrl': MEMBERS_URL, 'indexMembershipVerified': True}
+        key = company_key(ticker)
+        # Nasdaq reports issuer-level caps for both Alphabet classes; choose
+        # the same canonical class as our CompaniesMarketCap ranking, never sum.
+        if key not in included or ticker == 'GOOG':
+            included[key] = item
+    if len(included) < 10:
+        raise ValueError('Nasdaq ranking has fewer than ten distinct companies')
+    return sorted(included.values(), key=lambda x: x['marketCapUsd'], reverse=True)[:10], len(included)
+
+
+class MembershipMismatch(ValueError):
+    """A fresh authoritative list contradicts the previously verified list."""
 
 
 def retrieve():
     now = datetime.now(timezone.utc)
-    eligible, source_date, refreshed = current_members(now)
-    print('Membership:',len(eligible),'securities, Nasdaq date',source_date,
-          '(retrieved)' if refreshed else '(saved Nasdaq snapshot)')
-    top, coverage, candidates = ranked_page(fetch(SOURCE_URL), eligible)
+    membership = nasdaq.load_members(MEMBERS_OUT, now)
+    eligible = set(membership['symbols'])
+    source_date = membership['sourceDate']
+    checked = parse_utc(membership['checkedAtUtc'])
+    membership_lookup = 'verified-snapshot' if (now-checked).total_seconds() <= 65*60 else 'cached'
+    try:
+        rows, symbols, quote_date = nasdaq.parse_response(nasdaq.fetch(), datetime.now(timezone.utc))
+        if set(symbols) != eligible or quote_date < source_date:
+            raise MembershipMismatch('Nasdaq ranking membership differs from verified snapshot or predates it')
+        previous = read_json(OUT, {}) or {}
+        if quote_date < previous.get('rankingSourceDate', ''):
+            raise MembershipMismatch('Nasdaq ranking source predates previous official ranking')
+        if quote_date < last_completed_session(datetime.now(timezone.utc)).isoformat():
+            raise ValueError('Nasdaq ranking source date predates last completed cash session')
+        top, candidates = nasdaq_ranked(rows, eligible)
+        source, source_url = 'Nasdaq', MEMBERS_URL
+        extra = {'rankingUniverse': 'complete Nasdaq-100 membership',
+                 'rankingSourceDate': quote_date, 'securitiesChecked': len(rows)}
+        membership_lookup = 'retrieved'
+    except MembershipMismatch:
+        raise
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        reason = f'{type(exc).__name__}: {exc}'
+        print('Nasdaq ranking unavailable:', reason, file=sys.stderr)
+        # The membership snapshot remains independent of the fallback. The
+        # global table must prove its coverage beyond our tenth-ranked company.
+        try:
+            top, coverage, candidates = ranked_page(fetch(SOURCE_URL), eligible)
+        except (OSError, ValueError, TypeError, KeyError) as backup:
+            raise ValueError(f'Both ranking providers failed: Nasdaq: {reason[:100]}; CompaniesMarketCap: {backup}') from backup
+        source, source_url = 'CompaniesMarketCap', SOURCE_URL
+        extra = {'rankingUniverse': 'global ranking filtered to Nasdaq-100',
+                 'globalCompaniesChecked': coverage, 'fallbackReason': reason[:200]}
     now = datetime.now(timezone.utc)
-    timestamp = now.isoformat().replace('+00:00','Z')
-    output = {'source':'CompaniesMarketCap','sourceUrl':SOURCE_URL,'market':'Nasdaq-100','currency':'USD',
-              'fetchedAtUtc':timestamp,
+    output = {'source':source,'sourceUrl':source_url,'market':'Nasdaq-100','currency':'USD',
+              'fetchedAtUtc':iso_utc(now),
               'fetchedAtPrague':now.astimezone(ZoneInfo('Europe/Prague')).strftime('%d. %m. %Y %H:%M'),
               'timestampKind':'retrieval; quote time not supplied by source',
               'constituentsSourceUrl':MEMBERS_URL,'constituentsAsOf':source_date,
-              'membershipLookup':'retrieved' if refreshed else 'cached',
+              'constituentsCheckedAtUtc':membership['checkedAtUtc'],
+              'membershipLookup':membership_lookup,
               'constituentSecurityCount':len(eligible),'rankingScope':'all sectors; company market cap',
-              'globalCompaniesChecked':coverage,'eligibleCompaniesCompared':candidates,
-              'companies':top}
-    membership = {'index':'NDX','sourceUrl':MEMBERS_URL,'sourceDate':source_date,
-                  'checkedAtUtc':timestamp,'symbols':sorted(eligible)}
-    # Update the check timestamp even if prices are unchanged; it is not a quote timestamp.
-    if refreshed:
-        atomic_json(MEMBERS_OUT,membership)
+              'eligibleCompaniesCompared':candidates,'companies':top, **extra}
     atomic_json(OUT,output)
-    print('Verified Top 10: '+', '.join(item['ticker'] for item in top))
+    print('Verified Top 10 via '+source+': '+', '.join(item['ticker'] for item in top))
 
 
 if __name__ == '__main__':
     try:
         retrieve()
     except Exception as exc:
-        print('Top10 update FAILED; previous snapshot preserved: '+str(exc),file=sys.stderr)
+        print('Top10 update FAILED; previous snapshot preserved: '+type(exc).__name__+': '+str(exc),file=sys.stderr)
         raise SystemExit(1)

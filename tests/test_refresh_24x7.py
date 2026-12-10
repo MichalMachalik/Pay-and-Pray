@@ -128,7 +128,7 @@ class DailySourceChecks(unittest.TestCase):
         members = self.out.parent / "ndx-constituents.json"
         symbols = ["T"+str(i) for i in range(101)]
         members.write_text(json.dumps({"index":"NDX","sourceUrl":"https://api.nasdaq.com/api/quote/list-type/nasdaq100",
-                                       "symbols":symbols,"checkedAtUtc":self.old_checked}))
+                                       "symbols":symbols,"sourceDate":"2026-11-20","checkedAtUtc":self.old_checked}))
         previous = breadth.stockcurry_snapshot(html, Clock.current)
         previous.update(collectedAtUtc=self.old_checked, checkedAtUtc=self.old_checked,
                         constituentsSourceUrl="https://api.nasdaq.com/api/quote/list-type/nasdaq100",

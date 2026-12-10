@@ -1,11 +1,11 @@
 import { tr, setupPreferences } from './preferences.js?v=ca3f5881bf735e53';
-import { RULES } from './config.js?v=3d9b559124f4926b';
+import { RULES } from './config.js?v=8abc07c7d9587472';
 import { set, fmtShortPrague } from './common.js?v=deee652cffe9a766';
 import { fetchJSON } from './api.js?v=1e7a39c00a88f5c0';
-import { render, renderMarketSentiment } from './report.js?v=4626a5e421431ab0';
-import { loadRiskModel, loadOversold, loadBreadth } from './indicators.js?v=6c287270cdc8a24e';
-import { loadEconomy, loadMarkets, loadTop10, loadFutures } from './markets.js?v=1a33b2530fb56ea0';
-import { pragueTimestamp, displayTopNews, displayEuNews, loadEuNews } from './news.js?v=bc2d4677a6bd7fd3';
+import { render, renderMarketSentiment } from './report.js?v=142be6da78f3261f';
+import { loadRiskModel, loadOversold, loadBreadth } from './indicators.js?v=9a265dbf01dcd21b';
+import { loadEconomy, loadMarkets, loadTop10, loadFutures } from './markets.js?v=08d6c55395d168ad';
+import { pragueTimestamp, displayTopNews, displayEuNews, loadEuNews } from './news.js?v=a8ef0e1a3a27f275';
 
 let reportLoadInProgress=false;
 async function load(replay=false){
