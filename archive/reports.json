@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "10. 12. 2026 20:00 CET",
+      "reportAtUtc": "2026-12-10T19:00:43Z",
+      "summary": "Cash NDX 26 091,29 b. (−2,83 %) ve 20:00 CET; pokles se prohloubil. Žádosti o podporu v USA 193 tis. proti konsenzu 191 tis. Obavy o financování AI trvají; STOXX 600 uzavřel −1,3 %. VXN a breadth potvrzeny k 9. 12., makro 6/6 ověřeno; EU částečně, futures a tržní bloky zastaralé, Pages neověřena.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters US jobless claims",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-moderately-2026-12-10/"
+        },
+        {
+          "label": "Reuters Europe",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 091,29 b. (−2,83 %) ve 20:00 CET; pokles se prohloubil. Žádosti o podporu v USA 193 tis. proti konsenzu 191 tis. Obavy o financování AI trvají; STOXX 600 uzavřel −1,3 %. VXN a breadth potvrzeny k 9. 12., makro 6/6 ověřeno; EU částečně, futures a tržní bloky zastaralé, Pages neověřena.",
+          "en": "Cash NDX 26,091.29 points (−2.83%) at 20:00 CET; decline deepened. US initial jobless claims 193,000 versus consensus of 191,000. AI financing concerns persist; STOXX 600 closed down 1.3%. VXN and breadth confirmed for Dec 9, all six official macro figures verified; EU partial, futures and market blocks stale, Pages unverified."
+        }
+      }
+    },
+    {
       "time": "10. 12. 2026 19:02 CET",
       "reportAtUtc": "2026-12-10T18:02:24Z",
       "summary": "Cash NDX 26 240,77 b. (−2,28 %) v 18:39 CET, znovu ověřeno; novější kotace nepotvrzena. Obavy o financování AI a vyšší sazby přetrvávají. Ciena Q4 tržby +33 % y/y, tlak odpisu zásob na marži. Všech šest oficiálních makroúdajů znovu ověřeno.",
