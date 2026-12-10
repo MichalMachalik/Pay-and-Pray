@@ -30,60 +30,56 @@
       }
     },
     {
-      "eventKey": "germany-final-november-inflation-20261210",
-      "publishedAtUtc": "2026-12-10T07:07:33Z",
-      "publishedAtPrague": "10. 12. 2026, 08:07",
-      "time": "10. 12. 2026, 08:07",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/",
+      "eventKey": "zabka-couche-tard-tender-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T15:55:00Z",
+      "publishedAtPrague": "10. 12. 2026, 16:55",
+      "time": "10. 12. 2026, 16:55",
+      "source": "Alimentation Couche-Tard / PRNewswire",
+      "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/"
+          "label": "Couche-Tard / PRNewswire",
+          "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html"
         },
         {
-          "label": "Destatis",
-          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/couche-tard-acquires-9558-stake-polish-convenience-store-chain-zabka-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
-      "importanceScore": 81,
-      "category": "macroeconomics",
+      "title": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
+      "importanceScore": 84,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
-          "en": "Germany / inflation | Destatis confirmed November harmonised HICP inflation at 2.7% y/y after 2.8% in October and −0.6% m/m. National CPI was 2.6% y/y after 2.8% and −0.5% m/m, core inflation 2.2% after 2.1%; energy was up 9.6% y/y versus 12.7% in October. Softer headline inflation does not eliminate all price pressures and is relevant to ECB rate expectations."
+          "cs": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
+          "en": "Poland / Żabka | Canada's Alimentation Couche-Tard completed the acquisition of 958,711,398 Żabka shares at PLN 32 per share in cash, securing 95.58% of share capital and voting rights. It funded the acquisition with available cash and approximately EUR 6.8bn drawn under its credit facility. It intends to squeeze out the remaining shares and delist Żabka from the Warsaw Stock Exchange. It expects low-double-digit cents of EPS dilution in each of the final two quarters of FY2027, mid-single-digit cents of accretion for FY2028, and synergies of USD 25–30m in FY2028, USD 75–100m in FY2029, and potentially USD 250m annually in the third year after closing. The transaction strengthens the group's retail position in Central and Eastern Europe."
         }
       }
     },
     {
-      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
-      "publishedAtUtc": "2026-12-10T01:54:46Z",
-      "publishedAtPrague": "10. 12. 2026, 02:54",
-      "time": "10. 12. 2026, 02:54",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
+      "eventKey": "austrian-post-seven-senders-20261210",
+      "publishedAtUtc": "2026-12-10T16:49:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:49",
+      "time": "10. 12. 2026, 17:49",
+      "source": "EQS / Austrian Post",
+      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
-        },
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+          "label": "EQS / Austrian Post",
+          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-      "importanceScore": 85,
-      "category": "eu-policy",
+      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+      "importanceScore": 65,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
+          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
         }
       }
     },
@@ -138,77 +134,31 @@
       }
     },
     {
-      "eventKey": "saint-gobain-optimera-sale-20261210",
-      "publishedAtUtc": "2026-12-10T06:59:00Z",
-      "publishedAtPrague": "10. 12. 2026, 07:59",
-      "time": "10. 12. 2026, 07:59",
-      "source": "Euronext / Saint-Gobain",
-      "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its",
-      "sourceLinks": [
-        {
-          "label": "Euronext / Saint-Gobain",
-          "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-      "importanceScore": 74,
-      "category": "mergers-acquisitions",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-          "en": "Saint-Gobain | Binding agreement to sell building materials distribution in Norway, Sweden, Estonia and Latvia (mainly Optimera) to Mestergruppen for EUR 728m enterprise value; revenue of around EUR 1.5bn in the 12 months through June 2026, with 186 branches. Valuation of 7.0× EBITDA including leases (IFRS 16), 14.3× excluding leases. Closing is expected in 2027 subject to approvals and employee consultations."
-        }
-      }
-    },
-    {
-      "eventKey": "tf1-bouygues-rtl-m6-acquisition-mou-20261209",
-      "publishedAtUtc": "2026-12-09T23:01:30Z",
-      "publishedAtPrague": "10. 12. 2026, 00:01",
-      "time": "10. 12. 2026, 00:01",
+      "eventKey": "germany-final-november-inflation-20261210",
+      "publishedAtUtc": "2026-12-10T07:07:33Z",
+      "publishedAtPrague": "10. 12. 2026, 08:07",
+      "time": "10. 12. 2026, 08:07",
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/",
+      "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
-      "importanceScore": 79,
-      "category": "mergers-acquisitions",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
-          "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
-        }
-      }
-    },
-    {
-      "eventKey": "austrian-post-seven-senders-20261210",
-      "publishedAtUtc": "2026-12-10T16:49:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:49",
-      "time": "10. 12. 2026, 17:49",
-      "source": "EQS / Austrian Post",
-      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
-      "sourceLinks": [
+          "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/"
+        },
         {
-          "label": "EQS / Austrian Post",
-          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
+          "label": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-      "importanceScore": 65,
-      "category": "corporate",
+      "title": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
+      "importanceScore": 81,
+      "category": "macroeconomics",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
+          "cs": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
+          "en": "Germany / inflation | Destatis confirmed November harmonised HICP inflation at 2.7% y/y after 2.8% in October and −0.6% m/m. National CPI was 2.6% y/y after 2.8% and −0.5% m/m, core inflation 2.2% after 2.1%; energy was up 9.6% y/y versus 12.7% in October. Softer headline inflation does not eliminate all price pressures and is relevant to ECB rate expectations."
         }
       }
     },
@@ -234,6 +184,85 @@
         "title": {
           "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
           "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
+        }
+      }
+    },
+    {
+      "eventKey": "saint-gobain-optimera-sale-20261210",
+      "publishedAtUtc": "2026-12-10T06:59:00Z",
+      "publishedAtPrague": "10. 12. 2026, 07:59",
+      "time": "10. 12. 2026, 07:59",
+      "source": "Euronext / Saint-Gobain",
+      "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its",
+      "sourceLinks": [
+        {
+          "label": "Euronext / Saint-Gobain",
+          "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
+      "importanceScore": 74,
+      "category": "mergers-acquisitions",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
+          "en": "Saint-Gobain | Binding agreement to sell building materials distribution in Norway, Sweden, Estonia and Latvia (mainly Optimera) to Mestergruppen for EUR 728m enterprise value; revenue of around EUR 1.5bn in the 12 months through June 2026, with 186 branches. Valuation of 7.0× EBITDA including leases (IFRS 16), 14.3× excluding leases. Closing is expected in 2027 subject to approvals and employee consultations."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
+      "publishedAtUtc": "2026-12-10T01:54:46Z",
+      "publishedAtPrague": "10. 12. 2026, 02:54",
+      "time": "10. 12. 2026, 02:54",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
+        },
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+      "importanceScore": 85,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
+        }
+      }
+    },
+    {
+      "eventKey": "tf1-bouygues-rtl-m6-acquisition-mou-20261209",
+      "publishedAtUtc": "2026-12-09T23:01:30Z",
+      "publishedAtPrague": "10. 12. 2026, 00:01",
+      "time": "10. 12. 2026, 00:01",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
+      "importanceScore": 79,
+      "category": "mergers-acquisitions",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
+          "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
         }
       }
     },
@@ -265,5 +294,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T18:02:24Z"
+  "lastAttemptAtUtc": "2026-12-10T18:16:19Z"
 }
