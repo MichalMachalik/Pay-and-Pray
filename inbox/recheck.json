@@ -1,6 +1,7 @@
 {
-  "requestedAtUtc": "2026-12-10T18:16:19Z",
+  "requestedAtUtc": "2026-12-10T19:17:12Z",
   "blocks": [
-    "futures"
+    "futures",
+    "breadth"
   ]
 }
