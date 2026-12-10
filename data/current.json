@@ -124,35 +124,6 @@
       }
     },
     {
-      "eventKey": "fomc-december-2026-rate-increase-20261209",
-      "publishedAtUtc": "2026-12-09T19:00:00Z",
-      "publishedAtPrague": "09. 12. 2026, 20:00",
-      "time": "09. 12. 2026, 20:00",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "sourceLinks": [
-        {
-          "label": "FOMC statement",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-        },
-        {
-          "label": "Implementation note",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Fed | FOMC 9. 12. jednomyslně (12–0) zvýšil cílové pásmo sazby o 25 bb na 4,00–4,25 %, účinné od 10. 12. Fed uvádí silný hospodářský růst, odolnou domácí poptávku, vysokou inflaci a robustní kapitálové investice; vyšší diskontní sazby představují riziko pro ocenění růstových akcií NDX.",
-      "importanceScore": 98,
-      "category": "monetary-policy",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Fed | FOMC 9. 12. jednomyslně (12–0) zvýšil cílové pásmo sazby o 25 bb na 4,00–4,25 %, účinné od 10. 12. Fed uvádí silný hospodářský růst, odolnou domácí poptávku, vysokou inflaci a robustní kapitálové investice; vyšší diskontní sazby představují riziko pro ocenění růstových akcií NDX.",
-          "en": "Fed | On 9 December the FOMC unanimously (12–0) raised the target range by 25 bp to 4.00–4.25%, effective 10 December. The Fed cited strong economic growth, resilient domestic demand, elevated inflation and robust capital investment; higher discount rates pose a risk to NDX growth-stock valuations."
-        }
-      }
-    },
-    {
       "eventKey": "nvda-10q-neocloud-commitments-20261209",
       "publishedAtUtc": "2026-12-09T21:41:29Z",
       "publishedAtPrague": "09. 12. 2026, 22:41",
@@ -178,6 +149,35 @@
         "title": {
           "cs": "NVDA | Opožděný 10-Q přijatý SEC 9. 12. v 16:41:29 ET uvádí závazky na cloudové služby neocloudů ve výši 32 mld. USD k 25. 10. 2026. Jejich účinnost závisí na zajištění financování, zprovoznění infrastruktury a splnění podmínek připravenosti; většina dosud nenabyla účinnosti. Odklady, omezená dostupnost energie nebo kapitálu mohou snížit či zpozdit nasazení AI infrastruktury a tržby NVIDIA.",
           "en": "NVDA | The delayed 10-Q accepted by the SEC on 9 December at 16:41:29 ET disclosed USD 32bn in neocloud service commitments as of 25 October 2026. They depend on funding, operational infrastructure and ready-for-service conditions; most commitments have not yet taken effect. Delays and constraints on power or capital may reduce or postpone AI infrastructure deployment and NVIDIA revenue."
+        }
+      }
+    },
+    {
+      "eventKey": "fomc-december-2026-rate-increase-20261209",
+      "publishedAtUtc": "2026-12-09T19:00:00Z",
+      "publishedAtPrague": "09. 12. 2026, 20:00",
+      "time": "09. 12. 2026, 20:00",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "sourceLinks": [
+        {
+          "label": "FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "label": "Implementation note",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Fed | FOMC 9. 12. jednomyslně (12–0) zvýšil cílové pásmo sazby o 25 bb na 4,00–4,25 %, účinné od 10. 12. Fed uvádí silný hospodářský růst, odolnou domácí poptávku, vysokou inflaci a robustní kapitálové investice; vyšší diskontní sazby představují riziko pro ocenění růstových akcií NDX.",
+      "importanceScore": 98,
+      "category": "monetary-policy",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Fed | FOMC 9. 12. jednomyslně (12–0) zvýšil cílové pásmo sazby o 25 bb na 4,00–4,25 %, účinné od 10. 12. Fed uvádí silný hospodářský růst, odolnou domácí poptávku, vysokou inflaci a robustní kapitálové investice; vyšší diskontní sazby představují riziko pro ocenění růstových akcií NDX.",
+          "en": "Fed | On 9 December the FOMC unanimously (12–0) raised the target range by 25 bp to 4.00–4.25%, effective 10 December. The Fed cited strong economic growth, resilient domestic demand, elevated inflation and robust capital investment; higher discount rates pose a risk to NDX growth-stock valuations."
         }
       }
     },
