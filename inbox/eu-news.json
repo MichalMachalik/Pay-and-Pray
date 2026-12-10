@@ -423,9 +423,38 @@
           "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
         }
       }
+    },
+    {
+      "eventKey": "eu-military-mobility-provisional-agreement-20261210",
+      "publishedAtUtc": "2026-12-10T03:20:00Z",
+      "publishedAtPrague": "10. 12. 2026, 04:20",
+      "time": "10. 12. 2026, 04:20",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
+      "importanceScore": 65,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
+          "en": "EU / transport and defence industry | The EU Council and European Parliament provisionally agreed to harmonise cross-border military transport rules, including civilian contractors, simplify customs formalities and establish a common digital platform by the end of 2029 at the latest. The agreement provides for protection of strategic dual-use infrastructure and sharing of logistics capacity; it may reduce carriers' administrative costs and increase the importance of investment in railways, bridges and ports. Formal adoption is still pending."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T21:05:18Z"
+  "lastAttemptAtUtc": "2026-12-10T21:23:07Z"
 }
