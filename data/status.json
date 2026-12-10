@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T22:28:43.639842Z",
+  "generatedAtUtc": "2026-12-10T23:07:01.349400Z",
   "blocks": {
     "futures": {
-      "status": "ok",
-      "lastSuccessAtUtc": "2026-12-10T22:27:36.763642Z",
-      "lastAttemptAtUtc": "2026-12-10T22:27:36.613601Z",
-      "details": []
+      "status": "partial",
+      "lastSuccessAtUtc": "2026-12-10T23:07:01.004936Z",
+      "lastAttemptAtUtc": "2026-12-10T23:07:00.875712Z",
+      "details": [
+        "Last futures quote is older than 65 minutes; session open or calendar unavailable"
+      ]
     },
     "top10": {
       "status": "ok",
@@ -46,18 +48,18 @@
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-10T21:59:09Z",
+      "lastSuccessAtUtc": "2026-12-10T23:03:56Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-10T22:27:03Z"
+      "lastAttemptAtUtc": "2026-12-10T23:03:56Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-10T21:59:09Z",
+      "lastSuccessAtUtc": "2026-12-10T23:03:56Z",
       "details": []
     }
   }

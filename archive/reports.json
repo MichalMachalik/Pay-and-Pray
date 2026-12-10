@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 00:03 CET",
+      "reportAtUtc": "2026-12-10T23:03:56Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 % dle WSJ) potvrzen; RSI14 39,95, breadth 34,7 %, VXN 34,14 a oversold 91,4/100 k 10. 12. Costco překonalo konsenzus tržeb, vykázaný EPS obsahuje jednorázové přínosy. Makro 6/6 ověřeno; futures zastaralé, EU částečně, Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Reuters Costco",
+          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 % dle WSJ) potvrzen; RSI14 39,95, breadth 34,7 %, VXN 34,14 a oversold 91,4/100 k 10. 12. Costco překonalo konsenzus tržeb, vykázaný EPS obsahuje jednorázové přínosy. Makro 6/6 ověřeno; futures zastaralé, EU částečně, Pages nepotvrzena.",
+          "en": "NDX close of 25,980.12 points (−3.25% per WSJ) confirmed; RSI14 39.95, breadth 34.7%, VXN 34.14 and oversold 91.4/100 as of Dec 10. Costco beat revenue consensus; reported EPS includes one-off benefits. All six macro figures verified; futures stale, EU partial, Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "10. 12. 2026 22:59 CET",
       "reportAtUtc": "2026-12-10T21:59:09Z",
       "summary": "NDX close 10. 12. potvrzen shodou Nasdaq/WSJ: 25 980,12 b., −3,25 %. NVDA přibližně −5,5 %, AVGO +2,0 %. Costco překonalo konsenzus tržeb. Makro 6/6 ověřeno; breadth selhává, RSI z 9. 12., futures zastaralé, EU částečně, Pages nepotvrzena.",
