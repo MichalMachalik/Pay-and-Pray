@@ -30,27 +30,27 @@
       }
     },
     {
-      "eventKey": "france-budget-cuts-lecornu-20261210",
-      "publishedAtUtc": "2026-12-10T19:44:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:44",
-      "time": "10. 12. 2026, 20:44",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
+      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:00",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+      "importanceScore": 86,
+      "category": "macro",
+      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+      "time": "10. 12. 2026, 17:00",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-      "importanceScore": 80,
-      "category": "macro",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
+          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
         }
       }
     },
@@ -113,27 +113,27 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
+      "eventKey": "france-budget-cuts-lecornu-20261210",
+      "publishedAtUtc": "2026-12-10T19:44:00Z",
+      "publishedAtPrague": "10. 12. 2026, 20:44",
+      "time": "10. 12. 2026, 20:44",
       "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
+      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+      "importanceScore": 80,
+      "category": "macro",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
         }
       }
     },
@@ -163,27 +163,27 @@
       }
     },
     {
-      "eventKey": "european-shares-fed-ai-20261210",
-      "publishedAtUtc": "2026-12-10T08:18:39Z",
-      "publishedAtPrague": "10. 12. 2026, 09:18",
-      "time": "10. 12. 2026, 09:18",
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-      "importanceScore": 80,
-      "category": "market",
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
         }
       }
     },
@@ -217,56 +217,6 @@
       }
     },
     {
-      "eventKey": "austrian-post-seven-senders-20261210",
-      "publishedAtUtc": "2026-12-10T16:49:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:49",
-      "time": "10. 12. 2026, 17:49",
-      "source": "EQS / Austrian Post",
-      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
-      "sourceLinks": [
-        {
-          "label": "EQS / Austrian Post",
-          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
-        }
-      }
-    },
-    {
-      "eventKey": "ubisoft-tencent-refinancing-20261210",
-      "publishedAtUtc": "2026-12-10T08:39:08Z",
-      "publishedAtPrague": "10. 12. 2026, 09:39",
-      "time": "10. 12. 2026, 09:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
-          "en": "UBI / refinancing | Tencent committed EUR 448m to Ubisoft and Vantage Studios through equity and convertible bonds to refinance debt and strengthen liquidity. Its original 26.32% economic interest in Vantage would rise to almost 30% after the share issue and nearly 33% on full conversion. Reuters reported Ubisoft shares up around 17% intraday. The deal is agreed, not fully completed."
-        }
-      }
-    },
-    {
       "eventKey": "ecb-digital-euro-cash-agreement-20261210",
       "publishedAtUtc": "2026-12-10T01:54:46Z",
       "publishedAtPrague": "10. 12. 2026, 02:54",
@@ -296,6 +246,56 @@
       }
     },
     {
+      "eventKey": "european-shares-fed-ai-20261210",
+      "publishedAtUtc": "2026-12-10T08:18:39Z",
+      "publishedAtPrague": "10. 12. 2026, 09:18",
+      "time": "10. 12. 2026, 09:18",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+      "importanceScore": 80,
+      "category": "market",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
+        }
+      }
+    },
+    {
+      "eventKey": "ubisoft-tencent-refinancing-20261210",
+      "publishedAtUtc": "2026-12-10T08:39:08Z",
+      "publishedAtPrague": "10. 12. 2026, 09:39",
+      "time": "10. 12. 2026, 09:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
+          "en": "UBI / refinancing | Tencent committed EUR 448m to Ubisoft and Vantage Studios through equity and convertible bonds to refinance debt and strengthen liquidity. Its original 26.32% economic interest in Vantage would rise to almost 30% after the share issue and nearly 33% on full conversion. Reuters reported Ubisoft shares up around 17% intraday. The deal is agreed, not fully completed."
+        }
+      }
+    },
+    {
       "eventKey": "saint-gobain-optimera-sale-20261210",
       "publishedAtUtc": "2026-12-10T06:59:00Z",
       "publishedAtPrague": "10. 12. 2026, 07:59",
@@ -321,31 +321,6 @@
       }
     },
     {
-      "eventKey": "eu-budget-italy-objections-20261210",
-      "publishedAtUtc": "2026-12-10T08:47:51Z",
-      "publishedAtPrague": "10. 12. 2026, 09:47",
-      "time": "10. 12. 2026, 09:47",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
-      "importanceScore": 68,
-      "category": "eu-policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
-          "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
-        }
-      }
-    },
-    {
       "eventKey": "tf1-bouygues-rtl-m6-acquisition-mou-20261209",
       "publishedAtUtc": "2026-12-09T23:01:30Z",
       "publishedAtPrague": "10. 12. 2026, 00:01",
@@ -367,31 +342,6 @@
         "title": {
           "cs": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
           "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
-        }
-      }
-    },
-    {
-      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:00",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
-      "importanceScore": 86,
-      "category": "macro",
-      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-      "time": "10. 12. 2026, 17:00",
-      "sourceLinks": [
-        {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
         }
       }
     },
@@ -423,9 +373,59 @@
           "en": "ECB / banks | Frank Elderson said the ECB had received cyber resilience action plans from all banks under its supervision, requested in July. It is now assessing them individually and intends to publish examples of good practice in 2027. Banks should accelerate adoption of quantum-safe cryptography and their ability to respond to emerging AI-related threats; relevant to operational risk and technology investment at European banks. This is not a new binding capital requirement."
         }
       }
+    },
+    {
+      "eventKey": "austrian-post-seven-senders-20261210",
+      "publishedAtUtc": "2026-12-10T16:49:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:49",
+      "time": "10. 12. 2026, 17:49",
+      "source": "EQS / Austrian Post",
+      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
+      "sourceLinks": [
+        {
+          "label": "EQS / Austrian Post",
+          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-budget-italy-objections-20261210",
+      "publishedAtUtc": "2026-12-10T08:47:51Z",
+      "publishedAtPrague": "10. 12. 2026, 09:47",
+      "time": "10. 12. 2026, 09:47",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
+      "importanceScore": 68,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
+          "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T20:24:17Z"
+  "lastAttemptAtUtc": "2026-12-10T21:05:18Z"
 }
