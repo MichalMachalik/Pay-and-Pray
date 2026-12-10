@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "10. 12. 2026 22:59 CET",
+      "reportAtUtc": "2026-12-10T21:59:09Z",
+      "summary": "NDX close 10. 12. potvrzen shodou Nasdaq/WSJ: 25 980,12 b., −3,25 %. NVDA přibližně −5,5 %, AVGO +2,0 %. Costco překonalo konsenzus tržeb. Makro 6/6 ověřeno; breadth selhává, RSI z 9. 12., futures zastaralé, EU částečně, Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/quotes/index/NDX/historical-prices?mod=quote_performance"
+        },
+        {
+          "label": "Reuters Costco",
+          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 10. 12. potvrzen shodou Nasdaq/WSJ: 25 980,12 b., −3,25 %. NVDA přibližně −5,5 %, AVGO +2,0 %. Costco překonalo konsenzus tržeb. Makro 6/6 ověřeno; breadth selhává, RSI z 9. 12., futures zastaralé, EU částečně, Pages nepotvrzena.",
+          "en": "Dec 10 NDX close confirmed by matching Nasdaq/WSJ: 25,980.12 points, −3.25%. NVDA approximately −5.5%, AVGO +2.0%. Costco beat revenue consensus. All six macro figures verified; breadth failed, RSI from Dec 9, futures stale, EU partial, Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "10. 12. 2026 22:05 CET",
       "reportAtUtc": "2026-12-10T21:05:18Z",
       "sourceLinks": [
