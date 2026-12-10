@@ -87,3 +87,52 @@ class ConstituentsTests(unittest.TestCase):
                             with self.assertRaises(ValueError):
                                 ranking.current_members(now)
                     self.assertEqual(json.loads(members.read_text()), record)
+
+
+class RankingTableTests(unittest.TestCase):
+    """Both the legacy and the current responsive table markup must remain valid."""
+
+    def table(self, responsive=True, broken_rank=False, omitted_rank=None, ambiguous_change=False):
+        headers = [
+            '', '<span class="th-long">Rank</span><span class="th-short">#</span>',
+            'Name', '<span class="th-long">Market Cap</span><span class="th-short">M. Cap</span>',
+            'Price', '<span class="th-long">Today</span><span class="th-short">1d</span>',
+            'Price (30 days)', 'Country',
+        ] if responsive else ['', 'Rank', 'Name', 'Market Cap', 'Price', 'Today', 'Price (30 days)', 'Country']
+        rows = []
+        for i in range(1, 61):
+            if i == omitted_rank:
+                continue
+            ticker = f'TEST{i}'
+            rank = f'<span class="mover up"><i></i>1</span>{i}' if responsive else str(i)
+            code = f'<span class="rank">{i}</span>{ticker}' if responsive else ticker
+            pct = f'<span class="percentage-{"red" if i % 2 else "green"}">1.25%</span>'
+            if ambiguous_change and i == 1:
+                pct = '1.25%'
+            price = f'<div class="price">$123.45</div><div class="price-1d">{pct}</div>' if responsive else '$123.45'
+            sort_rank = i + 1 if broken_rank and i == 7 else i
+            rows.append(f'<tr><td></td><td data-sort="{sort_rank}">{rank}</td>'
+                        f'<td><a href="/test{i}/overview/"><div class="company-name">Company {i}</div>'
+                        f'<div class="company-code">{code}</div></a></td>'
+                        f'<td><span>$</span>{1000-i} B</td><td>{price}</td><td>{pct}</td><td></td><td>USA</td></tr>')
+        head = ''.join(f'<th>{h}</th>' for h in headers)
+        return '<table><thead><tr>'+head+'</tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
+
+    def test_responsive_and_legacy_table_have_identical_financial_rows(self):
+        eligible = {f'TEST{i}' for i in range(1, 12)}
+        modern = ranking.ranked_page(self.table(), eligible)
+        legacy = ranking.ranked_page(self.table(responsive=False), eligible)
+        self.assertEqual(modern, legacy)
+        top, count, candidates = modern
+        self.assertEqual((count, candidates), (60, 11))
+        self.assertEqual([x['ticker'] for x in top], [f'TEST{i}' for i in range(1, 11)])
+        self.assertEqual((top[0]['priceUsd'], top[0]['marketCapUsd'], top[0]['changePercent']), (123.45, 999_000_000_000, -1.25))
+        self.assertEqual(top[1]['changePercent'], 1.25)
+        self.assertTrue(all(x['indexMembershipVerified'] for x in top))
+
+    def test_malformed_rank_gap_or_ambiguous_change_fails_closed(self):
+        eligible = {f'TEST{i}' for i in range(1, 12)}
+        for options in ({'broken_rank': True}, {'omitted_rank': 7}, {'ambiguous_change': True}):
+            with self.subTest(options=options), self.assertRaises(ValueError):
+                ranking.ranked_page(self.table(**options), eligible)
+

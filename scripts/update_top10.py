@@ -106,11 +106,30 @@ def company_key(ticker):
     return 'ALPHABET' if ticker in ('GOOG', 'GOOGL') else ticker
 
 
+def column_label(cell):
+    """Use the provider's full label, ignoring its additional mobile abbreviation."""
+    label = cell.select_one('.th-long')
+    return (label if label is not None else cell).get_text(' ', strip=True).lower()
+
+
+def rank_number(cell):
+    """A rank movement badge is not part of the displayed rank."""
+    for badge in cell.select('.mover'):
+        badge.decompose()
+    value = cell.get_text('', strip=True).replace(',', '')
+    if not value.isdigit():
+        return None
+    sort_value = cell.get('data-sort')
+    if sort_value is not None and (not sort_value.isdigit() or int(sort_value) != int(value)):
+        raise ValueError('Conflicting rank cell and sort value')
+    return int(value)
+
+
 def ranked_page(html, eligible):
     soup = BeautifulSoup(html, 'html.parser')
     for table in soup.select('table'):
-        headers = [node.get_text(' ', strip=True).lower() for node in table.select('thead th')]
-        if not {'rank','name','market cap','price','today'}.issubset(headers):
+        headers = [column_label(node) for node in table.select('thead th')]
+        if not all(headers.count(key) == 1 for key in ('rank','name','market cap','price','today')):
             continue
         positions = {key: headers.index(key) for key in ('rank','name','market cap','price','today')}
         all_rows, included = [], {}
@@ -118,20 +137,27 @@ def ranked_page(html, eligible):
             cells = tr.find_all('td', recursive=False)
             if len(cells) < len(headers):
                 continue
-            rank_text = cells[positions['rank']].get_text('', strip=True).replace(',', '')
-            if not rank_text.isdigit():
+            rank = rank_number(cells[positions['rank']])
+            if rank is None:
                 continue
-            rank = int(rank_text)
             name_cell = cells[positions['name']]
             ticker_node = name_cell.select_one('.company-code')
             if ticker_node is None:
                 raise ValueError('Missing exact ticker field at global rank '+str(rank))
+            # The provider also embeds the mobile rank inside the ticker element.
+            for badge in ticker_node.select('.rank'):
+                badge.decompose()
             ticker = ticker_node.get_text('', strip=True).strip()
+            if not ticker or any(c.isspace() for c in ticker):
+                raise ValueError('Malformed ticker field at global rank '+str(rank))
             cap = money(cells[positions['market cap']].get_text(' ', strip=True))
             all_rows.append((rank,cap))
             if ticker not in eligible:
                 continue
-            price = money(cells[positions['price']].get_text(' ', strip=True))
+            # The mobile daily-change indicator is nested in the price cell.
+            price_cell = cells[positions['price']]
+            price_value = price_cell.select_one('.price')
+            price = money((price_value if price_value is not None else price_cell).get_text(' ', strip=True))
             change = daily_change(cells[positions['today']])
             name_node = name_cell.select_one('.company-name')
             name = name_node.get_text(' ', strip=True) if name_node else ticker
