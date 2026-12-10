@@ -7,98 +7,98 @@
     "currencies": "https://tradingeconomics.com/currencies"
   },
   "timestampKind": "retrieval timestamp is separate from trading day",
-  "fetchedAtUtc": "2026-12-10T21:07:08.327752Z",
-  "fetchedAtPrague": "10. 12. 2026 22:07",
+  "fetchedAtUtc": "2026-12-10T22:27:39.756258Z",
+  "fetchedAtPrague": "10. 12. 2026 23:27",
   "quotes": [
     {
       "id": "WTI",
       "unit": "USD/bbl",
-      "price": 81.352,
-      "changePercent": -0.71,
+      "price": 81.37,
+      "changePercent": -0.78,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/commodity/crude-oil",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "Brent",
       "unit": "USD/bbl",
-      "price": 89.599,
-      "changePercent": -0.06,
+      "price": 89.59,
+      "changePercent": -0.12,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/commodity/brent-crude-oil",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 4.0299,
-      "changePercent": 10.47,
+      "price": 4.026,
+      "changePercent": 10.36,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/commodity/natural-gas",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "Gasoline",
       "unit": "USD/gal",
-      "price": 2.4675,
-      "changePercent": -0.89,
+      "price": 2.468,
+      "changePercent": -0.87,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/commodity/gasoline",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "EU Gas",
       "unit": "EUR/MWh",
-      "price": 78.36,
-      "changePercent": 3.17,
+      "price": 78.22,
+      "changePercent": 2.98,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/commodity/eu-natural-gas",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "Gold",
       "unit": "USD/oz",
-      "price": 3694.2,
-      "changePercent": -3.6,
+      "price": 3683.57,
+      "changePercent": -3.88,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/commodity/gold",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "EUR/USD",
       "unit": "EUR/USD",
-      "price": 1.07552,
-      "changePercent": -1.26,
+      "price": 1.0763,
+      "changePercent": -1.18,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/euro-area/currency",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "EUR/CZK",
       "unit": "EUR/CZK",
-      "price": 24.4992,
-      "changePercent": 0.18,
+      "price": 24.497,
+      "changePercent": 0.15,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/eurczk:cur",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     },
     {
       "id": "USD/CZK",
       "unit": "USD/CZK",
-      "price": 22.7735,
-      "changePercent": 1.41,
+      "price": 22.761,
+      "changePercent": 1.35,
       "quoteDate": "Dec/10",
       "quoteDateISO": "2026-12-10",
       "sourceUrl": "https://tradingeconomics.com/czech-republic/currency",
-      "fetchedAtUtc": "2026-12-10T21:07:08.327752Z"
+      "fetchedAtUtc": "2026-12-10T22:27:39.756258Z"
     }
   ]
 }

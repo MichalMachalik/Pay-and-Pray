@@ -9,8 +9,8 @@
     "ndxClose": 25028.98,
     "ndxCloseAsOf": "2026-11-20",
     "ndxAth": 31361.37,
-    "vxnPct": 28.87,
-    "vxnAsOf": "2026-12-09",
+    "vxnPct": 34.14,
+    "vxnAsOf": "2026-12-10",
     "vxnSource": "https://finance.yahoo.com/quote/%5EVXN/",
     "treasury2yPct": 4.78,
     "treasury10yPct": 4.93,
@@ -34,13 +34,13 @@
     "citadelNasdaqForwardPE": 19.1,
     "citadelNasdaqForwardPEAsOf": "2026-11-04",
     "citadelSource": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/november-the-setup-improves/?series=global-market-intelligence",
-    "vxnCheckedAtUtc": "2026-12-10T21:07:13.614439Z",
-    "treasuryCheckedAtUtc": "2026-12-10T21:07:13.614439Z",
-    "vxnRetrievedAtUtc": "2026-12-10T21:07:13.614439Z",
+    "vxnCheckedAtUtc": "2026-12-10T22:27:43.793512Z",
+    "treasuryCheckedAtUtc": "2026-12-10T22:27:43.793512Z",
+    "vxnRetrievedAtUtc": "2026-12-10T22:27:43.793512Z",
     "treasuryRetrievedAtUtc": "2026-12-10T21:07:13.614439Z",
-    "vxnChangePercent": -5.34,
-    "vxnPreviousClose": 30.5,
-    "vxnPreviousCloseAsOf": "2026-12-08",
+    "vxnChangePercent": 18.25,
+    "vxnPreviousClose": 28.87,
+    "vxnPreviousCloseAsOf": "2026-12-09",
     "vxnQuoteKind": "daily-close",
     "treasurySourceLinks": [
       {
@@ -160,5 +160,5 @@
     ],
     "stalePolicy": "If VXN update is unavailable or older than 7 calendar days, keep the report's last authored scenario and display a stale-data warning. Never relabel an old VXN figure as current."
   },
-  "checkedAtUtc": "2026-12-10T21:07:13.614439Z"
+  "checkedAtUtc": "2026-12-10T22:27:43.793512Z"
 }
