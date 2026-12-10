@@ -1,24 +1,49 @@
 {
-  "updatedAtPrague": "10. 12. 2026 22:05 CET",
-  "marketStatus": "Cash NDX uzavřen; close 10. 12. nepotvrzen kvůli rozporu Nasdaq/WSJ; poslední ověřený close 9. 12. 2026.",
+  "updatedAtPrague": "10. 12. 2026 22:59 CET",
+  "marketStatus": "Cash NDX uzavřen; denní close 10. 12. 2026 potvrzen shodou Nasdaq a WSJ po skončení seance.",
   "ndx": {
-    "value": 26852.44,
-    "changePercent": 0.6,
+    "value": 25980.12,
+    "changePercent": -3.25,
     "ath": 31361.37,
-    "asOf": "09. 12. 2026, denní close (22:00 CET, konec řádné seance)",
-    "quotedAtUtc": "2026-12-09T21:00:00Z",
-    "source": "The Wall Street Journal – NDX Historical Prices; Investing.com",
-    "sourceUrl": "https://www.wsj.com/market-data/quotes/index/NDX/historical-prices?mod=quote_performance",
+    "asOf": "10. 12. 2026, denní close (22:00 CET, konec řádné seance)",
+    "quotedAtUtc": "2026-12-10T21:00:00Z",
+    "source": "Nasdaq Index Overview; The Wall Street Journal",
+    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
     "isDailyClose": true,
     "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "WSJ po seanci 10. 12. −3,25 %, závěr nepotvrzen kvůli rozporu zdrojů. RSI14 45,77, MA50 −5,71 %, sklon MA50 −1,23 % za pět seancí, oversold 68/100, VXN 28,87 k 9. 12. Breadth updater selhal; StockCurry 38,61 % k 9. 12. oproti uloženým 44,6 %, nová hodnota 34,65 % k 10. 12. bez času aktualizace."
+    "reason": "NDX close 10. 12. −3,25 %; poslední uložené RSI14 45,77, MA50 −5,71 %, sklon MA50 −1,23 % za pět seancí, oversold 68/100 a VXN 28,87 k 9. 12. Breadth updater selhal; StockCurry 34,65 % k 10. 12. bez času aktualizace a 38,61 % k 9. 12. oproti uloženým 44,6 %."
   },
-  "driver": "Cash NDX po skončení seance 10. 12.: WSJ uvádí 25 980,12 b. (−3,25 %) ve 22:02 CET, Nasdaq Overview 25 962,76 b. (−3,31 %) bez času; denní close se zatím neshoduje, zachován potvrzený close 9. 12. 26 852,44 b. Reuters spojuje výprodej s rizikem financování AI infrastruktury a vyššími sazbami; ve 20:16 CET NVDA přibližně −5 %, AVGO +3 %, nikoli závěrečné změny. Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028. VXN 28,87 k 9. 12.; StockCurry uvádí MA50 breadth 34,65 % k 10. 12. bez času aktualizace a 38,61 % k 9. 12., uložených 44,6 % k 9. 12. je v rozporu. Updater breadth selhal; futures a hodinové tržní bloky překročily limity stáří. EU kontrola částečná, Pages nezávisle nepotvrzena.",
+  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %; −17,16 % od ATH), hodnota a procentní změna se shodují v Nasdaq Overview a WSJ po skončení seance. Reuters připisuje výprodej obavám z financování AI infrastruktury a dalšímu zpřísnění sazeb; NVDA uzavřela přibližně −5,5 %, AVGO +2,0 %. Costco po seanci překonalo konsenzus tržeb. RSI14 a VXN zůstávají z 9. 12.; breadth updater selhává, poskytovatel uvádí 34,65 % k 10. 12. bez času aktualizace. Futures kontrola zastaralá, EU kontrola částečná; Pages nezávisle nedostupná.",
   "news": [
+    {
+      "eventKey": "costco-q1-fy2027-results-20261210",
+      "publishedAtUtc": "2026-12-10T21:24:00Z",
+      "publishedAtPrague": "10. 12. 2026, 22:24",
+      "time": "10. 12. 2026, 22:24",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; srovnatelný očištěný EPS ani výhled nebyly v této zprávě ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y. Výsledek je relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
+      "importanceScore": 88,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; srovnatelný očištěný EPS ani výhled nebyly v této zprávě ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y. Výsledek je relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
+          "en": "COST | Costco reported Q1 FY2027 total revenue of USD 75.77 billion versus LSEG consensus of USD 75.04 billion (+1.0%), reported EPS of USD 5.66 versus an estimate of USD 4.95; comparable adjusted EPS and guidance were not verified in this report. Comparable sales excluding gasoline price and currency effects rose 7.7% y/y. The result is relevant to a major NDX constituent and consumer demand."
+        }
+      }
+    },
     {
       "eventKey": "us-cpi-november-2026-20261210",
       "publishedAtUtc": "2026-12-10T13:30:00Z",
@@ -45,35 +70,6 @@
       }
     },
     {
-      "eventKey": "nvda-10q-neocloud-commitments-20261209",
-      "publishedAtUtc": "2026-12-09T21:41:29Z",
-      "publishedAtPrague": "09. 12. 2026, 22:41",
-      "time": "09. 12. 2026, 22:41",
-      "source": "SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "sourceLinks": [
-        {
-          "label": "SEC",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
-        },
-        {
-          "label": "SEC filing acceptance",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "NVDA | Opožděný 10-Q přijatý SEC 9. 12. v 16:41:29 ET uvádí závazky na cloudové služby neocloudů ve výši 32 mld. USD k 25. 10. 2026. Jejich účinnost závisí na zajištění financování, zprovoznění infrastruktury a splnění podmínek připravenosti; většina dosud nenabyla účinnosti. Odklady, omezená dostupnost energie nebo kapitálu mohou snížit či zpozdit nasazení AI infrastruktury a tržby NVIDIA.",
-      "importanceScore": 92,
-      "category": "ai-financing",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "NVDA | Opožděný 10-Q přijatý SEC 9. 12. v 16:41:29 ET uvádí závazky na cloudové služby neocloudů ve výši 32 mld. USD k 25. 10. 2026. Jejich účinnost závisí na zajištění financování, zprovoznění infrastruktury a splnění podmínek připravenosti; většina dosud nenabyla účinnosti. Odklady, omezená dostupnost energie nebo kapitálu mohou snížit či zpozdit nasazení AI infrastruktury a tržby NVIDIA.",
-          "en": "NVDA | The delayed 10-Q accepted by the SEC on 9 December at 16:41:29 ET disclosed USD 32bn in neocloud service commitments as of 25 October 2026. They depend on funding, operational infrastructure and ready-for-service conditions; most commitments have not yet taken effect. Delays and constraints on power or capital may reduce or postpone AI infrastructure deployment and NVIDIA revenue."
-        }
-      }
-    },
-    {
       "eventKey": "nscale-monarch-financing-pause-20261210",
       "publishedAtUtc": "2026-12-10T01:23:21Z",
       "publishedAtPrague": "10. 12. 2026, 02:23",
@@ -95,31 +91,6 @@
         "title": {
           "cs": "AI / Nscale | Nscale postupně pozastavuje výstavbu kampusu Monarch v Západní Virginii kvůli nezajištěnému financování. Projekt s plánovanými investicemi přes 69 mld. USD souvisí se smlouvou o výpočetní kapacitě pro Anthropic za 45 mld. USD; další práce mají pokračovat po uzavření financování, které firma očekává v Q1 2027. Odklad zvyšuje riziko termínů objednávek čipů a kapacit neocloudů; neznamená zrušení smlouvy.",
           "en": "AI / Nscale | Nscale is phasing down construction at its Monarch campus in West Virginia while financing remains unsecured. The project, with planned investment exceeding USD 69bn, is linked to a USD 45bn computing-capacity deal with Anthropic; work is expected to resume after financing closes, which the company anticipates in Q1 2027. The delay raises risks to the timing of chip orders and neocloud capacity, but does not mean the contract has been cancelled."
-        }
-      }
-    },
-    {
-      "eventKey": "broadcom-q4-fy2026-results-20261209",
-      "publishedAtUtc": "2026-12-09T21:20:39Z",
-      "publishedAtPrague": "09. 12. 2026, 22:20",
-      "time": "09. 12. 2026, 22:20",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AVGO | Q4 FY2026: tržby 35,44 mld. USD vs. konsenzus LSEG 34,88 mld. (+1,6 %), upravené EPS 3,91 USD vs. 3,81 (+2,6 %). Tržby AI polovodičů 22,3 mld. USD proti vlastnímu výhledu 21,7 mld. Výhled Q1 tržeb 38,7 mld. vs. 37,21 mld. USD (+4,0 %), z toho AI čipy 26 mld. USD; odhad AI polovodičových tržeb FY2027 zvýšen ze 115 na 125 mld. USD. Silná poptávka podporuje řetězec čipů, rizikem zůstává koncentrace zákazníků.",
-      "importanceScore": 92,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AVGO | Q4 FY2026: tržby 35,44 mld. USD vs. konsenzus LSEG 34,88 mld. (+1,6 %), upravené EPS 3,91 USD vs. 3,81 (+2,6 %). Tržby AI polovodičů 22,3 mld. USD proti vlastnímu výhledu 21,7 mld. Výhled Q1 tržeb 38,7 mld. vs. 37,21 mld. USD (+4,0 %), z toho AI čipy 26 mld. USD; odhad AI polovodičových tržeb FY2027 zvýšen ze 115 na 125 mld. USD. Silná poptávka podporuje řetězec čipů, rizikem zůstává koncentrace zákazníků.",
-          "en": "AVGO | Q4 FY2026 revenue was USD 35.44bn vs LSEG consensus USD 34.88bn (+1.6%), adjusted EPS USD 3.91 vs 3.81 (+2.6%). AI semiconductor revenue reached USD 22.3bn vs company guidance of USD 21.7bn. Q1 revenue guidance USD 38.7bn vs USD 37.21bn (+4.0%), including USD 26bn in AI chips; FY2027 AI semiconductor revenue forecast raised from USD 115bn to USD 125bn. Strong demand supports the chip supply chain, while customer concentration remains a risk."
         }
       }
     },
@@ -232,39 +203,6 @@
       }
     },
     {
-      "eventKey": "adobe-q4-fy2026-results-20261209",
-      "publishedAtUtc": "2026-12-09T21:31:00Z",
-      "publishedAtPrague": "09. 12. 2026, 22:31",
-      "time": "09. 12. 2026, 22:31",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
-        },
-        {
-          "label": "Investing.com",
-          "url": "https://ca.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5005182"
-        },
-        {
-          "label": "Adobe investor slides",
-          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/c3w546yjthg.pdf"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "ADBE | Q4 FY2026: tržby 6,87 mld. USD vs. 6,83 mld. (+0,6 %), upravené EPS 6,38 USD vs. 6,33 (+0,8 %, Investing.com). Výhled FY2027 tržeb 27,9–28,1 mld. USD proti odhadu 29,0 mld. (střed pásma −3,4 %), upravené EPS 28,00–28,20 USD proti odhadu 27,60 USD. Výhled růstu ARR přibližně 3 % proti očekávání 8,2 %; slabší tržby a ARR zvyšují obavy z konkurence AI.",
-      "importanceScore": 82,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ADBE | Q4 FY2026: tržby 6,87 mld. USD vs. 6,83 mld. (+0,6 %), upravené EPS 6,38 USD vs. 6,33 (+0,8 %, Investing.com). Výhled FY2027 tržeb 27,9–28,1 mld. USD proti odhadu 29,0 mld. (střed pásma −3,4 %), upravené EPS 28,00–28,20 USD proti odhadu 27,60 USD. Výhled růstu ARR přibližně 3 % proti očekávání 8,2 %; slabší tržby a ARR zvyšují obavy z konkurence AI.",
-          "en": "ADBE | Q4 FY2026 revenue USD 6.87bn vs USD 6.83bn (+0.6%), adjusted EPS USD 6.38 vs USD 6.33 (+0.8%, Investing.com). FY2027 revenue guidance USD 27.9–28.1bn versus USD 29.0bn estimate (midpoint −3.4%), adjusted EPS USD 28.00–28.20 versus USD 27.60 estimate. ARR growth guidance around 3% versus the 8.2% expectation; weaker revenue and ARR raise concerns about AI competition."
-        }
-      }
-    },
-    {
       "eventKey": "fed-final-bank-capital-framework-20261210",
       "publishedAtUtc": "2026-12-10T16:45:00Z",
       "publishedAtPrague": "10. 12. 2026, 17:45",
@@ -293,14 +231,14 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -5,
-      "impact": "Přibližná změna dle Reuters, intradenní aktualizace 10. 12. 20:16 CET; nikoli close.",
+      "changePercent": -5.5,
+      "impact": "Přibližná závěrečná změna dle Reuters, 10. 12. 2026; konec řádné seance 22:00 CET.",
       "sourceUrl": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 3,
-      "impact": "Reuters, intradenní aktualizace 10. 12. 20:16 CET; nikoli close.",
+      "changePercent": 2,
+      "impact": "Přibližná závěrečná změna dle Reuters, 10. 12. 2026; konec řádné seance 22:00 CET.",
       "sourceUrl": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     }
   ],
@@ -314,12 +252,12 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
     "downside": "−5,8 až −10,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 28,87 (9. 12.), poslední potvrzený cash close 26 852,44 (9. 12.): orientačně 25 295 b. za 1 měsíc a 24 113 b. za 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "25. percentil terminální ceny, VXN 28,87 (9. 12.), potvrzený cash close 25 980,12 (10. 12.): orientačně 24 473 b. za 1 měsíc a 23 330 b. za 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
       "vxnAsOf": "2026-12-09",
-      "cashNdxReferenceAsOf": "2026-12-09",
+      "cashNdxReferenceAsOf": "2026-12-10",
       "modelQuantile": 0.25,
       "month1Pct": 5.8,
       "month3Pct": 10.2,
@@ -337,6 +275,31 @@
     }
   },
   "archive": [
+    {
+      "time": "10. 12. 2026 22:59 CET",
+      "reportAtUtc": "2026-12-10T21:59:09Z",
+      "summary": "NDX close 10. 12. potvrzen shodou Nasdaq/WSJ: 25 980,12 b., −3,25 %. NVDA přibližně −5,5 %, AVGO +2,0 %. Costco překonalo konsenzus tržeb. Makro 6/6 ověřeno; breadth selhává, RSI z 9. 12., futures zastaralé, EU částečně, Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/quotes/index/NDX/historical-prices?mod=quote_performance"
+        },
+        {
+          "label": "Reuters Costco",
+          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 10. 12. potvrzen shodou Nasdaq/WSJ: 25 980,12 b., −3,25 %. NVDA přibližně −5,5 %, AVGO +2,0 %. Costco překonalo konsenzus tržeb. Makro 6/6 ověřeno; breadth selhává, RSI z 9. 12., futures zastaralé, EU částečně, Pages nepotvrzena.",
+          "en": "Dec 10 NDX close confirmed by matching Nasdaq/WSJ: 25,980.12 points, −3.25%. NVDA approximately −5.5%, AVGO +2.0%. Costco beat revenue consensus. All six macro figures verified; breadth failed, RSI from Dec 9, futures stale, EU partial, Pages unconfirmed."
+        }
+      }
+    },
     {
       "time": "10. 12. 2026 22:05 CET",
       "reportAtUtc": "2026-12-10T21:05:18Z",
@@ -4599,11 +4562,11 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
     }
   ],
-  "reportAtUtc": "2026-12-10T21:05:18Z",
+  "reportAtUtc": "2026-12-10T21:59:09Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX po skončení seance 10. 12.: WSJ uvádí 25 980,12 b. (−3,25 %) ve 22:02 CET, Nasdaq Overview 25 962,76 b. (−3,31 %) bez času; denní close se zatím neshoduje, zachován potvrzený close 9. 12. 26 852,44 b. Reuters spojuje výprodej s rizikem financování AI infrastruktury a vyššími sazbami; ve 20:16 CET NVDA přibližně −5 %, AVGO +3 %, nikoli závěrečné změny. Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028. VXN 28,87 k 9. 12.; StockCurry uvádí MA50 breadth 34,65 % k 10. 12. bez času aktualizace a 38,61 % k 9. 12., uložených 44,6 % k 9. 12. je v rozporu. Updater breadth selhal; futures a hodinové tržní bloky překročily limity stáří. EU kontrola částečná, Pages nezávisle nepotvrzena.",
-      "en": "Cash NDX after the Dec 10 session: WSJ reports 25,980.12 points (−3.25%) at 22:02 CET, Nasdaq Overview 25,962.76 points (−3.31%) without a time; the daily close has not reconciled, so the verified Dec 9 close of 26,852.44 points is retained. Reuters associates the selloff with AI infrastructure financing risk and higher rates; at 20:16 CET NVDA was down about 5%, AVGO up 3%, not closing changes. US banking regulators finalized Basel III rules effective Jan 1, 2028. VXN 28.87 for Dec 9; StockCurry shows MA50 breadth 34.65% for Dec 10 without an update time and 38.61% for Dec 9, conflicting with the stored 44.6% for Dec 9. The breadth updater failed; futures and hourly market blocks exceeded freshness limits. EU coverage partial, Pages not independently confirmed."
+      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %; −17,16 % od ATH), hodnota a procentní změna se shodují v Nasdaq Overview a WSJ po skončení seance. Reuters připisuje výprodej obavám z financování AI infrastruktury a dalšímu zpřísnění sazeb; NVDA uzavřela přibližně −5,5 %, AVGO +2,0 %. Costco po seanci překonalo konsenzus tržeb. RSI14 a VXN zůstávají z 9. 12.; breadth updater selhává, poskytovatel uvádí 34,65 % k 10. 12. bez času aktualizace. Futures kontrola zastaralá, EU kontrola částečná; Pages nezávisle nedostupná.",
+      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25%; −17.16% from ATH), with the value and percentage change matching Nasdaq Overview and WSJ after the session. Reuters attributed the selloff to AI infrastructure financing concerns and further monetary tightening; NVDA closed approximately −5.5%, AVGO +2.0%. Costco beat revenue consensus after the session. RSI14 and VXN remain from Dec 9; the breadth updater is failing, and the provider shows 34.65% for Dec 10 without an update time. The futures check is stale, EU coverage partial; Pages could not be independently accessed."
     },
     "macro": {
       "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 % (poslední uložené hodnoty, novější neověřeny).",
