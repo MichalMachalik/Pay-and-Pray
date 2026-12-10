@@ -30,6 +30,31 @@
       }
     },
     {
+      "eventKey": "france-budget-cuts-lecornu-20261210",
+      "publishedAtUtc": "2026-12-10T19:44:00Z",
+      "publishedAtPrague": "10. 12. 2026, 20:44",
+      "time": "10. 12. 2026, 20:44",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+      "importanceScore": 80,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
+        }
+      }
+    },
+    {
       "eventKey": "zabka-couche-tard-tender-settlement-20261210",
       "publishedAtUtc": "2026-12-10T15:55:00Z",
       "publishedAtPrague": "10. 12. 2026, 16:55",
@@ -373,5 +398,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T19:17:12Z"
+  "lastAttemptAtUtc": "2026-12-10T19:59:40Z"
 }
