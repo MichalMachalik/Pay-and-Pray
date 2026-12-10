@@ -1,23 +1,23 @@
 {
-  "updatedAtPrague": "10. 12. 2026 20:59 CET",
-  "marketStatus": "Cash NDX: otevřeno; WSJ 10. 12. ve 20:30 CET (14:30 EST), intradenní kotace; poslední potvrzený denní close 9. 12. 26 852,44 b.",
+  "updatedAtPrague": "10. 12. 2026 22:05 CET",
+  "marketStatus": "Cash NDX uzavřen; close 10. 12. nepotvrzen kvůli rozporu Nasdaq/WSJ; poslední ověřený close 9. 12. 2026.",
   "ndx": {
-    "value": 26109.65,
-    "changePercent": -2.77,
+    "value": 26852.44,
+    "changePercent": 0.6,
     "ath": 31361.37,
-    "asOf": "10. 12. 2026, 20:30 CET (14:30 EST), intradenní kotace",
-    "quotedAtUtc": "2026-12-10T19:30:00Z",
-    "source": "The Wall Street Journal – NASDAQ 100 Index",
-    "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
-    "isDailyClose": false,
-    "state": "open"
+    "asOf": "09. 12. 2026, denní close (22:00 CET, konec řádné seance)",
+    "quotedAtUtc": "2026-12-09T21:00:00Z",
+    "source": "The Wall Street Journal – NDX Historical Prices; Investing.com",
+    "sourceUrl": "https://www.wsj.com/market-data/quotes/index/NDX/historical-prices?mod=quote_performance",
+    "isDailyClose": true,
+    "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Cash NDX −2,77 % intradenně; RSI14 45,77, MA50 −5,71 %, sklon MA50 za 5 seancí −1,23 %, oversold 68/100 a VXN 28,87 k seanci 9. 12. Breadth v datovém bloku 44,6 % (45/101), ale přímý zdroj nyní uvádí 38,61 % (39/101) pro stejné datum; rozpor, updater selhal. AI financování a výhled sazeb."
+    "reason": "WSJ po seanci 10. 12. −3,25 %, závěr nepotvrzen kvůli rozporu zdrojů. RSI14 45,77, MA50 −5,71 %, sklon MA50 −1,23 % za pět seancí, oversold 68/100, VXN 28,87 k 9. 12. Breadth updater selhal; StockCurry 38,61 % k 9. 12. oproti uloženým 44,6 %, nová hodnota 34,65 % k 10. 12. bez času aktualizace."
   },
-  "driver": "Cash Nasdaq-100 10. 12. ve 20:30 CET: 26 109,65 bodu (−2,77 %), −16,75 % od ATH; poslední denní close 26 852,44. Reuters ve snapshotu 20:16 CET uvádí Nasdaq Composite −2,79 %, NVIDIA přibližně −5 %, Broadcom +3 % a Adobe −4,7 %. Výprodej souvisí s riziky financování AI a dalšího růstu sazeb. NVIDIA podle Reuters plánuje fyzické kontroly, zveřejnění zákazníků cloudových partnerů a ponechání vlastnictví systémů dodávaných regionálním poskytovatelům; původní čas této zprávy nebyl potvrzen, proto není v poolu. USA vykázaly deficit 587 mld. USD za první dva měsíce FY2027 (+28 % y/y). Denní VXN potvrzen k 9. 12.; breadth v repu 44,6 % je v rozporu s aktuální tabulkou zdroje 38,61 % ke stejnému dni. EU kontrola částečná; futures a hodinové tržní bloky zastaralé, Pages neověřena.",
+  "driver": "Cash NDX po skončení seance 10. 12.: WSJ uvádí 25 980,12 b. (−3,25 %) ve 22:02 CET, Nasdaq Overview 25 962,76 b. (−3,31 %) bez času; denní close se zatím neshoduje, zachován potvrzený close 9. 12. 26 852,44 b. Reuters spojuje výprodej s rizikem financování AI infrastruktury a vyššími sazbami; ve 20:16 CET NVDA přibližně −5 %, AVGO +3 %, nikoli závěrečné změny. Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028. VXN 28,87 k 9. 12.; StockCurry uvádí MA50 breadth 34,65 % k 10. 12. bez času aktualizace a 38,61 % k 9. 12., uložených 44,6 % k 9. 12. je v rozporu. Updater breadth selhal; futures a hodinové tržní bloky překročily limity stáří. EU kontrola částečná, Pages nezávisle nepotvrzena.",
   "news": [
     {
       "eventKey": "us-cpi-november-2026-20261210",
@@ -232,6 +232,31 @@
       }
     },
     {
+      "eventKey": "fed-final-bank-capital-framework-20261210",
+      "publishedAtUtc": "2026-12-10T16:45:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:45",
+      "time": "10. 12. 2026, 17:45",
+      "publicationTimeVerified": true,
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "sourceLinks": [
+        {
+          "label": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        }
+      ],
+      "importanceScore": 60,
+      "category": "macroeconomics",
+      "ndxRelevant": true,
+      "title": "USA / bankovní kapitál | Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028; očekávají mírné snížení kapitálových požadavků u velkých bank a střední snížení u menších. U bank s aktivy od 100 mld. USD budou do kapitálu zahrnuty nerealizované zisky a ztráty z vybraných cenných papírů s přechodným obdobím. Změny mohou nepřímo ovlivnit dostupnost úvěrů a financování technologických investic; nejde o bezprostřední změnu sazeb.",
+      "translations": {
+        "title": {
+          "cs": "USA / bankovní kapitál | Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028; očekávají mírné snížení kapitálových požadavků u velkých bank a střední snížení u menších. U bank s aktivy od 100 mld. USD budou do kapitálu zahrnuty nerealizované zisky a ztráty z vybraných cenných papírů s přechodným obdobím. Změny mohou nepřímo ovlivnit dostupnost úvěrů a financování technologických investic; nejde o bezprostřední změnu sazeb.",
+          "en": "US / bank capital | US banking regulators finalized Basel III rules effective Jan 1, 2028; they expect modest reductions in capital requirements for large banks and moderate reductions for smaller banks. Banks with at least USD 100bn in assets will include unrealized gains and losses on certain securities in capital, with a transition period. The changes may indirectly affect credit availability and technology investment financing; they are not an immediate change in interest rates."
+        }
+      }
+    },
+    {
       "eventKey": "adobe-q4-fy2026-results-20261209",
       "publishedAtUtc": "2026-12-09T21:31:00Z",
       "publishedAtPrague": "09. 12. 2026, 22:31",
@@ -279,7 +304,7 @@
       "sourceUrl": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     }
   ],
-  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 % (poslední uložené hodnoty).",
+  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 % (poslední uložené hodnoty, novější neověřeny).",
   "regulation": null,
   "technical": {
     "support": null,
@@ -289,12 +314,12 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
     "downside": "−5,8 až −10,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 28,87 (9. 12.), cash NDX 26 109,65 (10. 12. 20:30 CET): orientačně 24595 b. za 1 měsíc a 23446 b. za 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "25. percentil terminální ceny, VXN 28,87 (9. 12.), poslední potvrzený cash close 26 852,44 (9. 12.): orientačně 25 295 b. za 1 měsíc a 24 113 b. za 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
       "vxnAsOf": "2026-12-09",
-      "cashNdxReferenceAsOf": "2026-12-10",
+      "cashNdxReferenceAsOf": "2026-12-09",
       "modelQuantile": 0.25,
       "month1Pct": 5.8,
       "month3Pct": 10.2,
@@ -2647,17 +2672,21 @@
     {
       "name": "Reuters France",
       "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
+    },
+    {
+      "name": "Federal Reserve bank capital",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
     }
   ],
-  "reportAtUtc": "2026-12-10T19:59:40Z",
+  "reportAtUtc": "2026-12-10T21:05:18Z",
   "translations": {
     "driver": {
-      "cs": "Cash Nasdaq-100 10. 12. ve 20:30 CET: 26 109,65 bodu (−2,77 %), −16,75 % od ATH; poslední denní close 26 852,44. Reuters ve snapshotu 20:16 CET uvádí Nasdaq Composite −2,79 %, NVIDIA přibližně −5 %, Broadcom +3 % a Adobe −4,7 %. Výprodej souvisí s riziky financování AI a dalšího růstu sazeb. NVIDIA podle Reuters plánuje fyzické kontroly, zveřejnění zákazníků cloudových partnerů a ponechání vlastnictví systémů dodávaných regionálním poskytovatelům; původní čas této zprávy nebyl potvrzen, proto není v poolu. USA vykázaly deficit 587 mld. USD za první dva měsíce FY2027 (+28 % y/y). Denní VXN potvrzen k 9. 12.; breadth v repu 44,6 % je v rozporu s aktuální tabulkou zdroje 38,61 % ke stejnému dni. EU kontrola částečná; futures a hodinové tržní bloky zastaralé, Pages neověřena.",
-      "en": "Cash Nasdaq-100 on Dec 10 at 20:30 CET: 26,109.65 points (−2.77%), 16.75% below ATH; latest daily close 26,852.44. Reuters' 20:16 CET snapshot reported Nasdaq Composite −2.79%, NVIDIA about −5%, Broadcom +3% and Adobe −4.7%. The selloff is associated with AI financing risks and further rate hikes. According to Reuters, NVIDIA plans physical inspections, disclosure of cloud partners' customers, and retaining ownership of systems supplied to regional providers; the original publication time was not confirmed, so this item is excluded from the pool. The U.S. reported a USD 587bn deficit in the first two months of FY2027 (+28% y/y). Daily VXN confirmed for Dec 9; repository breadth of 44.6% conflicts with the current source table of 38.61% for the same date. EU coverage partial; futures and hourly market blocks stale, Pages unverified."
+      "cs": "Cash NDX po skončení seance 10. 12.: WSJ uvádí 25 980,12 b. (−3,25 %) ve 22:02 CET, Nasdaq Overview 25 962,76 b. (−3,31 %) bez času; denní close se zatím neshoduje, zachován potvrzený close 9. 12. 26 852,44 b. Reuters spojuje výprodej s rizikem financování AI infrastruktury a vyššími sazbami; ve 20:16 CET NVDA přibližně −5 %, AVGO +3 %, nikoli závěrečné změny. Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028. VXN 28,87 k 9. 12.; StockCurry uvádí MA50 breadth 34,65 % k 10. 12. bez času aktualizace a 38,61 % k 9. 12., uložených 44,6 % k 9. 12. je v rozporu. Updater breadth selhal; futures a hodinové tržní bloky překročily limity stáří. EU kontrola částečná, Pages nezávisle nepotvrzena.",
+      "en": "Cash NDX after the Dec 10 session: WSJ reports 25,980.12 points (−3.25%) at 22:02 CET, Nasdaq Overview 25,962.76 points (−3.31%) without a time; the daily close has not reconciled, so the verified Dec 9 close of 26,852.44 points is retained. Reuters associates the selloff with AI infrastructure financing risk and higher rates; at 20:16 CET NVDA was down about 5%, AVGO up 3%, not closing changes. US banking regulators finalized Basel III rules effective Jan 1, 2028. VXN 28.87 for Dec 9; StockCurry shows MA50 breadth 34.65% for Dec 10 without an update time and 38.61% for Dec 9, conflicting with the stored 44.6% for Dec 9. The breadth updater failed; futures and hourly market blocks exceeded freshness limits. EU coverage partial, Pages not independently confirmed."
     },
     "macro": {
-      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 % (poslední uložené hodnoty).",
-      "en": "U.S. November CPI −0.1% m/m (October +0.4%), +3.7% y/y; core CPI +0.2% m/m and +2.9% y/y (BLS, Dec 10). Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB two-week repo 4.00% (Nov 6). Q3 2026 GDP y/y: U.S. +2.3%, EU +1.5%, Czechia +1.7%; all six figures verified. Treasury Dec 9: 2Y 4.78%, 10Y 4.92%, 30Y 5.31% (last stored values)."
+      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 % (poslední uložené hodnoty, novější neověřeny).",
+      "en": "US November CPI −0.1% m/m (October +0.4%), +3.7% y/y; core CPI +0.2% m/m and +2.9% y/y (BLS, Dec 10). Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB two-week repo 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%; all six figures verified. Treasury Dec 9: 2Y 4.78%, 10Y 4.92%, 30Y 5.31% (last stored figures; newer values unverified)."
     }
   }
 }

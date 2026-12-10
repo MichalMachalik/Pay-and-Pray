@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "10. 12. 2026 22:05 CET",
+      "reportAtUtc": "2026-12-10T21:05:18Z",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        }
+      ],
+      "summary": "Cash NDX po seanci 10. 12.: WSJ 25 980,12 b. (−3,25 %, 22:02 CET) vs. Nasdaq 25 962,76 b. (−3,31 %, bez času); close nepotvrzen, zachován 9. 12. 26 852,44 b. Nová bankovní pravidla USA účinná od 1. 1. 2028. Makro 6/6 ověřeno; EU částečně, breadth selhává, futures a tržní bloky zastaralé, Pages nepotvrzena.",
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX po seanci 10. 12.: WSJ 25 980,12 b. (−3,25 %, 22:02 CET) vs. Nasdaq 25 962,76 b. (−3,31 %, bez času); close nepotvrzen, zachován 9. 12. 26 852,44 b. Nová bankovní pravidla USA účinná od 1. 1. 2028. Makro 6/6 ověřeno; EU částečně, breadth selhává, futures a tržní bloky zastaralé, Pages nepotvrzena.",
+          "en": "Cash NDX after the Dec 10 session: WSJ 25,980.12 points (−3.25%, 22:02 CET) vs Nasdaq 25,962.76 points (−3.31%, no time); close unconfirmed, Dec 9 close of 26,852.44 retained. New US banking rules effective Jan 1, 2028. All six macro figures verified; EU partial, breadth failed, futures and market blocks stale, Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "10. 12. 2026 20:59 CET",
       "reportAtUtc": "2026-12-10T19:59:40Z",
       "summary": "Cash NDX 26 109,65 b. (−2,77 %) ve 20:30 CET; obavy o financování AI a sazby trvají. Deficit USA 587 mld. USD za říjen–listopad (+28 % y/y). VXN potvrzen k 9. 12.; breadth v repu 44,6 % vs. přímý zdroj 38,61 %, updater selhal. Makro 6/6 ověřeno, EU částečně, futures a tržní bloky zastaralé, Pages neověřena.",
