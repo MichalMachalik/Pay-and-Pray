@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T19:17:56.727119Z",
+  "generatedAtUtc": "2026-12-10T19:18:36.198862Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -34,8 +34,8 @@
     },
     "breadth": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-10T19:17:53.619879Z",
       "lastSuccessAtUtc": "2026-12-10T17:44:40.315777Z",
+      "lastAttemptAtUtc": "2026-12-10T19:17:53.619879Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
@@ -55,7 +55,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-10T19:00:43Z"
+      "lastAttemptAtUtc": "2026-12-10T19:17:12Z"
     },
     "economy": {
       "status": "ok",

@@ -59,6 +59,35 @@
       }
     },
     {
+      "eventKey": "eu-mff-negotiations-postponed-20261210",
+      "publishedAtUtc": "2026-12-10T12:38:00Z",
+      "publishedAtPrague": "10. 12. 2026, 13:38",
+      "time": "10. 12. 2026, 13:38",
+      "source": "European Council",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+      "sourceLinks": [
+        {
+          "label": "European Council",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/eu-postpones-clash-over-2028-2034-budget-until-jan-spain-unable-negotiate-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / rozpočet | Předseda Evropské rady António Costa odložil jednání o víceletém finančním rámci 2028–2034 ze summitu 17.–18. 12. na druhou polovinu ledna 2027, protože španělská vláda v demisi nemůže přijmout závaznou dohodu. Odkládá se také aktualizovaný návrh rozpočtu; podle Reuters se posouvá i rozhodnutí o úvěru Ukrajině ve výši 45 mld. EUR na rok 2027. Odklad prodlužuje nejistotu ohledně financování EU a budoucích veřejných investic.",
+      "importanceScore": 86,
+      "category": "fiscal policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / rozpočet | Předseda Evropské rady António Costa odložil jednání o víceletém finančním rámci 2028–2034 ze summitu 17.–18. 12. na druhou polovinu ledna 2027, protože španělská vláda v demisi nemůže přijmout závaznou dohodu. Odkládá se také aktualizovaný návrh rozpočtu; podle Reuters se posouvá i rozhodnutí o úvěru Ukrajině ve výši 45 mld. EUR na rok 2027. Odklad prodlužuje nejistotu ohledně financování EU a budoucích veřejných investic.",
+          "en": "EU / budget | European Council President António Costa postponed talks on the 2028–2034 multiannual financial framework from the 17–18 December summit to the second half of January 2027 because Spain’s caretaker government cannot commit to an agreement. The updated budget proposal is also postponed; Reuters reports that a decision on a EUR 45bn loan to Ukraine for 2027 is likewise delayed. The postponement prolongs uncertainty around EU funding and future public investment."
+        }
+      }
+    },
+    {
       "eventKey": "mercedes-german-plants-labour-settlement-20261210",
       "publishedAtUtc": "2026-12-10T17:52:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:52",
@@ -80,6 +109,31 @@
         "title": {
           "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
           "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-electricity-network-charges-position-20261210",
+      "publishedAtUtc": "2026-12-10T11:32:00Z",
+      "publishedAtPrague": "10. 12. 2026, 12:32",
+      "time": "10. 12. 2026, 12:32",
+      "source": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/",
+      "sourceLinks": [
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / energie | Rada EU schválila vyjednávací pozici k nařízení o síťových poplatcích, které představují přibližně čtvrtinu účtů domácností za elektřinu. Návrh podporuje srovnatelné tarify, efektivnější investice do sítí a umožňuje zvláštní nákladově odůvodněné tarify pro energeticky náročné odběratele. Cíle zavedení chytrých měřidel u konečných zákazníků jsou 50 % do konce roku 2030 a 75 % do konce roku 2033; země s pokrytím pod 30 % mají dva roky navíc. Nejde o konečně schválené nařízení; následovat mají jednání s Evropským parlamentem. Dopad na náklady průmyslu a investice do sítí závisí na finálním znění a implementaci.",
+      "importanceScore": 78,
+      "category": "energy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / energie | Rada EU schválila vyjednávací pozici k nařízení o síťových poplatcích, které představují přibližně čtvrtinu účtů domácností za elektřinu. Návrh podporuje srovnatelné tarify, efektivnější investice do sítí a umožňuje zvláštní nákladově odůvodněné tarify pro energeticky náročné odběratele. Cíle zavedení chytrých měřidel u konečných zákazníků jsou 50 % do konce roku 2030 a 75 % do konce roku 2033; země s pokrytím pod 30 % mají dva roky navíc. Nejde o konečně schválené nařízení; následovat mají jednání s Evropským parlamentem. Dopad na náklady průmyslu a investice do sítí závisí na finálním znění a implementaci.",
+          "en": "EU / energy | The Council of the EU agreed its negotiating position on network charges, which account for around a quarter of household electricity bills. The proposal promotes comparable tariffs and more efficient grid investment and permits special cost-reflective tariffs for energy-intensive users. Smart-meter rollout targets for final customers are 50% by the end of 2030 and 75% by the end of 2033; countries with coverage below 30% get two extra years. The regulation has not been finally adopted; talks with the European Parliament are to follow. Effects on industrial costs and grid investment depend on the final text and implementation."
         }
       }
     },
@@ -319,5 +373,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T19:00:43Z"
+  "lastAttemptAtUtc": "2026-12-10T19:17:12Z"
 }
