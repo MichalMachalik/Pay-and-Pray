@@ -369,31 +369,6 @@
           "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
         }
       }
-    },
-    {
-      "eventKey": "getlink-eurotunnel-green-bond-refinancing-20261209",
-      "publishedAtUtc": "2026-12-09T20:05:00Z",
-      "publishedAtPrague": "09. 12. 2026, 21:05",
-      "time": "09. 12. 2026, 21:05",
-      "source": "Euronext / Getlink",
-      "url": "https://live.euronext.com/products/equities/company-news/2026-12-09-getlink-se-successfully-prices-debt-refinancing",
-      "sourceLinks": [
-        {
-          "label": "Euronext / Getlink",
-          "url": "https://live.euronext.com/products/equities/company-news/2026-12-09-getlink-se-successfully-prices-debt-refinancing"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Getlink | Úspěšně oceněna emise zajištěných evropských zelených dluhopisů za 528 mil. EUR prostřednictvím CLEF k refinancování stejně velké tranše C2B Eurotunnelu. Fixní roční kupón 4,6413 % do června 2033, poté plovoucí sazba; právní splatnost červen 2050. Očekávané vypořádání 18. 12. 2026; jde o refinancování dlouhodobého infrastrukturního dluhu.",
-      "importanceScore": 66,
-      "category": "corporate-financing",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Getlink | Úspěšně oceněna emise zajištěných evropských zelených dluhopisů za 528 mil. EUR prostřednictvím CLEF k refinancování stejně velké tranše C2B Eurotunnelu. Fixní roční kupón 4,6413 % do června 2033, poté plovoucí sazba; právní splatnost červen 2050. Očekávané vypořádání 18. 12. 2026; jde o refinancování dlouhodobého infrastrukturního dluhu.",
-          "en": "Getlink | Successfully priced a EUR 528m secured European green bond issue through CLEF to refinance Eurotunnel's equally sized C2B tranche. Fixed annual coupon of 4.6413% until June 2033, then floating rate; legal maturity June 2050. Expected settlement on 18 December 2026; the transaction refinances long-term infrastructure debt."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
