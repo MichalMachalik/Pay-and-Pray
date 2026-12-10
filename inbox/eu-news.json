@@ -502,9 +502,34 @@
           "en": "EU / transport and defence industry | The EU Council and European Parliament provisionally agreed to harmonise cross-border military transport rules, including civilian contractors, simplify customs formalities and establish a common digital platform by the end of 2029 at the latest. The agreement provides for protection of strategic dual-use infrastructure and sharing of logistics capacity; it may reduce carriers' administrative costs and increase the importance of investment in railways, bridges and ports. Formal adoption is still pending."
         }
       }
+    },
+    {
+      "eventKey": "schott-pharma-fy2026-results-20261210",
+      "publishedAtUtc": "2026-12-10T06:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 07:00",
+      "time": "10. 12. 2026, 07:00",
+      "source": "SCHOTT Pharma / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/schott-pharma-closes-financial-year-2026-with-significant-revenue-growth-and-strong-operating-cash-flow/891e81a0-6726-4f41-bcfb-8386e0c684ef_en",
+      "sourceLinks": [
+        {
+          "label": "SCHOTT Pharma / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/schott-pharma-closes-financial-year-2026-with-significant-revenue-growth-and-strong-operating-cash-flow/891e81a0-6726-4f41-bcfb-8386e0c684ef_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "SCHOTT Pharma / Německo | Výrobce obalových a aplikačních systémů pro léčiva za FY2026 vykázal tržby 1 054,4 mil. EUR (+6,9 % vykázaných, +6,2 % při konstantních kurzech), EBITDA 288,8 mil. EUR (+3,1 %) s marží 27,4 % proti 28,4 % a volné cash flow 107,7 mil. EUR proti 36,8 mil. EUR. Vykázaný EPS činil 0,99 EUR proti 0,97 EUR; konsenzus ani očištěný EPS nebyly ověřeny. Pro FY2027 očekává organický růst tržeb 2–5 % a EBITDA marži 27–28 %, přičemž srovnávací základna zahrnuje jednorázový příjem 15 mil. EUR z vypořádání se zákazníkem. Relevantní pro německý SDAX a farmaceutické dodavatele.",
+      "importanceScore": 60,
+      "category": "earnings",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "SCHOTT Pharma / Německo | Výrobce obalových a aplikačních systémů pro léčiva za FY2026 vykázal tržby 1 054,4 mil. EUR (+6,9 % vykázaných, +6,2 % při konstantních kurzech), EBITDA 288,8 mil. EUR (+3,1 %) s marží 27,4 % proti 28,4 % a volné cash flow 107,7 mil. EUR proti 36,8 mil. EUR. Vykázaný EPS činil 0,99 EUR proti 0,97 EUR; konsenzus ani očištěný EPS nebyly ověřeny. Pro FY2027 očekává organický růst tržeb 2–5 % a EBITDA marži 27–28 %, přičemž srovnávací základna zahrnuje jednorázový příjem 15 mil. EUR z vypořádání se zákazníkem. Relevantní pro německý SDAX a farmaceutické dodavatele.",
+          "en": "SCHOTT Pharma / Germany | The pharmaceutical packaging and delivery systems supplier reported FY2026 revenue of EUR 1,054.4 million (+6.9% reported, +6.2% at constant currencies), EBITDA of EUR 288.8 million (+3.1%) with a 27.4% margin versus 28.4%, and free cash flow of EUR 107.7 million versus EUR 36.8 million. Reported EPS was EUR 0.99 versus EUR 0.97; consensus and adjusted EPS were not verified. For FY2027 it expects organic revenue growth of 2–5% and an EBITDA margin of 27–28%, with the comparison base including a EUR 15 million one-off gain from a customer settlement. Relevant to Germany's SDAX and pharmaceutical suppliers."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T21:59:09Z"
+  "lastAttemptAtUtc": "2026-12-10T22:27:03Z"
 }
