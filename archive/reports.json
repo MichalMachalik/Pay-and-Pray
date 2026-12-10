@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "10. 12. 2026 18:55 CET",
+      "reportAtUtc": "2026-12-10T17:55:12.433Z",
+      "summary": "NDX v 18:39 CET 26 240,77 b. (−2,28 %); obavy o financování AI infrastruktury a výhled sazeb. USA listopad CPI −0,1 % m/m, +3,7 % y/y. Aktualizovány zprávy, ukazatele a oficiální makrodata.",
+      "sourceLinks": [
+        {
+          "label": "MarketWatch NDX",
+          "url": "https://www.marketwatch.com/investing/index/ndx"
+        },
+        {
+          "label": "BLS CPI",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX v 18:39 CET 26 240,77 b. (−2,28 %); obavy o financování AI infrastruktury a výhled sazeb. USA listopad CPI −0,1 % m/m, +3,7 % y/y. Aktualizovány zprávy, ukazatele a oficiální makrodata.",
+          "en": "NDX at 18:39 CET 26,240.77 points (−2.28%); concerns about AI infrastructure financing and the rate outlook. U.S. November CPI −0.1% m/m, +3.7% y/y. News, indicators and official macro data refreshed."
+        }
+      }
+    },
+    {
       "time": "10. 12. 2026 00:49 CET",
       "summary": "Fed zvýšil sazby o 25 bb na 4,00–4,25 %. Broadcom Q4 tržby 35,44 mld. USD, výhled Q1 38,7 mld. USD; Adobe Q4 tržby 6,87 mld. USD. Cash NDX poslední potvrzený close 8. 12. 26 691,38 b.; 9. 12. close neověřen. EU partial, TOP10 failed, Pages neověřeny.",
       "sourceLinks": [
@@ -11200,6 +11225,10 @@
     {
       "time": "06. 12. 2026 00:00 CET",
       "ndx": 26895.39
+    },
+    {
+      "time": "10. 12. 2026 18:55 CET",
+      "ndx": 26240.77
     }
   ]
 }

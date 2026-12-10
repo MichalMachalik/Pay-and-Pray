@@ -3,8 +3,167 @@
   "id": "eu-market-news",
   "checkedAtUtc": "2026-11-30T02:20:45Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
-  "news": [],
+  "news": [
+    {
+      "eventKey": "european-shares-fed-ai-20261210",
+      "publishedAtUtc": "2026-12-10T08:18:39Z",
+      "publishedAtPrague": "10. 12. 2026, 09:18",
+      "time": "10. 12. 2026, 09:18",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+      "importanceScore": 80,
+      "category": "market",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
+        }
+      }
+    },
+    {
+      "eventKey": "germany-final-november-inflation-20261210",
+      "publishedAtUtc": "2026-12-10T07:07:33Z",
+      "publishedAtPrague": "10. 12. 2026, 08:07",
+      "time": "10. 12. 2026, 08:07",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/"
+        },
+        {
+          "label": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
+      "importanceScore": 81,
+      "category": "macroeconomics",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
+          "en": "Germany / inflation | Destatis confirmed November harmonised HICP inflation at 2.7% y/y after 2.8% in October and −0.6% m/m. National CPI was 2.6% y/y after 2.8% and −0.5% m/m, core inflation 2.2% after 2.1%; energy was up 9.6% y/y versus 12.7% in October. Softer headline inflation does not eliminate all price pressures and is relevant to ECB rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "austrian-post-seven-senders-20261210",
+      "publishedAtUtc": "2026-12-10T16:49:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:49",
+      "time": "10. 12. 2026, 17:49",
+      "source": "EQS / Austrian Post",
+      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
+      "sourceLinks": [
+        {
+          "label": "EQS / Austrian Post",
+          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
+        }
+      }
+    },
+    {
+      "eventKey": "ubisoft-tencent-refinancing-20261210",
+      "publishedAtUtc": "2026-12-10T08:39:08Z",
+      "publishedAtPrague": "10. 12. 2026, 09:39",
+      "time": "10. 12. 2026, 09:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
+          "en": "UBI / refinancing | Tencent committed EUR 448m to Ubisoft and Vantage Studios through equity and convertible bonds to refinance debt and strengthen liquidity. Its original 26.32% economic interest in Vantage would rise to almost 30% after the share issue and nearly 33% on full conversion. Reuters reported Ubisoft shares up around 17% intraday. The deal is agreed, not fully completed."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
+      "publishedAtUtc": "2026-12-10T01:54:46Z",
+      "publishedAtPrague": "10. 12. 2026, 02:54",
+      "time": "10. 12. 2026, 02:54",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
+        },
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+      "importanceScore": 85,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-budget-italy-objections-20261210",
+      "publishedAtUtc": "2026-12-10T08:47:51Z",
+      "publishedAtPrague": "10. 12. 2026, 09:47",
+      "time": "10. 12. 2026, 09:47",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
+      "importanceScore": 68,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
+          "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
+        }
+      }
+    }
+  ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-09T16:06:08Z",
-  "lastAttemptAtUtc": "2026-12-09T23:51:11Z"
+  "contentCommittedAtUtc": "2026-12-10T17:55:12.433Z",
+  "lastAttemptAtUtc": "2026-12-10T17:55:12.433Z"
 }

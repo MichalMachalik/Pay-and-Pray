@@ -1,24 +1,99 @@
 {
-  "updatedAtPrague": "10. 12. 2026 00:49 CET",
-  "marketStatus": "Cash NDX: uzavřeno; poslední nezávisle potvrzený denní close 8. 12. 2026, 26 691,38 b. Závěr 9. 12. nelze časově jednoznačně potvrdit; poslední dříve uložená intradenní kotace 26 824,92 b. (+0,50 %) z 9. 12. 16:26:24 UTC není close. NQ=F 26 786,50 (+0,28 %) z 9. 12. 16:53:24 UTC, delayed, aktuální kotace nepotvrzena.",
+  "updatedAtPrague": "10. 12. 2026 18:55 CET",
+  "marketStatus": "Cash NDX: otevřeno; MarketWatch 10. 12. v 18:39 CET (12:39 EST), intradenní kotace; poslední potvrzený denní close 9. 12. 26 852,44 b. (FRED/Nasdaq).",
   "ndx": {
-    "value": 26691.38,
-    "changePercent": 0.9,
+    "value": 26240.77,
+    "changePercent": -2.28,
     "ath": 31361.37,
-    "asOf": "08. 12. 2026, denní close (konec řádné seance 21:00 UTC)",
-    "quotedAtUtc": "2026-12-08T21:00:00Z",
-    "source": "FRED / Nasdaq – NASDAQ100 daily close",
-    "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQ100",
-    "isDailyClose": true,
-    "state": "closed"
+    "asOf": "10. 12. 2026, 18:39 CET (12:39 EST), intradenní kotace",
+    "quotedAtUtc": "2026-12-10T17:39:00Z",
+    "source": "MarketWatch – NASDAQ 100 Index",
+    "sourceUrl": "https://www.marketwatch.com/investing/index/ndx",
+    "isDailyClose": false,
+    "state": "open"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Poslední uložené RSI14 44,38, MA50 gap −6,50 %, MA50 za 5 seancí −1,21 % a oversold 77,2/100 k 8. 12.; nový RSI neověřen. StockCurry 9. 12. uvádí MA50 breadth 44,55 % (45/101), proti 47,52 % (48/101) k 8. 12.; rozpor s uloženým breadth 48,5 %. FRED VXN 30,50 potvrzen k 8. 12.; nový close nedostupný. Fed zvýšil sazby."
+    "reason": "Cash NDX −2,28 % intradenně; RSI14 45,77, vzdálenost MA50 −5,71 %, sklon MA50 za 5 seancí −1,23 %, oversold 68/100, breadth 44,6 % (45/101) a VXN 28,87 k dokončené seanci 9. 12. Obavy o financování AI a výhled sazeb."
   },
-  "driver": "Fed 9. 12. zvýšil sazby o 25 bb. Broadcom za Q4 FY2026 vykázal tržby 35,44 mld. USD proti 34,89 mld. (+1,6 %), upravené EPS 3,91 USD proti 3,83 (+2,1 %), tržby AI čipů 22,3 mld. USD (+245 % y/y), výhled Q1 38,7 mld. proti 37,14 mld. (+4,2 %), AI čipy 26 mld. USD; autorizoval odkupy až 20 mld. USD do konce 2027 a zvýšil kvartální dividendu na 0,72 USD z 0,65 USD (WSJ). Adobe Q4 tržby 6,87 mld. USD proti 6,83 (+0,6 %), upravené EPS 6,38 USD proti 6,33 (+0,8 %); výhled FY27 tržby 27,9–28,1 mld. proti 29,05 mld. USD, EPS 28,00–28,20 USD. Přesné původní časy výsledkových zpráv se nepodařilo ověřit, proto nejsou v poolu. Cash close 9. 12. nepotvrzen; Nasdaq uvádí 26 852,44 b. bez přesného času, FRED poslední close 8. 12. Status 9. 12. 17:04 UTC je zastaralý; TOP10 failed od 6. 12., futures, FX/komodity, RSI, futures ATH a nový VXN neúplně ověřeny, breadth se liší, EU partial, Pages nedostupné ověření.",
+  "driver": "Cash Nasdaq-100 10. 12. v 18:39 CET: 26 240,77 bodu (−2,28 %), −16,3 % od ATH; včerejší potvrzený close 26 852,44. Reuters v 18:06 CET popsal obnovené obavy o financování AI infrastruktury a výhled sazeb po zvýšení Fedu. Nscale pozastavuje práce na plánovaném AI kampusu v Západní Virginii kvůli financování; NVIDIA v 10-Q zveřejnila podmíněné závazky 32 mld. USD, převážně dosud neúčinné. Broadcom Q4 tržby 35,44 mld. USD proti 34,88 mld. oček. a upravené EPS 3,91 proti 3,81; výhled Q1 38,7 proti 37,21 mld. (Reuters/LSEG). Adobe Q4 tržby 6,87 proti 6,83 mld. USD, EPS 6,38 proti 6,33; výhled FY27 27,9–28,1 mld. proti 29,0 mld. oček. Listopadový CPI poklesl o 0,1 % m/m, jádrový CPI vzrostl o 0,2 % m/m. Denní technické ukazatele vycházejí z dokončené seance 9. 12.",
   "news": [
+    {
+      "eventKey": "us-cpi-november-2026-20261210",
+      "publishedAtUtc": "2026-12-10T13:30:00Z",
+      "publishedAtPrague": "10. 12. 2026, 14:30",
+      "time": "10. 12. 2026, 14:30",
+      "source": "BLS",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "sourceLinks": [
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
+      "importanceScore": 93,
+      "category": "macroeconomics",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
+          "en": "US / CPI | November CPI fell 0.1% m/m after rising 0.4% in October and was up 3.7% y/y. Core CPI rose 0.2% m/m versus 0.3% previously and 2.9% y/y. Energy fell 4.6% m/m, gasoline 8.6%, while food rose 0.5% and shelter 0.4%. Softer headline monthly inflation reduces price pressure, but core inflation remains above the Fed's target."
+        }
+      }
+    },
+    {
+      "eventKey": "wall-st-ai-financing-cpi-20261210",
+      "publishedAtUtc": "2026-12-10T10:54:14Z",
+      "publishedAtPrague": "10. 12. 2026, 11:54",
+      "time": "10. 12. 2026, 11:54",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / trhy | V aktualizaci Reuters k 12:06 ET klesal Nasdaq Composite o 1,77 % a S&P 500 o 1,85 %. NVIDIA −4,1 %, Broadcom +3,6 %; růstové akcie zatěžují obavy z financování AI a dalšího zvyšování sazeb. Jde o průběžný stav obchodování, nikoli závěr ani kotaci cash NDX.",
+      "importanceScore": 80,
+      "category": "market",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / trhy | V aktualizaci Reuters k 12:06 ET klesal Nasdaq Composite o 1,77 % a S&P 500 o 1,85 %. NVIDIA −4,1 %, Broadcom +3,6 %; růstové akcie zatěžují obavy z financování AI a dalšího zvyšování sazeb. Jde o průběžný stav obchodování, nikoli závěr ani kotaci cash NDX.",
+          "en": "US / markets | In Reuters' update at 12:06 ET, the Nasdaq Composite was down 1.77% and the S&P 500 1.85%. NVIDIA fell 4.1% while Broadcom gained 3.6%; concerns about AI financing and further rate increases pressured growth stocks. These are intraday observations, not closing levels or a cash NDX quote."
+        }
+      }
+    },
+    {
+      "eventKey": "nscale-monarch-financing-pause-20261210",
+      "publishedAtUtc": "2026-12-10T01:23:21Z",
+      "publishedAtPrague": "10. 12. 2026, 02:23",
+      "time": "10. 12. 2026, 02:23",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "AI / Nscale | Nscale postupně pozastavuje výstavbu kampusu Monarch v Západní Virginii kvůli nezajištěnému financování. Projekt s plánovanými investicemi přes 69 mld. USD souvisí se smlouvou o výpočetní kapacitě pro Anthropic za 45 mld. USD; další práce mají pokračovat po uzavření financování, které firma očekává v Q1 2027. Odklad zvyšuje riziko termínů objednávek čipů a kapacit neocloudů; neznamená zrušení smlouvy.",
+      "importanceScore": 89,
+      "category": "ai-financing",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AI / Nscale | Nscale postupně pozastavuje výstavbu kampusu Monarch v Západní Virginii kvůli nezajištěnému financování. Projekt s plánovanými investicemi přes 69 mld. USD souvisí se smlouvou o výpočetní kapacitě pro Anthropic za 45 mld. USD; další práce mají pokračovat po uzavření financování, které firma očekává v Q1 2027. Odklad zvyšuje riziko termínů objednávek čipů a kapacit neocloudů; neznamená zrušení smlouvy.",
+          "en": "AI / Nscale | Nscale is phasing down construction at its Monarch campus in West Virginia while financing remains unsecured. The project, with planned investment exceeding USD 69bn, is linked to a USD 45bn computing-capacity deal with Anthropic; work is expected to resume after financing closes, which the company anticipates in Q1 2027. The delay raises risks to the timing of chip orders and neocloud capacity, but does not mean the contract has been cancelled."
+        }
+      }
+    },
     {
       "eventKey": "fomc-december-2026-rate-increase-20261209",
       "publishedAtUtc": "2026-12-09T19:00:00Z",
@@ -47,23 +122,110 @@
           "en": "Fed | On 9 December the FOMC unanimously (12–0) raised the target range by 25 bp to 4.00–4.25%, effective 10 December. The Fed cited strong economic growth, resilient domestic demand, elevated inflation and robust capital investment; higher discount rates pose a risk to NDX growth-stock valuations."
         }
       }
+    },
+    {
+      "eventKey": "nvda-10q-neocloud-commitments-20261209",
+      "publishedAtUtc": "2026-12-09T21:41:29Z",
+      "publishedAtPrague": "09. 12. 2026, 22:41",
+      "time": "09. 12. 2026, 22:41",
+      "source": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "sourceLinks": [
+        {
+          "label": "SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "SEC filing acceptance",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "NVDA | Opožděný 10-Q přijatý SEC 9. 12. v 16:41:29 ET uvádí závazky na cloudové služby neocloudů ve výši 32 mld. USD k 25. 10. 2026. Jejich účinnost závisí na zajištění financování, zprovoznění infrastruktury a splnění podmínek připravenosti; většina dosud nenabyla účinnosti. Odklady, omezená dostupnost energie nebo kapitálu mohou snížit či zpozdit nasazení AI infrastruktury a tržby NVIDIA.",
+      "importanceScore": 92,
+      "category": "ai-financing",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "NVDA | Opožděný 10-Q přijatý SEC 9. 12. v 16:41:29 ET uvádí závazky na cloudové služby neocloudů ve výši 32 mld. USD k 25. 10. 2026. Jejich účinnost závisí na zajištění financování, zprovoznění infrastruktury a splnění podmínek připravenosti; většina dosud nenabyla účinnosti. Odklady, omezená dostupnost energie nebo kapitálu mohou snížit či zpozdit nasazení AI infrastruktury a tržby NVIDIA.",
+          "en": "NVDA | The delayed 10-Q accepted by the SEC on 9 December at 16:41:29 ET disclosed USD 32bn in neocloud service commitments as of 25 October 2026. They depend on funding, operational infrastructure and ready-for-service conditions; most commitments have not yet taken effect. Delays and constraints on power or capital may reduce or postpone AI infrastructure deployment and NVIDIA revenue."
+        }
+      }
+    },
+    {
+      "eventKey": "broadcom-q4-fy2026-results-20261209",
+      "publishedAtUtc": "2026-12-09T21:20:39Z",
+      "publishedAtPrague": "09. 12. 2026, 22:20",
+      "time": "09. 12. 2026, 22:20",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "AVGO | Q4 FY2026: tržby 35,44 mld. USD vs. konsenzus LSEG 34,88 mld. (+1,6 %), upravené EPS 3,91 USD vs. 3,81 (+2,6 %). Tržby AI polovodičů 22,3 mld. USD proti vlastnímu výhledu 21,7 mld. Výhled Q1 tržeb 38,7 mld. vs. 37,21 mld. USD (+4,0 %), z toho AI čipy 26 mld. USD; odhad AI polovodičových tržeb FY2027 zvýšen ze 115 na 125 mld. USD. Silná poptávka podporuje řetězec čipů, rizikem zůstává koncentrace zákazníků.",
+      "importanceScore": 92,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AVGO | Q4 FY2026: tržby 35,44 mld. USD vs. konsenzus LSEG 34,88 mld. (+1,6 %), upravené EPS 3,91 USD vs. 3,81 (+2,6 %). Tržby AI polovodičů 22,3 mld. USD proti vlastnímu výhledu 21,7 mld. Výhled Q1 tržeb 38,7 mld. vs. 37,21 mld. USD (+4,0 %), z toho AI čipy 26 mld. USD; odhad AI polovodičových tržeb FY2027 zvýšen ze 115 na 125 mld. USD. Silná poptávka podporuje řetězec čipů, rizikem zůstává koncentrace zákazníků.",
+          "en": "AVGO | Q4 FY2026 revenue was USD 35.44bn vs LSEG consensus USD 34.88bn (+1.6%), adjusted EPS USD 3.91 vs 3.81 (+2.6%). AI semiconductor revenue reached USD 22.3bn vs company guidance of USD 21.7bn. Q1 revenue guidance USD 38.7bn vs USD 37.21bn (+4.0%), including USD 26bn in AI chips; FY2027 AI semiconductor revenue forecast raised from USD 115bn to USD 125bn. Strong demand supports the chip supply chain, while customer concentration remains a risk."
+        }
+      }
+    },
+    {
+      "eventKey": "adobe-q4-fy2026-results-20261209",
+      "publishedAtUtc": "2026-12-09T21:31:00Z",
+      "publishedAtPrague": "09. 12. 2026, 22:31",
+      "time": "09. 12. 2026, 22:31",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
+        },
+        {
+          "label": "Investing.com",
+          "url": "https://ca.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5005182"
+        },
+        {
+          "label": "Adobe investor slides",
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/c3w546yjthg.pdf"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ADBE | Q4 FY2026: tržby 6,87 mld. USD vs. 6,83 mld. (+0,6 %), upravené EPS 6,38 USD vs. 6,33 (+0,8 %, Investing.com). Výhled FY2027 tržeb 27,9–28,1 mld. USD proti odhadu 29,0 mld. (střed pásma −3,4 %), upravené EPS 28,00–28,20 USD proti odhadu 27,60 USD. Výhled růstu ARR přibližně 3 % proti očekávání 8,2 %; slabší tržby a ARR zvyšují obavy z konkurence AI.",
+      "importanceScore": 82,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ADBE | Q4 FY2026: tržby 6,87 mld. USD vs. 6,83 mld. (+0,6 %), upravené EPS 6,38 USD vs. 6,33 (+0,8 %, Investing.com). Výhled FY2027 tržeb 27,9–28,1 mld. USD proti odhadu 29,0 mld. (střed pásma −3,4 %), upravené EPS 28,00–28,20 USD proti odhadu 27,60 USD. Výhled růstu ARR přibližně 3 % proti očekávání 8,2 %; slabší tržby a ARR zvyšují obavy z konkurence AI.",
+          "en": "ADBE | Q4 FY2026 revenue USD 6.87bn vs USD 6.83bn (+0.6%), adjusted EPS USD 6.38 vs USD 6.33 (+0.8%, Investing.com). FY2027 revenue guidance USD 27.9–28.1bn versus USD 29.0bn estimate (midpoint −3.4%), adjusted EPS USD 28.00–28.20 versus USD 27.60 estimate. ARR growth guidance around 3% versus the 8.2% expectation; weaker revenue and ARR raise concerns about AI competition."
+        }
+      }
     }
   ],
   "leaders": [
     {
-      "ticker": "AVGO",
-      "changePercent": 1,
-      "impact": "Reuters 9. 12., přibližná změna v prodlouženém obchodování, přesný čas neudán; nikoli denní close.",
-      "sourceUrl": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+      "ticker": "NVDA",
+      "changePercent": -4.1,
+      "impact": "Reuters 10. 12. v 18:06 CET, intradenní snapshot, nikoli close.",
+      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     },
     {
-      "ticker": "ADBE",
-      "changePercent": -6.9,
-      "impact": "WSJ 9. 12., prodloužené obchodování, přesný čas neudán; nikoli denní close.",
-      "sourceUrl": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
+      "ticker": "AVGO",
+      "changePercent": 3.6,
+      "impact": "Reuters 10. 12. v 18:06 CET, intradenní snapshot, nikoli close.",
+      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     }
   ],
-  "macro": "Fed 4,00–4,25 % (+25 bb, rozhodnutí 9. 12. účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 % (Q2 +1,7 %). Všech šest oficiálních údajů ověřeno 9. 12. v 23:49 UTC. Treasury poslední uložená pozorování 8. 12.: 2Y 4,83 %, 10Y 5,01 %, 30Y 5,38 %; nový údaj neověřen.",
+  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů dnes ověřeno z oficiálních zdrojů. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -71,27 +233,27 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nová kalibrace neprovedena, technické podklady neúplné.",
-    "downside": "−6,1 až −10,8 %",
-    "downsideReason": "Nezměněný 25. percentil terminální ceny, VXN 30,50 k 8. 12., cash NDX poslední ověřený close 26691.38 k 8. 12.: orientačně 25055 b. za 1 měsíc a 23804 b. za 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
+    "downside": "−5,8 až −10,2 %",
+    "downsideReason": "25. percentil terminální ceny, VXN 28,87 (9. 12.), cash NDX 26 240,77 (10. 12. 18:39 CET): orientačně 24720 b. za 1 měsíc a 23560 b. za 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-12-08",
-      "cashNdxReferenceAsOf": "2026-12-08",
+      "vxnAsOf": "2026-12-09",
+      "cashNdxReferenceAsOf": "2026-12-10",
       "modelQuantile": 0.25,
-      "month1Pct": 6.1,
-      "month3Pct": 10.8,
+      "month1Pct": 5.8,
+      "month3Pct": 10.2,
       "warning": "Modelová 25% hladina terminální ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nejde o empiricky kalibrovanou pravděpodobnost, směrovou předpověď ani záruku."
     }
   },
   "catalyst": {
-    "event": "USA | BLS zveřejní listopadový CPI 10. 12. 2026 ve 14:30 CET (08:30 EST).",
-    "timePrague": "10. 12. 2026 14:30 CET",
+    "event": "USA | Broadcom vystoupí na Barclays Global Technology Conference 10. 12. ve 20:40 CET (14:40 EST).",
+    "timePrague": "10. 12. 2026 20:40 CET",
     "translations": {
       "event": {
-        "cs": "USA | BLS zveřejní listopadový CPI 10. 12. 2026 ve 14:30 CET (08:30 EST).",
-        "en": "U.S. | BLS releases November CPI on 10 December 2026 at 14:30 CET (08:30 EST)."
+        "cs": "USA | Broadcom vystoupí na Barclays Global Technology Conference 10. 12. ve 20:40 CET (14:40 EST).",
+        "en": "U.S. | Broadcom presents at Barclays Global Technology Conference on 10 Dec at 20:40 CET (14:40 EST)."
       }
     }
   },
@@ -1429,7 +1591,7 @@
       "url": "https://www.thetimes.com/business/companies-markets/article/ai-stocks-rebound-thanksgiving-vggmcsfjm"
     },
     {
-      "name": "FRED NDX",
+      "name": "FRED NASDAQ100",
       "url": "https://fred.stlouisfed.org/series/NASDAQ100"
     },
     {
@@ -2365,11 +2527,11 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "name": "Fed implementation",
+      "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
     },
     {
-      "name": "Reuters Broadcom",
+      "name": "Reuters",
       "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
     },
     {
@@ -2385,23 +2547,43 @@
       "url": "https://www.investing.com/equities/adobe-sys-inc-earnings"
     },
     {
-      "name": "WSJ Adobe",
+      "name": "WSJ",
       "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
     },
     {
       "name": "BLS CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "name": "BLS",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "name": "Broadcom investor events",
+      "url": "https://investors.broadcom.com/"
+    },
+    {
+      "name": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     }
   ],
-  "reportAtUtc": "2026-12-09T23:49:17Z",
+  "reportAtUtc": "2026-12-10T17:55:12.433000Z",
   "translations": {
     "driver": {
-      "cs": "Fed 9. 12. zvýšil sazby o 25 bb. Broadcom za Q4 FY2026 vykázal tržby 35,44 mld. USD proti 34,89 mld. (+1,6 %), upravené EPS 3,91 USD proti 3,83 (+2,1 %), tržby AI čipů 22,3 mld. USD (+245 % y/y), výhled Q1 38,7 mld. proti 37,14 mld. (+4,2 %), AI čipy 26 mld. USD; autorizoval odkupy až 20 mld. USD do konce 2027 a zvýšil kvartální dividendu na 0,72 USD z 0,65 USD (WSJ). Adobe Q4 tržby 6,87 mld. USD proti 6,83 (+0,6 %), upravené EPS 6,38 USD proti 6,33 (+0,8 %); výhled FY27 tržby 27,9–28,1 mld. proti 29,05 mld. USD, EPS 28,00–28,20 USD. Přesné původní časy výsledkových zpráv se nepodařilo ověřit, proto nejsou v poolu. Cash close 9. 12. nepotvrzen; Nasdaq uvádí 26 852,44 b. bez přesného času, FRED poslední close 8. 12. Status 9. 12. 17:04 UTC je zastaralý; TOP10 failed od 6. 12., futures, FX/komodity, RSI, futures ATH a nový VXN neúplně ověřeny, breadth se liší, EU partial, Pages nedostupné ověření.",
-      "en": "On 9 December the Fed raised rates by 25 bp. Broadcom Q4 FY2026 revenue was USD 35.44bn vs 34.89bn (+1.6%), adjusted EPS USD 3.91 vs 3.83 (+2.1%), AI chip revenue USD 22.3bn (+245% y/y), Q1 revenue guidance USD 38.7bn vs 37.14bn (+4.2%), AI chips USD 26bn; it authorised up to USD 20bn in buybacks through end-2027 and raised the quarterly dividend to USD 0.72 from 0.65 (WSJ). Adobe Q4 revenue was USD 6.87bn vs 6.83bn (+0.6%), adjusted EPS USD 6.38 vs 6.33 (+0.8%); FY27 revenue guidance USD 27.9–28.1bn vs 29.05bn, EPS USD 28.00–28.20. Exact original publication times of the earnings releases could not be verified, so they are excluded from the pool. The 9 December cash close is unconfirmed; Nasdaq shows 26,852.44 points without an exact time, and FRED's latest close is 8 December. Status from 9 December 17:04 UTC is stale; TOP10 failed since 6 December, futures, FX/commodities, RSI, futures ATH and new VXN incompletely verified, breadth differs, EU partial, Pages verification unavailable."
+      "cs": "Cash Nasdaq-100 10. 12. v 18:39 CET: 26 240,77 bodu (−2,28 %), −16,3 % od ATH; včerejší potvrzený close 26 852,44. Reuters v 18:06 CET popsal obnovené obavy o financování AI infrastruktury a výhled sazeb po zvýšení Fedu. Nscale pozastavuje práce na plánovaném AI kampusu v Západní Virginii kvůli financování; NVIDIA v 10-Q zveřejnila podmíněné závazky 32 mld. USD, převážně dosud neúčinné. Broadcom Q4 tržby 35,44 mld. USD proti 34,88 mld. oček. a upravené EPS 3,91 proti 3,81; výhled Q1 38,7 proti 37,21 mld. (Reuters/LSEG). Adobe Q4 tržby 6,87 proti 6,83 mld. USD, EPS 6,38 proti 6,33; výhled FY27 27,9–28,1 mld. proti 29,0 mld. oček. Listopadový CPI poklesl o 0,1 % m/m, jádrový CPI vzrostl o 0,2 % m/m. Denní technické ukazatele vycházejí z dokončené seance 9. 12.",
+      "en": "Cash Nasdaq-100 at 18:39 CET on 10 Dec: 26,240.77 points (−2.28%), 16.3% below ATH; confirmed previous close 26,852.44. Reuters at 18:06 CET described renewed concerns about AI infrastructure financing and the rate outlook following the Fed hike. Nscale is pausing work on a planned AI campus in West Virginia amid financing delays; NVIDIA disclosed USD 32bn in contingent commitments in its 10-Q, most not yet effective. Broadcom Q4 revenue USD 35.44bn vs 34.88bn expected and adjusted EPS 3.91 vs 3.81; Q1 guidance 38.7bn vs 37.21bn (Reuters/LSEG). Adobe Q4 revenue USD 6.87bn vs 6.83bn, EPS 6.38 vs 6.33; FY27 revenue guidance USD 27.9–28.1bn vs 29.0bn expected. November CPI fell 0.1% m/m, core CPI rose 0.2% m/m. Daily technical indicators use the completed 9 Dec session."
     },
     "macro": {
-      "cs": "Fed 4,00–4,25 % (+25 bb, rozhodnutí 9. 12. účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 % (Q2 +1,7 %). Všech šest oficiálních údajů ověřeno 9. 12. v 23:49 UTC. Treasury poslední uložená pozorování 8. 12.: 2Y 4,83 %, 10Y 5,01 %, 30Y 5,38 %; nový údaj neověřen.",
-      "en": "Fed 4.00–4.25% (+25 bp, decision on 9 December effective 10 December), ECB deposit rate 2.50% (16 September), CNB two-week repo 4.00% (6 November). Q3 2026 GDP y/y: U.S. +2.3% (Q2 +2.2%), EU +1.5% (Q2 +1.4%), Czechia +1.7% (Q2 +1.7%). All six official figures verified on 9 December at 23:49 UTC. Last stored Treasury observations on 8 December: 2Y 4.83%, 10Y 5.01%, 30Y 5.38%; new observations unverified."
+      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů dnes ověřeno z oficiálních zdrojů. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 %.",
+      "en": "U.S. November CPI −0.1% m/m (October +0.4%), +3.7% y/y; core CPI +0.2% m/m and +2.9% y/y (BLS, 10 Dec). Fed 4.00–4.25% (+25 bp effective 10 Dec), ECB deposit rate 2.50% (16 Sep), CNB two-week repo 4.00% (6 Nov). Q3 2026 GDP y/y: U.S. +2.3%, EU +1.5%, Czechia +1.7%; all six figures verified today against official sources. Treasury 9 Dec: 2Y 4.78%, 10Y 4.92%, 30Y 5.31%."
     }
   }
 }
