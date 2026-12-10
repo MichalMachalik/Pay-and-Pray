@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "10. 12. 2026 18:55 CET",
+  "updatedAtPrague": "10. 12. 2026 19:02 CET",
   "marketStatus": "Cash NDX: otevřeno; MarketWatch 10. 12. v 18:39 CET (12:39 EST), intradenní kotace; poslední potvrzený denní close 9. 12. 26 852,44 b. (FRED/Nasdaq).",
   "ndx": {
     "value": 26240.77,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "Cash NDX −2,28 % intradenně; RSI14 45,77, vzdálenost MA50 −5,71 %, sklon MA50 za 5 seancí −1,23 %, oversold 68/100, breadth 44,6 % (45/101) a VXN 28,87 k dokončené seanci 9. 12. Obavy o financování AI a výhled sazeb."
   },
-  "driver": "Cash Nasdaq-100 10. 12. v 18:39 CET: 26 240,77 bodu (−2,28 %), −16,3 % od ATH; včerejší potvrzený close 26 852,44. Reuters v 18:06 CET popsal obnovené obavy o financování AI infrastruktury a výhled sazeb po zvýšení Fedu. Nscale pozastavuje práce na plánovaném AI kampusu v Západní Virginii kvůli financování; NVIDIA v 10-Q zveřejnila podmíněné závazky 32 mld. USD, převážně dosud neúčinné. Broadcom Q4 tržby 35,44 mld. USD proti 34,88 mld. oček. a upravené EPS 3,91 proti 3,81; výhled Q1 38,7 proti 37,21 mld. (Reuters/LSEG). Adobe Q4 tržby 6,87 proti 6,83 mld. USD, EPS 6,38 proti 6,33; výhled FY27 27,9–28,1 mld. proti 29,0 mld. oček. Listopadový CPI poklesl o 0,1 % m/m, jádrový CPI vzrostl o 0,2 % m/m. Denní technické ukazatele vycházejí z dokončené seance 9. 12.",
+  "driver": "Cash Nasdaq-100 10. 12. v 18:39 CET: 26 240,77 bodu (−2,28 %), −16,3 % od ATH; včerejší potvrzený close 26 852,44. Reuters v 18:06 CET popsal obnovené obavy o financování AI infrastruktury a výhled sazeb po zvýšení Fedu. Nscale pozastavuje práce na plánovaném AI kampusu v Západní Virginii kvůli financování; NVIDIA v 10-Q zveřejnila podmíněné závazky 32 mld. USD, převážně dosud neúčinné. Broadcom Q4 tržby 35,44 mld. USD proti 34,88 mld. oček. a upravené EPS 3,91 proti 3,81; výhled Q1 38,7 proti 37,21 mld. (Reuters/LSEG). Adobe Q4 tržby 6,87 proti 6,83 mld. USD, EPS 6,38 proti 6,33; výhled FY27 27,9–28,1 mld. proti 29,0 mld. oček. Listopadový CPI poklesl o 0,1 % m/m, jádrový CPI vzrostl o 0,2 % m/m. Denní technické ukazatele vycházejí z dokončené seance 9. 12. Novější časově označená kotace NDX nebyla při kontrole v 19:02 CET nalezena; kotace z 18:39 CET znovu potvrzena. Ciena vykázala růst tržeb o 33 % y/y a odpis zásob zatížil hrubou marži přibližně o 3,4 procentního bodu; výhled FY2027 zvýšila na 8,60 ± 0,20 mld. USD.",
   "news": [
     {
       "eventKey": "us-cpi-november-2026-20261210",
@@ -66,6 +66,35 @@
         "title": {
           "cs": "USA / trhy | V aktualizaci Reuters k 12:06 ET klesal Nasdaq Composite o 1,77 % a S&P 500 o 1,85 %. NVIDIA −4,1 %, Broadcom +3,6 %; růstové akcie zatěžují obavy z financování AI a dalšího zvyšování sazeb. Jde o průběžný stav obchodování, nikoli závěr ani kotaci cash NDX.",
           "en": "US / markets | In Reuters' update at 12:06 ET, the Nasdaq Composite was down 1.77% and the S&P 500 1.85%. NVIDIA fell 4.1% while Broadcom gained 3.6%; concerns about AI financing and further rate increases pressured growth stocks. These are intraday observations, not closing levels or a cash NDX quote."
+        }
+      }
+    },
+    {
+      "eventKey": "ciena-q4-fy2026-results-20261210",
+      "publishedAtUtc": "2026-12-10T12:01:00Z",
+      "publishedAtPrague": "10. 12. 2026, 13:01",
+      "time": "10. 12. 2026, 13:01",
+      "source": "Ciena / Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results",
+      "sourceLinks": [
+        {
+          "label": "Ciena / Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results"
+        },
+        {
+          "label": "SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "AI / Ciena | Dodavatel optických sítí Ciena vykázal za Q4 FY2026 tržby 1,80 mld. USD (+33 % y/y), upravené EPS 1,89 USD a snížení hrubé marže o přibližně 3,4 procentního bodu zejména kvůli nepeněžnímu odpisu nadbytečných a zastaralých zásob. Výhled FY2027 zvýšil na 8,60 ± 0,20 mld. USD, výhled Q1 činí 1,85 ± 0,05 mld. USD; schválen odkup vlastních akcií až za 5 mld. USD. Výsledky jsou relevantní pro investice do optické konektivity AI datacenter; Ciena není členem NDX.",
+      "importanceScore": 73,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AI / Ciena | Dodavatel optických sítí Ciena vykázal za Q4 FY2026 tržby 1,80 mld. USD (+33 % y/y), upravené EPS 1,89 USD a snížení hrubé marže o přibližně 3,4 procentního bodu zejména kvůli nepeněžnímu odpisu nadbytečných a zastaralých zásob. Výhled FY2027 zvýšil na 8,60 ± 0,20 mld. USD, výhled Q1 činí 1,85 ± 0,05 mld. USD; schválen odkup vlastních akcií až za 5 mld. USD. Výsledky jsou relevantní pro investice do optické konektivity AI datacenter; Ciena není členem NDX.",
+          "en": "AI / Ciena | Optical networking supplier Ciena reported Q4 FY2026 revenue of USD 1.80bn (+33% y/y), adjusted EPS of USD 1.89 and an approximately 3.4 percentage point gross margin impact primarily due to a non-cash excess and obsolete inventory charge. It raised FY2027 revenue guidance to USD 8.60 ± 0.20bn, with Q1 guidance of USD 1.85 ± 0.05bn; it authorized up to USD 5bn in share repurchases. Results are relevant to AI data-centre optical connectivity investment; Ciena is not an NDX constituent."
         }
       }
     },
@@ -2575,11 +2604,11 @@
       "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     }
   ],
-  "reportAtUtc": "2026-12-10T17:55:12.433000Z",
+  "reportAtUtc": "2026-12-10T18:02:24Z",
   "translations": {
     "driver": {
-      "cs": "Cash Nasdaq-100 10. 12. v 18:39 CET: 26 240,77 bodu (−2,28 %), −16,3 % od ATH; včerejší potvrzený close 26 852,44. Reuters v 18:06 CET popsal obnovené obavy o financování AI infrastruktury a výhled sazeb po zvýšení Fedu. Nscale pozastavuje práce na plánovaném AI kampusu v Západní Virginii kvůli financování; NVIDIA v 10-Q zveřejnila podmíněné závazky 32 mld. USD, převážně dosud neúčinné. Broadcom Q4 tržby 35,44 mld. USD proti 34,88 mld. oček. a upravené EPS 3,91 proti 3,81; výhled Q1 38,7 proti 37,21 mld. (Reuters/LSEG). Adobe Q4 tržby 6,87 proti 6,83 mld. USD, EPS 6,38 proti 6,33; výhled FY27 27,9–28,1 mld. proti 29,0 mld. oček. Listopadový CPI poklesl o 0,1 % m/m, jádrový CPI vzrostl o 0,2 % m/m. Denní technické ukazatele vycházejí z dokončené seance 9. 12.",
-      "en": "Cash Nasdaq-100 at 18:39 CET on 10 Dec: 26,240.77 points (−2.28%), 16.3% below ATH; confirmed previous close 26,852.44. Reuters at 18:06 CET described renewed concerns about AI infrastructure financing and the rate outlook following the Fed hike. Nscale is pausing work on a planned AI campus in West Virginia amid financing delays; NVIDIA disclosed USD 32bn in contingent commitments in its 10-Q, most not yet effective. Broadcom Q4 revenue USD 35.44bn vs 34.88bn expected and adjusted EPS 3.91 vs 3.81; Q1 guidance 38.7bn vs 37.21bn (Reuters/LSEG). Adobe Q4 revenue USD 6.87bn vs 6.83bn, EPS 6.38 vs 6.33; FY27 revenue guidance USD 27.9–28.1bn vs 29.0bn expected. November CPI fell 0.1% m/m, core CPI rose 0.2% m/m. Daily technical indicators use the completed 9 Dec session."
+      "cs": "Cash Nasdaq-100 10. 12. v 18:39 CET: 26 240,77 bodu (−2,28 %), −16,3 % od ATH; včerejší potvrzený close 26 852,44. Reuters v 18:06 CET popsal obnovené obavy o financování AI infrastruktury a výhled sazeb po zvýšení Fedu. Nscale pozastavuje práce na plánovaném AI kampusu v Západní Virginii kvůli financování; NVIDIA v 10-Q zveřejnila podmíněné závazky 32 mld. USD, převážně dosud neúčinné. Broadcom Q4 tržby 35,44 mld. USD proti 34,88 mld. oček. a upravené EPS 3,91 proti 3,81; výhled Q1 38,7 proti 37,21 mld. (Reuters/LSEG). Adobe Q4 tržby 6,87 proti 6,83 mld. USD, EPS 6,38 proti 6,33; výhled FY27 27,9–28,1 mld. proti 29,0 mld. oček. Listopadový CPI poklesl o 0,1 % m/m, jádrový CPI vzrostl o 0,2 % m/m. Denní technické ukazatele vycházejí z dokončené seance 9. 12. Novější časově označená kotace NDX nebyla při kontrole v 19:02 CET nalezena; kotace z 18:39 CET znovu potvrzena. Ciena vykázala růst tržeb o 33 % y/y a odpis zásob zatížil hrubou marži přibližně o 3,4 procentního bodu; výhled FY2027 zvýšila na 8,60 ± 0,20 mld. USD.",
+      "en": "Cash Nasdaq-100 at 18:39 CET on 10 Dec: 26,240.77 points (−2.28%), 16.3% below ATH; confirmed previous close 26,852.44. Reuters at 18:06 CET described renewed concerns about AI infrastructure financing and the rate outlook following the Fed hike. Nscale is pausing work on a planned AI campus in West Virginia amid financing delays; NVIDIA disclosed USD 32bn in contingent commitments in its 10-Q, most not yet effective. Broadcom Q4 revenue USD 35.44bn vs 34.88bn expected and adjusted EPS 3.91 vs 3.81; Q1 guidance 38.7bn vs 37.21bn (Reuters/LSEG). Adobe Q4 revenue USD 6.87bn vs 6.83bn, EPS 6.38 vs 6.33; FY27 revenue guidance USD 27.9–28.1bn vs 29.0bn expected. November CPI fell 0.1% m/m, core CPI rose 0.2% m/m. Daily technical indicators use the completed 9 Dec session. No newer timestamped NDX quote was found in the 19:02 CET check; the 18:39 CET quote was reconfirmed. Ciena reported 33% y/y revenue growth and an inventory charge reduced gross margin by about 3.4 percentage points; it raised FY2027 revenue guidance to USD 8.60 ± 0.20bn."
     },
     "macro": {
       "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů dnes ověřeno z oficiálních zdrojů. Treasury 9. 12.: 2Y 4,78 %, 10Y 4,92 %, 30Y 5,31 %.",

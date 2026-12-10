@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T18:01:20.787272Z",
+  "generatedAtUtc": "2026-12-10T18:05:00.533486Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -46,18 +46,18 @@
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-10T17:55:12.433000Z",
+      "lastSuccessAtUtc": "2026-12-10T18:02:24Z",
       "details": []
     },
     "eu-news": {
-      "status": "ok",
+      "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-10T18:01:00.811Z"
+      "lastAttemptAtUtc": "2026-12-10T18:02:24Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-10T17:55:12.433Z",
+      "lastSuccessAtUtc": "2026-12-10T18:02:24Z",
       "details": []
     }
   }

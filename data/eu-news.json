@@ -263,7 +263,7 @@
       }
     }
   ],
-  "checkStatus": "complete",
+  "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T18:01:00.811Z"
+  "lastAttemptAtUtc": "2026-12-10T18:02:24Z"
 }

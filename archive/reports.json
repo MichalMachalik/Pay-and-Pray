@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "10. 12. 2026 19:02 CET",
+      "reportAtUtc": "2026-12-10T18:02:24Z",
+      "summary": "Cash NDX 26 240,77 b. (−2,28 %) v 18:39 CET, znovu ověřeno; novější kotace nepotvrzena. Obavy o financování AI a vyšší sazby přetrvávají. Ciena Q4 tržby +33 % y/y, tlak odpisu zásob na marži. Všech šest oficiálních makroúdajů znovu ověřeno.",
+      "sourceLinks": [
+        {
+          "label": "MarketWatch NDX",
+          "url": "https://www.marketwatch.com/investing/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        },
+        {
+          "label": "Ciena / Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 240,77 b. (−2,28 %) v 18:39 CET, znovu ověřeno; novější kotace nepotvrzena. Obavy o financování AI a vyšší sazby přetrvávají. Ciena Q4 tržby +33 % y/y, tlak odpisu zásob na marži. Všech šest oficiálních makroúdajů znovu ověřeno.",
+          "en": "Cash NDX 26,240.77 points (−2.28%) at 18:39 CET, reconfirmed; no newer quote confirmed. AI financing and higher-rate concerns persist. Ciena Q4 revenue +33% y/y, inventory charge pressured margin. All six official macro figures rechecked."
+        }
+      }
+    },
+    {
       "time": "10. 12. 2026 18:55 CET",
       "reportAtUtc": "2026-12-10T17:55:12.433Z",
       "summary": "NDX v 18:39 CET 26 240,77 b. (−2,28 %); obavy o financování AI infrastruktury a výhled sazeb. USA listopad CPI −0,1 % m/m, +3,7 % y/y. Aktualizovány zprávy, ukazatele a oficiální makrodata.",
