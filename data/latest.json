@@ -207,31 +207,6 @@
       }
     },
     {
-      "eventKey": "broadcom-q4-fy2026-results-20261209",
-      "publishedAtUtc": "2026-12-09T21:20:39Z",
-      "publishedAtPrague": "09. 12. 2026, 22:20",
-      "time": "09. 12. 2026, 22:20",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AVGO | Q4 FY2026: tržby 35,44 mld. USD vs. konsenzus LSEG 34,88 mld. (+1,6 %), upravené EPS 3,91 USD vs. 3,81 (+2,6 %). Tržby AI polovodičů 22,3 mld. USD proti vlastnímu výhledu 21,7 mld. Výhled Q1 tržeb 38,7 mld. vs. 37,21 mld. USD (+4,0 %), z toho AI čipy 26 mld. USD; odhad AI polovodičových tržeb FY2027 zvýšen ze 115 na 125 mld. USD. Silná poptávka podporuje řetězec čipů, rizikem zůstává koncentrace zákazníků.",
-      "importanceScore": 92,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AVGO | Q4 FY2026: tržby 35,44 mld. USD vs. konsenzus LSEG 34,88 mld. (+1,6 %), upravené EPS 3,91 USD vs. 3,81 (+2,6 %). Tržby AI polovodičů 22,3 mld. USD proti vlastnímu výhledu 21,7 mld. Výhled Q1 tržeb 38,7 mld. vs. 37,21 mld. USD (+4,0 %), z toho AI čipy 26 mld. USD; odhad AI polovodičových tržeb FY2027 zvýšen ze 115 na 125 mld. USD. Silná poptávka podporuje řetězec čipů, rizikem zůstává koncentrace zákazníků.",
-          "en": "AVGO | Q4 FY2026 revenue was USD 35.44bn vs LSEG consensus USD 34.88bn (+1.6%), adjusted EPS USD 3.91 vs 3.81 (+2.6%). AI semiconductor revenue reached USD 22.3bn vs company guidance of USD 21.7bn. Q1 revenue guidance USD 38.7bn vs USD 37.21bn (+4.0%), including USD 26bn in AI chips; FY2027 AI semiconductor revenue forecast raised from USD 115bn to USD 125bn. Strong demand supports the chip supply chain, while customer concentration remains a risk."
-        }
-      }
-    },
-    {
       "eventKey": "fed-final-bank-capital-framework-20261210",
       "publishedAtUtc": "2026-12-10T16:45:00Z",
       "publishedAtPrague": "10. 12. 2026, 17:45",
