@@ -55,31 +55,6 @@
       }
     },
     {
-      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:00",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
-      "importanceScore": 86,
-      "category": "macro",
-      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-      "time": "10. 12. 2026, 17:00",
-      "sourceLinks": [
-        {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "leonardo-avio-stake-20261210",
       "publishedAtUtc": "2026-12-10T20:40:00Z",
       "publishedAtPrague": "10. 12. 2026, 21:40",
@@ -101,6 +76,31 @@
         "title": {
           "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
           "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
+        }
+      }
+    },
+    {
+      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:00",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+      "importanceScore": 86,
+      "category": "macro",
+      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+      "time": "10. 12. 2026, 17:00",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
         }
       }
     },
