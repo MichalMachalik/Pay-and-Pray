@@ -47,35 +47,6 @@
           "en": "Fed | On 9 December the FOMC unanimously (12–0) raised the target range by 25 bp to 4.00–4.25%, effective 10 December. The Fed cited strong economic growth, resilient domestic demand, elevated inflation and robust capital investment; higher discount rates pose a risk to NDX growth-stock valuations."
         }
       }
-    },
-    {
-      "eventKey": "apollo-ai-financing-nvidia-dependency-20261209",
-      "publishedAtUtc": "2026-12-09T15:50:00Z",
-      "publishedAtPrague": "09. 12. 2026, 16:50",
-      "time": "09. 12. 2026, 16:50",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/apollo-ceo-warns-some-risks-ai-ecosystem-if-dominant-player-pulls-back-2026-12-09/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/apollo-ceo-warns-some-risks-ai-ecosystem-if-dominant-player-pulls-back-2026-12-09/"
-        },
-        {
-          "label": "Reuters – timestamp in related news listing",
-          "url": "https://www.reuters.com/business/media-telecom/eu-court-dismisses-meta-challenge-against-eu-ban-targeted-advertising-2026-12-09/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Apollo / AI financování | Generální ředitel Marc Rowan 9. 12. upozornil na závislost výstavby AI infrastruktury na Nvidii jako dodavateli čipů i poskytovateli kapitálu. Platforma financování AI za 500 mld. USD, kterou Nvidia v srpnu představila se šesti partnery včetně Apollo a Blackstone, podle Reuters dosud neoznámila žádnou transakci. Apollo očekává, že většina velkých transakcí včetně Broadcom a SpaceX bude účetně zachycena příští rok. Relevance pro NDX: případný ústup Nvidie z financování může omezit kapitál dostupný pro odběratele AI čipů; nejde o oznámené omezení financování.",
-      "importanceScore": 79,
-      "category": "ai-financing",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Apollo / AI financování | Generální ředitel Marc Rowan 9. 12. upozornil na závislost výstavby AI infrastruktury na Nvidii jako dodavateli čipů i poskytovateli kapitálu. Platforma financování AI za 500 mld. USD, kterou Nvidia v srpnu představila se šesti partnery včetně Apollo a Blackstone, podle Reuters dosud neoznámila žádnou transakci. Apollo očekává, že většina velkých transakcí včetně Broadcom a SpaceX bude účetně zachycena příští rok. Relevance pro NDX: případný ústup Nvidie z financování může omezit kapitál dostupný pro odběratele AI čipů; nejde o oznámené omezení financování.",
-          "en": "Apollo / AI financing | On 9 December CEO Marc Rowan warned that the AI infrastructure buildout depends on Nvidia both as a chip supplier and as a source of capital. According to Reuters, the USD 500 billion AI financing platform Nvidia unveiled in August with six partners including Apollo and Blackstone has not yet announced any transaction. Apollo expects most large transactions, including Broadcom and SpaceX, to be recognized next year. NDX relevance: a potential Nvidia financing pullback could reduce capital available to AI chip customers; no financing reduction has been announced."
-        }
-      }
     }
   ],
   "leaders": [
