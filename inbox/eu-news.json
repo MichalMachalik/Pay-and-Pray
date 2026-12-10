@@ -371,31 +371,6 @@
       }
     },
     {
-      "eventKey": "tf1-bouygues-rtl-m6-acquisition-mou-20261209",
-      "publishedAtUtc": "2026-12-09T23:01:30Z",
-      "publishedAtPrague": "10. 12. 2026, 00:01",
-      "time": "10. 12. 2026, 00:01",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
-      "importanceScore": 79,
-      "category": "mergers-acquisitions",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
-          "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
-        }
-      }
-    },
-    {
       "eventKey": "ecb-bank-cyber-resilience-plans-20261210",
       "publishedAtUtc": "2026-12-10T16:54:00Z",
       "publishedAtPrague": "10. 12. 2026, 17:54",
@@ -531,5 +506,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T22:27:03Z"
+  "lastAttemptAtUtc": "2026-12-10T23:03:56Z"
 }
