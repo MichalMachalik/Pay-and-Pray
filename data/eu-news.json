@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-11-30T02:20:45Z",
+  "checkedAtUtc": "2026-12-10T18:01:00.811Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -163,6 +163,31 @@
       }
     },
     {
+      "eventKey": "saint-gobain-optimera-sale-20261210",
+      "publishedAtUtc": "2026-12-10T06:59:00Z",
+      "publishedAtPrague": "10. 12. 2026, 07:59",
+      "time": "10. 12. 2026, 07:59",
+      "source": "Euronext / Saint-Gobain",
+      "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its",
+      "sourceLinks": [
+        {
+          "label": "Euronext / Saint-Gobain",
+          "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
+      "importanceScore": 74,
+      "category": "mergers-acquisitions",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
+          "en": "Saint-Gobain | Binding agreement to sell building materials distribution in Norway, Sweden, Estonia and Latvia (mainly Optimera) to Mestergruppen for EUR 728m enterprise value; revenue of around EUR 1.5bn in the 12 months through June 2026, with 186 branches. Valuation of 7.0× EBITDA including leases (IFRS 16), 14.3× excluding leases. Closing is expected in 2027 subject to approvals and employee consultations."
+        }
+      }
+    },
+    {
       "eventKey": "eu-budget-italy-objections-20261210",
       "publishedAtUtc": "2026-12-10T08:47:51Z",
       "publishedAtPrague": "10. 12. 2026, 09:47",
@@ -186,9 +211,59 @@
           "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
         }
       }
+    },
+    {
+      "eventKey": "tf1-bouygues-rtl-m6-acquisition-mou-20261209",
+      "publishedAtUtc": "2026-12-09T23:01:30Z",
+      "publishedAtPrague": "10. 12. 2026, 00:01",
+      "time": "10. 12. 2026, 00:01",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/deals/french-broadcaster-tf1-talks-acquire-rival-m6-19-billion-deal-2026-12-09/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
+      "importanceScore": 79,
+      "category": "mergers-acquisitions",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / média | TF1, Bouygues a RTL uzavřely memorandum o exkluzivním jednání o převzetí M6 s oceněním 1,9 mld. EUR před synergiemi; nabídka představuje prémii 36 %. Bouygues a TF1 mají nejprve koupit přibližně 49,5% podíl RTL a pak nabídnout odkup zbylých akcií. Očekávané roční synergie 300 mil. EUR, po spojení má Bouygues držet asi 45 % a RTL 15 %. Dokončení se očekává v H2 2028 pod podmínkou regulatorního schválení; TF1 by při zablokování zaplatila 150 mil. EUR.",
+          "en": "France / media | TF1, Bouygues and RTL signed a memorandum for exclusive talks on an M6 acquisition valuing it at EUR 1.9bn before synergies, a 36% premium. Bouygues and TF1 would first acquire RTL's roughly 49.5% stake and then tender for the remaining shares. Expected annual synergies are EUR 300m; Bouygues would own about 45% and RTL 15% after the combination. Closing is expected in H2 2028 subject to regulatory approval; TF1 would pay EUR 150m if the deal is blocked."
+        }
+      }
+    },
+    {
+      "eventKey": "getlink-eurotunnel-green-bond-refinancing-20261209",
+      "publishedAtUtc": "2026-12-09T20:05:00Z",
+      "publishedAtPrague": "09. 12. 2026, 21:05",
+      "time": "09. 12. 2026, 21:05",
+      "source": "Euronext / Getlink",
+      "url": "https://live.euronext.com/products/equities/company-news/2026-12-09-getlink-se-successfully-prices-debt-refinancing",
+      "sourceLinks": [
+        {
+          "label": "Euronext / Getlink",
+          "url": "https://live.euronext.com/products/equities/company-news/2026-12-09-getlink-se-successfully-prices-debt-refinancing"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Getlink | Úspěšně oceněna emise zajištěných evropských zelených dluhopisů za 528 mil. EUR prostřednictvím CLEF k refinancování stejně velké tranše C2B Eurotunnelu. Fixní roční kupón 4,6413 % do června 2033, poté plovoucí sazba; právní splatnost červen 2050. Očekávané vypořádání 18. 12. 2026; jde o refinancování dlouhodobého infrastrukturního dluhu.",
+      "importanceScore": 66,
+      "category": "corporate-financing",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Getlink | Úspěšně oceněna emise zajištěných evropských zelených dluhopisů za 528 mil. EUR prostřednictvím CLEF k refinancování stejně velké tranše C2B Eurotunnelu. Fixní roční kupón 4,6413 % do června 2033, poté plovoucí sazba; právní splatnost červen 2050. Očekávané vypořádání 18. 12. 2026; jde o refinancování dlouhodobého infrastrukturního dluhu.",
+          "en": "Getlink | Successfully priced a EUR 528m secured European green bond issue through CLEF to refinance Eurotunnel's equally sized C2B tranche. Fixed annual coupon of 4.6413% until June 2033, then floating rate; legal maturity June 2050. Expected settlement on 18 December 2026; the transaction refinances long-term infrastructure debt."
+        }
+      }
     }
   ],
-  "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-10T17:57:08.711Z",
-  "lastAttemptAtUtc": "2026-12-10T17:57:08.711Z"
+  "checkStatus": "complete",
+  "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
+  "lastAttemptAtUtc": "2026-12-10T18:01:00.811Z"
 }

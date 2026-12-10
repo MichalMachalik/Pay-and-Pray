@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T17:57:38.633326Z",
+  "generatedAtUtc": "2026-12-10T18:01:20.787272Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-10T17:55:49.078946Z",
-      "lastAttemptAtUtc": "2026-12-10T17:55:48.952784Z",
+      "lastSuccessAtUtc": "2026-12-10T18:01:20.650633Z",
+      "lastAttemptAtUtc": "2026-12-10T18:01:20.541696Z",
       "details": []
     },
     "top10": {
@@ -50,10 +50,10 @@
       "details": []
     },
     "eu-news": {
-      "status": "partial",
-      "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-10T17:57:08.711Z"
+      "lastAttemptAtUtc": "2026-12-10T18:01:00.811Z"
     },
     "economy": {
       "status": "ok",
