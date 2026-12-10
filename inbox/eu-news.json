@@ -502,9 +502,38 @@
           "en": "SCHOTT Pharma / Germany | The pharmaceutical packaging and delivery systems supplier reported FY2026 revenue of EUR 1,054.4 million (+6.9% reported, +6.2% at constant currencies), EBITDA of EUR 288.8 million (+3.1%) with a 27.4% margin versus 28.4%, and free cash flow of EUR 107.7 million versus EUR 36.8 million. Reported EPS was EUR 0.99 versus EUR 0.97; consensus and adjusted EPS were not verified. For FY2027 it expects organic revenue growth of 2–5% and an EBITDA margin of 27–28%, with the comparison base including a EUR 15 million one-off gain from a customer settlement. Relevant to Germany's SDAX and pharmaceutical suppliers."
         }
       }
+    },
+    {
+      "eventKey": "ires-barings-regulatory-clearance-20261210",
+      "publishedAtUtc": "2026-12-10T07:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 08:00",
+      "time": "10. 12. 2026, 08:00",
+      "source": "I-RES / EQS",
+      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
+      "sourceLinks": [
+        {
+          "label": "I-RES / EQS – regulatory approvals",
+          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
+        },
+        {
+          "label": "I-RES / EQS – offer terms",
+          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+      "importanceScore": 60,
+      "category": "real-estate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T23:03:56Z"
+  "lastAttemptAtUtc": "2026-12-10T23:19:30Z"
 }
