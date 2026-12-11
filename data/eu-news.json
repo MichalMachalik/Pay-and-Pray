@@ -55,31 +55,6 @@
       }
     },
     {
-      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:00",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
-      "importanceScore": 86,
-      "category": "macro",
-      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-      "time": "10. 12. 2026, 17:00",
-      "sourceLinks": [
-        {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "leonardo-avio-stake-20261210",
       "publishedAtUtc": "2026-12-10T20:40:00Z",
       "publishedAtPrague": "10. 12. 2026, 21:40",
@@ -101,6 +76,31 @@
         "title": {
           "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
           "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
+        }
+      }
+    },
+    {
+      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:00",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+      "importanceScore": 86,
+      "category": "macro",
+      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+      "time": "10. 12. 2026, 17:00",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
         }
       }
     },
@@ -163,6 +163,56 @@
       }
     },
     {
+      "eventKey": "vinci-gatwick-expansion-plan-20261210",
+      "publishedAtUtc": "2026-12-10T17:15:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:15",
+      "time": "10. 12. 2026, 18:15",
+      "publicationTimeVerified": true,
+      "source": "VINCI via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html",
+      "sourceLinks": [
+        {
+          "label": "VINCI via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html"
+        }
+      ],
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
+      "translations": {
+        "title": {
+          "cs": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
+          "en": "VINCI / airports | London Gatwick, 50.01% owned by VINCI Airports, published a GBP 7bn investment plan over 15 years, with around half allocated to expansion; it is to be fully privately financed. The plan includes converting the Northern Runway for take-offs, extending both terminals and improving road access. Capacity is expected to exceed 80m passengers a year versus about 41m expected in 2026. The Northern Runway project was approved earlier in 2026; the investment plan is relevant to French group VINCI's capital expenditure."
+        }
+      }
+    },
+    {
+      "eventKey": "alstom-adp-cdg-metro-contract-20261210",
+      "publishedAtUtc": "2026-12-10T17:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:00",
+      "time": "10. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Alstom via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html",
+      "sourceLinks": [
+        {
+          "label": "Alstom via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html"
+        }
+      ],
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+      "translations": {
+        "title": {
+          "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+          "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
+        }
+      }
+    },
+    {
       "eventKey": "mercedes-german-plants-labour-settlement-20261210",
       "publishedAtUtc": "2026-12-10T17:52:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:52",
@@ -184,6 +234,31 @@
         "title": {
           "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
           "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+        }
+      }
+    },
+    {
+      "eventKey": "vinci-ohla-zs-acquisition-20261210",
+      "publishedAtUtc": "2026-12-10T16:45:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:45",
+      "time": "10. 12. 2026, 17:45",
+      "publicationTimeVerified": true,
+      "source": "VINCI via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html",
+      "sourceLinks": [
+        {
+          "label": "VINCI via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html"
+        }
+      ],
+      "importanceScore": 72,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+      "translations": {
+        "title": {
+          "cs": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+          "en": "VINCI / Czechia | VINCI Construction signed an agreement to acquire OHLA ŽS from Spain's OHLA group. The company employs more than 1,700 people and generates annual revenue of approximately EUR 550m; it operates in railway, civil engineering and hydraulic works in Czechia and Slovakia. Completion is expected in 2027 subject to regulatory approvals; the purchase price was not disclosed in the announcement. Relevant to the Czech and European infrastructure sector."
         }
       }
     },
@@ -559,6 +634,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T00:17:07Z",
-  "lastAttemptAtUtc": "2026-12-11T00:17:07Z"
+  "contentCommittedAtUtc": "2026-12-11T01:05:25Z",
+  "lastAttemptAtUtc": "2026-12-11T01:05:25Z"
 }

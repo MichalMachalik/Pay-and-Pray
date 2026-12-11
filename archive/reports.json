@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 02:05 CET",
+      "reportAtUtc": "2026-12-11T01:05:25Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 % dle WSJ) potvrzen; VXN 34,14 k 10. 12. potvrzen Cboe. Treasury 2Y/10Y/30Y 4,78/4,93/5,30 % k 10. 12. potvrzeny oficiální tabulkou. Makro 6/6 ověřeno, bez nové zásadní zprávy NDX s ověřeným časem; EU doplněna o ověřené investice a zakázky, kontrola částečná. Futures a hodinové bloky zastaralé, Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 % dle WSJ) potvrzen; VXN 34,14 k 10. 12. potvrzen Cboe. Treasury 2Y/10Y/30Y 4,78/4,93/5,30 % k 10. 12. potvrzeny oficiální tabulkou. Makro 6/6 ověřeno, bez nové zásadní zprávy NDX s ověřeným časem; EU doplněna o ověřené investice a zakázky, kontrola částečná. Futures a hodinové bloky zastaralé, Pages nepotvrzena.",
+          "en": "NDX close of 25,980.12 points (−3.25% per WSJ) confirmed; VXN 34.14 as of Dec 10 confirmed by Cboe. Treasury 2Y/10Y/30Y 4.78/4.93/5.30% as of Dec 10 confirmed by the official table. All six macro figures verified; no major new NDX story with a verified time; EU pool supplemented with verified investment and contract announcements, coverage partial. Futures and hourly blocks stale, Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 01:02 CET",
       "reportAtUtc": "2026-12-11T00:02:54Z",
       "sourceLinks": [
