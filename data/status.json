@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T23:06:22.572585Z",
+  "generatedAtUtc": "2026-12-11T23:28:10.668411Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T23:05:12.951455Z",
-      "lastAttemptAtUtc": "2026-12-11T23:05:12.807779Z",
+      "lastSuccessAtUtc": "2026-12-11T23:28:03.341627Z",
+      "lastAttemptAtUtc": "2026-12-11T23:28:03.120577Z",
       "details": [],
-      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
-      "recheckResult": "already attempted"
+      "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
+      "recheckResult": "attempted"
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T22:25:59.720247Z",
-      "lastAttemptAtUtc": "2026-12-11T22:25:55.636537Z",
+      "lastSuccessAtUtc": "2026-12-11T23:28:05.198339Z",
+      "lastAttemptAtUtc": "2026-12-11T23:28:03.388735Z",
       "details": [],
-      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
-      "recheckResult": "already attempted"
+      "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
+      "recheckResult": "attempted"
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T22:25:59.843860Z",
-      "lastAttemptAtUtc": "2026-12-11T22:25:59.742097Z",
+      "lastSuccessAtUtc": "2026-12-11T23:28:05.322986Z",
+      "lastAttemptAtUtc": "2026-12-11T23:28:05.220262Z",
       "details": [],
-      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
-      "recheckResult": "already attempted"
+      "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
+      "recheckResult": "attempted"
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T22:26:01.956611Z",
-      "lastAttemptAtUtc": "2026-12-11T22:26:01.844077Z",
+      "lastSuccessAtUtc": "2026-12-11T23:28:07.584228Z",
+      "lastAttemptAtUtc": "2026-12-11T23:28:07.365463Z",
       "details": [],
-      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
-      "recheckResult": "already attempted"
+      "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
+      "recheckResult": "attempted"
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T22:26:02.347863Z",
-      "lastAttemptAtUtc": "2026-12-11T22:26:02.069579Z",
+      "lastSuccessAtUtc": "2026-12-11T23:28:07.967530Z",
+      "lastAttemptAtUtc": "2026-12-11T23:28:07.690309Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T22:26:02.905976Z",
-      "lastAttemptAtUtc": "2026-12-11T22:26:02.626478Z",
+      "lastSuccessAtUtc": "2026-12-11T23:28:08.642994Z",
+      "lastAttemptAtUtc": "2026-12-11T23:28:08.363959Z",
       "details": []
     },
     "risk-model": {
