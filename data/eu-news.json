@@ -210,31 +210,6 @@
       }
     },
     {
-      "eventKey": "eu-business-wallets-provisional-deal-20261211",
-      "publishedAtUtc": "2026-12-11T03:40:00Z",
-      "publishedAtPrague": "11. 12. 2026, 04:40",
-      "time": "11. 12. 2026, 04:40",
-      "source": "Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-      "sourceLinks": [
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-      "importanceScore": 65,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
-        }
-      }
-    },
-    {
       "eventKey": "zabka-couche-tard-tender-settlement-20261210",
       "publishedAtUtc": "2026-12-10T15:55:00Z",
       "publishedAtPrague": "10. 12. 2026, 16:55",
@@ -260,6 +235,31 @@
         "title": {
           "cs": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
           "en": "Poland / Żabka | Canada's Alimentation Couche-Tard completed the acquisition of 958,711,398 Żabka shares at PLN 32 per share in cash, securing 95.58% of share capital and voting rights. It funded the acquisition with available cash and approximately EUR 6.8bn drawn under its credit facility. It intends to squeeze out the remaining shares and delist Żabka from the Warsaw Stock Exchange. It expects low-double-digit cents of EPS dilution in each of the final two quarters of FY2027, mid-single-digit cents of accretion for FY2028, and synergies of USD 25–30m in FY2028, USD 75–100m in FY2029, and potentially USD 250m annually in the third year after closing. The transaction strengthens the group's retail position in Central and Eastern Europe."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-business-wallets-provisional-deal-20261211",
+      "publishedAtUtc": "2026-12-11T03:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 04:40",
+      "time": "11. 12. 2026, 04:40",
+      "source": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+      "sourceLinks": [
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+      "importanceScore": 65,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
         }
       }
     },
@@ -468,31 +468,6 @@
       }
     },
     {
-      "eventKey": "european-shares-fed-ai-20261210",
-      "publishedAtUtc": "2026-12-10T08:18:39Z",
-      "publishedAtPrague": "10. 12. 2026, 09:18",
-      "time": "10. 12. 2026, 09:18",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-      "importanceScore": 80,
-      "category": "market",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
-        }
-      }
-    },
-    {
       "eventKey": "eu-methane-import-rules-final-adoption-20261210",
       "publishedAtUtc": "2026-12-10T10:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 11:00",
@@ -514,6 +489,31 @@
         "title": {
           "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
           "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "european-shares-fed-ai-20261210",
+      "publishedAtUtc": "2026-12-10T08:18:39Z",
+      "publishedAtPrague": "10. 12. 2026, 09:18",
+      "time": "10. 12. 2026, 09:18",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+      "importanceScore": 80,
+      "category": "market",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
         }
       }
     },
@@ -672,31 +672,6 @@
       }
     },
     {
-      "eventKey": "dksh-sra-instruments-acquisition-20261210",
-      "publishedAtUtc": "2026-12-10T07:30:00Z",
-      "publishedAtPrague": "10. 12. 2026, 08:30",
-      "time": "10. 12. 2026, 08:30",
-      "source": "DKSH / EQS News",
-      "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en",
-      "sourceLinks": [
-        {
-          "label": "DKSH / EQS News",
-          "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
-      "importanceScore": 55,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
-          "en": "DKSH / Italy and France | Swiss DKSH signed an agreement to acquire 100% of SRA Instruments, a supplier of analytical instruments and software with principal operations in Italy and France. SRA employs around 80 specialists and generated net sales of approximately CHF 29 million at good profitability in the fiscal year ended June 2026. The purchase price was not disclosed; closing is expected by the end of Q1 2027, subject to closing conditions and regulatory approvals. The acquisition expands scientific instrument distribution and integration in the EU market."
-        }
-      }
-    },
-    {
       "eventKey": "qbeyond-logineer-galaxy-launch-20261210",
       "publishedAtUtc": "2026-12-10T09:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 10:00",
@@ -777,6 +752,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T06:57:00Z",
-  "lastAttemptAtUtc": "2026-12-11T07:17:59Z"
+  "contentCommittedAtUtc": "2026-12-11T07:58:00Z",
+  "lastAttemptAtUtc": "2026-12-11T07:58:00Z"
 }
