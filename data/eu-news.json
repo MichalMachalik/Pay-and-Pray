@@ -55,6 +55,31 @@
       }
     },
     {
+      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:00",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+      "importanceScore": 86,
+      "category": "macro",
+      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+      "time": "10. 12. 2026, 17:00",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
+        }
+      }
+    },
+    {
       "eventKey": "novo-uk-clinical-trials-investment-20261211",
       "publishedAtUtc": "2026-12-11T00:03:08Z",
       "publishedAtPrague": "11. 12. 2026, 01:03",
@@ -109,27 +134,27 @@
       }
     },
     {
-      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:00",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
-      "importanceScore": 86,
-      "category": "macro",
-      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-      "time": "10. 12. 2026, 17:00",
+      "eventKey": "eu-business-wallets-provisional-deal-20261211",
+      "publishedAtUtc": "2026-12-11T03:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 04:40",
+      "time": "11. 12. 2026, 04:40",
+      "source": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
       "sourceLinks": [
         {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
         }
       ],
       "publicationTimeVerified": true,
+      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+      "importanceScore": 65,
+      "category": "regulation",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
+          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
         }
       }
     },
@@ -217,31 +242,6 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
-        }
-      }
-    },
-    {
       "eventKey": "alstom-adp-cdg-metro-contract-20261210",
       "publishedAtUtc": "2026-12-10T17:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:00",
@@ -263,6 +263,31 @@
         "title": {
           "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
           "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
         }
       }
     },
@@ -579,31 +604,6 @@
       }
     },
     {
-      "eventKey": "schott-pharma-fy2026-results-20261210",
-      "publishedAtUtc": "2026-12-10T06:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 07:00",
-      "time": "10. 12. 2026, 07:00",
-      "source": "SCHOTT Pharma / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/schott-pharma-closes-financial-year-2026-with-significant-revenue-growth-and-strong-operating-cash-flow/891e81a0-6726-4f41-bcfb-8386e0c684ef_en",
-      "sourceLinks": [
-        {
-          "label": "SCHOTT Pharma / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/schott-pharma-closes-financial-year-2026-with-significant-revenue-growth-and-strong-operating-cash-flow/891e81a0-6726-4f41-bcfb-8386e0c684ef_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "SCHOTT Pharma / Německo | Výrobce obalových a aplikačních systémů pro léčiva za FY2026 vykázal tržby 1 054,4 mil. EUR (+6,9 % vykázaných, +6,2 % při konstantních kurzech), EBITDA 288,8 mil. EUR (+3,1 %) s marží 27,4 % proti 28,4 % a volné cash flow 107,7 mil. EUR proti 36,8 mil. EUR. Vykázaný EPS činil 0,99 EUR proti 0,97 EUR; konsenzus ani očištěný EPS nebyly ověřeny. Pro FY2027 očekává organický růst tržeb 2–5 % a EBITDA marži 27–28 %, přičemž srovnávací základna zahrnuje jednorázový příjem 15 mil. EUR z vypořádání se zákazníkem. Relevantní pro německý SDAX a farmaceutické dodavatele.",
-      "importanceScore": 60,
-      "category": "earnings",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "SCHOTT Pharma / Německo | Výrobce obalových a aplikačních systémů pro léčiva za FY2026 vykázal tržby 1 054,4 mil. EUR (+6,9 % vykázaných, +6,2 % při konstantních kurzech), EBITDA 288,8 mil. EUR (+3,1 %) s marží 27,4 % proti 28,4 % a volné cash flow 107,7 mil. EUR proti 36,8 mil. EUR. Vykázaný EPS činil 0,99 EUR proti 0,97 EUR; konsenzus ani očištěný EPS nebyly ověřeny. Pro FY2027 očekává organický růst tržeb 2–5 % a EBITDA marži 27–28 %, přičemž srovnávací základna zahrnuje jednorázový příjem 15 mil. EUR z vypořádání se zákazníkem. Relevantní pro německý SDAX a farmaceutické dodavatele.",
-          "en": "SCHOTT Pharma / Germany | The pharmaceutical packaging and delivery systems supplier reported FY2026 revenue of EUR 1,054.4 million (+6.9% reported, +6.2% at constant currencies), EBITDA of EUR 288.8 million (+3.1%) with a 27.4% margin versus 28.4%, and free cash flow of EUR 107.7 million versus EUR 36.8 million. Reported EPS was EUR 0.99 versus EUR 0.97; consensus and adjusted EPS were not verified. For FY2027 it expects organic revenue growth of 2–5% and an EBITDA margin of 27–28%, with the comparison base including a EUR 15 million one-off gain from a customer settlement. Relevant to Germany's SDAX and pharmaceutical suppliers."
-        }
-      }
-    },
-    {
       "eventKey": "eu-macroeconomic-social-dialogue-20261210",
       "publishedAtUtc": "2026-12-10T13:55:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:55",
@@ -679,31 +679,6 @@
       }
     },
     {
-      "eventKey": "dksh-sra-instruments-acquisition-20261210",
-      "publishedAtUtc": "2026-12-10T07:30:00Z",
-      "publishedAtPrague": "10. 12. 2026, 08:30",
-      "time": "10. 12. 2026, 08:30",
-      "source": "DKSH / EQS News",
-      "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en",
-      "sourceLinks": [
-        {
-          "label": "DKSH / EQS News",
-          "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
-      "importanceScore": 55,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
-          "en": "DKSH / Italy and France | Swiss DKSH signed an agreement to acquire 100% of SRA Instruments, a supplier of analytical instruments and software with principal operations in Italy and France. SRA employs around 80 specialists and generated net sales of approximately CHF 29 million at good profitability in the fiscal year ended June 2026. The purchase price was not disclosed; closing is expected by the end of Q1 2027, subject to closing conditions and regulatory approvals. The acquisition expands scientific instrument distribution and integration in the EU market."
-        }
-      }
-    },
-    {
       "eventKey": "factorial-kenjo-agyn-acquisitions-20261210",
       "publishedAtUtc": "2026-12-10T08:05:00Z",
       "publishedAtPrague": "10. 12. 2026, 09:05",
@@ -725,6 +700,31 @@
         "title": {
           "cs": "Factorial / Německo a Španělsko | Factorial podepsala dohodu o koupi berlínského dodavatele HR softwaru Kenjo s přibližně 1 100 zákazníky převážně v logistice a výrobě; transakce zvýší tržby Factorial v Německu přibližně o 25 %. Společnost také koupila Agyn, dodavatele infrastruktury pro bezpečný provoz AI agentů v podnicích, a spouští Factorial AI Lab v Barceloně pod vedením zakladatelů Agyn. Finanční podmínky akvizice Kenjo nebyly zveřejněny. Relevantní pro digitalizaci evropského průmyslu.",
           "en": "Factorial / Germany and Spain | Factorial signed an agreement to acquire Berlin-based HR software provider Kenjo, with around 1,100 customers mainly in logistics and manufacturing; the transaction will increase Factorial’s revenue in Germany by around 25%. The company also acquired Agyn, a provider of infrastructure for safely running AI agents in businesses, and is launching Factorial AI Lab in Barcelona under Agyn’s founders. Financial terms of the Kenjo acquisition were not disclosed. Relevant to the digitalisation of European industry."
+        }
+      }
+    },
+    {
+      "eventKey": "dksh-sra-instruments-acquisition-20261210",
+      "publishedAtUtc": "2026-12-10T07:30:00Z",
+      "publishedAtPrague": "10. 12. 2026, 08:30",
+      "time": "10. 12. 2026, 08:30",
+      "source": "DKSH / EQS News",
+      "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en",
+      "sourceLinks": [
+        {
+          "label": "DKSH / EQS News",
+          "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
+      "importanceScore": 55,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
+          "en": "DKSH / Italy and France | Swiss DKSH signed an agreement to acquire 100% of SRA Instruments, a supplier of analytical instruments and software with principal operations in Italy and France. SRA employs around 80 specialists and generated net sales of approximately CHF 29 million at good profitability in the fiscal year ended June 2026. The purchase price was not disclosed; closing is expected by the end of Q1 2027, subject to closing conditions and regulatory approvals. The acquisition expands scientific instrument distribution and integration in the EU market."
         }
       }
     },
@@ -755,6 +755,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T04:19:59Z",
-  "lastAttemptAtUtc": "2026-12-11T05:23:35Z"
+  "contentCommittedAtUtc": "2026-12-11T05:57:00Z",
+  "lastAttemptAtUtc": "2026-12-11T05:57:00Z"
 }
