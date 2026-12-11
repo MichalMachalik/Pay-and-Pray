@@ -103,31 +103,6 @@
       }
     },
     {
-      "eventKey": "sk-memory-demand-ai-agents-20261211",
-      "publishedAtUtc": "2026-12-11T06:40:27Z",
-      "publishedAtPrague": "11. 12. 2026, 07:40",
-      "time": "11. 12. 2026, 07:40",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
-          "en": "Chips | SK Group chairman Chey Tae-won expects strong memory-chip demand as AI agents and humanoid robots change memory usage. The group includes SK Hynix, the second-largest memory-chip maker; this is management's outlook, not confirmed orders, relevant to NDX chip suppliers."
-        }
-      }
-    },
-    {
       "eventKey": "us-cpi-november-2026-20261210",
       "publishedAtUtc": "2026-12-10T13:30:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:30",
@@ -149,6 +124,31 @@
         "title": {
           "cs": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
           "en": "US / CPI | November CPI fell 0.1% m/m after rising 0.4% in October and was up 3.7% y/y. Core CPI rose 0.2% m/m versus 0.3% previously and 2.9% y/y. Energy fell 4.6% m/m, gasoline 8.6%, while food rose 0.5% and shelter 0.4%. Softer headline monthly inflation reduces price pressure, but core inflation remains above the Fed's target."
+        }
+      }
+    },
+    {
+      "eventKey": "sk-memory-demand-ai-agents-20261211",
+      "publishedAtUtc": "2026-12-11T06:40:27Z",
+      "publishedAtPrague": "11. 12. 2026, 07:40",
+      "time": "11. 12. 2026, 07:40",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
+          "en": "Chips | SK Group chairman Chey Tae-won expects strong memory-chip demand as AI agents and humanoid robots change memory usage. The group includes SK Hynix, the second-largest memory-chip maker; this is management's outlook, not confirmed orders, relevant to NDX chip suppliers."
         }
       }
     },
@@ -228,35 +228,6 @@
         "title": {
           "cs": "USA / trh práce | Nové žádosti o podporu v nezaměstnanosti za týden do 5. 12. vzrostly o 12 tis. na 193 tis. po sezónním očištění proti konsenzu Reuters 191 tis. Pokračující žádosti za týden do 28. 11. klesly o 51 tis. na 1,661 mil.; medián délky nezaměstnanosti v listopadu vzrostl na 12,2 týdne z 11,9. Nízké počty žádostí nepřinášejí výrazný signál oslabení trhu práce, důležitý pro výhled sazeb a ocenění NDX.",
           "en": "US / labor market | Seasonally adjusted initial jobless claims for the week through Dec 5 rose by 12,000 to 193,000 versus Reuters consensus of 191,000. Continuing claims for the week through Nov 28 fell by 51,000 to 1.661 million; median unemployment duration rose to 12.2 weeks in November from 11.9. Low claims do not signal marked labor market weakness, relevant to the rate outlook and NDX valuations."
-        }
-      }
-    },
-    {
-      "eventKey": "ciena-q4-fy2026-results-20261210",
-      "publishedAtUtc": "2026-12-10T12:01:00Z",
-      "publishedAtPrague": "10. 12. 2026, 13:01",
-      "time": "10. 12. 2026, 13:01",
-      "source": "Ciena / Business Wire",
-      "url": "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results",
-      "sourceLinks": [
-        {
-          "label": "Ciena / Business Wire",
-          "url": "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results"
-        },
-        {
-          "label": "SEC",
-          "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI / Ciena | Dodavatel optických sítí Ciena vykázal za Q4 FY2026 tržby 1,80 mld. USD (+33 % y/y), upravené EPS 1,89 USD a snížení hrubé marže o přibližně 3,4 procentního bodu zejména kvůli nepeněžnímu odpisu nadbytečných a zastaralých zásob. Výhled FY2027 zvýšil na 8,60 ± 0,20 mld. USD, výhled Q1 činí 1,85 ± 0,05 mld. USD; schválen odkup vlastních akcií až za 5 mld. USD. Výsledky jsou relevantní pro investice do optické konektivity AI datacenter; Ciena není členem NDX.",
-      "importanceScore": 73,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI / Ciena | Dodavatel optických sítí Ciena vykázal za Q4 FY2026 tržby 1,80 mld. USD (+33 % y/y), upravené EPS 1,89 USD a snížení hrubé marže o přibližně 3,4 procentního bodu zejména kvůli nepeněžnímu odpisu nadbytečných a zastaralých zásob. Výhled FY2027 zvýšil na 8,60 ± 0,20 mld. USD, výhled Q1 činí 1,85 ± 0,05 mld. USD; schválen odkup vlastních akcií až za 5 mld. USD. Výsledky jsou relevantní pro investice do optické konektivity AI datacenter; Ciena není členem NDX.",
-          "en": "AI / Ciena | Optical networking supplier Ciena reported Q4 FY2026 revenue of USD 1.80bn (+33% y/y), adjusted EPS of USD 1.89 and an approximately 3.4 percentage point gross margin impact primarily due to a non-cash excess and obsolete inventory charge. It raised FY2027 revenue guidance to USD 8.60 ± 0.20bn, with Q1 guidance of USD 1.85 ± 0.05bn; it authorized up to USD 5bn in share repurchases. Results are relevant to AI data-centre optical connectivity investment; Ciena is not an NDX constituent."
         }
       }
     },
