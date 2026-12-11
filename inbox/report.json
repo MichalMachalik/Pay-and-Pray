@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "11. 12. 2026 08:58 CET",
+  "updatedAtPrague": "11. 12. 2026 10:03 CET",
   "marketStatus": "Cash NDX uzavřen; denní close 10. 12. 2026 potvrzen Nasdaq a Investing.com.",
   "ndx": {
     "value": 25980.12,
@@ -7,7 +7,7 @@
     "ath": 31361.37,
     "asOf": "10. 12. 2026, denní close (22:00 CET, konec řádné seance)",
     "quotedAtUtc": "2026-12-10T21:00:00Z",
-    "source": "Nasdaq Index Overview; Investing.com historical data",
+    "source": "Nasdaq Index Overview; Yahoo Finance historical data",
     "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
     "isDailyClose": true,
     "state": "closed"
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "NDX close 10. 12. −3,25 %, RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100, breadth 35/101 (34,7 %; poskytovatel 34,65 %) a VXN 34,14 (+18,25 %), vše k 10. 12. Breadth updater obnoven."
   },
-  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %, −17,16 % od ATH), potvrzeno Nasdaq a Investing.com; Nasdaq zobrazuje odlišnou bodovou změnu, procento je z denní řady Investing.com. Reuters 11. 12. popisuje pokračující asijský výprodej kvůli financování AI a vyšším sazbám. Nový průzkum Caliber zveřejněný Reuters ukazuje 52 % podpory a 33 % odporu vůči zavedení asistenčního systému Tesla v šesti evropských zemích před možným hlasováním EU 15. 12.; původní čas publikace nepotvrzen, proto nezařazeno do poolů. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední uložená kontrola NQ futures 07:19 UTC, kotace 07:09 UTC, delayed; futures mimo pětiminutový limit. Hodinové bloky kontrolované 07:01 UTC jsou mimo 55minutový limit. Některé fundamentální vstupy risk-modelu jsou z listopadu, sazby Fedu z října. EU kontrola částečná; Pages nepotvrzena.",
+  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle denní řady Yahoo Finance, −17,16 % od ATH); Nasdaq potvrzuje hodnotu, ale uvádí odlišnou bodovou změnu. Reuters 11. 12. popisuje pokračující výprodej kvůli rizikům financování AI a vyšším sazbám. Předseda SK Group očekává silnou poptávku po pamětech díky AI agentům a humanoidním robotům. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední načtená kontrola NQ futures 08:21 UTC, kotace 08:11 UTC, zpožděná; kontrola mimo pětiminutový limit. Hodinové bloky z 08:01–08:02 UTC mimo 55minutový limit. Fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října jsou starší. EU kontrola částečná; Pages nepotvrzena.",
   "news": [
     {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
@@ -124,6 +124,31 @@
         "title": {
           "cs": "NVDA | NVIDIA oznámila, že si u vybraných zahraničních cloudových zákazníků ponechá vlastnictví dodávaných AI čipů, bude provádět kontroly jejich umístění a posílí dohled nad exportními pravidly. Zákonodárci obou stran opatření po neveřejném slyšení kritizovali jako opožděná; americké a singapurské úřady vyšetřují bývalého zákazníka Megaspeed kvůli podezření z nelegálního vývozu čipů do Číny. Relevantní pro exportní riziko a obchodní model významné složky NDX.",
           "en": "NVDA | NVIDIA announced that it would retain ownership of AI chips supplied to selected foreign cloud customers, inspect their locations and strengthen export-control oversight. Lawmakers from both parties criticized the measures as late after a closed hearing; US and Singaporean authorities are investigating former customer Megaspeed over suspected illegal chip exports to China. Relevant to export risk and the business model of a major NDX constituent."
+        }
+      }
+    },
+    {
+      "eventKey": "sk-memory-demand-ai-agents-20261211",
+      "publishedAtUtc": "2026-12-11T06:40:27Z",
+      "publishedAtPrague": "11. 12. 2026, 07:40",
+      "time": "11. 12. 2026, 07:40",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
+          "en": "Chips | SK Group chairman Chey Tae-won expects strong memory-chip demand as AI agents and humanoid robots change memory usage. The group includes SK Hynix, the second-largest memory-chip maker; this is management's outlook, not confirmed orders, relevant to NDX chip suppliers."
         }
       }
     },
@@ -333,6 +358,31 @@
     }
   },
   "archive": [
+    {
+      "time": "11. 12. 2026 10:03 CET",
+      "reportAtUtc": "2026-12-11T09:03:08Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI; SK Group očekává silnou poptávku po pamětech. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI; SK Group očekává silnou poptávku po pamětech. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
+          "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. AI financing concerns persist; SK Group expects strong memory demand. All six macro figures verified, Treasury not independently confirmed, EU coverage partial."
+        }
+      }
+    },
     {
       "time": "11. 12. 2026 08:58 CET",
       "reportAtUtc": "2026-12-11T07:58:00Z",
@@ -3574,7 +3624,7 @@
       "url": "https://www.reuters.com/business/finance/alice-huang-linked-firms-listed-270-million-ai-servers-china-records-show-2026-11-25/"
     },
     {
-      "name": "VXN",
+      "name": "Investing.com VXN",
       "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
     },
     {
@@ -4904,13 +4954,17 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/"
+    },
+    {
+      "name": "Reuters SK Group",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T07:58:00Z",
+  "reportAtUtc": "2026-12-11T09:03:08Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %, −17,16 % od ATH), potvrzeno Nasdaq a Investing.com; Nasdaq zobrazuje odlišnou bodovou změnu, procento je z denní řady Investing.com. Reuters 11. 12. popisuje pokračující asijský výprodej kvůli financování AI a vyšším sazbám. Nový průzkum Caliber zveřejněný Reuters ukazuje 52 % podpory a 33 % odporu vůči zavedení asistenčního systému Tesla v šesti evropských zemích před možným hlasováním EU 15. 12.; původní čas publikace nepotvrzen, proto nezařazeno do poolů. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední uložená kontrola NQ futures 07:19 UTC, kotace 07:09 UTC, delayed; futures mimo pětiminutový limit. Hodinové bloky kontrolované 07:01 UTC jsou mimo 55minutový limit. Některé fundamentální vstupy risk-modelu jsou z listopadu, sazby Fedu z října. EU kontrola částečná; Pages nepotvrzena.",
-      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25%, −17.16% from ATH), confirmed by Nasdaq and Investing.com; Nasdaq displays a different point change, and the percentage is from the Investing.com daily series. Reuters reports continued Asian selling on Dec 11 amid AI financing concerns and higher rates. A new Caliber survey published by Reuters shows 52% support and 33% opposition to the rollout of Tesla's driver-assistance system across six European countries ahead of a possible EU vote on Dec 15; original publication time unconfirmed, so excluded from the pools. VXN 34.14 (+18.25%) and MA50 breadth 34.65% for Dec 10 independently reconfirmed; RSI14 39.95 and oversold 91.4/100 per publisher. Last stored NQ futures check 07:19 UTC, quote 07:09 UTC, delayed; futures beyond the five-minute limit. Hourly blocks checked at 07:01 UTC are beyond the 55-minute limit. Some risk-model fundamental inputs date to November, and Fed rates to October. EU coverage partial; Pages unconfirmed."
+      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle denní řady Yahoo Finance, −17,16 % od ATH); Nasdaq potvrzuje hodnotu, ale uvádí odlišnou bodovou změnu. Reuters 11. 12. popisuje pokračující výprodej kvůli rizikům financování AI a vyšším sazbám. Předseda SK Group očekává silnou poptávku po pamětech díky AI agentům a humanoidním robotům. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední načtená kontrola NQ futures 08:21 UTC, kotace 08:11 UTC, zpožděná; kontrola mimo pětiminutový limit. Hodinové bloky z 08:01–08:02 UTC mimo 55minutový limit. Fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října jsou starší. EU kontrola částečná; Pages nepotvrzena.",
+      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25% per Yahoo Finance daily series, −17.16% from ATH); Nasdaq confirms the level but reports a different point change. Reuters reports continued selling on Dec 11 amid AI financing risks and higher rates. SK Group's chairman expects strong memory demand driven by AI agents and humanoid robots. VXN 34.14 (+18.25%) and MA50 breadth 34.65% for Dec 10 independently reconfirmed, RSI14 39.95 and oversold 91.4/100 per publisher. Last retrieved NQ futures check 08:21 UTC, delayed quote 08:11 UTC; check beyond the five-minute limit. Hourly blocks from 08:01–08:02 UTC beyond the 55-minute limit. Risk-model fundamentals from November and Fed rate from October are older. EU coverage partial; Pages unconfirmed."
     },
     "macro": {
       "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů znovu ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle posledních uložených hodnot 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; nezávislé ověření všech tří v tomto běhu nedostupné.",
