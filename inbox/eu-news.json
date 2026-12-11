@@ -30,6 +30,35 @@
       }
     },
     {
+      "eventKey": "puma-licensing-partner-impairment-20261211",
+      "publishedAtUtc": "2026-12-11T17:51:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:51",
+      "time": "11. 12. 2026, 18:51",
+      "source": "PUMA / EQS News",
+      "url": "https://www.tradingview.com/news/eqs%3Aab69c20e4094b%3A0-puma-se-puma-se-erwartet-f-r-das-gesch-ftsjahr-2026-ein-ebit-unterhalb-der-prognosebandbreite-aufgrund-einer-wertberichtigung-von-forderungen-gegen-ber-einem-lizenzpartner/",
+      "sourceLinks": [
+        {
+          "label": "PUMA / EQS News via TradingView",
+          "url": "https://www.tradingview.com/news/eqs%3Aab69c20e4094b%3A0-puma-se-puma-se-erwartet-f-r-das-gesch-ftsjahr-2026-ein-ebit-unterhalb-der-prognosebandbreite-aufgrund-einer-wertberichtigung-von-forderungen-gegen-ber-einem-lizenzpartner/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/puma-warns-bigger-2026-operating-loss-due-licensing-partner-impairment-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "PUMA / Německo | PUMA očekává EBIT FY2026 pod dosavadním rozpětím ztráty 80–130 mil. EUR kvůli očekávanému snížení hodnoty pohledávek o přibližně 30 mil. EUR za licenčním partnerem v USA a Kanadě, který není schopen plnit platební závazky. Podle Reuters jde o United Legwear; skupinové příjmy z licencí a provizí v roce 2025 činily 92,4 mil. EUR, partner představuje významnou část. Dopad se očekává i v roce 2027, zatím jej nelze vyčíslit. Relevantní pro ziskovost a riziko restrukturalizace evropské spotřebitelské společnosti.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "PUMA / Německo | PUMA očekává EBIT FY2026 pod dosavadním rozpětím ztráty 80–130 mil. EUR kvůli očekávanému snížení hodnoty pohledávek o přibližně 30 mil. EUR za licenčním partnerem v USA a Kanadě, který není schopen plnit platební závazky. Podle Reuters jde o United Legwear; skupinové příjmy z licencí a provizí v roce 2025 činily 92,4 mil. EUR, partner představuje významnou část. Dopad se očekává i v roce 2027, zatím jej nelze vyčíslit. Relevantní pro ziskovost a riziko restrukturalizace evropské spotřebitelské společnosti.",
+          "en": "PUMA / Germany | PUMA expects FY2026 EBIT below its previous loss guidance of EUR 80–130m because of an expected impairment of roughly EUR 30m in receivables from its US and Canadian licensing partner, which cannot meet payment obligations. Reuters identifies the partner as United Legwear; group royalty and commission income was EUR 92.4m in 2025, and the partner accounts for a significant share. An impact is also expected in 2027 but cannot yet be quantified. Relevant to profitability and restructuring risk at a European consumer company."
+        }
+      }
+    },
+    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -514,6 +543,31 @@
       }
     },
     {
+      "eventKey": "ryanair-payment-provider-data-breach-20261211",
+      "publishedAtUtc": "2026-12-11T18:22:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:22",
+      "time": "11. 12. 2026, 19:22",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Ryanair / Irsko | Ryanair 11. 12. uvedla, že únik dat u externího poskytovatele platebních služeb zasáhl osobní údaje přibližně 500 000 zákazníků. Finanční dopad nebyl zveřejněn; relevantní pro regulatorní, provozní a reputační rizika evropské letecké společnosti.",
+      "importanceScore": 59,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Ryanair / Irsko | Ryanair 11. 12. uvedla, že únik dat u externího poskytovatele platebních služeb zasáhl osobní údaje přibližně 500 000 zákazníků. Finanční dopad nebyl zveřejněn; relevantní pro regulatorní, provozní a reputační rizika evropské letecké společnosti.",
+          "en": "Ryanair / Ireland | On Dec 11, Ryanair said a data breach at an external payment services provider affected the personal data of approximately 500,000 customers. Financial impact was not disclosed; relevant to regulatory, operational and reputational risks at the European airline."
+        }
+      }
+    },
+    {
       "eventKey": "pne-germany-eeg-grid-package-20261211",
       "publishedAtUtc": "2026-12-11T09:07:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:07",
@@ -924,5 +978,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T18:25:25.816Z"
+  "lastAttemptAtUtc": "2026-12-11T19:03:04Z"
 }
