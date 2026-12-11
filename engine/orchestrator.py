@@ -89,6 +89,17 @@ def refresh(block, now, previous, force=False, project_only=False, requested=Fal
         prerequisite_ready = (daily.get("asOf") == last_completed_session(now).isoformat()
                               and any("No validated completed cash session" in item
                                       for item in (previous or {}).get("details", [])))
+    if name == "risk-model" and not project_only:
+        try:
+            from scripts.update_risk_model import sync_risk_evidence
+            market = read_json(ROOT / block["outputs"][0], {})["market"]
+            candidate = market.copy()
+            sync_risk_evidence(candidate, now)
+            if candidate != market and (previous or {}).get("status") != "failed":
+                prerequisite_ready = True
+                due = True
+        except Exception as exc:
+            print("Risk evidence unavailable:", str(exc)[:160])
     due = due or session_due
     if not project_only and (previous or {}).get("status") == "failed":
         due = True
