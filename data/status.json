@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T21:18:39.260149Z",
+  "generatedAtUtc": "2026-12-11T21:24:16.191871Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T21:17:51.369589Z",
-      "lastAttemptAtUtc": "2026-12-11T21:17:51.265326Z",
-      "details": []
+      "lastSuccessAtUtc": "2026-12-11T21:24:15.186781Z",
+      "lastAttemptAtUtc": "2026-12-11T21:24:15.053148Z",
+      "details": [],
+      "recheckRequestedAtUtc": "2026-12-11T21:17:05Z",
+      "recheckResult": "already attempted"
     },
     "top10": {
       "status": "ok",
@@ -24,27 +26,38 @@
       "status": "ok",
       "lastSuccessAtUtc": "2026-12-11T21:17:51.479942Z",
       "lastAttemptAtUtc": "2026-12-11T21:17:51.379618Z",
-      "details": []
+      "details": [],
+      "recheckRequestedAtUtc": "2026-12-11T21:17:05Z",
+      "recheckResult": "already attempted"
     },
     "oversold": {
-      "status": "ok",
+      "status": "partial",
       "lastSuccessAtUtc": "2026-12-11T21:07:11.264656Z",
       "lastAttemptAtUtc": "2026-12-11T21:07:10.981372Z",
-      "details": []
+      "details": [
+        "Daily observation differs from last completed Nasdaq session 2026-12-11"
+      ]
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-11T21:24:15.418418Z",
       "lastSuccessAtUtc": "2026-12-11T18:06:31.173348Z",
-      "lastAttemptAtUtc": "2026-12-11T21:07:11.653474Z",
       "details": [
-        "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
-      ]
+        "source updater exit 1: ValueError: No validated completed cash session; retain prior breadth"
+      ],
+      "recheckRequestedAtUtc": "2026-12-11T21:17:05Z",
+      "recheckResult": "attempted"
     },
     "risk-model": {
-      "status": "ok",
+      "status": "partial",
       "lastSuccessAtUtc": "2026-12-11T21:07:13.754015Z",
       "lastAttemptAtUtc": "2026-12-11T21:07:13.645514Z",
-      "details": []
+      "details": [
+        "Review dated risk input ndxCloseAsOf: 2026-11-20",
+        "Review dated risk input highYieldOasAsOf: 2026-11-19",
+        "Review dated risk input qqqForwardPEAsOf: 2026-11-20",
+        "Review dated risk input nextFedMovePricingAsOf: 2026-11-19"
+      ]
     },
     "report": {
       "status": "ok",
@@ -54,7 +67,9 @@
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
-      "details": [],
+      "details": [
+        "EU check incomplete or expired. Last full check: 2026-12-10T18:01:00.811Z"
+      ],
       "lastAttemptAtUtc": "2026-12-11T21:17:05Z"
     },
     "economy": {

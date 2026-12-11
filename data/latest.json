@@ -200,39 +200,6 @@
       }
     },
     {
-      "eventKey": "costco-q1-fy2027-results-20261210",
-      "publishedAtUtc": "2026-12-10T21:24:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:24",
-      "time": "10. 12. 2026, 22:24",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
-        },
-        {
-          "label": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210_htm.xml"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
-      "importanceScore": 88,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
-          "en": "COST | Costco reported total Q1 FY2027 revenue of USD 75.77bn versus LSEG consensus of USD 75.04bn (+1.0%), and reported EPS of USD 5.66 versus an estimate of USD 4.95; EPS includes tax benefits of USD 0.13 and USD 0.34 and a net benefit of USD 0.26 per share from IEEPA tariff refunds. Comparable adjusted EPS and guidance were not verified. Comparable sales excluding gasoline price and currency effects rose 7.7% y/y, net sales 12.7% y/y and digitally enabled sales 19.6% y/y. Relevant to a significant NDX constituent and consumer demand."
-        }
-      }
-    },
-    {
       "eventKey": "us-tech-earnings-export-oversight-week-ahead-20261211",
       "publishedAtUtc": "2026-12-11T10:10:23Z",
       "publishedAtPrague": "11. 12. 2026, 11:10",
