@@ -292,6 +292,31 @@
       }
     },
     {
+      "eventKey": "eu-business-wallets-provisional-deal-20261211",
+      "publishedAtUtc": "2026-12-11T03:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 04:40",
+      "time": "11. 12. 2026, 04:40",
+      "source": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+      "sourceLinks": [
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+      "importanceScore": 65,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
+        }
+      }
+    },
+    {
       "eventKey": "germany-final-november-inflation-20261210",
       "publishedAtUtc": "2026-12-10T07:07:33Z",
       "publishedAtPrague": "10. 12. 2026, 08:07",
@@ -755,6 +780,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T04:19:59Z",
-  "lastAttemptAtUtc": "2026-12-11T05:23:35Z"
+  "contentCommittedAtUtc": "2026-12-11T05:57:00Z",
+  "lastAttemptAtUtc": "2026-12-11T05:57:00Z"
 }
