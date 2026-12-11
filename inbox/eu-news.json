@@ -631,9 +631,34 @@
           "en": "EU / agriculture and trade | The Council of the EU formally adopted revised rules on organic production and trade. It extended recognition of equivalent systems in 11 non-EU countries until 31 December 2036 and made use of the EU logo on imports subject to additional requirements. Certification exemption thresholds for small sellers of unpackaged organic food will double to EUR 40,000 in annual turnover and 10,000 kg in annual sales; the exemption ends if either threshold is exceeded. The rules will enter into force the day after publication in the Official Journal of the EU. The changes reduce administrative costs and improve legal certainty in trade in organic products."
         }
       }
+    },
+    {
+      "eventKey": "dksh-sra-instruments-acquisition-20261210",
+      "publishedAtUtc": "2026-12-10T07:30:00Z",
+      "publishedAtPrague": "10. 12. 2026, 08:30",
+      "time": "10. 12. 2026, 08:30",
+      "source": "DKSH / EQS News",
+      "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en",
+      "sourceLinks": [
+        {
+          "label": "DKSH / EQS News",
+          "url": "https://www.eqs-news.com/de/news/corporate/dksh-technology-expands-its-scientific-solutions-business-into-europe-with-the-acquisition-of-sra-instruments/aedf96af-fccd-45c1-a565-b6033d68ed98_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
+      "importanceScore": 55,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
+          "en": "DKSH / Italy and France | Swiss DKSH signed an agreement to acquire 100% of SRA Instruments, a supplier of analytical instruments and software with principal operations in Italy and France. SRA employs around 80 specialists and generated net sales of approximately CHF 29 million at good profitability in the fiscal year ended June 2026. The purchase price was not disclosed; closing is expected by the end of Q1 2027, subject to closing conditions and regulatory approvals. The acquisition expands scientific instrument distribution and integration in the EU market."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T01:05:25Z",
-  "lastAttemptAtUtc": "2026-12-11T01:05:25Z"
+  "lastAttemptAtUtc": "2026-12-11T01:19:08Z"
 }
