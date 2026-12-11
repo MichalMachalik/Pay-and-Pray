@@ -31,5 +31,5 @@
   "methodology": "Cash NDX daily Wilder RSI(14): below 20 extremely oversold, 20–30 oversold. This indicates past selling pressure, not a reversal guarantee, forecast or instruction to trade. technicalOversold.score (0–100) is the average lower-tail percentile for RSI14, MA20 gap, and 5d return over 252 earlier sessions; not a percentage of decline completed. MA50 level, NDX distance and 5-session MA50 slope are an independent medium-term trend context, not scored twice.",
   "isProviderSnapshot": false,
   "collectedAtUtc": "2026-12-11T21:25:47.156826Z",
-  "checkedAtUtc": "2026-12-11T21:25:47.156826Z"
+  "checkedAtUtc": "2026-12-11T22:26:02.347863Z"
 }

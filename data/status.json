@@ -1,54 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T22:00:56.058268Z",
+  "generatedAtUtc": "2026-12-11T22:26:05.463428Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T21:59:55.947425Z",
-      "lastAttemptAtUtc": "2026-12-11T21:59:55.733812Z",
-      "details": []
+      "lastSuccessAtUtc": "2026-12-11T22:25:55.625995Z",
+      "lastAttemptAtUtc": "2026-12-11T22:25:55.519231Z",
+      "details": [],
+      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
+      "recheckResult": "attempted"
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T21:07:07.992781Z",
-      "lastAttemptAtUtc": "2026-12-11T21:07:04.900706Z",
-      "details": []
+      "lastSuccessAtUtc": "2026-12-11T22:25:59.720247Z",
+      "lastAttemptAtUtc": "2026-12-11T22:25:55.636537Z",
+      "details": [],
+      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
+      "recheckResult": "attempted"
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T21:07:08.114032Z",
-      "lastAttemptAtUtc": "2026-12-11T21:07:08.017809Z",
-      "details": []
+      "lastSuccessAtUtc": "2026-12-11T22:25:59.843860Z",
+      "lastAttemptAtUtc": "2026-12-11T22:25:59.742097Z",
+      "details": [],
+      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
+      "recheckResult": "attempted"
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T21:17:51.479942Z",
-      "lastAttemptAtUtc": "2026-12-11T21:17:51.379618Z",
-      "details": []
+      "lastSuccessAtUtc": "2026-12-11T22:26:01.956611Z",
+      "lastAttemptAtUtc": "2026-12-11T22:26:01.844077Z",
+      "details": [],
+      "recheckRequestedAtUtc": "2026-12-11T22:24:46Z",
+      "recheckResult": "attempted"
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T21:25:47.156826Z",
-      "lastAttemptAtUtc": "2026-12-11T21:25:46.749535Z",
-      "details": [],
-      "recheckRequestedAtUtc": "2026-12-11T21:25:26Z",
-      "recheckResult": "already attempted"
+      "lastSuccessAtUtc": "2026-12-11T22:26:02.347863Z",
+      "lastAttemptAtUtc": "2026-12-11T22:26:02.069579Z",
+      "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T21:25:48.052750Z",
-      "lastAttemptAtUtc": "2026-12-11T21:25:47.628022Z",
-      "details": [],
-      "recheckRequestedAtUtc": "2026-12-11T21:25:26Z",
-      "recheckResult": "already attempted"
+      "lastSuccessAtUtc": "2026-12-11T22:26:02.905976Z",
+      "lastAttemptAtUtc": "2026-12-11T22:26:02.626478Z",
+      "details": []
     },
     "risk-model": {
       "status": "ok",
       "lastSuccessAtUtc": "2026-12-11T21:59:56.248198Z",
       "lastAttemptAtUtc": "2026-12-11T21:59:56.139126Z",
-      "details": [],
-      "recheckRequestedAtUtc": "2026-12-11T21:25:26Z",
-      "recheckResult": "already attempted"
+      "details": []
     },
     "report": {
       "status": "ok",
