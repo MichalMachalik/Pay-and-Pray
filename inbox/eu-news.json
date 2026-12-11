@@ -647,6 +647,31 @@
       }
     },
     {
+      "eventKey": "baader-bank-renne-appointment-20261211",
+      "publishedAtUtc": "2026-12-11T06:30:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:30",
+      "time": "11. 12. 2026, 07:30",
+      "source": "Baader Bank / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/former-feri-ceo-marcel-renne-to-join-baader-bank/4008e605-c655-4240-a3b6-90ef3111f455_en",
+      "sourceLinks": [
+        {
+          "label": "Baader Bank / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/former-feri-ceo-marcel-renne-to-join-baader-bank/4008e605-c655-4240-a3b6-90ef3111f455_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Baader Bank / Německo | Bývalý generální ředitel FERI Marcel Renné nastoupí do Baader Bank nejpozději 1. 4. 2027 jako vedoucí kanceláře CEO. Má podpořit růst služeb pro správce aktiv, family offices a fondy; jde o strategickou personální změnu německé banky, nikoli zveřejnění finančního výsledku.",
+      "importanceScore": 45,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Baader Bank / Německo | Bývalý generální ředitel FERI Marcel Renné nastoupí do Baader Bank nejpozději 1. 4. 2027 jako vedoucí kanceláře CEO. Má podpořit růst služeb pro správce aktiv, family offices a fondy; jde o strategickou personální změnu německé banky, nikoli zveřejnění finančního výsledku.",
+          "en": "Baader Bank / Germany | Former FERI CEO Marcel Renné will join Baader Bank no later than April 1, 2027 as head of the CEO Office. He is expected to support growth in services for asset managers, family offices and funds; this is a strategic personnel change at the German bank, not a financial results announcement."
+        }
+      }
+    },
+    {
       "eventKey": "eu-organic-farming-rules-final-adoption-20261210",
       "publishedAtUtc": "2026-12-10T10:18:00Z",
       "publishedAtPrague": "10. 12. 2026, 11:18",
@@ -727,6 +752,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T09:18:36Z",
-  "lastAttemptAtUtc": "2026-12-11T09:18:36Z"
+  "contentCommittedAtUtc": "2026-12-11T09:57:10Z",
+  "lastAttemptAtUtc": "2026-12-11T09:57:10Z"
 }
