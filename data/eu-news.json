@@ -5,6 +5,31 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "unicredit-commerzbank-voting-rights-20261208",
+      "publishedAtUtc": "2026-12-11T09:10:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:10",
+      "time": "11. 12. 2026, 10:10",
+      "source": "Commerzbank / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en",
+      "sourceLinks": [
+        {
+          "label": "Commerzbank / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+      "importanceScore": 86,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+          "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
+        }
+      }
+    },
+    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -181,6 +206,31 @@
       }
     },
     {
+      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:00",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+      "importanceScore": 86,
+      "category": "macro",
+      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+      "time": "10. 12. 2026, 17:00",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
+        }
+      }
+    },
+    {
       "eventKey": "novo-uk-clinical-trials-investment-20261211",
       "publishedAtUtc": "2026-12-11T00:03:08Z",
       "publishedAtPrague": "11. 12. 2026, 01:03",
@@ -206,31 +256,6 @@
         "title": {
           "cs": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
           "en": "NOVO / Denmark | Novo Nordisk announced an investment of more than GBP 200m (USD 260.20m) over five years in UK clinical trials for obesity and diabetes. The partnership aims to raise the share of UK patients in global trials from about 3.5% to 10% by the end of the decade; the company will also invest up to GBP 20m in NHS services for heart disease. Relevant to research investment and the competitiveness of Europe's pharmaceutical sector."
-        }
-      }
-    },
-    {
-      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:00",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
-      "importanceScore": 86,
-      "category": "macro",
-      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-      "time": "10. 12. 2026, 17:00",
-      "sourceLinks": [
-        {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
         }
       }
     },
@@ -468,31 +493,6 @@
       }
     },
     {
-      "eventKey": "accor-parvus-leadership-20261210",
-      "publishedAtUtc": "2026-12-10T21:25:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:25",
-      "time": "10. 12. 2026, 22:25",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-      "importanceScore": 64,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
-        }
-      }
-    },
-    {
       "eventKey": "eu-electricity-network-charges-position-20261210",
       "publishedAtUtc": "2026-12-10T11:32:00Z",
       "publishedAtPrague": "10. 12. 2026, 12:32",
@@ -518,27 +518,27 @@
       }
     },
     {
-      "eventKey": "cairn-homes-share-buyback-20261210",
-      "publishedAtUtc": "2026-12-11T07:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:00",
-      "time": "11. 12. 2026, 08:00",
-      "source": "EQS / Cairn Homes",
-      "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/",
+      "eventKey": "accor-parvus-leadership-20261210",
+      "publishedAtUtc": "2026-12-10T21:25:00Z",
+      "publishedAtPrague": "10. 12. 2026, 22:25",
+      "time": "10. 12. 2026, 22:25",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
       "sourceLinks": [
         {
-          "label": "EQS – regulatory announcement",
-          "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
-      "importanceScore": 48,
+      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+      "importanceScore": 64,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
-          "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
+          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
         }
       }
     },
@@ -593,6 +593,31 @@
         "title": {
           "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
           "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
+        }
+      }
+    },
+    {
+      "eventKey": "cairn-homes-share-buyback-20261210",
+      "publishedAtUtc": "2026-12-11T07:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:00",
+      "time": "11. 12. 2026, 08:00",
+      "source": "EQS / Cairn Homes",
+      "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/",
+      "sourceLinks": [
+        {
+          "label": "EQS – regulatory announcement",
+          "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
+          "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
         }
       }
     },
@@ -672,31 +697,6 @@
       }
     },
     {
-      "eventKey": "eu-organic-farming-rules-final-adoption-20261210",
-      "publishedAtUtc": "2026-12-10T10:18:00Z",
-      "publishedAtPrague": "10. 12. 2026, 11:18",
-      "time": "10. 12. 2026, 11:18",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / zemědělství a obchod | Rada EU definitivně přijala úpravu pravidel ekologické produkce a obchodu. Uznávání rovnocenných systémů 11 třetích zemí prodloužila do 31. 12. 2036; užití loga EU u dovozů podmínila dalšími požadavky. Limity pro osvobození malých prodejců nebalených biopotravin od certifikace se zdvojnásobí na 40 000 EUR ročního obratu a 10 000 kg ročního prodeje; při překročení kteréhokoli limitu výjimka končí. Pravidla vstoupí v účinnost den po zveřejnění v Úředním věstníku EU. Změny snižují administrativní náklady a zvyšují právní jistotu v obchodu s ekologickými produkty.",
-      "importanceScore": 53,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / zemědělství a obchod | Rada EU definitivně přijala úpravu pravidel ekologické produkce a obchodu. Uznávání rovnocenných systémů 11 třetích zemí prodloužila do 31. 12. 2036; užití loga EU u dovozů podmínila dalšími požadavky. Limity pro osvobození malých prodejců nebalených biopotravin od certifikace se zdvojnásobí na 40 000 EUR ročního obratu a 10 000 kg ročního prodeje; při překročení kteréhokoli limitu výjimka končí. Pravidla vstoupí v účinnost den po zveřejnění v Úředním věstníku EU. Změny snižují administrativní náklady a zvyšují právní jistotu v obchodu s ekologickými produkty.",
-          "en": "EU / agriculture and trade | The Council of the EU formally adopted revised rules on organic production and trade. It extended recognition of equivalent systems in 11 non-EU countries until 31 December 2036 and made use of the EU logo on imports subject to additional requirements. Certification exemption thresholds for small sellers of unpackaged organic food will double to EUR 40,000 in annual turnover and 10,000 kg in annual sales; the exemption ends if either threshold is exceeded. The rules will enter into force the day after publication in the Official Journal of the EU. The changes reduce administrative costs and improve legal certainty in trade in organic products."
-        }
-      }
-    },
-    {
       "eventKey": "blue-cap-share-buyback-20261210",
       "publishedAtUtc": "2026-12-10T13:50:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:50",
@@ -728,5 +728,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T09:57:10Z",
-  "lastAttemptAtUtc": "2026-12-11T09:57:10Z"
+  "lastAttemptAtUtc": "2026-12-11T10:21:51Z"
 }
