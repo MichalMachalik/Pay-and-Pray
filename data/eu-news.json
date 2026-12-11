@@ -365,31 +365,6 @@
       }
     },
     {
-      "eventKey": "france-hicp-final-november-20261211",
-      "publishedAtUtc": "2026-12-11T07:47:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:47",
-      "time": "11. 12. 2026, 08:47",
-      "source": "Reuters (INSEE)",
-      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "fresenius-medical-care-short-seller-response-20261211",
       "publishedAtUtc": "2026-12-11T17:28:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:28",
@@ -411,6 +386,31 @@
         "title": {
           "cs": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
           "en": "Germany / Fresenius Medical Care | The dialysis products manufacturer and dialysis provider rejected allegations in the Dec 9 report by short seller Viceroy Research as misrepresenting its business. The company said the author had not contacted it before publication. This is a dispute over the reliability of information and valuation of a publicly traded German healthcare company, not a confirmed accounting violation."
+        }
+      }
+    },
+    {
+      "eventKey": "france-hicp-final-november-20261211",
+      "publishedAtUtc": "2026-12-11T07:47:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:47",
+      "time": "11. 12. 2026, 08:47",
+      "source": "Reuters (INSEE)",
+      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
         }
       }
     },
