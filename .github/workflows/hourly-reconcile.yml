@@ -39,7 +39,7 @@ jobs:
       build_type: ${{ steps.pages.outputs.build_type }}
       health: ${{ steps.publish.outputs.health }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: true
       - uses: actions/setup-python@v5
