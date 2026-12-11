@@ -5,6 +5,57 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "ai-debt-credit-market-crowding-20261211",
+      "publishedAtUtc": "2026-12-11T06:11:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:11",
+      "time": "11. 12. 2026, 07:11",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
+      "importanceScore": 85,
+      "category": "markets",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
+          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
+        }
+      },
+      "euRelevant": true
+    },
+    {
+      "eventKey": "eu-ets-review-ministers-20261211",
+      "publishedAtUtc": "2026-12-11T06:05:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:05",
+      "time": "11. 12. 2026, 07:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
+      "importanceScore": 78,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
+          "en": "EU / emissions allowances | Environment ministers are discussing their position on ETS reform today. Under the compromise proposal, 40% of auction revenues would support green investment and 40m of 75m additional free allowances would go to industries exposed to foreign competition. The proposal drops the ETS expansion to flights up to 5,000 km beyond Europe and adjusts provisions for small installations, shipping and incinerators. The reform has not been adopted; relevant to European industrial and energy costs."
+        }
+      }
+    },
+    {
       "eventKey": "edf-epr2-final-investment-decision-20261210",
       "publishedAtUtc": "2026-12-10T17:05:51Z",
       "publishedAtPrague": "10. 12. 2026, 18:05",
@@ -26,6 +77,31 @@
         "title": {
           "cs": "EDF / Francie | EDF schválila finální investiční rozhodnutí pro výstavbu šesti jaderných reaktorů EPR2 ve třech lokalitách; očekávané náklady přibližně 100 mld. EUR. Podle Reuters bude 60 % financováno státem zajištěnými bezúročnými úvěry a zbývajících 40 % komerčně; rámcová smlouva na stavební práce má hodnotu přibližně 12 mld. EUR. Evropská komise má definitivně schválit státní podporu začátkem roku 2027.",
           "en": "EDF / France | EDF approved the final investment decision to build six EPR2 nuclear reactors at three sites, with expected costs of about EUR 100bn. Reuters reports that state-backed zero-interest loans will finance 60%, with commercial borrowing funding the other 40%; a civil engineering framework agreement is worth about EUR 12bn. Final European Commission state-aid clearance is expected in early 2027."
+        }
+      }
+    },
+    {
+      "eventKey": "umg-temasek-strait-music-20261211",
+      "publishedAtUtc": "2026-12-11T06:14:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:14",
+      "time": "11. 12. 2026, 07:14",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
+          "en": "UMG / Netherlands | Universal Music Group and Singapore's Temasek plan a joint venture, Strait Music, with an initial equity commitment of USD 800m to acquire and develop music catalogues from Greater China and the Chinese diaspora. UMG will manage and distribute the catalogues and its publishing division will administer publishing rights. Formation is subject to regulatory approvals; relevant to the European media group's capital investment."
         }
       }
     },
@@ -392,31 +468,6 @@
       }
     },
     {
-      "eventKey": "european-shares-fed-ai-20261210",
-      "publishedAtUtc": "2026-12-10T08:18:39Z",
-      "publishedAtPrague": "10. 12. 2026, 09:18",
-      "time": "10. 12. 2026, 09:18",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-      "importanceScore": 80,
-      "category": "market",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
-        }
-      }
-    },
-    {
       "eventKey": "eu-methane-import-rules-final-adoption-20261210",
       "publishedAtUtc": "2026-12-10T10:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 11:00",
@@ -438,6 +489,31 @@
         "title": {
           "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
           "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "european-shares-fed-ai-20261210",
+      "publishedAtUtc": "2026-12-10T08:18:39Z",
+      "publishedAtPrague": "10. 12. 2026, 09:18",
+      "time": "10. 12. 2026, 09:18",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+      "importanceScore": 80,
+      "category": "market",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
         }
       }
     },
@@ -550,31 +626,6 @@
       }
     },
     {
-      "eventKey": "saint-gobain-optimera-sale-20261210",
-      "publishedAtUtc": "2026-12-10T06:59:00Z",
-      "publishedAtPrague": "10. 12. 2026, 07:59",
-      "time": "10. 12. 2026, 07:59",
-      "source": "Euronext / Saint-Gobain",
-      "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its",
-      "sourceLinks": [
-        {
-          "label": "Euronext / Saint-Gobain",
-          "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-      "importanceScore": 74,
-      "category": "mergers-acquisitions",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-          "en": "Saint-Gobain | Binding agreement to sell building materials distribution in Norway, Sweden, Estonia and Latvia (mainly Optimera) to Mestergruppen for EUR 728m enterprise value; revenue of around EUR 1.5bn in the 12 months through June 2026, with 186 branches. Valuation of 7.0× EBITDA including leases (IFRS 16), 14.3× excluding leases. Closing is expected in 2027 subject to approvals and employee consultations."
-        }
-      }
-    },
-    {
       "eventKey": "eu-budget-italy-objections-20261210",
       "publishedAtUtc": "2026-12-10T08:47:51Z",
       "publishedAtPrague": "10. 12. 2026, 09:47",
@@ -596,35 +647,6 @@
         "title": {
           "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
           "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
-        }
-      }
-    },
-    {
-      "eventKey": "ires-barings-regulatory-clearance-20261210",
-      "publishedAtUtc": "2026-12-10T07:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 08:00",
-      "time": "10. 12. 2026, 08:00",
-      "source": "I-RES / EQS",
-      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
-      "sourceLinks": [
-        {
-          "label": "I-RES / EQS – regulatory approvals",
-          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
-        },
-        {
-          "label": "I-RES / EQS – offer terms",
-          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-      "importanceScore": 60,
-      "category": "real-estate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
         }
       }
     },
@@ -780,6 +802,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T06:17:24Z",
-  "lastAttemptAtUtc": "2026-12-11T06:17:24Z"
+  "contentCommittedAtUtc": "2026-12-11T06:57:00Z",
+  "lastAttemptAtUtc": "2026-12-11T06:57:00Z"
 }
