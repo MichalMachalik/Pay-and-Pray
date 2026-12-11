@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T17:09:19.639290Z",
+  "generatedAtUtc": "2026-12-11T17:27:00.149359Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:07:50.278486Z",
-      "lastAttemptAtUtc": "2026-12-11T17:07:50.166063Z",
+      "lastSuccessAtUtc": "2026-12-11T17:26:59.941174Z",
+      "lastAttemptAtUtc": "2026-12-11T17:26:59.759884Z",
       "details": []
     },
     "top10": {

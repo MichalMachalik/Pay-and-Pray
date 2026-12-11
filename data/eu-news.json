@@ -134,31 +134,6 @@
       }
     },
     {
-      "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
-      "publishedAtUtc": "2026-12-11T10:45:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:45",
-      "time": "11. 12. 2026, 11:45",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-          "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
-        }
-      }
-    },
-    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -183,6 +158,31 @@
         }
       },
       "euRelevant": true
+    },
+    {
+      "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
+      "publishedAtUtc": "2026-12-11T10:45:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:45",
+      "time": "11. 12. 2026, 11:45",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
+          "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
+        }
+      }
     },
     {
       "eventKey": "eu-tobacco-excise-reform-20261211",
@@ -614,31 +614,6 @@
         "title": {
           "cs": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
           "en": "Euro area / AI and productivity | After the Dec 10 meeting, the Eurogroup president said ministers supported emphasising energy security and AI adoption in economic policy for 2027; they aim to agree on the final recommendation in February and present it to leaders in March 2027. In 2027 they intend to examine AI's implications for employment and public finances, including mobilising capital through the savings and investments union. According to the IMF, the Middle East conflict cost Europe half a percentage point of growth in 2026. These are policy priorities and an estimate, not an approved investment amount; relevant to European capital markets and productivity."
-        }
-      }
-    },
-    {
-      "eventKey": "vinci-gatwick-expansion-plan-20261210",
-      "publishedAtUtc": "2026-12-10T17:15:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:15",
-      "time": "10. 12. 2026, 18:15",
-      "publicationTimeVerified": true,
-      "source": "VINCI via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html",
-      "sourceLinks": [
-        {
-          "label": "VINCI via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html"
-        }
-      ],
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
-      "translations": {
-        "title": {
-          "cs": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
-          "en": "VINCI / airports | London Gatwick, 50.01% owned by VINCI Airports, published a GBP 7bn investment plan over 15 years, with around half allocated to expansion; it is to be fully privately financed. The plan includes converting the Northern Runway for take-offs, extending both terminals and improving road access. Capacity is expected to exceed 80m passengers a year versus about 41m expected in 2026. The Northern Runway project was approved earlier in 2026; the investment plan is relevant to French group VINCI's capital expenditure."
         }
       }
     },
