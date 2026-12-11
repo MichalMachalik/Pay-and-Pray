@@ -531,9 +531,34 @@
           "en": "SCHOTT Pharma / Germany | The pharmaceutical packaging and delivery systems supplier reported FY2026 revenue of EUR 1,054.4 million (+6.9% reported, +6.2% at constant currencies), EBITDA of EUR 288.8 million (+3.1%) with a 27.4% margin versus 28.4%, and free cash flow of EUR 107.7 million versus EUR 36.8 million. Reported EPS was EUR 0.99 versus EUR 0.97; consensus and adjusted EPS were not verified. For FY2027 it expects organic revenue growth of 2–5% and an EBITDA margin of 27–28%, with the comparison base including a EUR 15 million one-off gain from a customer settlement. Relevant to Germany's SDAX and pharmaceutical suppliers."
         }
       }
+    },
+    {
+      "eventKey": "eu-organic-farming-rules-final-adoption-20261210",
+      "publishedAtUtc": "2026-12-10T10:18:00Z",
+      "publishedAtPrague": "10. 12. 2026, 11:18",
+      "time": "10. 12. 2026, 11:18",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / zemědělství a obchod | Rada EU definitivně přijala úpravu pravidel ekologické produkce a obchodu. Uznávání rovnocenných systémů 11 třetích zemí prodloužila do 31. 12. 2036; užití loga EU u dovozů podmínila dalšími požadavky. Limity pro osvobození malých prodejců nebalených biopotravin od certifikace se zdvojnásobí na 40 000 EUR ročního obratu a 10 000 kg ročního prodeje; při překročení kteréhokoli limitu výjimka končí. Pravidla vstoupí v účinnost den po zveřejnění v Úředním věstníku EU. Změny snižují administrativní náklady a zvyšují právní jistotu v obchodu s ekologickými produkty.",
+      "importanceScore": 53,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / zemědělství a obchod | Rada EU definitivně přijala úpravu pravidel ekologické produkce a obchodu. Uznávání rovnocenných systémů 11 třetích zemí prodloužila do 31. 12. 2036; užití loga EU u dovozů podmínila dalšími požadavky. Limity pro osvobození malých prodejců nebalených biopotravin od certifikace se zdvojnásobí na 40 000 EUR ročního obratu a 10 000 kg ročního prodeje; při překročení kteréhokoli limitu výjimka končí. Pravidla vstoupí v účinnost den po zveřejnění v Úředním věstníku EU. Změny snižují administrativní náklady a zvyšují právní jistotu v obchodu s ekologickými produkty.",
+          "en": "EU / agriculture and trade | The Council of the EU formally adopted revised rules on organic production and trade. It extended recognition of equivalent systems in 11 non-EU countries until 31 December 2036 and made use of the EU logo on imports subject to additional requirements. Certification exemption thresholds for small sellers of unpackaged organic food will double to EUR 40,000 in annual turnover and 10,000 kg in annual sales; the exemption ends if either threshold is exceeded. The rules will enter into force the day after publication in the Official Journal of the EU. The changes reduce administrative costs and improve legal certainty in trade in organic products."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-11T00:02:54Z"
+  "contentCommittedAtUtc": "2026-12-11T00:17:07Z",
+  "lastAttemptAtUtc": "2026-12-11T00:17:07Z"
 }

@@ -5,12 +5,12 @@
   "source": "Yahoo Finance chart (unofficial)",
   "sourceUrl": "https://finance.yahoo.com/quote/NQ=F/",
   "quoteField": "regularMarketPrice",
-  "price": 25867.5,
-  "changePercent": -0.57,
-  "quotedAtUtc": "2026-12-10T23:55:09Z",
-  "quotedAtPrague": "11. 12. 2026 00:55",
-  "fetchedAtUtc": "2026-12-11T00:05:12.277937Z",
-  "checkedAtUtc": "2026-12-11T00:05:12.277937Z",
+  "price": 25847.25,
+  "changePercent": -0.64,
+  "quotedAtUtc": "2026-12-11T00:08:01Z",
+  "quotedAtPrague": "11. 12. 2026 01:08",
+  "fetchedAtUtc": "2026-12-11T00:18:03.888789Z",
+  "checkedAtUtc": "2026-12-11T00:18:03.888789Z",
   "quoteStatus": "delayed",
   "delayed": true
 }
