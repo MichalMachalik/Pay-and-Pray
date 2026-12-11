@@ -313,31 +313,6 @@
       }
     },
     {
-      "eventKey": "european-shares-fed-ai-20261210",
-      "publishedAtUtc": "2026-12-10T08:18:39Z",
-      "publishedAtPrague": "10. 12. 2026, 09:18",
-      "time": "10. 12. 2026, 09:18",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-      "importanceScore": 80,
-      "category": "market",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
-        }
-      }
-    },
-    {
       "eventKey": "eu-methane-import-rules-final-adoption-20261210",
       "publishedAtUtc": "2026-12-10T10:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 11:00",
@@ -359,6 +334,31 @@
         "title": {
           "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
           "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "european-shares-fed-ai-20261210",
+      "publishedAtUtc": "2026-12-10T08:18:39Z",
+      "publishedAtPrague": "10. 12. 2026, 09:18",
+      "time": "10. 12. 2026, 09:18",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+      "importanceScore": 80,
+      "category": "market",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
         }
       }
     },
@@ -521,35 +521,6 @@
       }
     },
     {
-      "eventKey": "ires-barings-regulatory-clearance-20261210",
-      "publishedAtUtc": "2026-12-10T07:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 08:00",
-      "time": "10. 12. 2026, 08:00",
-      "source": "I-RES / EQS",
-      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
-      "sourceLinks": [
-        {
-          "label": "I-RES / EQS – regulatory approvals",
-          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
-        },
-        {
-          "label": "I-RES / EQS – offer terms",
-          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-      "importanceScore": 60,
-      "category": "real-estate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
-        }
-      }
-    },
-    {
       "eventKey": "eu-military-mobility-provisional-agreement-20261210",
       "publishedAtUtc": "2026-12-10T03:20:00Z",
       "publishedAtPrague": "10. 12. 2026, 04:20",
@@ -575,6 +546,35 @@
         "title": {
           "cs": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
           "en": "EU / transport and defence industry | The EU Council and European Parliament provisionally agreed to harmonise cross-border military transport rules, including civilian contractors, simplify customs formalities and establish a common digital platform by the end of 2029 at the latest. The agreement provides for protection of strategic dual-use infrastructure and sharing of logistics capacity; it may reduce carriers' administrative costs and increase the importance of investment in railways, bridges and ports. Formal adoption is still pending."
+        }
+      }
+    },
+    {
+      "eventKey": "ires-barings-regulatory-clearance-20261210",
+      "publishedAtUtc": "2026-12-10T07:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 08:00",
+      "time": "10. 12. 2026, 08:00",
+      "source": "I-RES / EQS",
+      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
+      "sourceLinks": [
+        {
+          "label": "I-RES / EQS – regulatory approvals",
+          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
+        },
+        {
+          "label": "I-RES / EQS – offer terms",
+          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+      "importanceScore": 60,
+      "category": "real-estate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
         }
       }
     },
@@ -681,5 +681,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T01:05:25Z",
-  "lastAttemptAtUtc": "2026-12-11T02:17:30Z"
+  "lastAttemptAtUtc": "2026-12-11T03:03:06Z"
 }
