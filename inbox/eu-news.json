@@ -30,32 +30,6 @@
       }
     },
     {
-      "eventKey": "ai-debt-credit-market-crowding-20261211",
-      "publishedAtUtc": "2026-12-11T06:11:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:11",
-      "time": "11. 12. 2026, 07:11",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-      "importanceScore": 85,
-      "category": "markets",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
-        }
-      },
-      "euRelevant": true
-    },
-    {
       "eventKey": "eu-dac-tax-cooperation-recast-20261211",
       "publishedAtUtc": "2026-12-11T10:31:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:31",
@@ -106,27 +80,78 @@
       }
     },
     {
-      "eventKey": "edf-epr2-final-investment-decision-20261210",
-      "publishedAtUtc": "2026-12-10T17:05:51Z",
-      "publishedAtPrague": "10. 12. 2026, 18:05",
-      "time": "10. 12. 2026, 18:05",
+      "eventKey": "eu-tobacco-excise-reform-20261211",
+      "publishedAtUtc": "2026-12-11T10:25:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:25",
+      "time": "11. 12. 2026, 11:25",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "regulation",
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
+        }
+      ],
+      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+      "translations": {
+        "title": {
+          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "ai-debt-credit-market-crowding-20261211",
+      "publishedAtUtc": "2026-12-11T06:11:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:11",
+      "time": "11. 12. 2026, 07:11",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/frances-edf-approves-100-billion-plan-build-six-nuclear-reactors-2026-12-10/",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/frances-edf-approves-100-billion-plan-build-six-nuclear-reactors-2026-12-10/"
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "EDF / Francie | EDF schválila finální investiční rozhodnutí pro výstavbu šesti jaderných reaktorů EPR2 ve třech lokalitách; očekávané náklady přibližně 100 mld. EUR. Podle Reuters bude 60 % financováno státem zajištěnými bezúročnými úvěry a zbývajících 40 % komerčně; rámcová smlouva na stavební práce má hodnotu přibližně 12 mld. EUR. Evropská komise má definitivně schválit státní podporu začátkem roku 2027.",
-      "importanceScore": 89,
-      "category": "energy",
+      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
+      "importanceScore": 85,
+      "category": "markets",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
+          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
+        }
+      },
+      "euRelevant": true
+    },
+    {
+      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
+      "publishedAtUtc": "2026-12-11T08:41:00Z",
+      "publishedAtPrague": "11. 12. 2026, 09:41",
+      "time": "11. 12. 2026, 09:41",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+      "importanceScore": 76,
+      "category": "regulation",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EDF / Francie | EDF schválila finální investiční rozhodnutí pro výstavbu šesti jaderných reaktorů EPR2 ve třech lokalitách; očekávané náklady přibližně 100 mld. EUR. Podle Reuters bude 60 % financováno státem zajištěnými bezúročnými úvěry a zbývajících 40 % komerčně; rámcová smlouva na stavební práce má hodnotu přibližně 12 mld. EUR. Evropská komise má definitivně schválit státní podporu začátkem roku 2027.",
-          "en": "EDF / France | EDF approved the final investment decision to build six EPR2 nuclear reactors at three sites, with expected costs of about EUR 100bn. Reuters reports that state-backed zero-interest loans will finance 60%, with commercial borrowing funding the other 40%; a civil engineering framework agreement is worth about EUR 12bn. Final European Commission state-aid clearance is expected in early 2027."
+          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
         }
       }
     },
@@ -156,27 +181,27 @@
       }
     },
     {
-      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
-      "publishedAtUtc": "2026-12-11T08:41:00Z",
-      "publishedAtPrague": "11. 12. 2026, 09:41",
-      "time": "11. 12. 2026, 09:41",
+      "eventKey": "eu-critical-medicines-act-adopted-20261211",
+      "publishedAtUtc": "2026-12-11T09:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:00",
+      "time": "11. 12. 2026, 10:00",
       "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
       "sourceLinks": [
         {
           "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-      "importanceScore": 76,
+      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+      "importanceScore": 72,
       "category": "regulation",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
+          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
         }
       }
     },
@@ -206,27 +231,27 @@
       }
     },
     {
-      "eventKey": "eu-tobacco-excise-reform-20261211",
-      "publishedAtUtc": "2026-12-11T10:25:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:25",
-      "time": "11. 12. 2026, 11:25",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "regulation",
-      "euRelevant": true,
+      "eventKey": "zentiva-eu-wastewater-financing-review-20261211",
+      "publishedAtUtc": "2026-12-11T12:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:15",
+      "time": "11. 12. 2026, 13:15",
+      "source": "Zentiva / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/zentiva-welcomes-new-scientific-evidence-that-reinforces-call-to-pause-eu-wastewater-financing-rules-to-protect-access-to-affordable-medicines/1a23e89d-79af-4076-a45e-dd2410a3e012_en",
       "sourceLinks": [
         {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
+          "label": "Zentiva / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/zentiva-welcomes-new-scientific-evidence-that-reinforces-call-to-pause-eu-wastewater-financing-rules-to-protect-access-to-affordable-medicines/1a23e89d-79af-4076-a45e-dd2410a3e012_en"
         }
       ],
-      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+      "publicationTimeVerified": true,
+      "title": "EU / farmacie | Zentiva 11. 12. podpořila výzvu k dočasnému pozastavení implementace článku 9 směrnice EU o čištění městských odpadních vod do přezkoumání vědeckých a ekonomických dopadů. Podle společnosti studie dvou řeckých čistíren odhadla podíl léčiv na vypočtené toxické zátěži na 7 %, zatímco posouzení dopadů Evropské komise uvádělo přibližně 66 %. Jde o stanovisko společnosti a omezenou studii, nikoli přijatou změnu legislativy; relevantní pro budoucí náklady evropských výrobců léčiv a dostupnost léčiv.",
+      "importanceScore": 55,
+      "category": "regulation",
+      "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
+          "cs": "EU / farmacie | Zentiva 11. 12. podpořila výzvu k dočasnému pozastavení implementace článku 9 směrnice EU o čištění městských odpadních vod do přezkoumání vědeckých a ekonomických dopadů. Podle společnosti studie dvou řeckých čistíren odhadla podíl léčiv na vypočtené toxické zátěži na 7 %, zatímco posouzení dopadů Evropské komise uvádělo přibližně 66 %. Jde o stanovisko společnosti a omezenou studii, nikoli přijatou změnu legislativy; relevantní pro budoucí náklady evropských výrobců léčiv a dostupnost léčiv.",
+          "en": "EU / pharmaceuticals | On Dec 11 Zentiva backed a call to temporarily suspend implementation of Article 9 of the EU Urban Wastewater Treatment Directive pending reassessment of its scientific and economic impacts. According to the company, a study of two Greek wastewater plants estimated pharmaceuticals accounted for 7% of the calculated toxic load, compared with about 66% in the European Commission's impact assessment. This is a corporate position and a limited study, not an adopted legislative change; relevant to future costs for European pharmaceutical manufacturers and medicine availability."
         }
       }
     },
@@ -256,218 +281,6 @@
       }
     },
     {
-      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:00",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
-      "importanceScore": 86,
-      "category": "macro",
-      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-      "time": "10. 12. 2026, 17:00",
-      "sourceLinks": [
-        {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-critical-medicines-act-adopted-20261211",
-      "publishedAtUtc": "2026-12-11T09:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:00",
-      "time": "11. 12. 2026, 10:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-      "importanceScore": 72,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
-        }
-      }
-    },
-    {
-      "eventKey": "zabka-couche-tard-tender-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T15:55:00Z",
-      "publishedAtPrague": "10. 12. 2026, 16:55",
-      "time": "10. 12. 2026, 16:55",
-      "source": "Alimentation Couche-Tard / PRNewswire",
-      "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html",
-      "sourceLinks": [
-        {
-          "label": "Couche-Tard / PRNewswire",
-          "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/couche-tard-acquires-9558-stake-polish-convenience-store-chain-zabka-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
-      "importanceScore": 84,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
-          "en": "Poland / Żabka | Canada's Alimentation Couche-Tard completed the acquisition of 958,711,398 Żabka shares at PLN 32 per share in cash, securing 95.58% of share capital and voting rights. It funded the acquisition with available cash and approximately EUR 6.8bn drawn under its credit facility. It intends to squeeze out the remaining shares and delist Żabka from the Warsaw Stock Exchange. It expects low-double-digit cents of EPS dilution in each of the final two quarters of FY2027, mid-single-digit cents of accretion for FY2028, and synergies of USD 25–30m in FY2028, USD 75–100m in FY2029, and potentially USD 250m annually in the third year after closing. The transaction strengthens the group's retail position in Central and Eastern Europe."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-mff-negotiations-postponed-20261210",
-      "publishedAtUtc": "2026-12-10T12:38:00Z",
-      "publishedAtPrague": "10. 12. 2026, 13:38",
-      "time": "10. 12. 2026, 13:38",
-      "source": "European Council",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
-      "sourceLinks": [
-        {
-          "label": "European Council",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/eu-postpones-clash-over-2028-2034-budget-until-jan-spain-unable-negotiate-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / rozpočet | Předseda Evropské rady António Costa odložil jednání o víceletém finančním rámci 2028–2034 ze summitu 17.–18. 12. na druhou polovinu ledna 2027, protože španělská vláda v demisi nemůže přijmout závaznou dohodu. Odkládá se také aktualizovaný návrh rozpočtu; podle Reuters se posouvá i rozhodnutí o úvěru Ukrajině ve výši 45 mld. EUR na rok 2027. Odklad prodlužuje nejistotu ohledně financování EU a budoucích veřejných investic.",
-      "importanceScore": 86,
-      "category": "fiscal policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / rozpočet | Předseda Evropské rady António Costa odložil jednání o víceletém finančním rámci 2028–2034 ze summitu 17.–18. 12. na druhou polovinu ledna 2027, protože španělská vláda v demisi nemůže přijmout závaznou dohodu. Odkládá se také aktualizovaný návrh rozpočtu; podle Reuters se posouvá i rozhodnutí o úvěru Ukrajině ve výši 45 mld. EUR na rok 2027. Odklad prodlužuje nejistotu ohledně financování EU a budoucích veřejných investic.",
-          "en": "EU / budget | European Council President António Costa postponed talks on the 2028–2034 multiannual financial framework from the 17–18 December summit to the second half of January 2027 because Spain’s caretaker government cannot commit to an agreement. The updated budget proposal is also postponed; Reuters reports that a decision on a EUR 45bn loan to Ukraine for 2027 is likewise delayed. The postponement prolongs uncertainty around EU funding and future public investment."
-        }
-      }
-    },
-    {
-      "eventKey": "france-budget-cuts-lecornu-20261210",
-      "publishedAtUtc": "2026-12-10T19:44:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:44",
-      "time": "10. 12. 2026, 20:44",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-      "importanceScore": 80,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
-        }
-      }
-    },
-    {
-      "eventKey": "leonardo-avio-stake-20261210",
-      "publishedAtUtc": "2026-12-10T20:40:00Z",
-      "publishedAtPrague": "10. 12. 2026, 21:40",
-      "time": "10. 12. 2026, 21:40",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-      "importanceScore": 77,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
-        }
-      }
-    },
-    {
-      "eventKey": "novo-uk-clinical-trials-investment-20261211",
-      "publishedAtUtc": "2026-12-11T00:03:08Z",
-      "publishedAtPrague": "11. 12. 2026, 01:03",
-      "time": "11. 12. 2026, 01:03",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/novo-invest-over-260-million-uk-obesity-and-diabetes-research"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
-      "importanceScore": 72,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
-          "en": "NOVO / Denmark | Novo Nordisk announced an investment of more than GBP 200m (USD 260.20m) over five years in UK clinical trials for obesity and diabetes. The partnership aims to raise the share of UK patients in global trials from about 3.5% to 10% by the end of the decade; the company will also invest up to GBP 20m in NHS services for heart disease. Relevant to research investment and the competitiveness of Europe's pharmaceutical sector."
-        }
-      }
-    },
-    {
-      "eventKey": "vinci-gatwick-expansion-plan-20261210",
-      "publishedAtUtc": "2026-12-10T17:15:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:15",
-      "time": "10. 12. 2026, 18:15",
-      "publicationTimeVerified": true,
-      "source": "VINCI via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html",
-      "sourceLinks": [
-        {
-          "label": "VINCI via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html"
-        }
-      ],
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
-      "translations": {
-        "title": {
-          "cs": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
-          "en": "VINCI / airports | London Gatwick, 50.01% owned by VINCI Airports, published a GBP 7bn investment plan over 15 years, with around half allocated to expansion; it is to be fully privately financed. The plan includes converting the Northern Runway for take-offs, extending both terminals and improving road access. Capacity is expected to exceed 80m passengers a year versus about 41m expected in 2026. The Northern Runway project was approved earlier in 2026; the investment plan is relevant to French group VINCI's capital expenditure."
-        }
-      }
-    },
-    {
       "eventKey": "umg-temasek-strait-music-20261211",
       "publishedAtUtc": "2026-12-11T06:14:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:14",
@@ -493,77 +306,27 @@
       }
     },
     {
-      "eventKey": "eurogroup-ai-productivity-policy-priorities-20261210",
-      "publishedAtUtc": "2026-12-10T19:43:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:43",
-      "time": "10. 12. 2026, 20:43",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/",
+      "eventKey": "ericsson-ai-ran-commercial-deployment-20261211",
+      "publishedAtUtc": "2026-12-11T07:18:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:18",
+      "time": "11. 12. 2026, 08:18",
+      "source": "Ericsson / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html",
       "sourceLinks": [
         {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/"
+          "label": "Ericsson / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
-      "importanceScore": 73,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
-          "en": "Euro area / AI and productivity | After the Dec 10 meeting, the Eurogroup president said ministers supported emphasising energy security and AI adoption in economic policy for 2027; they aim to agree on the final recommendation in February and present it to leaders in March 2027. In 2027 they intend to examine AI's implications for employment and public finances, including mobilising capital through the savings and investments union. According to the IMF, the Middle East conflict cost Europe half a percentage point of growth in 2026. These are policy priorities and an estimate, not an approved investment amount; relevant to European capital markets and productivity."
-        }
-      }
-    },
-    {
-      "eventKey": "alstom-adp-cdg-metro-contract-20261210",
-      "publishedAtUtc": "2026-12-10T17:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:00",
-      "time": "10. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Alstom via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html",
-      "sourceLinks": [
-        {
-          "label": "Alstom via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html"
-        }
-      ],
-      "importanceScore": 75,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
-      "translations": {
-        "title": {
-          "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
-          "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
-        }
-      }
-    },
-    {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
+      "title": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
+      "importanceScore": 56,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+          "cs": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
+          "en": "Ericsson / Sweden | Ericsson reports commercial deployment of AI radio-network features at more than 60,000 customer sites in North America, Asia, Europe and the Middle East. According to the company, the software uses existing infrastructure and improves download speeds, spectrum efficiency and automation with almost no additional energy consumption. These are company-reported figures without a disclosed financial impact; relevant to the competitiveness of the European telecommunications equipment supplier."
         }
       }
     },
@@ -593,106 +356,31 @@
       }
     },
     {
-      "eventKey": "vinci-ohla-zs-acquisition-20261210",
-      "publishedAtUtc": "2026-12-10T16:45:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:45",
-      "time": "10. 12. 2026, 17:45",
-      "publicationTimeVerified": true,
-      "source": "VINCI via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html",
+      "eventKey": "novo-uk-clinical-trials-investment-20261211",
+      "publishedAtUtc": "2026-12-11T00:03:08Z",
+      "publishedAtPrague": "11. 12. 2026, 01:03",
+      "time": "11. 12. 2026, 01:03",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/",
       "sourceLinks": [
         {
-          "label": "VINCI via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/novo-invest-over-260-million-uk-obesity-and-diabetes-research"
         }
       ],
+      "publicationTimeVerified": true,
+      "title": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
       "importanceScore": 72,
       "category": "corporate",
       "euRelevant": true,
-      "title": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
       "translations": {
         "title": {
-          "cs": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
-          "en": "VINCI / Czechia | VINCI Construction signed an agreement to acquire OHLA ŽS from Spain's OHLA group. The company employs more than 1,700 people and generates annual revenue of approximately EUR 550m; it operates in railway, civil engineering and hydraulic works in Czechia and Slovakia. Completion is expected in 2027 subject to regulatory approvals; the purchase price was not disclosed in the announcement. Relevant to the Czech and European infrastructure sector."
-        }
-      }
-    },
-    {
-      "eventKey": "accor-parvus-leadership-20261210",
-      "publishedAtUtc": "2026-12-10T21:25:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:25",
-      "time": "10. 12. 2026, 22:25",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-      "importanceScore": 64,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
-        }
-      }
-    },
-    {
-      "eventKey": "ecb-bank-cyber-resilience-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:54:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:54",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecb-engaging-with-individual-banks-cyber-resilience-plans-supervisor-says-2026-12-10/",
-      "importanceScore": 65,
-      "category": "banking",
-      "title": "ECB / banky | Frank Elderson oznámil, že ECB obdržela plány kybernetické odolnosti od všech bank pod svým dohledem, vyžádané v červenci. Nyní je posuzuje individuálně a v roce 2027 chce zveřejnit příklady správné praxe. Banky mají urychlit zavádění kvantově odolné kryptografie a schopnost reagovat na nové hrozby spojené s AI; relevantní pro provozní riziko a technologické investice evropských bank. Nejde o nový závazný kapitálový požadavek.",
-      "time": "10. 12. 2026, 17:54",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecb-engaging-with-individual-banks-cyber-resilience-plans-supervisor-says-2026-12-10/"
-        },
-        {
-          "label": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/ecb-engaging-individual-banks-cyber-resilience-plans-supervisor-says"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB / banky | Frank Elderson oznámil, že ECB obdržela plány kybernetické odolnosti od všech bank pod svým dohledem, vyžádané v červenci. Nyní je posuzuje individuálně a v roce 2027 chce zveřejnit příklady správné praxe. Banky mají urychlit zavádění kvantově odolné kryptografie a schopnost reagovat na nové hrozby spojené s AI; relevantní pro provozní riziko a technologické investice evropských bank. Nejde o nový závazný kapitálový požadavek.",
-          "en": "ECB / banks | Frank Elderson said the ECB had received cyber resilience action plans from all banks under its supervision, requested in July. It is now assessing them individually and intends to publish examples of good practice in 2027. Banks should accelerate adoption of quantum-safe cryptography and their ability to respond to emerging AI-related threats; relevant to operational risk and technology investment at European banks. This is not a new binding capital requirement."
-        }
-      }
-    },
-    {
-      "eventKey": "austrian-post-seven-senders-20261210",
-      "publishedAtUtc": "2026-12-10T16:49:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:49",
-      "time": "10. 12. 2026, 17:49",
-      "source": "EQS / Austrian Post",
-      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
-      "sourceLinks": [
-        {
-          "label": "EQS / Austrian Post",
-          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
+          "cs": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
+          "en": "NOVO / Denmark | Novo Nordisk announced an investment of more than GBP 200m (USD 260.20m) over five years in UK clinical trials for obesity and diabetes. The partnership aims to raise the share of UK patients in global trials from about 3.5% to 10% by the end of the decade; the company will also invest up to GBP 20m in NHS services for heart disease. Relevant to research investment and the competitiveness of Europe's pharmaceutical sector."
         }
       }
     },
@@ -747,6 +435,31 @@
       }
     },
     {
+      "eventKey": "edf-epr2-final-investment-decision-20261210",
+      "publishedAtUtc": "2026-12-10T17:05:51Z",
+      "publishedAtPrague": "10. 12. 2026, 18:05",
+      "time": "10. 12. 2026, 18:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/frances-edf-approves-100-billion-plan-build-six-nuclear-reactors-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/frances-edf-approves-100-billion-plan-build-six-nuclear-reactors-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EDF / Francie | EDF schválila finální investiční rozhodnutí pro výstavbu šesti jaderných reaktorů EPR2 ve třech lokalitách; očekávané náklady přibližně 100 mld. EUR. Podle Reuters bude 60 % financováno státem zajištěnými bezúročnými úvěry a zbývajících 40 % komerčně; rámcová smlouva na stavební práce má hodnotu přibližně 12 mld. EUR. Evropská komise má definitivně schválit státní podporu začátkem roku 2027.",
+      "importanceScore": 89,
+      "category": "energy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EDF / Francie | EDF schválila finální investiční rozhodnutí pro výstavbu šesti jaderných reaktorů EPR2 ve třech lokalitách; očekávané náklady přibližně 100 mld. EUR. Podle Reuters bude 60 % financováno státem zajištěnými bezúročnými úvěry a zbývajících 40 % komerčně; rámcová smlouva na stavební práce má hodnotu přibližně 12 mld. EUR. Evropská komise má definitivně schválit státní podporu začátkem roku 2027.",
+          "en": "EDF / France | EDF approved the final investment decision to build six EPR2 nuclear reactors at three sites, with expected costs of about EUR 100bn. Reuters reports that state-backed zero-interest loans will finance 60%, with commercial borrowing funding the other 40%; a civil engineering framework agreement is worth about EUR 12bn. Final European Commission state-aid clearance is expected in early 2027."
+        }
+      }
+    },
+    {
       "eventKey": "baader-bank-renne-appointment-20261211",
       "publishedAtUtc": "2026-12-11T06:30:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:30",
@@ -768,6 +481,314 @@
         "title": {
           "cs": "Baader Bank / Německo | Bývalý generální ředitel FERI Marcel Renné nastoupí do Baader Bank nejpozději 1. 4. 2027 jako vedoucí kanceláře CEO. Má podpořit růst služeb pro správce aktiv, family offices a fondy; jde o strategickou personální změnu německé banky, nikoli zveřejnění finančního výsledku.",
           "en": "Baader Bank / Germany | Former FERI CEO Marcel Renné will join Baader Bank no later than April 1, 2027 as head of the CEO Office. He is expected to support growth in services for asset managers, family offices and funds; this is a strategic personnel change at the German bank, not a financial results announcement."
+        }
+      }
+    },
+    {
+      "eventKey": "leonardo-avio-stake-20261210",
+      "publishedAtUtc": "2026-12-10T20:40:00Z",
+      "publishedAtPrague": "10. 12. 2026, 21:40",
+      "time": "10. 12. 2026, 21:40",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+      "importanceScore": 77,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
+        }
+      }
+    },
+    {
+      "eventKey": "france-budget-cuts-lecornu-20261210",
+      "publishedAtUtc": "2026-12-10T19:44:00Z",
+      "publishedAtPrague": "10. 12. 2026, 20:44",
+      "time": "10. 12. 2026, 20:44",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+      "importanceScore": 80,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
+        }
+      }
+    },
+    {
+      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:00",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+      "importanceScore": 86,
+      "category": "macro",
+      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+      "time": "10. 12. 2026, 17:00",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "eurogroup-ai-productivity-policy-priorities-20261210",
+      "publishedAtUtc": "2026-12-10T19:43:00Z",
+      "publishedAtPrague": "10. 12. 2026, 20:43",
+      "time": "10. 12. 2026, 20:43",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
+      "importanceScore": 73,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
+          "en": "Euro area / AI and productivity | After the Dec 10 meeting, the Eurogroup president said ministers supported emphasising energy security and AI adoption in economic policy for 2027; they aim to agree on the final recommendation in February and present it to leaders in March 2027. In 2027 they intend to examine AI's implications for employment and public finances, including mobilising capital through the savings and investments union. According to the IMF, the Middle East conflict cost Europe half a percentage point of growth in 2026. These are policy priorities and an estimate, not an approved investment amount; relevant to European capital markets and productivity."
+        }
+      }
+    },
+    {
+      "eventKey": "zabka-couche-tard-tender-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T15:55:00Z",
+      "publishedAtPrague": "10. 12. 2026, 16:55",
+      "time": "10. 12. 2026, 16:55",
+      "source": "Alimentation Couche-Tard / PRNewswire",
+      "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html",
+      "sourceLinks": [
+        {
+          "label": "Couche-Tard / PRNewswire",
+          "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/couche-tard-acquires-9558-stake-polish-convenience-store-chain-zabka-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
+      "importanceScore": 84,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
+          "en": "Poland / Żabka | Canada's Alimentation Couche-Tard completed the acquisition of 958,711,398 Żabka shares at PLN 32 per share in cash, securing 95.58% of share capital and voting rights. It funded the acquisition with available cash and approximately EUR 6.8bn drawn under its credit facility. It intends to squeeze out the remaining shares and delist Żabka from the Warsaw Stock Exchange. It expects low-double-digit cents of EPS dilution in each of the final two quarters of FY2027, mid-single-digit cents of accretion for FY2028, and synergies of USD 25–30m in FY2028, USD 75–100m in FY2029, and potentially USD 250m annually in the third year after closing. The transaction strengthens the group's retail position in Central and Eastern Europe."
+        }
+      }
+    },
+    {
+      "eventKey": "accor-parvus-leadership-20261210",
+      "publishedAtUtc": "2026-12-10T21:25:00Z",
+      "publishedAtPrague": "10. 12. 2026, 22:25",
+      "time": "10. 12. 2026, 22:25",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+      "importanceScore": 64,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
+        }
+      }
+    },
+    {
+      "eventKey": "vinci-gatwick-expansion-plan-20261210",
+      "publishedAtUtc": "2026-12-10T17:15:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:15",
+      "time": "10. 12. 2026, 18:15",
+      "publicationTimeVerified": true,
+      "source": "VINCI via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html",
+      "sourceLinks": [
+        {
+          "label": "VINCI via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html"
+        }
+      ],
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
+      "translations": {
+        "title": {
+          "cs": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
+          "en": "VINCI / airports | London Gatwick, 50.01% owned by VINCI Airports, published a GBP 7bn investment plan over 15 years, with around half allocated to expansion; it is to be fully privately financed. The plan includes converting the Northern Runway for take-offs, extending both terminals and improving road access. Capacity is expected to exceed 80m passengers a year versus about 41m expected in 2026. The Northern Runway project was approved earlier in 2026; the investment plan is relevant to French group VINCI's capital expenditure."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+        }
+      }
+    },
+    {
+      "eventKey": "alstom-adp-cdg-metro-contract-20261210",
+      "publishedAtUtc": "2026-12-10T17:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:00",
+      "time": "10. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Alstom via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html",
+      "sourceLinks": [
+        {
+          "label": "Alstom via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html"
+        }
+      ],
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+      "translations": {
+        "title": {
+          "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+          "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
+        }
+      }
+    },
+    {
+      "eventKey": "vinci-ohla-zs-acquisition-20261210",
+      "publishedAtUtc": "2026-12-10T16:45:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:45",
+      "time": "10. 12. 2026, 17:45",
+      "publicationTimeVerified": true,
+      "source": "VINCI via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html",
+      "sourceLinks": [
+        {
+          "label": "VINCI via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html"
+        }
+      ],
+      "importanceScore": 72,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+      "translations": {
+        "title": {
+          "cs": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+          "en": "VINCI / Czechia | VINCI Construction signed an agreement to acquire OHLA ŽS from Spain's OHLA group. The company employs more than 1,700 people and generates annual revenue of approximately EUR 550m; it operates in railway, civil engineering and hydraulic works in Czechia and Slovakia. Completion is expected in 2027 subject to regulatory approvals; the purchase price was not disclosed in the announcement. Relevant to the Czech and European infrastructure sector."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-bank-cyber-resilience-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:54:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:54",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecb-engaging-with-individual-banks-cyber-resilience-plans-supervisor-says-2026-12-10/",
+      "importanceScore": 65,
+      "category": "banking",
+      "title": "ECB / banky | Frank Elderson oznámil, že ECB obdržela plány kybernetické odolnosti od všech bank pod svým dohledem, vyžádané v červenci. Nyní je posuzuje individuálně a v roce 2027 chce zveřejnit příklady správné praxe. Banky mají urychlit zavádění kvantově odolné kryptografie a schopnost reagovat na nové hrozby spojené s AI; relevantní pro provozní riziko a technologické investice evropských bank. Nejde o nový závazný kapitálový požadavek.",
+      "time": "10. 12. 2026, 17:54",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-engaging-with-individual-banks-cyber-resilience-plans-supervisor-says-2026-12-10/"
+        },
+        {
+          "label": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/ecb-engaging-individual-banks-cyber-resilience-plans-supervisor-says"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB / banky | Frank Elderson oznámil, že ECB obdržela plány kybernetické odolnosti od všech bank pod svým dohledem, vyžádané v červenci. Nyní je posuzuje individuálně a v roce 2027 chce zveřejnit příklady správné praxe. Banky mají urychlit zavádění kvantově odolné kryptografie a schopnost reagovat na nové hrozby spojené s AI; relevantní pro provozní riziko a technologické investice evropských bank. Nejde o nový závazný kapitálový požadavek.",
+          "en": "ECB / banks | Frank Elderson said the ECB had received cyber resilience action plans from all banks under its supervision, requested in July. It is now assessing them individually and intends to publish examples of good practice in 2027. Banks should accelerate adoption of quantum-safe cryptography and their ability to respond to emerging AI-related threats; relevant to operational risk and technology investment at European banks. This is not a new binding capital requirement."
+        }
+      }
+    },
+    {
+      "eventKey": "austrian-post-seven-senders-20261210",
+      "publishedAtUtc": "2026-12-10T16:49:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:49",
+      "time": "10. 12. 2026, 17:49",
+      "source": "EQS / Austrian Post",
+      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
+      "sourceLinks": [
+        {
+          "label": "EQS / Austrian Post",
+          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
+          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
         }
       }
     },
@@ -827,6 +848,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T11:57:20Z",
-  "lastAttemptAtUtc": "2026-12-11T12:17:28Z"
+  "contentCommittedAtUtc": "2026-12-11T12:58:36Z",
+  "lastAttemptAtUtc": "2026-12-11T12:58:36Z"
 }
