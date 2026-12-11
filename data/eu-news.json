@@ -5,6 +5,35 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "puma-licensing-partner-impairment-20261211",
+      "publishedAtUtc": "2026-12-11T17:51:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:51",
+      "time": "11. 12. 2026, 18:51",
+      "source": "PUMA / EQS News",
+      "url": "https://www.tradingview.com/news/eqs%3Aab69c20e4094b%3A0-puma-se-puma-se-erwartet-f-r-das-gesch-ftsjahr-2026-ein-ebit-unterhalb-der-prognosebandbreite-aufgrund-einer-wertberichtigung-von-forderungen-gegen-ber-einem-lizenzpartner/",
+      "sourceLinks": [
+        {
+          "label": "PUMA / EQS News via TradingView",
+          "url": "https://www.tradingview.com/news/eqs%3Aab69c20e4094b%3A0-puma-se-puma-se-erwartet-f-r-das-gesch-ftsjahr-2026-ein-ebit-unterhalb-der-prognosebandbreite-aufgrund-einer-wertberichtigung-von-forderungen-gegen-ber-einem-lizenzpartner/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/puma-warns-bigger-2026-operating-loss-due-licensing-partner-impairment-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "PUMA / Německo | PUMA očekává EBIT FY2026 pod dosavadním rozpětím ztráty 80–130 mil. EUR kvůli očekávanému snížení hodnoty pohledávek o přibližně 30 mil. EUR za licenčním partnerem v USA a Kanadě, který není schopen plnit platební závazky. Podle Reuters jde o United Legwear; skupinové příjmy z licencí a provizí v roce 2025 činily 92,4 mil. EUR, partner představuje významnou část. Dopad se očekává i v roce 2027, zatím jej nelze vyčíslit. Relevantní pro ziskovost a riziko restrukturalizace evropské spotřebitelské společnosti.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "PUMA / Německo | PUMA očekává EBIT FY2026 pod dosavadním rozpětím ztráty 80–130 mil. EUR kvůli očekávanému snížení hodnoty pohledávek o přibližně 30 mil. EUR za licenčním partnerem v USA a Kanadě, který není schopen plnit platební závazky. Podle Reuters jde o United Legwear; skupinové příjmy z licencí a provizí v roce 2025 činily 92,4 mil. EUR, partner představuje významnou část. Dopad se očekává i v roce 2027, zatím jej nelze vyčíslit. Relevantní pro ziskovost a riziko restrukturalizace evropské spotřebitelské společnosti.",
+          "en": "PUMA / Germany | PUMA expects FY2026 EBIT below its previous loss guidance of EUR 80–130m because of an expected impairment of roughly EUR 30m in receivables from its US and Canadian licensing partner, which cannot meet payment obligations. Reuters identifies the partner as United Legwear; group royalty and commission income was EUR 92.4m in 2025, and the partner accounts for a significant share. An impact is also expected in 2027 but cannot yet be quantified. Relevant to profitability and restructuring risk at a European consumer company."
+        }
+      }
+    },
+    {
       "eventKey": "germany-care-fuel-price-cap-reform-20261211",
       "publishedAtUtc": "2026-12-11T15:56:00Z",
       "publishedAtPrague": "11. 12. 2026, 16:56",
@@ -235,6 +264,31 @@
       "euRelevant": true
     },
     {
+      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
+      "publishedAtUtc": "2026-12-11T08:41:00Z",
+      "publishedAtPrague": "11. 12. 2026, 09:41",
+      "time": "11. 12. 2026, 09:41",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+      "importanceScore": 76,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
+        }
+      }
+    },
+    {
       "eventKey": "fresenius-medical-care-short-seller-response-20261211",
       "publishedAtUtc": "2026-12-11T17:28:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:28",
@@ -281,31 +335,6 @@
         "title": {
           "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
           "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
-      "publishedAtUtc": "2026-12-11T08:41:00Z",
-      "publishedAtPrague": "11. 12. 2026, 09:41",
-      "time": "11. 12. 2026, 09:41",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-      "importanceScore": 76,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
         }
       }
     },
@@ -389,6 +418,31 @@
       }
     },
     {
+      "eventKey": "ryanair-payment-provider-data-breach-20261211",
+      "publishedAtUtc": "2026-12-11T18:22:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:22",
+      "time": "11. 12. 2026, 19:22",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Ryanair / Irsko | Ryanair 11. 12. uvedla, že únik dat u externího poskytovatele platebních služeb zasáhl osobní údaje přibližně 500 000 zákazníků. Finanční dopad nebyl zveřejněn; relevantní pro regulatorní, provozní a reputační rizika evropské letecké společnosti.",
+      "importanceScore": 59,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Ryanair / Irsko | Ryanair 11. 12. uvedla, že únik dat u externího poskytovatele platebních služeb zasáhl osobní údaje přibližně 500 000 zákazníků. Finanční dopad nebyl zveřejněn; relevantní pro regulatorní, provozní a reputační rizika evropské letecké společnosti.",
+          "en": "Ryanair / Ireland | On Dec 11, Ryanair said a data breach at an external payment services provider affected the personal data of approximately 500,000 customers. Financial impact was not disclosed; relevant to regulatory, operational and reputational risks at the European airline."
+        }
+      }
+    },
+    {
       "eventKey": "eu-critical-medicines-act-adopted-20261211",
       "publishedAtUtc": "2026-12-11T09:00:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:00",
@@ -414,31 +468,6 @@
       }
     },
     {
-      "eventKey": "ecb-december-rate-outlook-20261211",
-      "publishedAtUtc": "2026-12-11T05:02:51Z",
-      "publishedAtPrague": "11. 12. 2026, 06:02",
-      "time": "11. 12. 2026, 06:02",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
-      "importanceScore": 76,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
-          "en": "ECB | According to Reuters, markets and economists expect a 25bp deposit rate increase to 2.75% on Dec 17, the third increase in 2026. The subsequent path is uncertain: some economists expect the cycle to end, others see a possible March hike if inflation persists. This is an expectation, not an ECB decision; relevant to European bonds and equity valuations."
-        }
-      }
-    },
-    {
       "eventKey": "claas-fy2026-results-20261211",
       "publishedAtUtc": "2026-12-11T12:00:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:00",
@@ -460,6 +489,31 @@
         "title": {
           "cs": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
           "en": "CLAAS / Germany | The agricultural machinery maker reported FY2026 net sales growth of 8% to EUR 5.3 billion, consolidated net income of EUR 209.8 million and EBITDA of EUR 534.8 million (+2.2%). The equity ratio rose to 48.8%. New machinery sales, particularly tractors, drove growth; the family-owned company is investing in products, digitalisation and international facilities. Relevant to demand in European mechanical engineering; this is not a publicly traded stock."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-december-rate-outlook-20261211",
+      "publishedAtUtc": "2026-12-11T05:02:51Z",
+      "publishedAtPrague": "11. 12. 2026, 06:02",
+      "time": "11. 12. 2026, 06:02",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+          "en": "ECB | According to Reuters, markets and economists expect a 25bp deposit rate increase to 2.75% on Dec 17, the third increase in 2026. The subsequent path is uncertain: some economists expect the cycle to end, others see a possible March hike if inflation persists. This is an expectation, not an ECB decision; relevant to European bonds and equity valuations."
         }
       }
     },
@@ -924,5 +978,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T18:25:25.816Z"
+  "lastAttemptAtUtc": "2026-12-11T19:03:04Z"
 }

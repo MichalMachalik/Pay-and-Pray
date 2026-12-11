@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 20:03 CET",
+      "reportAtUtc": "2026-12-11T19:03:04Z",
+      "summary": "Cash NDX 26 440,95 b. (+1,77 %, 19:33:28 CET); zotavení polovodičů a nižší ropa, rizika financování AI přetrvávají. VXN 34,14 a breadth 34,7 % k 10. 12. potvrzeny, makro 6/6. EU kontrola částečná, futures a tržní bloky mimo limit; Treasury a Pages nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – cash NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – trhy",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        },
+        {
+          "label": "FRED – VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 440,95 b. (+1,77 %, 19:33:28 CET); zotavení polovodičů a nižší ropa, rizika financování AI přetrvávají. VXN 34,14 a breadth 34,7 % k 10. 12. potvrzeny, makro 6/6. EU kontrola částečná, futures a tržní bloky mimo limit; Treasury a Pages nepotvrzeny.",
+          "en": "Cash NDX 26,440.95 points (+1.77%, 19:33:28 CET); semiconductor recovery and lower oil prices, AI financing risks persist. Dec 10 VXN 34.14 and breadth 34.7% confirmed, all six macro figures verified. EU coverage partial, futures and market blocks beyond freshness limits; Treasury and Pages not confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 19:02 CET",
       "reportAtUtc": "2026-12-11T18:02:46Z",
       "summary": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
