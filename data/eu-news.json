@@ -5,6 +5,31 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "france-budget-2027-tax-article493-20261211",
+      "publishedAtUtc": "2026-12-11T15:41:00Z",
+      "publishedAtPrague": "11. 12. 2026, 16:41",
+      "time": "11. 12. 2026, 16:41",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/french-pm-forces-taxation-part-budget-bill-through-parliament-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/french-pm-forces-taxation-part-budget-bill-through-parliament-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / rozpočet 2027 | Premiér Sébastien Lecornu využil článek 49.3 ústavy k prosazení daňové části návrhu státního rozpočtu na rok 2027 v dolní komoře bez hlasování. Vláda nemá parlamentní většinu a tento postup může vyvolat další hlasování o nedůvěře, které může vládu svrhnout. Relevantní pro riziko odkladu rozpočtu, francouzské veřejné finance a rizikovou přirážku státních dluhopisů.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / rozpočet 2027 | Premiér Sébastien Lecornu využil článek 49.3 ústavy k prosazení daňové části návrhu státního rozpočtu na rok 2027 v dolní komoře bez hlasování. Vláda nemá parlamentní většinu a tento postup může vyvolat další hlasování o nedůvěře, které může vládu svrhnout. Relevantní pro riziko odkladu rozpočtu, francouzské veřejné finance a rizikovou přirážku státních dluhopisů.",
+          "en": "France / 2027 budget | Prime Minister Sébastien Lecornu invoked Article 49.3 of the constitution to push the taxation section of the 2027 state budget bill through the lower house without a vote. The government lacks a parliamentary majority, and this procedure may trigger another no-confidence vote that could bring down the government. Relevant to the risk of a budget delay, French public finances and the sovereign bond risk premium."
+        }
+      }
+    },
+    {
       "eventKey": "germany-care-fuel-price-cap-reform-20261211",
       "publishedAtUtc": "2026-12-11T15:56:00Z",
       "publishedAtPrague": "11. 12. 2026, 16:56",
@@ -849,5 +874,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T17:04:56Z"
+  "lastAttemptAtUtc": "2026-12-11T17:24:59Z"
 }
