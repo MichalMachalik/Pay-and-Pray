@@ -1,24 +1,49 @@
 {
-  "updatedAtPrague": "11. 12. 2026 22:27 CET",
-  "marketStatus": "Cash NDX uzavřen; poslední časovaná kotace Investing.com, definitivní close nepotvrzen kvůli rozporu s denní historií a nečasovaným údajem Nasdaq.",
+  "updatedAtPrague": "11. 12. 2026 22:58 CET",
+  "marketStatus": "Cash NDX uzavřen; denní závěr 11. 12. potvrzen shodou Nasdaq a historických dat Investing.com.",
   "ndx": {
     "value": 26312.85,
     "changePercent": 1.28,
     "ath": 31361.37,
-    "asOf": "11. 12. 2026, 21:59:59 CET (poslední časovaná kotace; close nepotvrzen)",
+    "asOf": "11. 12. 2026, 21:59:59 CET (časovaná závěrečná kotace; potvrzena denní historií)",
     "quotedAtUtc": "2026-12-11T20:59:59Z",
-    "source": "Investing.com – Nasdaq 100 (NDX)",
-    "sourceUrl": "https://www.investing.com/indices/nq-100",
-    "isDailyClose": false,
+    "source": "Nasdaq / Investing.com – NDX",
+    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
+    "isDailyClose": true,
     "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Denní trend zůstává medvědí. Podle datového bloku z 11. 12. byl NDX 7,04 % pod MA50 a průměr za pět seancí klesl o 1,38 %. Závěrečná cena je sporná."
+    "reason": "NDX 11. 12. zůstává 7,04 % pod MA50; její pětiseancový sklon −1,38 %. RSI14 42,93, nad MA50 36 z 101 titulů, VXN 34,14 z 10. 12."
   },
-  "driver": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50.",
+  "driver": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",
   "news": [
+    {
+      "eventKey": "ny-fed-reserve-management-purchases-20261211",
+      "publishedAtUtc": "2026-12-11T20:49:00Z",
+      "publishedAtPrague": "11. 12. 2026, 21:49",
+      "time": "11. 12. 2026, 21:49",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Newyorský Fed obnoví nákupy krátkodobých státních poukázek za přibližně 10 mld. USD od 14. 12. do 14. 1. a uskuteční reinvestice za 12,4 mld. USD. Cílem je dostatek bankovních rezerv a stabilita krátkodobých sazeb, nikoli změna měnové politiky; relevantní pro likviditu a ocenění NDX.",
+      "importanceScore": 86,
+      "category": "macro",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Newyorský Fed obnoví nákupy krátkodobých státních poukázek za přibližně 10 mld. USD od 14. 12. do 14. 1. a uskuteční reinvestice za 12,4 mld. USD. Cílem je dostatek bankovních rezerv a stabilita krátkodobých sazeb, nikoli změna měnové politiky; relevantní pro likviditu a ocenění NDX.",
+          "en": "The New York Fed will resume purchases of short-term Treasury bills of approximately USD 10 billion from December 14 through January 14 and make USD 12.4 billion in reinvestment purchases. The aim is sufficient bank reserves and stable short-term rates, not a change in monetary policy; relevant to NDX liquidity and valuations."
+        }
+      }
+    },
     {
       "eventKey": "us-global-quantum-chip-export-licensing-20261211",
       "publishedAtUtc": "2026-12-11T19:14:00Z",
@@ -125,31 +150,6 @@
       }
     },
     {
-      "eventKey": "us-equity-fund-outflows-week-dec9-20261211",
-      "publishedAtUtc": "2026-12-11T11:57:38Z",
-      "publishedAtPrague": "11. 12. 2026, 12:57",
-      "time": "11. 12. 2026, 12:57",
-      "source": "Reuters / LSEG Lipper",
-      "url": "https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters / LSEG Lipper",
-          "url": "https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / fondové toky | Podle dat LSEG Lipper odteklo z amerických akciových fondů v týdnu do 9. 12. čistých 20,92 mld. USD, druhý týden odlivu ze tří. Fondy velkých, středních a malých společností zaznamenaly odliv 13,14 mld., 1,97 mld. a 1,34 mld. USD; technologické sektorové fondy 327 mil. USD. Dluhopisové fondy vykázaly čistý odliv 3,02 mld. USD, zatímco fondy peněžního trhu příliv 8,98 mld. USD. Data dokládají nižší ochotu nést riziko a jsou relevantní pro poptávku po technologických akciích NDX; nejde o měření přímých toků do samotného indexu.",
-      "importanceScore": 78,
-      "category": "markets",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / fondové toky | Podle dat LSEG Lipper odteklo z amerických akciových fondů v týdnu do 9. 12. čistých 20,92 mld. USD, druhý týden odlivu ze tří. Fondy velkých, středních a malých společností zaznamenaly odliv 13,14 mld., 1,97 mld. a 1,34 mld. USD; technologické sektorové fondy 327 mil. USD. Dluhopisové fondy vykázaly čistý odliv 3,02 mld. USD, zatímco fondy peněžního trhu příliv 8,98 mld. USD. Data dokládají nižší ochotu nést riziko a jsou relevantní pro poptávku po technologických akciích NDX; nejde o měření přímých toků do samotného indexu.",
-          "en": "US / fund flows | According to LSEG Lipper data, US equity funds saw net outflows of USD 20.92bn in the week to Dec 9, the second week of outflows in three. Large-, mid- and small-cap funds saw outflows of USD 13.14bn, USD 1.97bn and USD 1.34bn respectively; technology sector funds lost USD 327m. Bond funds recorded net outflows of USD 3.02bn, while money market funds attracted USD 8.98bn. The data indicate reduced risk appetite and are relevant to demand for NDX technology stocks; they do not measure flows directly into the index itself."
-        }
-      }
-    },
-    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -171,6 +171,31 @@
         "title": {
           "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
           "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
+        }
+      }
+    },
+    {
+      "eventKey": "us-equity-fund-outflows-week-dec9-20261211",
+      "publishedAtUtc": "2026-12-11T11:57:38Z",
+      "publishedAtPrague": "11. 12. 2026, 12:57",
+      "time": "11. 12. 2026, 12:57",
+      "source": "Reuters / LSEG Lipper",
+      "url": "https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG Lipper",
+          "url": "https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / fondové toky | Podle dat LSEG Lipper odteklo z amerických akciových fondů v týdnu do 9. 12. čistých 20,92 mld. USD, druhý týden odlivu ze tří. Fondy velkých, středních a malých společností zaznamenaly odliv 13,14 mld., 1,97 mld. a 1,34 mld. USD; technologické sektorové fondy 327 mil. USD. Dluhopisové fondy vykázaly čistý odliv 3,02 mld. USD, zatímco fondy peněžního trhu příliv 8,98 mld. USD. Data dokládají nižší ochotu nést riziko a jsou relevantní pro poptávku po technologických akciích NDX; nejde o měření přímých toků do samotného indexu.",
+      "importanceScore": 78,
+      "category": "markets",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / fondové toky | Podle dat LSEG Lipper odteklo z amerických akciových fondů v týdnu do 9. 12. čistých 20,92 mld. USD, druhý týden odlivu ze tří. Fondy velkých, středních a malých společností zaznamenaly odliv 13,14 mld., 1,97 mld. a 1,34 mld. USD; technologické sektorové fondy 327 mil. USD. Dluhopisové fondy vykázaly čistý odliv 3,02 mld. USD, zatímco fondy peněžního trhu příliv 8,98 mld. USD. Data dokládají nižší ochotu nést riziko a jsou relevantní pro poptávku po technologických akciích NDX; nejde o měření přímých toků do samotného indexu.",
+          "en": "US / fund flows | According to LSEG Lipper data, US equity funds saw net outflows of USD 20.92bn in the week to Dec 9, the second week of outflows in three. Large-, mid- and small-cap funds saw outflows of USD 13.14bn, USD 1.97bn and USD 1.34bn respectively; technology sector funds lost USD 327m. Bond funds recorded net outflows of USD 3.02bn, while money market funds attracted USD 8.98bn. The data indicate reduced risk appetite and are relevant to demand for NDX technology stocks; they do not measure flows directly into the index itself."
         }
       }
     },
@@ -279,17 +304,17 @@
     {
       "ticker": "NVDA",
       "changePercent": 1.56,
-      "impact": "Poslední časovaná kotace 11. 12. 21:59:59 CET; denní historie se liší, close nepotvrzen.",
+      "impact": "Denní historie Investing.com 11. 12.; Reuters uvádí přibližně +1,4 %, rozdíl mezi zdroji.",
       "sourceUrl": "https://www.investing.com/equities/nvidia-corp-historical-data"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 7.84,
-      "impact": "Intradenní kotace 11. 12. 21:46:16 CET; close nepotvrzen.",
+      "changePercent": 8.72,
+      "impact": "Denní závěr 11. 12. podle Investing.com.",
       "sourceUrl": "https://www.investing.com/equities/avago-technologies-historical-data"
     }
   ],
-  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno.",
+  "macro": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 % (Eurostat 7. 12., ČSÚ 1. 12.); všech šest údajů ověřeno.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -299,7 +324,7 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
     "downside": "−6,9 až −12,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 312,85 (11. 12. 21:59:59 CET, close nepotvrzen): orientačně 24501 b. a 23112 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 312,85 (potvrzený závěr 11. 12.): orientačně 24 501 b. a 23 112 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
@@ -323,27 +348,27 @@
   },
   "archive": [
     {
-      "time": "11. 12. 2026 22:27 CET",
-      "reportAtUtc": "2026-12-11T21:27:49Z",
-      "summary": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50. Starší údaje o kreditních spreadech, ocenění QQQ a očekávání sazeb vyžadují novou kontrolu.",
+      "time": "11. 12. 2026 22:58 CET",
+      "reportAtUtc": "2026-12-11T21:58:35Z",
+      "summary": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
       "sourceLinks": [
         {
-          "label": "Investing.com – časovaná kotace NDX",
-          "url": "https://www.investing.com/indices/nq-100"
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "NDX history",
-          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+          "label": "Investing.com – NDX history",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
         },
         {
-          "label": "StockCurry – breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50. Starší údaje o kreditních spreadech, ocenění QQQ a očekávání sazeb vyžadují novou kontrolu.",
-          "en": "Cash NDX 26,312.85 (+1.28% at 21:59:59 CET). Closing quotes disagree, so the close remains unconfirmed. The Dec 11 daily feeds show RSI14 at 42.93, an oversold score of 77.6/100 and 36 of 101 securities above their 50-day average. Credit spreads, QQQ valuation and rate expectations need fresh checks."
+          "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
+          "en": "Semiconductors recovered (SOX +4.2%), Brent oil fell 6%; concerns about AI financing and further rate increases persist. Cash NDX closed Dec 11 at 26,312.85 (+1.28%), confirmed by Nasdaq and Investing.com daily history. RSI14 42.93 and breadth 35.6% (Dec 11)."
         }
       }
     }
@@ -3280,15 +3305,15 @@
       "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T21:27:49Z",
+  "reportAtUtc": "2026-12-11T21:58:35Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50.",
-      "en": "Cash NDX 26,312.85 (+1.28% at 21:59:59 CET). Closing quotes disagree, so the close remains unconfirmed. The Dec 11 daily feeds show RSI14 at 42.93, an oversold score of 77.6/100 and 36 of 101 securities above their 50-day average."
+      "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",
+      "en": "Semiconductors recovered (SOX +4.2%), Brent oil fell 6%; concerns about AI financing and further rate increases persist. Cash NDX closed Dec 11 at 26,312.85 (+1.28%), confirmed by Nasdaq and Investing.com daily history."
     },
     "macro": {
-      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno.",
-      "en": "US November CPI −0.1% m/m (October +0.4%, a −0.5 pp change), +3.7% y/y. Core CPI +0.2% m/m and +2.9% y/y (BLS Dec 10, previously verified). Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB two-week repo rate 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%. All six inputs checked."
+      "cs": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 % (Eurostat 7. 12., ČSÚ 1. 12.); všech šest údajů ověřeno.",
+      "en": "Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (unchanged Oct 29), CNB two-week repo 4.00% (+25 bp effective Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7% (Eurostat Dec 7, CZSO Dec 1); all six figures verified."
     }
   },
   "riskEvidence": {
@@ -3303,9 +3328,9 @@
       "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {
-      "asOf": "2026-12-10",
-      "value": "Podle MarketWatch ukazoval CME FedWatch 10. 12. pravděpodobnost lednového zvýšení sazby o 25 bb na 4,25–4,50 % ve výši 78,1 %. Jde o časově omezený tržní odhad.",
-      "source": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/fed-funds-futures-point-to-slightly-stronger-chance-of-another-rate-hike-in-january-J7COPbCRVsezmLT7hvTJ"
+      "asOf": "2026-12-11",
+      "value": "Reuters 11. 12. uvádí podle CME FedWatch přibližně 69% pravděpodobnost lednového zvýšení sazeb Fedu o 25 bb. Jde o časově omezený tržní odhad.",
+      "source": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
     }
   }
 }
