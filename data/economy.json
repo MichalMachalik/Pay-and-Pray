@@ -17,7 +17,7 @@
       "valuePercent": 2.5,
       "effectiveDate": "2026-09-16",
       "source": "ECB",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+      "url": "https://www.ecb.europa.eu/press/press_conference/html/index.en.html?date=2026-10-29"
     },
     {
       "id": "ČNB",
@@ -57,5 +57,5 @@
       "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
     }
   ],
-  "checkedAtUtc": "2026-12-11T04:02:00Z"
+  "checkedAtUtc": "2026-12-11T04:58:03Z"
 }
