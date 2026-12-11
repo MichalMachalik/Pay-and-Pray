@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T20:05:51.919267Z",
+  "generatedAtUtc": "2026-12-11T20:19:24.251650Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T20:05:01.775094Z",
-      "lastAttemptAtUtc": "2026-12-11T20:05:01.611893Z",
+      "lastSuccessAtUtc": "2026-12-11T20:19:23.943687Z",
+      "lastAttemptAtUtc": "2026-12-11T20:19:23.834970Z",
       "details": []
     },
     "top10": {
@@ -22,8 +22,8 @@
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T19:20:57.927781Z",
-      "lastAttemptAtUtc": "2026-12-11T19:20:57.805030Z",
+      "lastSuccessAtUtc": "2026-12-11T20:19:24.072743Z",
+      "lastAttemptAtUtc": "2026-12-11T20:19:23.955684Z",
       "details": []
     },
     "oversold": {
@@ -55,7 +55,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-11T20:02:07Z"
+      "lastAttemptAtUtc": "2026-12-11T20:17:24Z"
     },
     "economy": {
       "status": "ok",
