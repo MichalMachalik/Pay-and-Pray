@@ -313,31 +313,6 @@
       }
     },
     {
-      "eventKey": "eu-methane-import-rules-final-adoption-20261210",
-      "publishedAtUtc": "2026-12-10T10:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 11:00",
-      "time": "10. 12. 2026, 11:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
-      "importanceScore": 77,
-      "category": "energy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
-          "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
-        }
-      }
-    },
-    {
       "eventKey": "european-shares-fed-ai-20261210",
       "publishedAtUtc": "2026-12-10T08:18:39Z",
       "publishedAtPrague": "10. 12. 2026, 09:18",
@@ -359,6 +334,31 @@
         "title": {
           "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
           "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-methane-import-rules-final-adoption-20261210",
+      "publishedAtUtc": "2026-12-10T10:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 11:00",
+      "time": "10. 12. 2026, 11:00",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
+      "importanceScore": 77,
+      "category": "energy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
+          "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
         }
       }
     },
@@ -650,6 +650,31 @@
       }
     },
     {
+      "eventKey": "qbeyond-logineer-galaxy-launch-20261210",
+      "publishedAtUtc": "2026-12-10T09:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 10:00",
+      "time": "10. 12. 2026, 10:00",
+      "source": "q.beyond AG (EQS News)",
+      "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en",
+      "sourceLinks": [
+        {
+          "label": "q.beyond AG / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
+      "importanceScore": 53,
+      "category": "technology",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
+          "en": "q.beyond / Germany | Subsidiary logineer launched its proprietary Galaxy AI platform for logistics companies, connecting enterprise, finance, CRM, transport and warehouse systems and enabling analysis of operational and financial metrics across countries. Cherry’s Logistics is the first customer; the intellectual property belongs to logineer. The contract value was not disclosed. Relevant to AI commercialisation among European small and medium-sized enterprises and the German IT sector."
+        }
+      }
+    },
+    {
       "eventKey": "blue-cap-share-buyback-20261210",
       "publishedAtUtc": "2026-12-10T13:50:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:50",
@@ -676,6 +701,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T01:05:25Z",
-  "lastAttemptAtUtc": "2026-12-11T04:02:00Z"
+  "contentCommittedAtUtc": "2026-12-11T04:19:59Z",
+  "lastAttemptAtUtc": "2026-12-11T04:19:59Z"
 }
