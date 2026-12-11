@@ -5,6 +5,31 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "france-budget-2027-tax-article493-20261211",
+      "publishedAtUtc": "2026-12-11T15:41:00Z",
+      "publishedAtPrague": "11. 12. 2026, 16:41",
+      "time": "11. 12. 2026, 16:41",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/french-pm-forces-taxation-part-budget-bill-through-parliament-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/french-pm-forces-taxation-part-budget-bill-through-parliament-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / rozpočet 2027 | Premiér Sébastien Lecornu využil článek 49.3 ústavy k prosazení daňové části návrhu státního rozpočtu na rok 2027 v dolní komoře bez hlasování. Vláda nemá parlamentní většinu a tento postup může vyvolat další hlasování o nedůvěře, které může vládu svrhnout. Relevantní pro riziko odkladu rozpočtu, francouzské veřejné finance a rizikovou přirážku státních dluhopisů.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / rozpočet 2027 | Premiér Sébastien Lecornu využil článek 49.3 ústavy k prosazení daňové části návrhu státního rozpočtu na rok 2027 v dolní komoře bez hlasování. Vláda nemá parlamentní většinu a tento postup může vyvolat další hlasování o nedůvěře, které může vládu svrhnout. Relevantní pro riziko odkladu rozpočtu, francouzské veřejné finance a rizikovou přirážku státních dluhopisů.",
+          "en": "France / 2027 budget | Prime Minister Sébastien Lecornu invoked Article 49.3 of the constitution to push the taxation section of the 2027 state budget bill through the lower house without a vote. The government lacks a parliamentary majority, and this procedure may trigger another no-confidence vote that could bring down the government. Relevant to the risk of a budget delay, French public finances and the sovereign bond risk premium."
+        }
+      }
+    },
+    {
       "eventKey": "germany-care-fuel-price-cap-reform-20261211",
       "publishedAtUtc": "2026-12-11T15:56:00Z",
       "publishedAtPrague": "11. 12. 2026, 16:56",
@@ -693,31 +718,6 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
-        }
-      }
-    },
-    {
       "eventKey": "finexity-achtstein-loi-20261211",
       "publishedAtUtc": "2026-12-11T09:59:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:59",
@@ -847,32 +847,57 @@
       }
     },
     {
-      "eventKey": "france-budget-2027-tax-article493-20261211",
-      "publishedAtUtc": "2026-12-11T15:41:00Z",
-      "publishedAtPrague": "11. 12. 2026, 16:41",
-      "time": "11. 12. 2026, 16:41",
+      "eventKey": "fresenius-medical-care-short-seller-response-20261211",
+      "publishedAtUtc": "2026-12-11T17:28:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:28",
+      "time": "11. 12. 2026, 18:28",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/french-pm-forces-taxation-part-budget-bill-through-parliament-2026-12-11/",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/french-pm-forces-taxation-part-budget-bill-through-parliament-2026-12-11/"
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Francie / rozpočet 2027 | Premiér Sébastien Lecornu využil článek 49.3 ústavy k prosazení daňové části návrhu státního rozpočtu na rok 2027 v dolní komoře bez hlasování. Vláda nemá parlamentní většinu a tento postup může vyvolat další hlasování o nedůvěře, které může vládu svrhnout. Relevantní pro riziko odkladu rozpočtu, francouzské veřejné finance a rizikovou přirážku státních dluhopisů.",
-      "importanceScore": 77,
-      "category": "macro",
+      "title": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
+      "importanceScore": 62,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Francie / rozpočet 2027 | Premiér Sébastien Lecornu využil článek 49.3 ústavy k prosazení daňové části návrhu státního rozpočtu na rok 2027 v dolní komoře bez hlasování. Vláda nemá parlamentní většinu a tento postup může vyvolat další hlasování o nedůvěře, které může vládu svrhnout. Relevantní pro riziko odkladu rozpočtu, francouzské veřejné finance a rizikovou přirážku státních dluhopisů.",
-          "en": "France / 2027 budget | Prime Minister Sébastien Lecornu invoked Article 49.3 of the constitution to push the taxation section of the 2027 state budget bill through the lower house without a vote. The government lacks a parliamentary majority, and this procedure may trigger another no-confidence vote that could bring down the government. Relevant to the risk of a budget delay, French public finances and the sovereign bond risk premium."
+          "cs": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
+          "en": "Germany / Fresenius Medical Care | The dialysis products manufacturer and dialysis provider rejected allegations in the Dec 9 report by short seller Viceroy Research as misrepresenting its business. The company said the author had not contacted it before publication. This is a dispute over the reliability of information and valuation of a publicly traded German healthcare company, not a confirmed accounting violation."
+        }
+      }
+    },
+    {
+      "eventKey": "iceye-avio-leonardo-ceo-endorsement-20261211",
+      "publishedAtUtc": "2026-12-11T17:21:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:21",
+      "time": "11. 12. 2026, 18:21",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/iceye-bid-avio-makes-market-sense-leonardo-ceo-says-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/iceye-bid-avio-makes-market-sense-leonardo-ceo-says-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
+          "en": "Italy / Finland | Leonardo CEO Lorenzo Mariani described Iceye's EUR 2bn offer for rocket maker Avio as strategically sensible and a potential alternative to SpaceX. Leonardo holds 18% of Avio and may increase its stake to 29.9%; Iceye is open to Leonardo remaining a shareholder and participating in governance. The transaction is subject to Italy's strategic asset review; an investment directly in Iceye is not currently a priority for Leonardo. Relevant to the European space and defense industry."
         }
       }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T17:24:59Z"
+  "lastAttemptAtUtc": "2026-12-11T18:02:46Z"
 }
