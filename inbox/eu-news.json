@@ -30,31 +30,6 @@
       }
     },
     {
-      "eventKey": "france-budget-cuts-lecornu-20261210",
-      "publishedAtUtc": "2026-12-10T19:44:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:44",
-      "time": "10. 12. 2026, 20:44",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-      "importanceScore": 80,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
-        }
-      }
-    },
-    {
       "eventKey": "eurogroup-2027-budgetary-plans-20261210",
       "publishedAtUtc": "2026-12-10T16:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 17:00",
@@ -76,31 +51,6 @@
         "title": {
           "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
           "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
-        }
-      }
-    },
-    {
-      "eventKey": "leonardo-avio-stake-20261210",
-      "publishedAtUtc": "2026-12-10T20:40:00Z",
-      "publishedAtPrague": "10. 12. 2026, 21:40",
-      "time": "10. 12. 2026, 21:40",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-      "importanceScore": 77,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
         }
       }
     },
@@ -163,52 +113,102 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
+      "eventKey": "france-budget-cuts-lecornu-20261210",
+      "publishedAtUtc": "2026-12-10T19:44:00Z",
+      "publishedAtPrague": "10. 12. 2026, 20:44",
+      "time": "10. 12. 2026, 20:44",
       "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
+      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+      "importanceScore": 80,
+      "category": "macro",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
         }
       }
     },
     {
-      "eventKey": "accor-parvus-leadership-20261210",
-      "publishedAtUtc": "2026-12-10T21:25:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:25",
-      "time": "10. 12. 2026, 22:25",
+      "eventKey": "leonardo-avio-stake-20261210",
+      "publishedAtUtc": "2026-12-10T20:40:00Z",
+      "publishedAtPrague": "10. 12. 2026, 21:40",
+      "time": "10. 12. 2026, 21:40",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
+      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
+          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-      "importanceScore": 64,
+      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+      "importanceScore": 77,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
+          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
+        }
+      }
+    },
+    {
+      "eventKey": "vinci-gatwick-expansion-plan-20261210",
+      "publishedAtUtc": "2026-12-10T17:15:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:15",
+      "time": "10. 12. 2026, 18:15",
+      "publicationTimeVerified": true,
+      "source": "VINCI via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html",
+      "sourceLinks": [
+        {
+          "label": "VINCI via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419542/0/en/vinci-publication-of-london-gatwick-airport-s-expansion-plan.html"
+        }
+      ],
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
+      "translations": {
+        "title": {
+          "cs": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
+          "en": "VINCI / airports | London Gatwick, 50.01% owned by VINCI Airports, published a GBP 7bn investment plan over 15 years, with around half allocated to expansion; it is to be fully privately financed. The plan includes converting the Northern Runway for take-offs, extending both terminals and improving road access. Capacity is expected to exceed 80m passengers a year versus about 41m expected in 2026. The Northern Runway project was approved earlier in 2026; the investment plan is relevant to French group VINCI's capital expenditure."
+        }
+      }
+    },
+    {
+      "eventKey": "alstom-adp-cdg-metro-contract-20261210",
+      "publishedAtUtc": "2026-12-10T17:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:00",
+      "time": "10. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Alstom via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html",
+      "sourceLinks": [
+        {
+          "label": "Alstom via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html"
+        }
+      ],
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+      "translations": {
+        "title": {
+          "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+          "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
         }
       }
     },
@@ -238,27 +238,27 @@
       }
     },
     {
-      "eventKey": "european-shares-fed-ai-20261210",
-      "publishedAtUtc": "2026-12-10T08:18:39Z",
-      "publishedAtPrague": "10. 12. 2026, 09:18",
-      "time": "10. 12. 2026, 09:18",
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-      "importanceScore": 80,
-      "category": "market",
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
         }
       }
     },
@@ -288,6 +288,160 @@
         "title": {
           "cs": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
           "en": "Germany / inflation | Destatis confirmed November harmonised HICP inflation at 2.7% y/y after 2.8% in October and −0.6% m/m. National CPI was 2.6% y/y after 2.8% and −0.5% m/m, core inflation 2.2% after 2.1%; energy was up 9.6% y/y versus 12.7% in October. Softer headline inflation does not eliminate all price pressures and is relevant to ECB rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
+      "publishedAtUtc": "2026-12-10T01:54:46Z",
+      "publishedAtPrague": "10. 12. 2026, 02:54",
+      "time": "10. 12. 2026, 02:54",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
+        },
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+      "importanceScore": 85,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
+          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
+        }
+      }
+    },
+    {
+      "eventKey": "european-shares-fed-ai-20261210",
+      "publishedAtUtc": "2026-12-10T08:18:39Z",
+      "publishedAtPrague": "10. 12. 2026, 09:18",
+      "time": "10. 12. 2026, 09:18",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+      "importanceScore": 80,
+      "category": "market",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
+          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
+        }
+      }
+    },
+    {
+      "eventKey": "vinci-ohla-zs-acquisition-20261210",
+      "publishedAtUtc": "2026-12-10T16:45:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:45",
+      "time": "10. 12. 2026, 17:45",
+      "publicationTimeVerified": true,
+      "source": "VINCI via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html",
+      "sourceLinks": [
+        {
+          "label": "VINCI via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html"
+        }
+      ],
+      "importanceScore": 72,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+      "translations": {
+        "title": {
+          "cs": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+          "en": "VINCI / Czechia | VINCI Construction signed an agreement to acquire OHLA ŽS from Spain's OHLA group. The company employs more than 1,700 people and generates annual revenue of approximately EUR 550m; it operates in railway, civil engineering and hydraulic works in Czechia and Slovakia. Completion is expected in 2027 subject to regulatory approvals; the purchase price was not disclosed in the announcement. Relevant to the Czech and European infrastructure sector."
+        }
+      }
+    },
+    {
+      "eventKey": "ubisoft-tencent-refinancing-20261210",
+      "publishedAtUtc": "2026-12-10T08:39:08Z",
+      "publishedAtPrague": "10. 12. 2026, 09:39",
+      "time": "10. 12. 2026, 09:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
+          "en": "UBI / refinancing | Tencent committed EUR 448m to Ubisoft and Vantage Studios through equity and convertible bonds to refinance debt and strengthen liquidity. Its original 26.32% economic interest in Vantage would rise to almost 30% after the share issue and nearly 33% on full conversion. Reuters reported Ubisoft shares up around 17% intraday. The deal is agreed, not fully completed."
+        }
+      }
+    },
+    {
+      "eventKey": "accor-parvus-leadership-20261210",
+      "publishedAtUtc": "2026-12-10T21:25:00Z",
+      "publishedAtPrague": "10. 12. 2026, 22:25",
+      "time": "10. 12. 2026, 22:25",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+      "importanceScore": 64,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
+        }
+      }
+    },
+    {
+      "eventKey": "saint-gobain-optimera-sale-20261210",
+      "publishedAtUtc": "2026-12-10T06:59:00Z",
+      "publishedAtPrague": "10. 12. 2026, 07:59",
+      "time": "10. 12. 2026, 07:59",
+      "source": "Euronext / Saint-Gobain",
+      "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its",
+      "sourceLinks": [
+        {
+          "label": "Euronext / Saint-Gobain",
+          "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
+      "importanceScore": 74,
+      "category": "mergers-acquisitions",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
+          "en": "Saint-Gobain | Binding agreement to sell building materials distribution in Norway, Sweden, Estonia and Latvia (mainly Optimera) to Mestergruppen for EUR 728m enterprise value; revenue of around EUR 1.5bn in the 12 months through June 2026, with 186 branches. Valuation of 7.0× EBITDA including leases (IFRS 16), 14.3× excluding leases. Closing is expected in 2027 subject to approvals and employee consultations."
         }
       }
     },
@@ -346,85 +500,6 @@
       }
     },
     {
-      "eventKey": "ubisoft-tencent-refinancing-20261210",
-      "publishedAtUtc": "2026-12-10T08:39:08Z",
-      "publishedAtPrague": "10. 12. 2026, 09:39",
-      "time": "10. 12. 2026, 09:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
-          "en": "UBI / refinancing | Tencent committed EUR 448m to Ubisoft and Vantage Studios through equity and convertible bonds to refinance debt and strengthen liquidity. Its original 26.32% economic interest in Vantage would rise to almost 30% after the share issue and nearly 33% on full conversion. Reuters reported Ubisoft shares up around 17% intraday. The deal is agreed, not fully completed."
-        }
-      }
-    },
-    {
-      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
-      "publishedAtUtc": "2026-12-10T01:54:46Z",
-      "publishedAtPrague": "10. 12. 2026, 02:54",
-      "time": "10. 12. 2026, 02:54",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
-        },
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-      "importanceScore": 85,
-      "category": "eu-policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
-        }
-      }
-    },
-    {
-      "eventKey": "saint-gobain-optimera-sale-20261210",
-      "publishedAtUtc": "2026-12-10T06:59:00Z",
-      "publishedAtPrague": "10. 12. 2026, 07:59",
-      "time": "10. 12. 2026, 07:59",
-      "source": "Euronext / Saint-Gobain",
-      "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its",
-      "sourceLinks": [
-        {
-          "label": "Euronext / Saint-Gobain",
-          "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-      "importanceScore": 74,
-      "category": "mergers-acquisitions",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-          "en": "Saint-Gobain | Binding agreement to sell building materials distribution in Norway, Sweden, Estonia and Latvia (mainly Optimera) to Mestergruppen for EUR 728m enterprise value; revenue of around EUR 1.5bn in the 12 months through June 2026, with 186 branches. Valuation of 7.0× EBITDA including leases (IFRS 16), 14.3× excluding leases. Closing is expected in 2027 subject to approvals and employee consultations."
-        }
-      }
-    },
-    {
       "eventKey": "eu-budget-italy-objections-20261210",
       "publishedAtUtc": "2026-12-10T08:47:51Z",
       "publishedAtPrague": "10. 12. 2026, 09:47",
@@ -446,35 +521,6 @@
         "title": {
           "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
           "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
-        }
-      }
-    },
-    {
-      "eventKey": "ires-barings-regulatory-clearance-20261210",
-      "publishedAtUtc": "2026-12-10T07:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 08:00",
-      "time": "10. 12. 2026, 08:00",
-      "source": "I-RES / EQS",
-      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
-      "sourceLinks": [
-        {
-          "label": "I-RES / EQS – regulatory approvals",
-          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
-        },
-        {
-          "label": "I-RES / EQS – offer terms",
-          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-      "importanceScore": 60,
-      "category": "real-estate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
         }
       }
     },
@@ -504,6 +550,35 @@
         "title": {
           "cs": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
           "en": "EU / transport and defence industry | The EU Council and European Parliament provisionally agreed to harmonise cross-border military transport rules, including civilian contractors, simplify customs formalities and establish a common digital platform by the end of 2029 at the latest. The agreement provides for protection of strategic dual-use infrastructure and sharing of logistics capacity; it may reduce carriers' administrative costs and increase the importance of investment in railways, bridges and ports. Formal adoption is still pending."
+        }
+      }
+    },
+    {
+      "eventKey": "ires-barings-regulatory-clearance-20261210",
+      "publishedAtUtc": "2026-12-10T07:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 08:00",
+      "time": "10. 12. 2026, 08:00",
+      "source": "I-RES / EQS",
+      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
+      "sourceLinks": [
+        {
+          "label": "I-RES / EQS – regulatory approvals",
+          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
+        },
+        {
+          "label": "I-RES / EQS – offer terms",
+          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+      "importanceScore": 60,
+      "category": "real-estate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
         }
       }
     },
@@ -559,6 +634,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T00:17:07Z",
-  "lastAttemptAtUtc": "2026-12-11T00:17:07Z"
+  "contentCommittedAtUtc": "2026-12-11T01:05:25Z",
+  "lastAttemptAtUtc": "2026-12-11T01:05:25Z"
 }
