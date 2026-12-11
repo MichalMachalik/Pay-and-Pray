@@ -418,35 +418,6 @@
       }
     },
     {
-      "eventKey": "germany-final-november-inflation-20261210",
-      "publishedAtUtc": "2026-12-10T07:07:33Z",
-      "publishedAtPrague": "10. 12. 2026, 08:07",
-      "time": "10. 12. 2026, 08:07",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/"
-        },
-        {
-          "label": "Destatis",
-          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
-      "importanceScore": 81,
-      "category": "macroeconomics",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
-          "en": "Germany / inflation | Destatis confirmed November harmonised HICP inflation at 2.7% y/y after 2.8% in October and −0.6% m/m. National CPI was 2.6% y/y after 2.8% and −0.5% m/m, core inflation 2.2% after 2.1%; energy was up 9.6% y/y versus 12.7% in October. Softer headline inflation does not eliminate all price pressures and is relevant to ECB rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "european-shares-fed-ai-20261210",
       "publishedAtUtc": "2026-12-10T08:18:39Z",
       "publishedAtPrague": "10. 12. 2026, 09:18",
@@ -522,6 +493,31 @@
       }
     },
     {
+      "eventKey": "ats-hyperscaler-substrate-capacity-20261210",
+      "publishedAtUtc": "2026-12-10T07:30:00Z",
+      "publishedAtPrague": "10. 12. 2026, 08:30",
+      "time": "10. 12. 2026, 08:30",
+      "source": "AT&S / EQS via Financial Times",
+      "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612100230DGAP____CORPNEWS_corporate_2450324_en-1",
+      "sourceLinks": [
+        {
+          "label": "AT&S / EQS via FT",
+          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612100230DGAP____CORPNEWS_corporate_2450324_en-1"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "AT&S / AI infrastruktura | Rakouský výrobce substrátů AT&S oznámil sedmiletou dohodu s nejmenovaným velkým americkým poskytovatelem cloudové infrastruktury, který investuje přes 400 mil. USD do rozšíření výrobních kapacit v Malajsii a Číně. Zákazník získá vyhrazenou novou linku v Kulimu a přístup k exkluzivním kapacitám v Čchung-čchingu a rakouském Leobenu; zavázal se odebírat dohodnutá množství substrátů. Relevantní pro evropský polovodičový dodavatelský řetězec a financování kapacit AI.",
+      "importanceScore": 77,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AT&S / AI infrastruktura | Rakouský výrobce substrátů AT&S oznámil sedmiletou dohodu s nejmenovaným velkým americkým poskytovatelem cloudové infrastruktury, který investuje přes 400 mil. USD do rozšíření výrobních kapacit v Malajsii a Číně. Zákazník získá vyhrazenou novou linku v Kulimu a přístup k exkluzivním kapacitám v Čchung-čchingu a rakouském Leobenu; zavázal se odebírat dohodnutá množství substrátů. Relevantní pro evropský polovodičový dodavatelský řetězec a financování kapacit AI.",
+          "en": "AT&S / AI infrastructure | Austrian substrate manufacturer AT&S announced a seven-year agreement with an unnamed major US cloud infrastructure provider investing more than USD 400 million to expand manufacturing capacity in Malaysia and China. The customer will obtain a dedicated new line in Kulim and access to exclusive capacity in Chongqing and Leoben, Austria; it has committed to purchasing specified quantities of substrates. Relevant to the European semiconductor supply chain and AI capacity funding."
+        }
+      }
+    },
+    {
       "eventKey": "ubisoft-tencent-refinancing-20261210",
       "publishedAtUtc": "2026-12-10T08:39:08Z",
       "publishedAtPrague": "10. 12. 2026, 09:39",
@@ -568,31 +564,6 @@
         "title": {
           "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
           "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
-        }
-      }
-    },
-    {
-      "eventKey": "saint-gobain-optimera-sale-20261210",
-      "publishedAtUtc": "2026-12-10T06:59:00Z",
-      "publishedAtPrague": "10. 12. 2026, 07:59",
-      "time": "10. 12. 2026, 07:59",
-      "source": "Euronext / Saint-Gobain",
-      "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its",
-      "sourceLinks": [
-        {
-          "label": "Euronext / Saint-Gobain",
-          "url": "https://live.euronext.com/products/equities/company-news/2026-12-10-saint-gobain-has-signed-eu728-million-agreement-sale-its"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-      "importanceScore": 74,
-      "category": "mergers-acquisitions",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Saint-Gobain | Závazná dohoda o prodeji distribuce stavebních materiálů v Norsku, Švédsku, Estonsku a Lotyšsku (zejména Optimera) společnosti Mestergruppen; podniková hodnota 728 mil. EUR, tržby za 12 měsíců do června 2026 přibližně 1,5 mld. EUR, 186 poboček. Ocenění 7,0× EBITDA včetně leasingu (IFRS 16), 14,3× bez leasingu. Dokončení očekáváno v roce 2027 po souhlasech úřadů a konzultacích se zaměstnanci.",
-          "en": "Saint-Gobain | Binding agreement to sell building materials distribution in Norway, Sweden, Estonia and Latvia (mainly Optimera) to Mestergruppen for EUR 728m enterprise value; revenue of around EUR 1.5bn in the 12 months through June 2026, with 186 branches. Valuation of 7.0× EBITDA including leases (IFRS 16), 14.3× excluding leases. Closing is expected in 2027 subject to approvals and employee consultations."
         }
       }
     },
@@ -672,35 +643,6 @@
         "title": {
           "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
           "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
-        }
-      }
-    },
-    {
-      "eventKey": "ires-barings-regulatory-clearance-20261210",
-      "publishedAtUtc": "2026-12-10T07:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 08:00",
-      "time": "10. 12. 2026, 08:00",
-      "source": "I-RES / EQS",
-      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
-      "sourceLinks": [
-        {
-          "label": "I-RES / EQS – regulatory approvals",
-          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
-        },
-        {
-          "label": "I-RES / EQS – offer terms",
-          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-      "importanceScore": 60,
-      "category": "real-estate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
         }
       }
     },
@@ -840,22 +782,26 @@
         {
           "label": "Blue Cap AG / EQS via TradingView",
           "url": "https://www.tradingview.com/news/eqs:edd9af4ea094b:0-blue-cap-ag-launches-share-buyback-program/"
+        },
+        {
+          "label": "Blue Cap AG / EQS (follow-up)",
+          "url": "https://www.eqs-news.com/news/corporate/blue-cap-ag-approves-share-buyback-programme/ead60cdf-9493-4d2a-b77b-4abe5b3b782c_en"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale.",
+      "title": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale. Doplňující sdělení z 11. 12. v 07:00 CET uvádí NAV přibližně 26 EUR na akcii k 30. 6. 2026, závěrečnou cenu 13,45 EUR dne 10. 12. a čistou hotovost 54,6 mil. EUR dle pololetní zprávy.",
       "importanceScore": 42,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale.",
-          "en": "Blue Cap / Germany | Investment company Blue Cap AG approved a share buyback programme on Xetra worth up to EUR 1 million excluding incidental costs, starting on 11 December 2026 and ending no later than 21 June 2027. It intends to cancel the repurchased shares and reduce share capital, or may use them for an employee share ownership plan. The 2022 general meeting authorised repurchases of up to 10% of share capital in total over five years. Relevant to the capital allocation policy of the German company traded in the Scale segment."
+          "cs": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale. Doplňující sdělení z 11. 12. v 07:00 CET uvádí NAV přibližně 26 EUR na akcii k 30. 6. 2026, závěrečnou cenu 13,45 EUR dne 10. 12. a čistou hotovost 54,6 mil. EUR dle pololetní zprávy.",
+          "en": "Blue Cap / Germany | Investment company Blue Cap AG approved a share buyback programme on Xetra worth up to EUR 1 million excluding incidental costs, starting on 11 December 2026 and ending no later than 21 June 2027. It intends to cancel the repurchased shares and reduce share capital, or may use them for an employee share ownership plan. The 2022 general meeting authorised repurchases of up to 10% of share capital in total over five years. Relevant to the capital allocation policy of the German company traded in the Scale segment. A follow-up announcement on Dec 11 at 07:00 CET reports NAV of approximately EUR 26 per share as of June 30, 2026, a Dec 10 closing price of EUR 13.45, and net cash of EUR 54.6 million according to the half-year report."
         }
       }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T06:57:00Z",
-  "lastAttemptAtUtc": "2026-12-11T06:57:00Z"
+  "lastAttemptAtUtc": "2026-12-11T07:17:59Z"
 }
