@@ -12,10 +12,10 @@
     "vxnPct": 34.14,
     "vxnAsOf": "2026-12-10",
     "vxnSource": "https://fred.stlouisfed.org/series/VXNCLS",
-    "treasury2yPct": 4.78,
-    "treasury10yPct": 4.93,
-    "treasury30yPct": 5.3,
-    "treasuryAsOf": "2026-12-10",
+    "treasury2yPct": 4.74,
+    "treasury10yPct": 4.88,
+    "treasury30yPct": 5.26,
+    "treasuryAsOf": "2026-12-11",
     "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
     "fedLowerPct": 3.75,
     "fedUpperPct": 4,
@@ -34,10 +34,10 @@
     "citadelNasdaqForwardPE": 19.1,
     "citadelNasdaqForwardPEAsOf": "2026-11-04",
     "citadelSource": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/november-the-setup-improves/?series=global-market-intelligence",
-    "vxnCheckedAtUtc": "2026-12-11T20:05:11.262838Z",
-    "treasuryCheckedAtUtc": "2026-12-11T20:05:11.262838Z",
-    "vxnRetrievedAtUtc": "2026-12-11T20:05:11.262838Z",
-    "treasuryRetrievedAtUtc": "2026-12-10T21:07:13.614439Z",
+    "vxnCheckedAtUtc": "2026-12-11T21:07:13.754015Z",
+    "treasuryCheckedAtUtc": "2026-12-11T21:07:13.754015Z",
+    "vxnRetrievedAtUtc": "2026-12-11T21:07:13.754015Z",
+    "treasuryRetrievedAtUtc": "2026-12-11T21:07:13.754015Z",
     "vxnChangePercent": 18.25,
     "vxnPreviousClose": 28.87,
     "vxnPreviousCloseAsOf": "2026-12-09",
@@ -160,5 +160,5 @@
     ],
     "stalePolicy": "If VXN update is unavailable or older than 7 calendar days, keep the report's last authored scenario and display a stale-data warning. Never relabel an old VXN figure as current."
   },
-  "checkedAtUtc": "2026-12-11T20:05:11.262838Z"
+  "checkedAtUtc": "2026-12-11T21:07:13.754015Z"
 }
