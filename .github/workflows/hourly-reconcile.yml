@@ -128,7 +128,7 @@ jobs:
     steps:
       - name: Deploy validated snapshot
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
   health:
     needs: [refresh, deploy]
     if: always() && needs.refresh.result == 'success'
