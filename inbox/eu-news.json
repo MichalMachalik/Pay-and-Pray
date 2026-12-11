@@ -704,6 +704,31 @@
       }
     },
     {
+      "eventKey": "factorial-kenjo-agyn-acquisitions-20261210",
+      "publishedAtUtc": "2026-12-10T08:05:00Z",
+      "publishedAtPrague": "10. 12. 2026, 09:05",
+      "time": "10. 12. 2026, 09:05",
+      "source": "Factorial / PRNewswire via EQS",
+      "url": "https://www.eqs-news.com/news/corporate/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab/bbc0b6a8-3cbb-4d2e-95e2-8c3b9768a0ee_en",
+      "sourceLinks": [
+        {
+          "label": "Factorial / PRNewswire via EQS",
+          "url": "https://www.eqs-news.com/news/corporate/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab/bbc0b6a8-3cbb-4d2e-95e2-8c3b9768a0ee_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Factorial / Německo a Španělsko | Factorial podepsala dohodu o koupi berlínského dodavatele HR softwaru Kenjo s přibližně 1 100 zákazníky převážně v logistice a výrobě; transakce zvýší tržby Factorial v Německu přibližně o 25 %. Společnost také koupila Agyn, dodavatele infrastruktury pro bezpečný provoz AI agentů v podnicích, a spouští Factorial AI Lab v Barceloně pod vedením zakladatelů Agyn. Finanční podmínky akvizice Kenjo nebyly zveřejněny. Relevantní pro digitalizaci evropského průmyslu.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Factorial / Německo a Španělsko | Factorial podepsala dohodu o koupi berlínského dodavatele HR softwaru Kenjo s přibližně 1 100 zákazníky převážně v logistice a výrobě; transakce zvýší tržby Factorial v Německu přibližně o 25 %. Společnost také koupila Agyn, dodavatele infrastruktury pro bezpečný provoz AI agentů v podnicích, a spouští Factorial AI Lab v Barceloně pod vedením zakladatelů Agyn. Finanční podmínky akvizice Kenjo nebyly zveřejněny. Relevantní pro digitalizaci evropského průmyslu.",
+          "en": "Factorial / Germany and Spain | Factorial signed an agreement to acquire Berlin-based HR software provider Kenjo, with around 1,100 customers mainly in logistics and manufacturing; the transaction will increase Factorial’s revenue in Germany by around 25%. The company also acquired Agyn, a provider of infrastructure for safely running AI agents in businesses, and is launching Factorial AI Lab in Barcelona under Agyn’s founders. Financial terms of the Kenjo acquisition were not disclosed. Relevant to the digitalisation of European industry."
+        }
+      }
+    },
+    {
       "eventKey": "blue-cap-share-buyback-20261210",
       "publishedAtUtc": "2026-12-10T13:50:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:50",
@@ -731,5 +756,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T04:19:59Z",
-  "lastAttemptAtUtc": "2026-12-11T04:58:03Z"
+  "lastAttemptAtUtc": "2026-12-11T05:23:35Z"
 }
