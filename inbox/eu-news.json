@@ -803,6 +803,31 @@
       }
     },
     {
+      "eventKey": "patrimoine-commerce-new-buyback-20261211",
+      "publishedAtUtc": "2026-12-11T18:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:15",
+      "time": "11. 12. 2026, 19:15",
+      "source": "Patrimoine & Commerce / EQS",
+      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
+      "sourceLinks": [
+        {
+          "label": "Patrimoine & Commerce / EQS",
+          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+      "importanceScore": 52,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
+        }
+      }
+    },
+    {
       "eventKey": "zentiva-eu-wastewater-financing-review-20261211",
       "publishedAtUtc": "2026-12-11T12:15:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:15",
@@ -1005,34 +1030,9 @@
           "en": "MHP Hotel / Germany | The company completed its voluntary public buyback offer and acquired 1,644,921 of its own shares between Nov 24 and Dec 8, approximately 3.55% of its EUR 46,352,945 share capital. Due to oversubscription, the allocation ratio was approximately 62.6%. The company intends to cancel the repurchased shares; relevant to its capital structure."
         }
       }
-    },
-    {
-      "eventKey": "baader-bank-renne-appointment-20261211",
-      "publishedAtUtc": "2026-12-11T06:30:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:30",
-      "time": "11. 12. 2026, 07:30",
-      "source": "Baader Bank / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/former-feri-ceo-marcel-renne-to-join-baader-bank/4008e605-c655-4240-a3b6-90ef3111f455_en",
-      "sourceLinks": [
-        {
-          "label": "Baader Bank / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/former-feri-ceo-marcel-renne-to-join-baader-bank/4008e605-c655-4240-a3b6-90ef3111f455_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Baader Bank / Německo | Bývalý generální ředitel FERI Marcel Renné nastoupí do Baader Bank nejpozději 1. 4. 2027 jako vedoucí kanceláře CEO. Má podpořit růst služeb pro správce aktiv, family offices a fondy; jde o strategickou personální změnu německé banky, nikoli zveřejnění finančního výsledku.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Baader Bank / Německo | Bývalý generální ředitel FERI Marcel Renné nastoupí do Baader Bank nejpozději 1. 4. 2027 jako vedoucí kanceláře CEO. Má podpořit růst služeb pro správce aktiv, family offices a fondy; jde o strategickou personální změnu německé banky, nikoli zveřejnění finančního výsledku.",
-          "en": "Baader Bank / Germany | Former FERI CEO Marcel Renné will join Baader Bank no later than April 1, 2027 as head of the CEO Office. He is expected to support growth in services for asset managers, family offices and funds; this is a strategic personnel change at the German bank, not a financial results announcement."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-11T21:58:35Z"
+  "lastAttemptAtUtc": "2026-12-11T22:24:46Z"
 }
