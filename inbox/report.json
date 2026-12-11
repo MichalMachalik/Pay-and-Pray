@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "11. 12. 2026 20:03 CET",
-  "marketStatus": "Cash NDX otevřen; poslední dostupná intradenní kotace Investing.com.",
+  "updatedAtPrague": "11. 12. 2026 21:02 CET",
+  "marketStatus": "Cash NDX otevřen; poslední časovaná intradenní kotace Investing.com.",
   "ndx": {
-    "value": 26440.95,
-    "changePercent": 1.77,
+    "value": 26364.97,
+    "changePercent": 1.48,
     "ath": 31361.37,
-    "asOf": "11. 12. 2026, 19:33:28 CET (intradenní)",
-    "quotedAtUtc": "2026-12-11T18:33:28Z",
+    "asOf": "11. 12. 2026, 20:30:49 CET (intradenní)",
+    "quotedAtUtc": "2026-12-11T19:30:49Z",
     "source": "Investing.com – Nasdaq 100 (NDX)",
     "sourceUrl": "https://www.investing.com/indices/nq-100",
     "isDailyClose": false,
@@ -15,10 +15,36 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Cash NDX 11. 12. v 19:33:28 CET +1,77 %; denní RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100, breadth 35/101 (34,7 %) a VXN 34,14 (+18,25 %) k 10. 12. VXN a breadth nezávisle potvrzeny, RSI z uloženého denního bloku. Denní trend nadále medvědí."
+    "reason": "Cash NDX +1,48 % (20:30:49 CET); denní RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100 a VXN 34,14 (+18,25 %) k 10. 12. Breadth uložených 35/101 (34,7 %) se liší od aktuálního zdroje 37/101 (36,63 %); updater selhal. Denní trend nadále medvědí."
   },
-  "driver": "Cash NDX 11. 12. v 19:33:28 CET na 26 440,95 b. (+1,77 %, −15,69 % od ATH), dle Investing.com. Reuters uvádí zotavení čipů a pokles Brent futures přes 5 %, zatímco rizika financování AI a dalšího utahování Fedu přetrvávají. VXN a breadth k 10. 12. potvrzeny, RSI z uloženého denního bloku. Futures z kontroly v 19:24 CET překročily pětiminutový limit; Top10 a markets z 19:06 CET překročily 55minutový limit. Ostatní hodinové bloky z 19:06 CET jsou v 65minutovém limitu. Starší fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října; EU kontrola částečná, Pages nezávisle nepotvrzeny.",
+  "driver": "Cash NDX 11. 12. ve 20:30:49 CET na 26 364,97 b. (+1,48 %, -15,93 % od ATH). Čipy se zotavují při poklesu ropy, rizika financování AI a nové exportní licence přetrvávají. VXN potvrzen k 10. 12.; breadth zdroj nově ukazuje 36,63 % nad SMA50 místo uložených 34,7 %, updater selhal. RSI a oversold převzaty z denního bloku. Futures a tržní bloky mimo časový limit, fundamentální vstupy risk-modelu starší, Treasury a Pages nepotvrzeny, EU kontrola částečná.",
   "news": [
+    {
+      "eventKey": "us-global-quantum-chip-export-licensing-20261211",
+      "publishedAtUtc": "2026-12-11T19:14:00Z",
+      "publishedAtPrague": "11. 12. 2026, 20:14",
+      "time": "11. 12. 2026, 20:14",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+      "importanceScore": 86,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+          "en": "US / export controls | According to a Federal Register notice, the US BIS is introducing worldwide licensing for selected quantum and semiconductor products, software and technologies, including large helium refrigeration systems, Cryo-ECAD, ultrastable resonator cavities and backside power delivery (BSPD) software and technology. Relevant to technology access for NDX semiconductor companies and European suppliers; the financial impact has not yet been quantified."
+        }
+      },
+      "euRelevant": true
+    },
     {
       "eventKey": "fed-barkin-goolsbee-inflation-20261211",
       "publishedAtUtc": "2026-12-11T17:57:00Z",
@@ -74,27 +100,27 @@
       }
     },
     {
-      "eventKey": "ai-debt-credit-market-crowding-20261211",
-      "publishedAtUtc": "2026-12-11T06:11:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:11",
-      "time": "11. 12. 2026, 07:11",
+      "eventKey": "openai-astra-launch-20261211",
+      "publishedAtUtc": "2026-12-11T19:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 20:00",
+      "time": "11. 12. 2026, 20:00",
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
+      "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+          "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-      "importanceScore": 85,
-      "category": "markets",
+      "title": "AI / konkurence | OpenAI podle Reuters uvedla nový model GPT-6.3 Astra s možností dlouhotrvající práce na úloze a přímým zpracováním zvuku a videa. API ceny zůstávají 8 USD za milion vstupních a 40 USD za milion výstupních tokenů; limity Plus, Pro a Business se podle zprávy ztrojnásobují. Relevantní pro konkurenční tlak a poptávku po výpočetní infrastruktuře firem NDX; konkrétní finanční dopad není znám.",
+      "importanceScore": 75,
+      "category": "corporate",
       "ndxRelevant": true,
       "translations": {
         "title": {
-          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
+          "cs": "AI / konkurence | OpenAI podle Reuters uvedla nový model GPT-6.3 Astra s možností dlouhotrvající práce na úloze a přímým zpracováním zvuku a videa. API ceny zůstávají 8 USD za milion vstupních a 40 USD za milion výstupních tokenů; limity Plus, Pro a Business se podle zprávy ztrojnásobují. Relevantní pro konkurenční tlak a poptávku po výpočetní infrastruktuře firem NDX; konkrétní finanční dopad není znám.",
+          "en": "AI / competition | Reuters reports that OpenAI launched GPT-6.3 Astra, with long-running task capabilities and direct audio and video processing. API prices remain USD 8 per million input tokens and USD 40 per million output tokens; reported Plus, Pro and Business usage limits triple. Relevant to competitive pressure and demand for NDX companies' compute infrastructure; the specific financial impact is unknown."
         }
       }
     },
@@ -124,39 +150,6 @@
       }
     },
     {
-      "eventKey": "costco-q1-fy2027-results-20261210",
-      "publishedAtUtc": "2026-12-10T21:24:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:24",
-      "time": "10. 12. 2026, 22:24",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
-        },
-        {
-          "label": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210_htm.xml"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
-      "importanceScore": 88,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
-          "en": "COST | Costco reported total Q1 FY2027 revenue of USD 75.77bn versus LSEG consensus of USD 75.04bn (+1.0%), and reported EPS of USD 5.66 versus an estimate of USD 4.95; EPS includes tax benefits of USD 0.13 and USD 0.34 and a net benefit of USD 0.26 per share from IEEPA tariff refunds. Comparable adjusted EPS and guidance were not verified. Comparable sales excluding gasoline price and currency effects rose 7.7% y/y, net sales 12.7% y/y and digitally enabled sales 19.6% y/y. Relevant to a significant NDX constituent and consumer demand."
-        }
-      }
-    },
-    {
       "eventKey": "ubs-gwm-fed-two-hikes-20261211",
       "publishedAtUtc": "2026-12-11T08:25:50Z",
       "publishedAtPrague": "11. 12. 2026, 09:25",
@@ -178,6 +171,31 @@
         "title": {
           "cs": "Fed / UBS | UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu a dalších 25 bb v březnu 2027, místo dříve očekávaného jediného březnového zvýšení. Důvodem jsou přetrvávající inflační tlaky. Jde o prognózu UBS, nikoli rozhodnutí Fedu; vyšší diskontní sazby mohou zatížit valuace technologických složek NDX.",
           "en": "Fed / UBS | UBS Global Wealth Management now expects the Fed to raise rates by 25bp in January and another 25bp in March 2027, instead of its previous forecast of a single March hike. Persistent inflation pressures are the reason. This is a UBS forecast, not a Fed decision; higher discount rates could weigh on valuations of NDX technology constituents."
+        }
+      }
+    },
+    {
+      "eventKey": "ai-debt-credit-market-crowding-20261211",
+      "publishedAtUtc": "2026-12-11T06:11:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:11",
+      "time": "11. 12. 2026, 07:11",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
+      "importanceScore": 85,
+      "category": "markets",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
+          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
         }
       }
     },
@@ -257,6 +275,39 @@
       }
     },
     {
+      "eventKey": "costco-q1-fy2027-results-20261210",
+      "publishedAtUtc": "2026-12-10T21:24:00Z",
+      "publishedAtPrague": "10. 12. 2026, 22:24",
+      "time": "10. 12. 2026, 22:24",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
+        },
+        {
+          "label": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210_htm.xml"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
+      "importanceScore": 88,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
+          "en": "COST | Costco reported total Q1 FY2027 revenue of USD 75.77bn versus LSEG consensus of USD 75.04bn (+1.0%), and reported EPS of USD 5.66 versus an estimate of USD 4.95; EPS includes tax benefits of USD 0.13 and USD 0.34 and a net benefit of USD 0.26 per share from IEEPA tariff refunds. Comparable adjusted EPS and guidance were not verified. Comparable sales excluding gasoline price and currency effects rose 7.7% y/y, net sales 12.7% y/y and digitally enabled sales 19.6% y/y. Relevant to a significant NDX constituent and consumer demand."
+        }
+      }
+    },
+    {
       "eventKey": "msft-iis-emergency-security-update-20261210",
       "publishedAtUtc": "2026-12-10T20:32:14Z",
       "publishedAtPrague": "10. 12. 2026, 21:32",
@@ -285,18 +336,18 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 2.19,
-      "impact": "Intradenní kotace 11. 12. 19:41:04 CET dle Investing.com.",
+      "changePercent": 2.66,
+      "impact": "Intradenní kotace 11. 12. 20:34:47 CET dle Investing.com.",
       "sourceUrl": "https://www.investing.com/equities/nvidia-corp"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 8.71,
-      "impact": "Intradenní kotace 11. 12. 19:42:06 CET dle Investing.com.",
+      "changePercent": 8.26,
+      "impact": "Intradenní kotace 11. 12. 20:57:49 CET dle Investing.com.",
       "sourceUrl": "https://www.investing.com/equities/avago-technologies"
     }
   ],
-  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle uloženého bloku 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; FRED dosud zobrazuje 9. 12., hodnoty k 10. 12. nezávisle nepotvrzeny.",
+  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno. Treasury CMT k 10. 12. zůstává nezávisle nepotvrzeno, FRED uvádí 9. 12.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -306,7 +357,7 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
     "downside": "−6,9 až −12,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 440,95 (11. 12. 19:33:28 CET): orientačně 24621 b. a 23225 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 364,97 (11. 12. 20:30:49 CET): orientačně 24550 b. a 23158 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
@@ -319,16 +370,41 @@
     }
   },
   "catalyst": {
-    "event": "USA | Lisa Cook (Fed) má vystoupit k analýze finanční stability 11. 12. ve 20:15 CET. Wallerova diskuse o platbách byla plánována na 20:00 CET, její průběh nebyl ověřen. Nasdaq po uzavření seance 11. 12. oznámí úplné výsledky roční rekonstituce NDX, přesný čas nezveřejnil; účinnost před otevřením 21. 12. Slyšení Michelle Bowman před Senátem 15. 12. v 16:00 CET.",
-    "timePrague": "11. 12. 2026 20:15 CET",
+    "event": "Nasdaq po uzavření seance 11. 12. oznámí úplné výsledky roční rekonstituce NDX, přesný čas nezveřejnil; účinnost před otevřením 21. 12. Slyšení Michelle Bowman před Senátem 15. 12. v 16:00 CET. Lisa Cook 11. 12. podle Reuters hodnotila finanční systém jako odolný, výhled sazeb nekomentovala.",
+    "timePrague": "11. 12. 2026 po 22:00 CET (přesný čas neoznámen)",
     "translations": {
       "event": {
-        "cs": "USA | Lisa Cook (Fed) má vystoupit k analýze finanční stability 11. 12. ve 20:15 CET. Wallerova diskuse o platbách byla plánována na 20:00 CET, její průběh nebyl ověřen. Nasdaq po uzavření seance 11. 12. oznámí úplné výsledky roční rekonstituce NDX, přesný čas nezveřejnil; účinnost před otevřením 21. 12. Slyšení Michelle Bowman před Senátem 15. 12. v 16:00 CET.",
-        "en": "US | Lisa Cook (Fed) is scheduled to speak on financial stability analysis on Dec 11 at 20:15 CET. Waller's payments discussion was scheduled for 20:00 CET; its progress has not been verified. Nasdaq will announce the full annual NDX reconstitution results after the Dec 11 close, exact time undisclosed; effective before the Dec 21 open. Michelle Bowman's Senate hearing is on Dec 15 at 16:00 CET."
+        "cs": "Nasdaq po uzavření seance 11. 12. oznámí úplné výsledky roční rekonstituce NDX, přesný čas nezveřejnil; účinnost před otevřením 21. 12. Slyšení Michelle Bowman před Senátem 15. 12. v 16:00 CET. Lisa Cook 11. 12. podle Reuters hodnotila finanční systém jako odolný, výhled sazeb nekomentovala.",
+        "en": "Nasdaq will announce the full annual NDX reconstitution results after the Dec 11 close, exact time undisclosed; effective before the Dec 21 open. Michelle Bowman's Senate hearing is on Dec 15 at 16:00 CET. According to Reuters, Lisa Cook on Dec 11 described the financial system as resilient and did not comment on the rate outlook."
       }
     }
   },
   "archive": [
+    {
+      "time": "11. 12. 2026 21:02 CET",
+      "reportAtUtc": "2026-12-11T20:02:07Z",
+      "summary": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – cash NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – exportní licence",
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+        },
+        {
+          "label": "StockCurry – breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
+          "en": "Cash NDX 26,364.97 points (+1.48%, 20:30:49 CET); chip recovery, new US export licensing. Dec 10 VXN 34.14 confirmed; breadth source 36.63% vs stored 34.7%, updater failed. All six macro figures verified, EU coverage partial, futures and market blocks beyond limits, Treasury and Pages unconfirmed."
+        }
+      }
+    },
     {
       "time": "11. 12. 2026 20:03 CET",
       "reportAtUtc": "2026-12-11T19:03:04Z",
@@ -5205,15 +5281,15 @@
       "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T19:03:04Z",
+  "reportAtUtc": "2026-12-11T20:02:07Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX 11. 12. v 19:33:28 CET na 26 440,95 b. (+1,77 %, −15,69 % od ATH), dle Investing.com. Reuters uvádí zotavení čipů a pokles Brent futures přes 5 %, zatímco rizika financování AI a dalšího utahování Fedu přetrvávají. VXN a breadth k 10. 12. potvrzeny, RSI z uloženého denního bloku. Futures z kontroly v 19:24 CET překročily pětiminutový limit; Top10 a markets z 19:06 CET překročily 55minutový limit. Ostatní hodinové bloky z 19:06 CET jsou v 65minutovém limitu. Starší fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října; EU kontrola částečná, Pages nezávisle nepotvrzeny.",
-      "en": "Cash NDX on Dec 11 at 19:33:28 CET was 26,440.95 points (+1.77%, -15.69% from ATH), per Investing.com. Reuters reports a chip recovery and a drop of more than 5% in Brent futures, while AI financing risks and further Fed tightening remain concerns. Dec 10 VXN and breadth confirmed; RSI retained from the stored daily block. Futures checked at 19:24 CET exceed the five-minute limit; Top10 and markets from 19:06 CET exceed the 55-minute limit. Other hourly blocks from 19:06 CET remain within the 65-minute limit. Older November risk-model fundamental inputs and October Fed rate; EU coverage partial, Pages not independently confirmed."
+      "cs": "Cash NDX 11. 12. ve 20:30:49 CET na 26 364,97 b. (+1,48 %, -15,93 % od ATH). Čipy se zotavují při poklesu ropy, rizika financování AI a nové exportní licence přetrvávají. VXN potvrzen k 10. 12.; breadth zdroj nově ukazuje 36,63 % nad SMA50 místo uložených 34,7 %, updater selhal. RSI a oversold převzaty z denního bloku. Futures a tržní bloky mimo časový limit, fundamentální vstupy risk-modelu starší, Treasury a Pages nepotvrzeny, EU kontrola částečná.",
+      "en": "Cash NDX on Dec 11 at 20:30:49 CET was 26,364.97 points (+1.48%, -15.93% from ATH). Chips are recovering as oil falls, while AI financing risks and new export licensing remain concerns. Dec 10 VXN confirmed; the breadth source now shows 36.63% above SMA50 versus stored 34.7%, and its updater failed. RSI and oversold retained from the daily block. Futures and market blocks exceed freshness limits, risk-model fundamental inputs are older, Treasury and Pages unconfirmed, EU coverage partial."
     },
     "macro": {
-      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle uloženého bloku 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; FRED dosud zobrazuje 9. 12., hodnoty k 10. 12. nezávisle nepotvrzeny.",
-      "en": "US November CPI −0.1% m/m (October +0.4%), change −0.5 percentage points; +3.7% y/y, core CPI +0.2% m/m and +2.9% y/y (BLS Dec 10, previously verified). Fed 4.00–4.25% (+25bp, effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB 2W repo 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%; all six figures checked against official sources. Dec 10 Treasury CMT per stored block: 2Y 4.78%, 10Y 4.93%, 30Y 5.30%; FRED still shows Dec 9, so Dec 10 values are not independently confirmed."
+      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno. Treasury CMT k 10. 12. zůstává nezávisle nepotvrzeno, FRED uvádí 9. 12.",
+      "en": "US November CPI −0.1% m/m (October +0.4%), change −0.5 percentage points; +3.7% y/y, core CPI +0.2% m/m and +2.9% y/y (BLS Dec 10, previously verified). Fed 4.00–4.25% (+25bp, effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB 2W repo 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%; all six figures verified. Dec 10 Treasury CMT remains independently unconfirmed; FRED shows Dec 9."
     }
   }
 }
