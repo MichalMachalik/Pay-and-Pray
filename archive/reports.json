@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 15:56 CET",
+      "reportAtUtc": "2026-12-11T14:56:40Z",
+      "summary": "NDX intraday 25 972,35 b. (−0,03 %, 15:46:08 CET), smíšené otevření USA po částečném zotavení čipů; rizika financování AI a vyšších sazeb trvají. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – Wall Street open",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        },
+        {
+          "label": "Investing.com – VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX intraday 25 972,35 b. (−0,03 %, 15:46:08 CET), smíšené otevření USA po částečném zotavení čipů; rizika financování AI a vyšších sazeb trvají. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+          "en": "Intraday NDX 25,972.35 points (−0.03%, 15:46:08 CET), mixed US open following a partial chip recovery; AI financing and higher-rate risks persist. VXN 34.14 and MA50 breadth 34.65% confirmed for Dec 10; all six macro figures verified. EU partial, futures and hourly blocks beyond limits; Treasury and Pages not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 14:57 CET",
       "reportAtUtc": "2026-12-11T13:57:49Z",
       "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. ověřeny u dostupných poskytovatelů. Reuters: před otevřením částečné zotavení čipů, riziko financování AI a vyšších sazeb trvá; původní čas zprávy nepotvrzen. Makro 6/6 ověřeno; EU částečně, futures a hodinové bloky mimo limit, Treasury a Pages nezávisle nepotvrzeny.",
