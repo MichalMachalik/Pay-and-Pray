@@ -1,24 +1,49 @@
 {
-  "updatedAtPrague": "11. 12. 2026 22:27 CET",
-  "marketStatus": "Cash NDX uzavřen; poslední časovaná kotace Investing.com, definitivní close nepotvrzen kvůli rozporu s denní historií a nečasovaným údajem Nasdaq.",
+  "updatedAtPrague": "11. 12. 2026 22:58 CET",
+  "marketStatus": "Cash NDX uzavřen; denní závěr 11. 12. potvrzen shodou Nasdaq a historických dat Investing.com.",
   "ndx": {
     "value": 26312.85,
     "changePercent": 1.28,
     "ath": 31361.37,
-    "asOf": "11. 12. 2026, 21:59:59 CET (poslední časovaná kotace; close nepotvrzen)",
+    "asOf": "11. 12. 2026, 21:59:59 CET (časovaná závěrečná kotace; potvrzena denní historií)",
     "quotedAtUtc": "2026-12-11T20:59:59Z",
-    "source": "Investing.com – Nasdaq 100 (NDX)",
-    "sourceUrl": "https://www.investing.com/indices/nq-100",
-    "isDailyClose": false,
+    "source": "Nasdaq / Investing.com – NDX",
+    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
+    "isDailyClose": true,
     "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Denní trend zůstává medvědí. Podle datového bloku z 11. 12. byl NDX 7,04 % pod MA50 a průměr za pět seancí klesl o 1,38 %. Závěrečná cena je sporná."
+    "reason": "NDX 11. 12. zůstává 7,04 % pod MA50; její pětiseancový sklon −1,38 %. RSI14 42,93, nad MA50 36 z 101 titulů, VXN 34,14 z 10. 12."
   },
-  "driver": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50.",
+  "driver": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",
   "news": [
+    {
+      "eventKey": "ny-fed-reserve-management-purchases-20261211",
+      "publishedAtUtc": "2026-12-11T20:49:00Z",
+      "publishedAtPrague": "11. 12. 2026, 21:49",
+      "time": "11. 12. 2026, 21:49",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Newyorský Fed obnoví nákupy krátkodobých státních poukázek za přibližně 10 mld. USD od 14. 12. do 14. 1. a uskuteční reinvestice za 12,4 mld. USD. Cílem je dostatek bankovních rezerv a stabilita krátkodobých sazeb, nikoli změna měnové politiky; relevantní pro likviditu a ocenění NDX.",
+      "importanceScore": 86,
+      "category": "macro",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Newyorský Fed obnoví nákupy krátkodobých státních poukázek za přibližně 10 mld. USD od 14. 12. do 14. 1. a uskuteční reinvestice za 12,4 mld. USD. Cílem je dostatek bankovních rezerv a stabilita krátkodobých sazeb, nikoli změna měnové politiky; relevantní pro likviditu a ocenění NDX.",
+          "en": "The New York Fed will resume purchases of short-term Treasury bills of approximately USD 10 billion from December 14 through January 14 and make USD 12.4 billion in reinvestment purchases. The aim is sufficient bank reserves and stable short-term rates, not a change in monetary policy; relevant to NDX liquidity and valuations."
+        }
+      }
+    },
     {
       "eventKey": "us-global-quantum-chip-export-licensing-20261211",
       "publishedAtUtc": "2026-12-11T19:14:00Z",
@@ -279,17 +304,17 @@
     {
       "ticker": "NVDA",
       "changePercent": 1.56,
-      "impact": "Poslední časovaná kotace 11. 12. 21:59:59 CET; denní historie se liší, close nepotvrzen.",
+      "impact": "Denní historie Investing.com 11. 12.; Reuters uvádí přibližně +1,4 %, rozdíl mezi zdroji.",
       "sourceUrl": "https://www.investing.com/equities/nvidia-corp-historical-data"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 7.84,
-      "impact": "Intradenní kotace 11. 12. 21:46:16 CET; close nepotvrzen.",
+      "changePercent": 8.72,
+      "impact": "Denní závěr 11. 12. podle Investing.com.",
       "sourceUrl": "https://www.investing.com/equities/avago-technologies-historical-data"
     }
   ],
-  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno.",
+  "macro": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 % (Eurostat 7. 12., ČSÚ 1. 12.); všech šest údajů ověřeno.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -299,7 +324,7 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
     "downside": "−6,9 až −12,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 312,85 (11. 12. 21:59:59 CET, close nepotvrzen): orientačně 24501 b. a 23112 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 312,85 (potvrzený závěr 11. 12.): orientačně 24 501 b. a 23 112 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
@@ -322,6 +347,31 @@
     }
   },
   "archive": [
+    {
+      "time": "11. 12. 2026 22:58 CET",
+      "reportAtUtc": "2026-12-11T21:58:35Z",
+      "summary": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com – NDX history",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
+          "en": "Semiconductors recovered (SOX +4.2%), Brent oil fell 6%; concerns about AI financing and further rate increases persist. Cash NDX closed Dec 11 at 26,312.85 (+1.28%), confirmed by Nasdaq and Investing.com daily history. RSI14 42.93 and breadth 35.6% (Dec 11)."
+        }
+      }
+    },
     {
       "time": "11. 12. 2026 22:27 CET",
       "reportAtUtc": "2026-12-11T21:27:49Z",
@@ -669,31 +719,6 @@
         "summary": {
           "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI; SK Group očekává silnou poptávku po pamětech. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
           "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. AI financing concerns persist; SK Group expects strong memory demand. All six macro figures verified, Treasury not independently confirmed, EU coverage partial."
-        }
-      }
-    },
-    {
-      "time": "11. 12. 2026 08:58 CET",
-      "reportAtUtc": "2026-12-11T07:58:00Z",
-      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI. Průzkum Tesla v EU zveřejněný Reuters bez potvrzeného původního času. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Cboe",
-          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI. Průzkum Tesla v EU zveřejněný Reuters bez potvrzeného původního času. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
-          "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. AI funding concerns persist. Tesla EU survey published by Reuters without confirmed original publication time. All six macro figures verified; Treasury not independently confirmed, EU coverage partial."
         }
       }
     }
@@ -3630,15 +3655,15 @@
       "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T21:27:49Z",
+  "reportAtUtc": "2026-12-11T21:58:35Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50.",
-      "en": "Cash NDX 26,312.85 (+1.28% at 21:59:59 CET). Closing quotes disagree, so the close remains unconfirmed. The Dec 11 daily feeds show RSI14 at 42.93, an oversold score of 77.6/100 and 36 of 101 securities above their 50-day average."
+      "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",
+      "en": "Semiconductors recovered (SOX +4.2%), Brent oil fell 6%; concerns about AI financing and further rate increases persist. Cash NDX closed Dec 11 at 26,312.85 (+1.28%), confirmed by Nasdaq and Investing.com daily history."
     },
     "macro": {
-      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno.",
-      "en": "US November CPI −0.1% m/m (October +0.4%, a −0.5 pp change), +3.7% y/y. Core CPI +0.2% m/m and +2.9% y/y (BLS Dec 10, previously verified). Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB two-week repo rate 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%. All six inputs checked."
+      "cs": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 % (Eurostat 7. 12., ČSÚ 1. 12.); všech šest údajů ověřeno.",
+      "en": "Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (unchanged Oct 29), CNB two-week repo 4.00% (+25 bp effective Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7% (Eurostat Dec 7, CZSO Dec 1); all six figures verified."
     }
   },
   "riskEvidence": {
@@ -3653,9 +3678,9 @@
       "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {
-      "asOf": "2026-12-10",
-      "value": "Podle MarketWatch ukazoval CME FedWatch 10. 12. pravděpodobnost lednového zvýšení sazby o 25 bb na 4,25–4,50 % ve výši 78,1 %. Jde o časově omezený tržní odhad.",
-      "source": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/fed-funds-futures-point-to-slightly-stronger-chance-of-another-rate-hike-in-january-J7COPbCRVsezmLT7hvTJ"
+      "asOf": "2026-12-11",
+      "value": "Reuters 11. 12. uvádí podle CME FedWatch přibližně 69% pravděpodobnost lednového zvýšení sazeb Fedu o 25 bb. Jde o časově omezený tržní odhad.",
+      "source": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
     }
   }
 }

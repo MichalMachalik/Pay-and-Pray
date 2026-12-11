@@ -9,9 +9,9 @@
     "ndxClose": 26312.85,
     "ndxCloseAsOf": "2026-12-11",
     "ndxAth": 31361.37,
-    "vxnPct": 34.14,
-    "vxnAsOf": "2026-12-10",
-    "vxnSource": "https://fred.stlouisfed.org/series/VXNCLS",
+    "vxnPct": 31.02,
+    "vxnAsOf": "2026-12-11",
+    "vxnSource": "https://finance.yahoo.com/quote/%5EVXN/",
     "treasury2yPct": 4.74,
     "treasury10yPct": 4.88,
     "treasury30yPct": 5.26,
@@ -21,9 +21,9 @@
     "fedUpperPct": 4.25,
     "fedPolicyAsOf": "2026-12-10",
     "fedPolicySource": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-    "nextFedMoveMarketPricing": "Podle MarketWatch ukazoval CME FedWatch 10. 12. pravděpodobnost lednového zvýšení sazby o 25 bb na 4,25–4,50 % ve výši 78,1 %. Jde o časově omezený tržní odhad.",
-    "nextFedMovePricingAsOf": "2026-12-10",
-    "nextFedMovePricingSource": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/fed-funds-futures-point-to-slightly-stronger-chance-of-another-rate-hike-in-january-J7COPbCRVsezmLT7hvTJ",
+    "nextFedMoveMarketPricing": "Reuters 11. 12. uvádí podle CME FedWatch přibližně 69% pravděpodobnost lednového zvýšení sazeb Fedu o 25 bb. Jde o časově omezený tržní odhad.",
+    "nextFedMovePricingAsOf": "2026-12-11",
+    "nextFedMovePricingSource": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/",
     "highYieldOasPct": 3.76,
     "highYieldOasAsOf": "2026-12-10",
     "highYieldOasPctAt20261006": 3.03,
@@ -34,13 +34,13 @@
     "citadelNasdaqForwardPE": 19.1,
     "citadelNasdaqForwardPEAsOf": "2026-11-04",
     "citadelSource": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/november-the-setup-improves/?series=global-market-intelligence",
-    "vxnCheckedAtUtc": "2026-12-11T21:29:09.783319Z",
-    "treasuryCheckedAtUtc": "2026-12-11T21:29:09.783319Z",
-    "vxnRetrievedAtUtc": "2026-12-11T21:29:09.783319Z",
+    "vxnCheckedAtUtc": "2026-12-11T21:59:56.248198Z",
+    "treasuryCheckedAtUtc": "2026-12-11T21:59:56.248198Z",
+    "vxnRetrievedAtUtc": "2026-12-11T21:59:56.248198Z",
     "treasuryRetrievedAtUtc": "2026-12-11T21:07:13.754015Z",
-    "vxnChangePercent": 18.25,
-    "vxnPreviousClose": 28.87,
-    "vxnPreviousCloseAsOf": "2026-12-09",
+    "vxnChangePercent": -9.14,
+    "vxnPreviousClose": 34.14,
+    "vxnPreviousCloseAsOf": "2026-12-10",
     "vxnQuoteKind": "daily-close",
     "treasurySourceLinks": [
       {
@@ -160,5 +160,5 @@
     ],
     "stalePolicy": "If VXN update is unavailable or older than 7 calendar days, keep the report's last authored scenario and display a stale-data warning. Never relabel an old VXN figure as current."
   },
-  "checkedAtUtc": "2026-12-11T21:29:09.783319Z"
+  "checkedAtUtc": "2026-12-11T21:59:56.248198Z"
 }
