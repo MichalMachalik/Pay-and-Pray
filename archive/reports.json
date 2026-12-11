@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 10:03 CET",
+      "reportAtUtc": "2026-12-11T09:03:08Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI; SK Group očekává silnou poptávku po pamětech. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI; SK Group očekává silnou poptávku po pamětech. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
+          "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. AI financing concerns persist; SK Group expects strong memory demand. All six macro figures verified, Treasury not independently confirmed, EU coverage partial."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 08:58 CET",
       "reportAtUtc": "2026-12-11T07:58:00Z",
       "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI. Průzkum Tesla v EU zveřejněný Reuters bez potvrzeného původního času. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
