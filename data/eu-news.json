@@ -55,31 +55,6 @@
       }
     },
     {
-      "eventKey": "leonardo-avio-stake-20261210",
-      "publishedAtUtc": "2026-12-10T20:40:00Z",
-      "publishedAtPrague": "10. 12. 2026, 21:40",
-      "time": "10. 12. 2026, 21:40",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-      "importanceScore": 77,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
-        }
-      }
-    },
-    {
       "eventKey": "eurogroup-2027-budgetary-plans-20261210",
       "publishedAtUtc": "2026-12-10T16:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 17:00",
@@ -101,6 +76,31 @@
         "title": {
           "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
           "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "leonardo-avio-stake-20261210",
+      "publishedAtUtc": "2026-12-10T20:40:00Z",
+      "publishedAtPrague": "10. 12. 2026, 21:40",
+      "time": "10. 12. 2026, 21:40",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+      "importanceScore": 77,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
         }
       }
     },
@@ -450,35 +450,6 @@
       }
     },
     {
-      "eventKey": "eu-military-mobility-provisional-agreement-20261210",
-      "publishedAtUtc": "2026-12-10T03:20:00Z",
-      "publishedAtPrague": "10. 12. 2026, 04:20",
-      "time": "10. 12. 2026, 04:20",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
-      "importanceScore": 65,
-      "category": "eu-policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
-          "en": "EU / transport and defence industry | The EU Council and European Parliament provisionally agreed to harmonise cross-border military transport rules, including civilian contractors, simplify customs formalities and establish a common digital platform by the end of 2029 at the latest. The agreement provides for protection of strategic dual-use infrastructure and sharing of logistics capacity; it may reduce carriers' administrative costs and increase the importance of investment in railways, bridges and ports. Formal adoption is still pending."
-        }
-      }
-    },
-    {
       "eventKey": "ires-barings-regulatory-clearance-20261210",
       "publishedAtUtc": "2026-12-10T07:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 08:00",
@@ -504,6 +475,35 @@
         "title": {
           "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
           "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-military-mobility-provisional-agreement-20261210",
+      "publishedAtUtc": "2026-12-10T03:20:00Z",
+      "publishedAtPrague": "10. 12. 2026, 04:20",
+      "time": "10. 12. 2026, 04:20",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
+      "importanceScore": 65,
+      "category": "eu-policy",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / doprava a obranný průmysl | Rada EU a Evropský parlament předběžně sjednaly harmonizaci pravidel přeshraniční vojenské dopravy včetně civilních dodavatelů, zjednodušení celních formalit a společné digitální platformy nejpozději do konce roku 2029. Dohoda počítá s ochranou strategické infrastruktury dvojího užití a sdílením logistických kapacit; může snížit administrativní náklady dopravců a zvýšit význam investic do železnic, mostů a přístavů. Formální schválení dosud neproběhlo.",
+          "en": "EU / transport and defence industry | The EU Council and European Parliament provisionally agreed to harmonise cross-border military transport rules, including civilian contractors, simplify customs formalities and establish a common digital platform by the end of 2029 at the latest. The agreement provides for protection of strategic dual-use infrastructure and sharing of logistics capacity; it may reduce carriers' administrative costs and increase the importance of investment in railways, bridges and ports. Formal adoption is still pending."
         }
       }
     },
@@ -535,5 +535,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-10T18:01:00.811Z",
-  "lastAttemptAtUtc": "2026-12-10T23:19:30Z"
+  "lastAttemptAtUtc": "2026-12-11T00:02:54Z"
 }

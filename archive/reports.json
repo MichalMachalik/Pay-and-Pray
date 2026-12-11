@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 01:02 CET",
+      "reportAtUtc": "2026-12-11T00:02:54Z",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Fed calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ],
+      "summary": "NDX close 25 980,12 b. (−3,25 % dle WSJ) znovu potvrzen; VXN 34,14 a breadth 34,65 % k 10. 12. ověřeny, RSI14 39,95 dle publisheru. Makro 6/6 ověřeno; bez nové zásadní zprávy s ověřeným časem. Bowman 11. 12. v 16:00 CET. Futures a hodinové bloky zastaralé, EU částečná, Pages nepotvrzena.",
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 % dle WSJ) znovu potvrzen; VXN 34,14 a breadth 34,65 % k 10. 12. ověřeny, RSI14 39,95 dle publisheru. Makro 6/6 ověřeno; bez nové zásadní zprávy s ověřeným časem. Bowman 11. 12. v 16:00 CET. Futures a hodinové bloky zastaralé, EU částečná, Pages nepotvrzena.",
+          "en": "NDX close of 25,980.12 points (−3.25% per WSJ) reconfirmed; VXN 34.14 and breadth 34.65% as of Dec 10 verified, RSI14 39.95 per publisher. All six macro figures verified; no major new story with a verified time. Bowman Dec 11 at 16:00 CET. Futures and hourly blocks stale, EU partial, Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 00:03 CET",
       "reportAtUtc": "2026-12-10T23:03:56Z",
       "summary": "NDX close 25 980,12 b. (−3,25 % dle WSJ) potvrzen; RSI14 39,95, breadth 34,7 %, VXN 34,14 a oversold 91,4/100 k 10. 12. Costco překonalo konsenzus tržeb, vykázaný EPS obsahuje jednorázové přínosy. Makro 6/6 ověřeno; futures zastaralé, EU částečně, Pages nepotvrzena.",
