@@ -310,7 +310,7 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
     "downside": "−6,9 až −12,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 440,35 (11. 12. 19:00:50 CET): orientačně 24616 b. a 23215 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 440,35 (11. 12. 19:00:50 CET): orientačně 24620 b. a 23224 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
