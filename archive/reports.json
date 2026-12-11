@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 05:02 CET",
+      "reportAtUtc": "2026-12-11T04:02:00Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters popisuje pokračující výprodej v Asii, původní čas zprávy nepotvrzen. Makro 6/6 ověřeno, Treasury k 10. 12. v tomto běhu nepotvrzeno. EU kontrola částečná. Bloky mimo časový limit nebo s chybou: futures. Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters popisuje pokračující výprodej v Asii, původní čas zprávy nepotvrzen. Makro 6/6 ověřeno, Treasury k 10. 12. v tomto běhu nepotvrzeno. EU kontrola částečná. Bloky mimo časový limit nebo s chybou: futures. Pages nepotvrzena.",
+          "en": "NDX close of 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. Reuters reports continued selling in Asia; original publication time unconfirmed. All six macro figures verified; Dec 10 Treasury not confirmed in this run. EU coverage partial. Blocks beyond freshness limits or failed: futures. Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 04:03 CET",
       "reportAtUtc": "2026-12-11T03:03:06Z",
       "summary": "NDX close 25 980,12 b. (−3,25 %) potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 a Treasury CMT 3/3 ověřeny. Bez nových kandidátů s ověřeným původním časem; EU kontrola částečná. Futures zastaralé, ostatní hodinové tržní bloky v limitu dle publisheru, některé fundamentální vstupy risk-modelu starší. Pages nepotvrzena.",
