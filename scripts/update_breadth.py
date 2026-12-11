@@ -160,7 +160,7 @@ def main():
         members.get("sourceUrl") != "https://api.nasdaq.com/api/quote/list-type/nasdaq100" or
         not isinstance(symbols, list) or len(set(symbols)) != len(symbols) or
         not 95 <= len(symbols) <= 120 or snapshot["eligibleSecurities"] != len(symbols)):
-        raise ValueError("Breadth denominator conflicts with official Nasdaq membership")
+        raise ValueError(f"Breadth denominator conflicts with official Nasdaq membership: StockCurry {snapshot['eligibleSecurities']}, Nasdaq {len(symbols) if isinstance(symbols, list) else 'unknown'}")
     checked_members = datetime.fromisoformat(members["checkedAtUtc"].replace("Z", "+00:00"))
     if not 0 <= (now-checked_members).total_seconds() <= 7*86400:
         raise ValueError("Official Nasdaq membership verification is stale")
@@ -175,7 +175,11 @@ def main():
         # Do not silently revise a same-day count when providers disagree, and
         # never overwrite a newer observation with an older fallback.
         if (previous.get("aboveCount"), previous.get("eligibleSecurities")) != (snapshot["aboveCount"], snapshot["eligibleSecurities"]):
-            raise ValueError("Conflicting same-session breadth values; retain prior observation")
+            raise ValueError(
+                f"Conflicting same-session breadth values; retain prior observation. StockCurry {snapshot['asOf']}: "
+                f"prior {previous.get('aboveCount')}/{previous.get('eligibleSecurities')}, "
+                f"incoming {snapshot['aboveCount']}/{snapshot['eligibleSecurities']}"
+            )
         snapshot["collectedAtUtc"] = previous.get("collectedAtUtc", checked_at)
         print("MA50 breadth unchanged", snapshot["asOf"])
     else:
