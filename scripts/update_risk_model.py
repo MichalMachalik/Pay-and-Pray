@@ -126,6 +126,50 @@ def parse_treasury(text, now):
         raise ValueError("No usable fresh US Treasury 2y/10y/30y daily data")
     return max(candidates, key=lambda item: item[0])
 
+def sync_risk_evidence(market, now):
+    from engine.validation import validate
+    from engine.core import parse_utc
+    from urllib.parse import urlsplit
+    path = OUT.parent.parent / "inbox/report.json"
+    if not path.exists():
+        return
+    report = json.loads(path.read_text(encoding="utf-8"))
+    validate("report", report)
+    stamp = parse_utc(report.get("reportAtUtc"))
+    if not stamp or stamp > now:
+        return
+    evidence = report.get("riskEvidence", {})
+    for key, field, hosts in (
+        ("highYieldOas", "highYieldOasPct", {"fred.stlouisfed.org"}),
+        ("qqqForwardPE", "qqqForwardPE", {"stockanalysis.com"}),
+        ("nextFedMovePricing", "nextFedMoveMarketPricing", {"www.marketwatch.com", "www.cmegroup.com", "www.reuters.com"}),
+    ):
+        try:
+            item = evidence.get(key)
+            if not item:
+                continue
+            day = date.fromisoformat(item["asOf"])
+            url = urlsplit(item["source"])
+            value = item["value"]
+            if day.isoformat() <= market.get(key + "AsOf", ""):
+                continue
+            if (not 0 <= (stamp.date() - day).days <= 7 or url.scheme != "https"
+                    or url.netloc not in hosts or not url.path.strip("/")):
+                raise ValueError("invalid date or source")
+            if key == "highYieldOas" and url.path != "/series/BAMLH0A0HYM2":
+                raise ValueError("unexpected series")
+            if key == "qqqForwardPE" and url.path.rstrip("/") != "/etf/qqq":
+                raise ValueError("unexpected ETF")
+            if key == "nextFedMovePricing":
+                if not isinstance(value, str) or not 1 <= len(value.strip()) <= 500 or "<" in value:
+                    raise ValueError("invalid pricing description")
+            elif type(value) not in (int, float) or not 0 < value < 100:
+                raise ValueError("invalid numeric observation")
+            market.update({field: value, key + "AsOf": day.isoformat(), key + "Source": item["source"]})
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            print("Rejected risk evidence", key, exc)
+
+
 def sync_verified_inputs(market, now):
     from engine.calendar import last_completed_session
     from engine.validation import validate
@@ -199,6 +243,10 @@ def main():
         model["checkedAtUtc"] = checked_at
     if checked:
         sync_verified_inputs(market, now)
+        try:
+            sync_risk_evidence(market, now)
+        except Exception as exc:
+            print("Risk evidence retained:", str(exc)[:160])
         atomic_json(OUT, model)
     # A valid unchanged Saturday snapshot is fine. If both feeds failed, surface
     # the failure in Actions; do not overwrite the verified JSON.
