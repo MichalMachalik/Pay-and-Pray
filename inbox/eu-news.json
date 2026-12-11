@@ -5,6 +5,31 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "unicredit-commerzbank-voting-rights-20261208",
+      "publishedAtUtc": "2026-12-11T09:10:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:10",
+      "time": "11. 12. 2026, 10:10",
+      "source": "Commerzbank / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en",
+      "sourceLinks": [
+        {
+          "label": "Commerzbank / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+      "importanceScore": 86,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+          "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
+        }
+      }
+    },
+    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -493,31 +518,6 @@
       }
     },
     {
-      "eventKey": "eu-methane-import-rules-final-adoption-20261210",
-      "publishedAtUtc": "2026-12-10T10:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 11:00",
-      "time": "10. 12. 2026, 11:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
-      "importanceScore": 77,
-      "category": "energy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
-          "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
-        }
-      }
-    },
-    {
       "eventKey": "accor-parvus-leadership-20261210",
       "publishedAtUtc": "2026-12-10T21:25:00Z",
       "publishedAtPrague": "10. 12. 2026, 22:25",
@@ -672,31 +672,6 @@
       }
     },
     {
-      "eventKey": "eu-organic-farming-rules-final-adoption-20261210",
-      "publishedAtUtc": "2026-12-10T10:18:00Z",
-      "publishedAtPrague": "10. 12. 2026, 11:18",
-      "time": "10. 12. 2026, 11:18",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / zemědělství a obchod | Rada EU definitivně přijala úpravu pravidel ekologické produkce a obchodu. Uznávání rovnocenných systémů 11 třetích zemí prodloužila do 31. 12. 2036; užití loga EU u dovozů podmínila dalšími požadavky. Limity pro osvobození malých prodejců nebalených biopotravin od certifikace se zdvojnásobí na 40 000 EUR ročního obratu a 10 000 kg ročního prodeje; při překročení kteréhokoli limitu výjimka končí. Pravidla vstoupí v účinnost den po zveřejnění v Úředním věstníku EU. Změny snižují administrativní náklady a zvyšují právní jistotu v obchodu s ekologickými produkty.",
-      "importanceScore": 53,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / zemědělství a obchod | Rada EU definitivně přijala úpravu pravidel ekologické produkce a obchodu. Uznávání rovnocenných systémů 11 třetích zemí prodloužila do 31. 12. 2036; užití loga EU u dovozů podmínila dalšími požadavky. Limity pro osvobození malých prodejců nebalených biopotravin od certifikace se zdvojnásobí na 40 000 EUR ročního obratu a 10 000 kg ročního prodeje; při překročení kteréhokoli limitu výjimka končí. Pravidla vstoupí v účinnost den po zveřejnění v Úředním věstníku EU. Změny snižují administrativní náklady a zvyšují právní jistotu v obchodu s ekologickými produkty.",
-          "en": "EU / agriculture and trade | The Council of the EU formally adopted revised rules on organic production and trade. It extended recognition of equivalent systems in 11 non-EU countries until 31 December 2036 and made use of the EU logo on imports subject to additional requirements. Certification exemption thresholds for small sellers of unpackaged organic food will double to EUR 40,000 in annual turnover and 10,000 kg in annual sales; the exemption ends if either threshold is exceeded. The rules will enter into force the day after publication in the Official Journal of the EU. The changes reduce administrative costs and improve legal certainty in trade in organic products."
-        }
-      }
-    },
-    {
       "eventKey": "eu-macroeconomic-social-dialogue-20261210",
       "publishedAtUtc": "2026-12-10T13:55:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:55",
@@ -753,5 +728,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T09:57:10Z",
-  "lastAttemptAtUtc": "2026-12-11T09:57:10Z"
+  "lastAttemptAtUtc": "2026-12-11T10:21:51Z"
 }
