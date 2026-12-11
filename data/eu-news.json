@@ -239,6 +239,31 @@
       }
     },
     {
+      "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
+      "publishedAtUtc": "2026-12-11T10:45:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:45",
+      "time": "11. 12. 2026, 11:45",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
+          "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
+        }
+      }
+    },
+    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -263,31 +288,6 @@
         }
       },
       "euRelevant": true
-    },
-    {
-      "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
-      "publishedAtUtc": "2026-12-11T10:45:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:45",
-      "time": "11. 12. 2026, 11:45",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-          "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
-        }
-      }
     },
     {
       "eventKey": "eu-tobacco-excise-reform-20261211",
