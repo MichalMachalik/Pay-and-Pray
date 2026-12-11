@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T21:25:51.562213Z",
+  "generatedAtUtc": "2026-12-11T21:26:53.600083Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -32,7 +32,7 @@
       "lastAttemptAtUtc": "2026-12-11T21:25:46.749535Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-11T21:25:26Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "breadth": {
       "status": "ok",
@@ -40,7 +40,7 @@
       "lastAttemptAtUtc": "2026-12-11T21:25:47.628022Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-11T21:25:26Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "risk-model": {
       "status": "partial",
@@ -52,7 +52,7 @@
         "Review dated risk input nextFedMovePricingAsOf: 2026-11-19"
       ],
       "recheckRequestedAtUtc": "2026-12-11T21:25:26Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "report": {
       "status": "ok",
