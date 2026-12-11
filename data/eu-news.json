@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-10T18:01:00.811Z",
+  "checkedAtUtc": "2026-12-11T21:27:49Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -29,6 +29,31 @@
         }
       },
       "euRelevant": true
+    },
+    {
+      "eventKey": "stoxx600-weekly-close-20261211",
+      "publishedAtUtc": "2026-12-11T17:21:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:21",
+      "time": "11. 12. 2026, 18:21",
+      "source": "Reuters / Euronext",
+      "url": "https://live.euronext.com/en/financial-news/europes-stoxx-600-ends-two-week-low-energy-and-banks-weigh-rate-outlook-focus",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/europes-stoxx-600-ends-two-week-low-energy-and-banks-weigh-rate-outlook-focus"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Evropský STOXX 600 uzavřel na dvoutýdenním minimu 643,67 bodu (−0,64 %). Energetika a banky přispěly k poklesu. Za týden index ztratil 2 % před zasedáním ECB.",
+      "importanceScore": 79,
+      "category": "markets",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Evropský STOXX 600 uzavřel na dvoutýdenním minimu 643,67 bodu (−0,64 %). Energetika a banky přispěly k poklesu. Za týden index ztratil 2 % před zasedáním ECB.",
+          "en": "The European STOXX 600 closed at a two-week low of 643.67 (−0.64%). Energy and bank shares weighed on the index, which lost 2% for the week ahead of the ECB meeting."
+        }
+      }
     },
     {
       "eventKey": "puma-licensing-partner-impairment-20261211",
@@ -1007,7 +1032,7 @@
       }
     }
   ],
-  "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T21:17:05Z"
+  "checkStatus": "complete",
+  "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
+  "lastAttemptAtUtc": "2026-12-11T21:27:49Z"
 }
