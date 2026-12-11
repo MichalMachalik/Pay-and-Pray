@@ -597,6 +597,31 @@
       }
     },
     {
+      "eventKey": "cairn-homes-share-buyback-20261210",
+      "publishedAtUtc": "2026-12-11T07:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:00",
+      "time": "11. 12. 2026, 08:00",
+      "source": "EQS / Cairn Homes",
+      "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/",
+      "sourceLinks": [
+        {
+          "label": "EQS – regulatory announcement",
+          "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
+          "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
+        }
+      }
+    },
+    {
       "eventKey": "mhp-hotel-buyback-completed-20261211",
       "publishedAtUtc": "2026-12-11T07:00:00Z",
       "publishedAtPrague": "11. 12. 2026, 08:00",
@@ -702,6 +727,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T07:58:00Z",
-  "lastAttemptAtUtc": "2026-12-11T09:03:08Z"
+  "contentCommittedAtUtc": "2026-12-11T09:18:36Z",
+  "lastAttemptAtUtc": "2026-12-11T09:18:36Z"
 }
