@@ -30,6 +30,35 @@
       }
     },
     {
+      "eventKey": "eu-edp-bulgaria-hungary-20261211",
+      "publishedAtUtc": "2026-12-11T12:23:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:23",
+      "time": "11. 12. 2026, 13:23",
+      "source": "Reuters / Rada EU",
+      "url": "https://www.reuters.com/markets/europe/eu-ministers-back-censure-bulgaria-over-deficit-paving-way-first-eu-fine-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/eu-ministers-back-censure-bulgaria-over-deficit-paving-way-first-eu-fine-2026-12-11/"
+        },
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/de/press/press-releases/2026/12/11/stability-and-growth-pact-council-adopts-decisions-regarding-bulgaria-and-hungary-under-the-excessive-deficit-procedure/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
+      "importanceScore": 79,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
+          "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
+        }
+      }
+    },
+    {
       "eventKey": "eu-dac-tax-cooperation-recast-20261211",
       "publishedAtUtc": "2026-12-11T10:31:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:31",
@@ -227,6 +256,31 @@
         "title": {
           "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
           "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
+        }
+      }
+    },
+    {
+      "eventKey": "claas-fy2026-results-20261211",
+      "publishedAtUtc": "2026-12-11T12:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:00",
+      "time": "11. 12. 2026, 13:00",
+      "source": "CLAAS / EQS",
+      "url": "https://www.eqs-news.com/news/media/claas-strengthens-global-market-position/0ce23a2b-d957-4d1f-99d2-dbc0d529985e_en",
+      "sourceLinks": [
+        {
+          "label": "CLAAS / EQS",
+          "url": "https://www.eqs-news.com/news/media/claas-strengthens-global-market-position/0ce23a2b-d957-4d1f-99d2-dbc0d529985e_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
+          "en": "CLAAS / Germany | The agricultural machinery maker reported FY2026 net sales growth of 8% to EUR 5.3 billion, consolidated net income of EUR 209.8 million and EBITDA of EUR 534.8 million (+2.2%). The equity ratio rose to 48.8%. New machinery sales, particularly tractors, drove growth; the family-owned company is investing in products, digitalisation and international facilities. Relevant to demand in European mechanical engineering; this is not a publicly traded stock."
         }
       }
     },
@@ -564,31 +618,6 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
-        }
-      }
-    },
-    {
       "eventKey": "alstom-adp-cdg-metro-contract-20261210",
       "publishedAtUtc": "2026-12-10T17:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:00",
@@ -610,6 +639,31 @@
         "title": {
           "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
           "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
         }
       }
     },
@@ -664,6 +718,31 @@
       }
     },
     {
+      "eventKey": "cairn-homes-share-buyback-20261210",
+      "publishedAtUtc": "2026-12-11T07:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:00",
+      "time": "11. 12. 2026, 08:00",
+      "source": "EQS / Cairn Homes",
+      "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/",
+      "sourceLinks": [
+        {
+          "label": "EQS – regulatory announcement",
+          "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
+          "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-bank-cyber-resilience-plans-20261210",
       "publishedAtUtc": "2026-12-10T16:54:00Z",
       "publishedAtPrague": "10. 12. 2026, 17:54",
@@ -714,31 +793,6 @@
         "title": {
           "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
           "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
-        }
-      }
-    },
-    {
-      "eventKey": "cairn-homes-share-buyback-20261210",
-      "publishedAtUtc": "2026-12-11T07:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:00",
-      "time": "11. 12. 2026, 08:00",
-      "source": "EQS / Cairn Homes",
-      "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/",
-      "sourceLinks": [
-        {
-          "label": "EQS – regulatory announcement",
-          "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
-      "importanceScore": 48,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
-          "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
         }
       }
     },
@@ -849,5 +903,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T12:58:36Z",
-  "lastAttemptAtUtc": "2026-12-11T12:58:36Z"
+  "lastAttemptAtUtc": "2026-12-11T13:21:41Z"
 }
