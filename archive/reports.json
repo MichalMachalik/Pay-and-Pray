@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 04:03 CET",
+      "reportAtUtc": "2026-12-11T03:03:06Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %) potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 a Treasury CMT 3/3 ověřeny. Bez nových kandidátů s ověřeným původním časem; EU kontrola částečná. Futures zastaralé, ostatní hodinové tržní bloky v limitu dle publisheru, některé fundamentální vstupy risk-modelu starší. Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %) potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 a Treasury CMT 3/3 ověřeny. Bez nových kandidátů s ověřeným původním časem; EU kontrola částečná. Futures zastaralé, ostatní hodinové tržní bloky v limitu dle publisheru, některé fundamentální vstupy risk-modelu starší. Pages nepotvrzena.",
+          "en": "NDX close of 25,980.12 points (−3.25%) confirmed by Nasdaq and WSJ; VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. All six macro and all three Treasury CMT figures verified. No new candidates with verified original publication times; EU coverage partial. Futures stale, other hourly market blocks within the publisher's freshness limit, some fundamental risk-model inputs older. Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 02:58 CET",
       "reportAtUtc": "2026-12-11T01:58:28Z",
       "summary": "NDX close 25 980,12 b. (−3,25 %) opět potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 znovu ověřeno. EU kontrola částečná, zpráva Rady EU doplněna; nové zprávy NDX bez ověřeného původního času nepřidány. Futures zastaralé, ostatní hodinové bloky v limitu dle publisheru. Kalendář Fedu upřesněn: Waller a Cook 11. 12., Bowman 15. 12. Pages nepotvrzena.",

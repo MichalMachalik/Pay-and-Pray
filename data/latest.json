@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "11. 12. 2026 02:58 CET",
+  "updatedAtPrague": "11. 12. 2026 04:03 CET",
   "marketStatus": "Cash NDX uzavřen; denní close 10. 12. 2026 potvrzen shodou hodnoty Nasdaq a WSJ; denní procentní změna dle WSJ.",
   "ndx": {
     "value": 25980.12,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "NDX close 10. 12. −3,25 %, RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100, breadth 35/101 (34,7 %; poskytovatel 34,65 %) a VXN 34,14 (+18,25 %), vše k 10. 12. Breadth updater obnoven."
   },
-  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle WSJ; −17,16 % od ATH), close opět potvrzen Nasdaq a WSJ. Reuters spojuje výprodej s riziky financování AI infrastruktury a vyššími sazbami; NVDA −5,5 %, AVGO přibližně +2,0 %. Nové zprávy o pokračujícím tlaku v Asii nemají v dostupném zdroji ověřený původní čas, proto nejsou přidány do NDX poolu. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % (35/101, zaokrouhleně 34,7 %) potvrzeny k 10. 12.; RSI14 39,95 a oversold 91,4/100 dle publisheru. Futures kontrola zastaralá (poslední 02:21 CET, kotace 02:11 CET); hodinové bloky dle statusu z 02:07 CET jsou ještě v limitu 55 minut. EU kontrola částečná; Pages nezávisle nepotvrzena.",
+  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle WSJ; −17,16 % od ATH), close potvrzen Nasdaq i WSJ. Reuters spojuje výprodej s riziky financování AI infrastruktury, včetně pozastavení prací na datacentru Nscale v Západní Virginii, a vyššími sazbami. NVDA přibližně −5,5 %, AVGO přibližně +2,0 % při závěru. Nová zpráva Reuters o pokračujícím výprodeji v Asii nemá v dostupném znění ověřený původní čas, proto nebyla přidána do poolu. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % (35/101, zaokrouhleně 34,7 %) potvrzeny k 10. 12.; RSI14 39,95 a oversold 91,4/100 dle publisheru. Kontrola futures zastaralá (03:19 CET, opožděná kotace 03:09 CET), ostatní hodinové tržní bloky dle posledního statusu v limitu 55 minut. Starší fundamentální vstupy risk-modelu z listopadu a říjnové sazby Fedu v tomto souboru nejsou aktuální; volatilita pro scénář je z 10. 12. EU kontrola částečná; Pages nezávisle nepotvrzena.",
   "news": [
     {
       "eventKey": "costco-q1-fy2027-results-20261210",
@@ -225,7 +225,7 @@
       "sourceUrl": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
     }
   ],
-  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů znovu ověřeno. Treasury 10. 12.: 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 % dle publisheru a předchozího ověření; nová nezávislá kontrola všech tří hodnot neúplná.",
+  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů znovu ověřeno. Treasury CMT 10. 12.: 2Y 4,78 % (beze změny), 10Y 4,93 % (+1 bb), 30Y 5,30 % (−1 bb) proti 9. 12., nezávisle ověřeno přímo u ministerstva financí USA.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -258,6 +258,31 @@
     }
   },
   "archive": [
+    {
+      "time": "11. 12. 2026 04:03 CET",
+      "reportAtUtc": "2026-12-11T03:03:06Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %) potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 a Treasury CMT 3/3 ověřeny. Bez nových kandidátů s ověřeným původním časem; EU kontrola částečná. Futures zastaralé, ostatní hodinové tržní bloky v limitu dle publisheru, některé fundamentální vstupy risk-modelu starší. Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %) potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 a Treasury CMT 3/3 ověřeny. Bez nových kandidátů s ověřeným původním časem; EU kontrola částečná. Futures zastaralé, ostatní hodinové tržní bloky v limitu dle publisheru, některé fundamentální vstupy risk-modelu starší. Pages nepotvrzena.",
+          "en": "NDX close of 25,980.12 points (−3.25%) confirmed by Nasdaq and WSJ; VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. All six macro and all three Treasury CMT figures verified. No new candidates with verified original publication times; EU coverage partial. Futures stale, other hourly market blocks within the publisher's freshness limit, some fundamental risk-model inputs older. Pages unconfirmed."
+        }
+      }
+    },
     {
       "time": "11. 12. 2026 02:58 CET",
       "reportAtUtc": "2026-12-11T01:58:28Z",
@@ -601,30 +626,6 @@
         "summary": {
           "cs": "Kontrola 09. 12. 2026 16:03 CET: cash NDX ponechán na posledním nesporném close 26 454,18 b. ze 7. 12. v 22:15:59 UTC; pro 8. 12. přetrvává rozpor mezi oficiálním Nasdaq Overview a dalšími historickými snapshoty. NQ=F 26 615,75 (−0,36 %) z 14:07:33 UTC je delayed a 55 min 51 s starý. Denní RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 14:18:12 UTC je starý 44 min 48 s a je v limitu 65 minut; bloky markets, futures-ath, oversold, breadth a risk-model z 13:41 UTC již limit překračují, zatímco futures blok byl obnoven v 14:17 UTC, ale jeho kotace je stará 55 min 51 s. TOP10 FAILED od 6. 12. AP popisuje opatrné obchodování před Fedem, ale bez ověřeného původního času publikace, proto bez zařazení do NDX poolu. Makro ponecháno podle poslední kompletní kontroly; EU rešerše zůstává partial. FOMC rozhodnutí 20:00 CET, tisková konference 20:30 CET.",
           "en": "Check at 16:03 CET on 9 December 2026: cash NDX remains at the last undisputed close of 26,454.18 points from 7 December at 22:15:59 UTC; a discrepancy persists between the official Nasdaq Overview and other historical snapshots for 8 December. NQ=F is 26,615.75 (−0.36%) from 14:07:33 UTC, delayed and 55 minutes 51 seconds old. Daily RSI14 44.38, distance from MA50 −6.50%, five-session MA50 slope −1.21%, MA50 breadth 48.5% (49/101), oversold score 77.2/100; VXN 30.50 is the 8 December close. The 14:18:12 UTC status snapshot is 44 minutes 48 seconds old and remains within the 65-minute limit; the markets, futures-ath, oversold, breadth and risk-model blocks from 13:41 UTC are beyond the limit, while the futures block was refreshed at 14:17 UTC but its quote is 55 minutes 51 seconds old. TOP10 has FAILED since 6 December. AP describes cautious trading ahead of the Fed decision, but the original publication time is not verified, so the item is excluded from the NDX pool. Macro data are retained from the last complete check; EU research remains partial. FOMC decision at 20:00 CET, press conference at 20:30 CET."
-        }
-      }
-    },
-    {
-      "time": "09. 12. 2026 15:02 CET",
-      "summary": "Kontrola 09. 12. 2026 15:02 CET: zachován poslední nesporný cash NDX close 26 454,18 b. z 7. 12.; rozporné hodnoty pro 8. 12. nepřebrány. NQ=F 26 594,00 (−0,45 %) z 13:31:38 UTC je delayed a 30 min 38 s starý. RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 13:42:09 UTC: TOP10 FAILED, ostatní sledované bloky OK. Reuters popisuje slabší futures a tlak na polovodiče před Fedem, ale přesný čas publikace nebyl ověřen, proto bez zařazení do NDX poolu. EU kontrola zůstává partial; FOMC 20:00 CET.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX Overview",
-          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
-        },
-        {
-          "label": "Reuters – Wall Street futures and Fed",
-          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
-        },
-        {
-          "label": "Federal Reserve – calendar",
-          "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Kontrola 09. 12. 2026 15:02 CET: zachován poslední nesporný cash NDX close 26 454,18 b. z 7. 12.; rozporné hodnoty pro 8. 12. nepřebrány. NQ=F 26 594,00 (−0,45 %) z 13:31:38 UTC je delayed a 30 min 38 s starý. RSI14 44,38, MA50 distance −6,50 %, MA50 5-session slope −1,21 %, MA50 breadth 48,5 % (49/101), oversold score 77,2/100; VXN 30,50 je close 8. 12. Status snapshot 13:42:09 UTC: TOP10 FAILED, ostatní sledované bloky OK. Reuters popisuje slabší futures a tlak na polovodiče před Fedem, ale přesný čas publikace nebyl ověřen, proto bez zařazení do NDX poolu. EU kontrola zůstává partial; FOMC 20:00 CET.",
-          "en": "Check at 15:02 CET on 9 December 2026: retained the last undisputed cash NDX close of 26,454.18 points from 7 December; conflicting 8 December values were not adopted. NQ=F 26,594.00 (−0.45%) quoted at 13:31:38 UTC is delayed and 30 minutes 38 seconds old. RSI14 44.38, MA50 distance −6.50%, MA50 five-session slope −1.21%, MA50 breadth 48.5% (49/101), oversold score 77.2/100; VXN 30.50 is the 8 December close. Status snapshot at 13:42:09 UTC: TOP10 FAILED, other monitored blocks OK. Reuters described weaker futures and pressure on semiconductor shares ahead of the Fed, but the exact publication time was not verified, so the item was not added to the NDX pool. EU check remains partial; FOMC at 20:00 CET."
         }
       }
     }
@@ -3517,15 +3518,15 @@
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T01:58:28Z",
+  "reportAtUtc": "2026-12-11T03:03:06Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle WSJ; −17,16 % od ATH), close opět potvrzen Nasdaq a WSJ. Reuters spojuje výprodej s riziky financování AI infrastruktury a vyššími sazbami; NVDA −5,5 %, AVGO přibližně +2,0 %. Nové zprávy o pokračujícím tlaku v Asii nemají v dostupném zdroji ověřený původní čas, proto nejsou přidány do NDX poolu. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % (35/101, zaokrouhleně 34,7 %) potvrzeny k 10. 12.; RSI14 39,95 a oversold 91,4/100 dle publisheru. Futures kontrola zastaralá (poslední 02:21 CET, kotace 02:11 CET); hodinové bloky dle statusu z 02:07 CET jsou ještě v limitu 55 minut. EU kontrola částečná; Pages nezávisle nepotvrzena.",
-      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25% per WSJ; −17.16% from ATH), reconfirmed by Nasdaq and WSJ. Reuters links the selloff to AI infrastructure financing risks and higher interest rates; NVDA −5.5%, AVGO approximately +2.0%. New reports of continued pressure in Asia lack a verified original publication time in the available source and are therefore not added to the NDX pool. VXN 34.14 (+18.25%) and MA50 breadth 34.65% (35/101, rounded to 34.7%) confirmed for Dec 10; RSI14 39.95 and oversold 91.4/100 per publisher. Futures check stale (last check 02:21 CET, quote 02:11 CET); hourly blocks per status at 02:07 CET are still within the 55-minute limit. EU coverage partial; Pages not independently confirmed."
+      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle WSJ; −17,16 % od ATH), close potvrzen Nasdaq i WSJ. Reuters spojuje výprodej s riziky financování AI infrastruktury, včetně pozastavení prací na datacentru Nscale v Západní Virginii, a vyššími sazbami. NVDA přibližně −5,5 %, AVGO přibližně +2,0 % při závěru. Nová zpráva Reuters o pokračujícím výprodeji v Asii nemá v dostupném znění ověřený původní čas, proto nebyla přidána do poolu. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % (35/101, zaokrouhleně 34,7 %) potvrzeny k 10. 12.; RSI14 39,95 a oversold 91,4/100 dle publisheru. Kontrola futures zastaralá (03:19 CET, opožděná kotace 03:09 CET), ostatní hodinové tržní bloky dle posledního statusu v limitu 55 minut. Starší fundamentální vstupy risk-modelu z listopadu a říjnové sazby Fedu v tomto souboru nejsou aktuální; volatilita pro scénář je z 10. 12. EU kontrola částečná; Pages nezávisle nepotvrzena.",
+      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25% per WSJ; −17.16% from ATH), confirmed by both Nasdaq and WSJ. Reuters links the selloff to AI infrastructure financing risks, including the pause in work at Nscale's West Virginia data centre, and higher interest rates. NVDA approximately −5.5%, AVGO approximately +2.0% at the close. A new Reuters report on continued selling in Asia lacks a verified original publication time in the available text and was not added to the pool. VXN 34.14 (+18.25%) and MA50 breadth 34.65% (35/101, rounded to 34.7%) confirmed for Dec 10; RSI14 39.95 and oversold 91.4/100 per publisher. Futures check stale (03:19 CET, delayed quote 03:09 CET); other hourly market blocks within the 55-minute limit per latest status. Older fundamental risk-model inputs from November and October Fed rates in that file are not current; scenario volatility is from Dec 10. EU coverage partial; Pages not independently confirmed."
     },
     "macro": {
-      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů znovu ověřeno. Treasury 10. 12.: 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 % dle publisheru a předchozího ověření; nová nezávislá kontrola všech tří hodnot neúplná.",
-      "en": "US November CPI −0.1% m/m (October +0.4%), +3.7% y/y; core CPI +0.2% m/m and +2.9% y/y (BLS, Dec 10, previously verified). Fed 4.00–4.25% (+25bp, effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB 2W repo 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%; all six figures reverified. Dec 10 Treasury yields: 2Y 4.78%, 10Y 4.93%, 30Y 5.30% per publisher and previous verification; fresh independent verification of all three figures incomplete."
+      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů znovu ověřeno. Treasury CMT 10. 12.: 2Y 4,78 % (beze změny), 10Y 4,93 % (+1 bb), 30Y 5,30 % (−1 bb) proti 9. 12., nezávisle ověřeno přímo u ministerstva financí USA.",
+      "en": "US November CPI −0.1% m/m (October +0.4%), +3.7% y/y; core CPI +0.2% m/m and +2.9% y/y (BLS, Dec 10, previously verified). Fed 4.00–4.25% (+25bp, effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB 2W repo 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%; all six figures reverified. Dec 10 Treasury CMT: 2Y 4.78% (unchanged), 10Y 4.93% (+1bp), 30Y 5.30% (−1bp) versus Dec 9, independently verified directly with the US Treasury."
     }
   }
 }
