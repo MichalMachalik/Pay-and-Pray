@@ -163,6 +163,35 @@
       }
     },
     {
+      "eventKey": "novo-uk-clinical-trials-investment-20261211",
+      "publishedAtUtc": "2026-12-11T00:03:08Z",
+      "publishedAtPrague": "11. 12. 2026, 01:03",
+      "time": "11. 12. 2026, 01:03",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/novo-invest-over-260-million-uk-obesity-and-diabetes-research"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
+      "importanceScore": 72,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
+          "en": "NOVO / Denmark | Novo Nordisk announced an investment of more than GBP 200m (USD 260.20m) over five years in UK clinical trials for obesity and diabetes. The partnership aims to raise the share of UK patients in global trials from about 3.5% to 10% by the end of the decade; the company will also invest up to GBP 20m in NHS services for heart disease. Relevant to research investment and the competitiveness of Europe's pharmaceutical sector."
+        }
+      }
+    },
+    {
       "eventKey": "vinci-gatwick-expansion-plan-20261210",
       "publishedAtUtc": "2026-12-10T17:15:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:15",
@@ -702,5 +731,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T04:19:59Z",
-  "lastAttemptAtUtc": "2026-12-11T04:19:59Z"
+  "lastAttemptAtUtc": "2026-12-11T04:58:03Z"
 }
