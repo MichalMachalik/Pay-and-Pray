@@ -188,31 +188,6 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
-        }
-      }
-    },
-    {
       "eventKey": "alstom-adp-cdg-metro-contract-20261210",
       "publishedAtUtc": "2026-12-10T17:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:00",
@@ -234,6 +209,31 @@
         "title": {
           "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
           "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
         }
       }
     },
@@ -446,35 +446,6 @@
       }
     },
     {
-      "eventKey": "ecb-digital-euro-cash-agreement-20261210",
-      "publishedAtUtc": "2026-12-10T01:54:46Z",
-      "publishedAtPrague": "10. 12. 2026, 02:54",
-      "time": "10. 12. 2026, 02:54",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
-        },
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-      "importanceScore": 85,
-      "category": "eu-policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / digitální euro | Rada a Evropský parlament dosáhly politické dohody o právním rámci digitálního eura a ochraně hotovosti. Základní služby pro spotřebitele mají být bez poplatku, ECB stanoví limity držby v rámci stropu schváleného Radou; obchodníci mají mít 18 měsíců od uvedení do veřejného užívání na zavedení plateb na fyzických místech. Text ještě vyžaduje formální schválení a o vydání rozhodne ECB. Dopad na evropské platební služby a bankovní financování bude záviset na implementaci.",
-          "en": "EU / digital euro | The Council and European Parliament reached a political agreement on a legal framework for the digital euro and cash safeguards. Basic consumer services would be free, the ECB would set holding limits within a Council-approved ceiling, and businesses would have 18 months after public introduction to accept payments at physical points of sale. The text still needs formal approval and issuance is up to the ECB. The impact on European payment services and bank funding depends on implementation."
-        }
-      }
-    },
-    {
       "eventKey": "saint-gobain-optimera-sale-20261210",
       "publishedAtUtc": "2026-12-10T06:59:00Z",
       "publishedAtPrague": "10. 12. 2026, 07:59",
@@ -525,35 +496,6 @@
       }
     },
     {
-      "eventKey": "ires-barings-regulatory-clearance-20261210",
-      "publishedAtUtc": "2026-12-10T07:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 08:00",
-      "time": "10. 12. 2026, 08:00",
-      "source": "I-RES / EQS",
-      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
-      "sourceLinks": [
-        {
-          "label": "I-RES / EQS – regulatory approvals",
-          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
-        },
-        {
-          "label": "I-RES / EQS – offer terms",
-          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-      "importanceScore": 60,
-      "category": "real-estate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
-          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
-        }
-      }
-    },
-    {
       "eventKey": "eu-military-mobility-provisional-agreement-20261210",
       "publishedAtUtc": "2026-12-10T03:20:00Z",
       "publishedAtPrague": "10. 12. 2026, 04:20",
@@ -583,6 +525,35 @@
       }
     },
     {
+      "eventKey": "ires-barings-regulatory-clearance-20261210",
+      "publishedAtUtc": "2026-12-10T07:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 08:00",
+      "time": "10. 12. 2026, 08:00",
+      "source": "I-RES / EQS",
+      "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en",
+      "sourceLinks": [
+        {
+          "label": "I-RES / EQS – regulatory approvals",
+          "url": "https://www.eqs-news.com/de/news/uk-regulatory/update-regarding-regulatory-approvals-obtained/1b7b8916-1710-4e2c-984c-02065a90ce3b_en"
+        },
+        {
+          "label": "I-RES / EQS – offer terms",
+          "url": "https://www.eqs-news.com/news/uk-regulatory/recommended-cash-offer-for-irish-residential-properties-reit-plc/666bd6f2-2ab5-4003-ae6c-adca3c604a8f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+      "importanceScore": 60,
+      "category": "real-estate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "I-RES / Irsko | Irský soutěžní úřad bezpodmínečně schválil převzetí Irish Residential Properties REIT společností Ireland Residential Holdings (fondy spravované či poradensky obsluhované Barings). Irská centrální banka schválila nepřímé převzetí IRES Fund Management; další regulatorní souhlasy nejsou nutné. Nabídka z 9. 11. oceňuje plně zředěný akciový kapitál přibližně na 731 mil. EUR, celkem 1,386 EUR na akcii (1,3651 EUR nabídková cena a 0,0209 EUR dividenda). Dokončení stále vyžaduje souhlas akcionářů na schůzích 18. 12. a schválení vrchním soudem; relevantní pro irský realitní sektor a evropské REIT.",
+          "en": "I-RES / Ireland | Ireland's competition authority unconditionally cleared the acquisition of Irish Residential Properties REIT by Ireland Residential Holdings (funds managed or advised by Barings). The Central Bank of Ireland approved the indirect acquisition of IRES Fund Management; no further regulatory approvals are required. The November 9 offer values the fully diluted equity at about EUR 731m, or EUR 1.386 per share in total (EUR 1.3651 offer price and EUR 0.0209 dividend). Completion still requires shareholder approval at meetings on December 18 and High Court sanction; relevant to Irish real estate and European REITs."
+        }
+      }
+    },
+    {
       "eventKey": "schott-pharma-fy2026-results-20261210",
       "publishedAtUtc": "2026-12-10T06:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 07:00",
@@ -604,6 +575,31 @@
         "title": {
           "cs": "SCHOTT Pharma / Německo | Výrobce obalových a aplikačních systémů pro léčiva za FY2026 vykázal tržby 1 054,4 mil. EUR (+6,9 % vykázaných, +6,2 % při konstantních kurzech), EBITDA 288,8 mil. EUR (+3,1 %) s marží 27,4 % proti 28,4 % a volné cash flow 107,7 mil. EUR proti 36,8 mil. EUR. Vykázaný EPS činil 0,99 EUR proti 0,97 EUR; konsenzus ani očištěný EPS nebyly ověřeny. Pro FY2027 očekává organický růst tržeb 2–5 % a EBITDA marži 27–28 %, přičemž srovnávací základna zahrnuje jednorázový příjem 15 mil. EUR z vypořádání se zákazníkem. Relevantní pro německý SDAX a farmaceutické dodavatele.",
           "en": "SCHOTT Pharma / Germany | The pharmaceutical packaging and delivery systems supplier reported FY2026 revenue of EUR 1,054.4 million (+6.9% reported, +6.2% at constant currencies), EBITDA of EUR 288.8 million (+3.1%) with a 27.4% margin versus 28.4%, and free cash flow of EUR 107.7 million versus EUR 36.8 million. Reported EPS was EUR 0.99 versus EUR 0.97; consensus and adjusted EPS were not verified. For FY2027 it expects organic revenue growth of 2–5% and an EBITDA margin of 27–28%, with the comparison base including a EUR 15 million one-off gain from a customer settlement. Relevant to Germany's SDAX and pharmaceutical suppliers."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-macroeconomic-social-dialogue-20261210",
+      "publishedAtUtc": "2026-12-10T13:55:00Z",
+      "publishedAtPrague": "10. 12. 2026, 14:55",
+      "time": "10. 12. 2026, 14:55",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / investice a produktivita | Rada EU, ECB, Evropská komise a sociální partneři 10. 12. jednali o demografických změnách, trhu práce, produktivitě a udržitelnosti veřejných financí. Komisař Dombrovskis označil vysoké ceny energií, inflační tlaky a zmenšující se fiskální rezervy za přetrvávající rizika. Podle ETUC podniky v roce 2025 reinvestovaly 15 % čistých zisků proti 19 % v roce 2019 a více než polovinu vyplatily akcionářům. Jde o stanoviska účastníků dialogu, nikoli nově schválenou politiku; relevantní pro investice a fiskální výhled EU.",
+      "importanceScore": 50,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / investice a produktivita | Rada EU, ECB, Evropská komise a sociální partneři 10. 12. jednali o demografických změnách, trhu práce, produktivitě a udržitelnosti veřejných financí. Komisař Dombrovskis označil vysoké ceny energií, inflační tlaky a zmenšující se fiskální rezervy za přetrvávající rizika. Podle ETUC podniky v roce 2025 reinvestovaly 15 % čistých zisků proti 19 % v roce 2019 a více než polovinu vyplatily akcionářům. Jde o stanoviska účastníků dialogu, nikoli nově schválenou politiku; relevantní pro investice a fiskální výhled EU.",
+          "en": "EU / investment and productivity | On Dec 10, the Council of the EU, ECB, European Commission and social partners discussed demographic change, labour markets, productivity and fiscal sustainability. Commissioner Dombrovskis identified high energy prices, inflationary pressures and shrinking fiscal buffers as continuing risks. According to the ETUC, companies reinvested 15% of net profits in 2025 versus 19% in 2019 and paid more than half to shareholders. These are views expressed by participants in the dialogue, not newly adopted policy; relevant to EU investment and the fiscal outlook."
         }
       }
     },
@@ -660,5 +656,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T01:05:25Z",
-  "lastAttemptAtUtc": "2026-12-11T01:19:08Z"
+  "lastAttemptAtUtc": "2026-12-11T01:58:28Z"
 }

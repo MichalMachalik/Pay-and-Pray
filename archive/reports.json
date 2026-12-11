@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 02:58 CET",
+      "reportAtUtc": "2026-12-11T01:58:28Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %) opět potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 znovu ověřeno. EU kontrola částečná, zpráva Rady EU doplněna; nové zprávy NDX bez ověřeného původního času nepřidány. Futures zastaralé, ostatní hodinové bloky v limitu dle publisheru. Kalendář Fedu upřesněn: Waller a Cook 11. 12., Bowman 15. 12. Pages nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Fed calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %) opět potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 znovu ověřeno. EU kontrola částečná, zpráva Rady EU doplněna; nové zprávy NDX bez ověřeného původního času nepřidány. Futures zastaralé, ostatní hodinové bloky v limitu dle publisheru. Kalendář Fedu upřesněn: Waller a Cook 11. 12., Bowman 15. 12. Pages nepotvrzena.",
+          "en": "NDX close of 25,980.12 points (−3.25%) reconfirmed by Nasdaq and WSJ; VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. All six macro figures reverified. EU coverage partial, Council of the EU release added; new NDX stories without verified original publication times not added. Futures stale, other hourly blocks within the publisher's freshness limit. Fed calendar corrected: Waller and Cook Dec 11, Bowman Dec 15. Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 02:05 CET",
       "reportAtUtc": "2026-12-11T01:05:25Z",
       "summary": "NDX close 25 980,12 b. (−3,25 % dle WSJ) potvrzen; VXN 34,14 k 10. 12. potvrzen Cboe. Treasury 2Y/10Y/30Y 4,78/4,93/5,30 % k 10. 12. potvrzeny oficiální tabulkou. Makro 6/6 ověřeno, bez nové zásadní zprávy NDX s ověřeným časem; EU doplněna o ověřené investice a zakázky, kontrola částečná. Futures a hodinové bloky zastaralé, Pages nepotvrzena.",
