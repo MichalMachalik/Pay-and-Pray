@@ -30,6 +30,31 @@
       }
     },
     {
+      "eventKey": "eu-dac-tax-cooperation-recast-20261211",
+      "publishedAtUtc": "2026-12-11T10:31:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:31",
+      "time": "11. 12. 2026, 11:31",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Rada EU | Členské státy se 11. 12. dohodly na zjednodušení administrativní spolupráce v oblasti daní. Rada odhaduje roční úsporu administrativních nákladů podniků na přibližně 1,2 mld. EUR; hranice pro oznamování prodejců zboží na online platformách má vzrůst z 2 000 na 3 000 EUR a samostatný limit počtu transakcí má být odstraněn. Dohoda také omezuje duplicitní vykazování nadnárodních podniků a počítá s automatickým ověřováním daňových identifikačních čísel. Formální přijetí následuje po konzultaci s Evropským parlamentem; ustanovení mají nabíhat do roku 2032. Relevantní pro náklady podniků a digitálních platforem v EU.",
+      "importanceScore": 79,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Rada EU | Členské státy se 11. 12. dohodly na zjednodušení administrativní spolupráce v oblasti daní. Rada odhaduje roční úsporu administrativních nákladů podniků na přibližně 1,2 mld. EUR; hranice pro oznamování prodejců zboží na online platformách má vzrůst z 2 000 na 3 000 EUR a samostatný limit počtu transakcí má být odstraněn. Dohoda také omezuje duplicitní vykazování nadnárodních podniků a počítá s automatickým ověřováním daňových identifikačních čísel. Formální přijetí následuje po konzultaci s Evropským parlamentem; ustanovení mají nabíhat do roku 2032. Relevantní pro náklady podniků a digitálních platforem v EU.",
+          "en": "EU Council | On Dec 11, member states agreed to simplify administrative cooperation on taxation. The Council estimates annual business compliance and administrative savings of around EUR 1.2bn; the reporting threshold for online sellers of goods would rise from EUR 2,000 to EUR 3,000 and the separate transaction-count threshold would be removed. The agreement also reduces duplicative reporting by multinationals and provides for automated verification of tax identification numbers. Formal adoption follows consultation with the European Parliament; provisions are to enter into force progressively by 2032. Relevant to business and digital-platform costs in the EU."
+        }
+      }
+    },
+    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -443,31 +468,6 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
-        }
-      }
-    },
-    {
       "eventKey": "alstom-adp-cdg-metro-contract-20261210",
       "publishedAtUtc": "2026-12-10T17:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:00",
@@ -489,6 +489,31 @@
         "title": {
           "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
           "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
         }
       }
     },
@@ -518,31 +543,6 @@
       }
     },
     {
-      "eventKey": "accor-parvus-leadership-20261210",
-      "publishedAtUtc": "2026-12-10T21:25:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:25",
-      "time": "10. 12. 2026, 22:25",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-      "importanceScore": 64,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
-        }
-      }
-    },
-    {
       "eventKey": "eu-electricity-network-charges-position-20261210",
       "publishedAtUtc": "2026-12-10T11:32:00Z",
       "publishedAtPrague": "10. 12. 2026, 12:32",
@@ -564,6 +564,31 @@
         "title": {
           "cs": "EU / energie | Rada EU schválila vyjednávací pozici k nařízení o síťových poplatcích, které představují přibližně čtvrtinu účtů domácností za elektřinu. Návrh podporuje srovnatelné tarify, efektivnější investice do sítí a umožňuje zvláštní nákladově odůvodněné tarify pro energeticky náročné odběratele. Cíle zavedení chytrých měřidel u konečných zákazníků jsou 50 % do konce roku 2030 a 75 % do konce roku 2033; země s pokrytím pod 30 % mají dva roky navíc. Nejde o konečně schválené nařízení; následovat mají jednání s Evropským parlamentem. Dopad na náklady průmyslu a investice do sítí závisí na finálním znění a implementaci.",
           "en": "EU / energy | The Council of the EU agreed its negotiating position on network charges, which account for around a quarter of household electricity bills. The proposal promotes comparable tariffs and more efficient grid investment and permits special cost-reflective tariffs for energy-intensive users. Smart-meter rollout targets for final customers are 50% by the end of 2030 and 75% by the end of 2033; countries with coverage below 30% get two extra years. The regulation has not been finally adopted; talks with the European Parliament are to follow. Effects on industrial costs and grid investment depend on the final text and implementation."
+        }
+      }
+    },
+    {
+      "eventKey": "accor-parvus-leadership-20261210",
+      "publishedAtUtc": "2026-12-10T21:25:00Z",
+      "publishedAtPrague": "10. 12. 2026, 22:25",
+      "time": "10. 12. 2026, 22:25",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+      "importanceScore": 64,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
         }
       }
     },
@@ -753,5 +778,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T09:57:10Z",
-  "lastAttemptAtUtc": "2026-12-11T11:01:55Z"
+  "lastAttemptAtUtc": "2026-12-11T11:21:54Z"
 }
