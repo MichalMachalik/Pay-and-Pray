@@ -80,13 +80,23 @@ def refresh(block, now, previous, force=False, project_only=False, requested=Fal
     except Exception as exc:
         status, times = {"status": "failed", "details": [str(exc).split("\n")[0][:180]]}, []
     due = force or requested or not times or any(not -2 <= age_minutes(t, now) < block["intervalMinutes"] for t in times)
+    # A new completed session can appear between regular 55-minute polls.
+    session_due = name in ("oversold", "breadth") and any(
+        item.startswith("Daily observation differs") for item in status.get("details", []))
+    prerequisite_ready = False
+    if session_due and name == "breadth":
+        daily = read_json(ROOT / "data/oversold.json", {})
+        prerequisite_ready = (daily.get("asOf") == last_completed_session(now).isoformat()
+                              and any("No validated completed cash session" in item
+                                      for item in (previous or {}).get("details", [])))
+    due = due or session_due
     if not project_only and (previous or {}).get("status") == "failed":
         due = True
     if project_only or not due:
         return status
     # Failed external feeds get a bounded retry delay, independently of other sources.
     prior = previous or {}
-    if not force and prior.get("status") in ("failed", "partial") and 0 <= age_minutes(prior.get("lastAttemptAtUtc"), now) < min(15, block["intervalMinutes"]):
+    if not force and not prerequisite_ready and prior.get("status") in ("failed", "partial") and 0 <= age_minutes(prior.get("lastAttemptAtUtc"), now) < min(15, block["intervalMinutes"]):
         status["status"] = prior["status"]
         status["details"] = list(dict.fromkeys(status.get("details", []) + prior.get("details", [])))
         retry = parse_utc(prior["lastAttemptAtUtc"]) + timedelta(minutes=min(15, block["intervalMinutes"]))
