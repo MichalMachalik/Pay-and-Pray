@@ -932,31 +932,6 @@
       }
     },
     {
-      "eventKey": "accor-parvus-leadership-20261210",
-      "publishedAtUtc": "2026-12-10T21:25:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:25",
-      "time": "10. 12. 2026, 22:25",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-      "importanceScore": 64,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
-        }
-      }
-    },
-    {
       "eventKey": "cairn-homes-share-buyback-20261210",
       "publishedAtUtc": "2026-12-11T07:00:00Z",
       "publishedAtPrague": "11. 12. 2026, 08:00",

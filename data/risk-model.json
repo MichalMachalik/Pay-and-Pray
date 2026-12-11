@@ -6,8 +6,8 @@
   "observedAtUtc": "2026-11-20T21:15:00Z",
   "market": {
     "instrument": "NDX cash; QQQ valuation is a proxy, not the index itself",
-    "ndxClose": 25028.98,
-    "ndxCloseAsOf": "2026-11-20",
+    "ndxClose": 26312.85,
+    "ndxCloseAsOf": "2026-12-11",
     "ndxAth": 31361.37,
     "vxnPct": 34.14,
     "vxnAsOf": "2026-12-10",
@@ -17,10 +17,10 @@
     "treasury30yPct": 5.26,
     "treasuryAsOf": "2026-12-11",
     "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-    "fedLowerPct": 3.75,
-    "fedUpperPct": 4,
-    "fedPolicyAsOf": "2026-10-28",
-    "fedPolicySource": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+    "fedLowerPct": 4,
+    "fedUpperPct": 4.25,
+    "fedPolicyAsOf": "2026-12-10",
+    "fedPolicySource": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
     "nextFedMoveMarketPricing": "Zvýšení o 25 bb v prosinci mělo podle tržních odhadů 19. 11. asi 95% pravděpodobnost; jde o tehdejší odhad, nikoli dnešní aktuální kotaci.",
     "nextFedMovePricingAsOf": "2026-11-19",
     "nextFedMovePricingSource": "https://apnews.com/article/9e72f3b6e3484173471cc382d6918de0",
@@ -34,9 +34,9 @@
     "citadelNasdaqForwardPE": 19.1,
     "citadelNasdaqForwardPEAsOf": "2026-11-04",
     "citadelSource": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/november-the-setup-improves/?series=global-market-intelligence",
-    "vxnCheckedAtUtc": "2026-12-11T21:07:13.754015Z",
-    "treasuryCheckedAtUtc": "2026-12-11T21:07:13.754015Z",
-    "vxnRetrievedAtUtc": "2026-12-11T21:07:13.754015Z",
+    "vxnCheckedAtUtc": "2026-12-11T21:25:49.829120Z",
+    "treasuryCheckedAtUtc": "2026-12-11T21:25:49.829120Z",
+    "vxnRetrievedAtUtc": "2026-12-11T21:25:49.829120Z",
     "treasuryRetrievedAtUtc": "2026-12-11T21:07:13.754015Z",
     "vxnChangePercent": 18.25,
     "vxnPreviousClose": 28.87,
@@ -160,5 +160,5 @@
     ],
     "stalePolicy": "If VXN update is unavailable or older than 7 calendar days, keep the report's last authored scenario and display a stale-data warning. Never relabel an old VXN figure as current."
   },
-  "checkedAtUtc": "2026-12-11T21:07:13.754015Z"
+  "checkedAtUtc": "2026-12-11T21:25:49.829120Z"
 }
