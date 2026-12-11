@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 12:01 CET",
+      "reportAtUtc": "2026-12-11T11:01:55Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Globální výprodej pokračuje kvůli rizikům návratnosti a financování AI a vyšším sazbám. Makro 6/6 ověřeno, Treasury k 10. 12. nezávisle nepotvrzeno, EU kontrola částečná, futures a hodinové bloky mimo časový limit.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Globální výprodej pokračuje kvůli rizikům návratnosti a financování AI a vyšším sazbám. Makro 6/6 ověřeno, Treasury k 10. 12. nezávisle nepotvrzeno, EU kontrola částečná, futures a hodinové bloky mimo časový limit.",
+          "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. Global selling continues amid AI return and financing risks and higher rates. All six macro figures verified, Dec 10 Treasury not independently confirmed, EU coverage partial, futures and hourly blocks beyond freshness limits."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 10:57 CET",
       "reportAtUtc": "2026-12-11T09:57:10Z",
       "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. UBS GWM nově očekává dvě zvýšení sazeb Fedu o 25 bb v lednu a březnu 2027; obavy o financování AI pokračují. Makro 6/6 ověřeno, Treasury k 10. 12. nezávisle nepotvrzeno, EU kontrola částečná.",
