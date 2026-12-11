@@ -668,6 +668,31 @@
       }
     },
     {
+      "eventKey": "auto1-bofa-instruments-threshold-20261208",
+      "title": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "source": "AUTO1 Group / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en",
+      "sourceLinks": [
+        {
+          "label": "AUTO1 Group / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en"
+        }
+      ],
+      "time": "11. 12. 2026, 18:00",
+      "publishedAtPrague": "11. 12. 2026, 18:00",
+      "publishedAtUtc": "2026-12-11T17:00:00Z",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
+          "en": "AUTO1 Group / Germany | According to the Dec 11 announcement, Bank of America increased its aggregate position in AUTO1 Group from 9.47% to 10.08% as of Dec 8. Of this, 0.08% consists of voting rights attached to shares and approximately 10.00% of financial instruments, including 9.22% in cash-settled swaps. This is not direct ownership of 10.08% of the shares; relevant to transparency of the ownership structure and exposures to the German car retailer."
+        }
+      }
+    },
+    {
       "eventKey": "eurogroup-ai-productivity-policy-priorities-20261210",
       "publishedAtUtc": "2026-12-10T19:43:00Z",
       "publishedAtPrague": "10. 12. 2026, 20:43",
@@ -899,5 +924,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T18:02:46Z"
+  "lastAttemptAtUtc": "2026-12-11T18:25:25.816Z"
 }
