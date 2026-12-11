@@ -31,6 +31,31 @@
       "euRelevant": true
     },
     {
+      "eventKey": "france-hicp-final-november-20261211",
+      "publishedAtUtc": "2026-12-11T07:47:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:47",
+      "time": "11. 12. 2026, 08:47",
+      "source": "Reuters (INSEE)",
+      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
+        }
+      }
+    },
+    {
       "eventKey": "eu-ets-review-ministers-20261211",
       "publishedAtUtc": "2026-12-11T06:05:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:05",
@@ -210,6 +235,31 @@
       }
     },
     {
+      "eventKey": "eu-business-wallets-provisional-deal-20261211",
+      "publishedAtUtc": "2026-12-11T03:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 04:40",
+      "time": "11. 12. 2026, 04:40",
+      "source": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+      "sourceLinks": [
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+      "importanceScore": 65,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
+        }
+      }
+    },
+    {
       "eventKey": "zabka-couche-tard-tender-settlement-20261210",
       "publishedAtUtc": "2026-12-10T15:55:00Z",
       "publishedAtPrague": "10. 12. 2026, 16:55",
@@ -235,31 +285,6 @@
         "title": {
           "cs": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
           "en": "Poland / Żabka | Canada's Alimentation Couche-Tard completed the acquisition of 958,711,398 Żabka shares at PLN 32 per share in cash, securing 95.58% of share capital and voting rights. It funded the acquisition with available cash and approximately EUR 6.8bn drawn under its credit facility. It intends to squeeze out the remaining shares and delist Żabka from the Warsaw Stock Exchange. It expects low-double-digit cents of EPS dilution in each of the final two quarters of FY2027, mid-single-digit cents of accretion for FY2028, and synergies of USD 25–30m in FY2028, USD 75–100m in FY2029, and potentially USD 250m annually in the third year after closing. The transaction strengthens the group's retail position in Central and Eastern Europe."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-business-wallets-provisional-deal-20261211",
-      "publishedAtUtc": "2026-12-11T03:40:00Z",
-      "publishedAtPrague": "11. 12. 2026, 04:40",
-      "time": "11. 12. 2026, 04:40",
-      "source": "Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-      "sourceLinks": [
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-      "importanceScore": 65,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
         }
       }
     },
@@ -343,31 +368,6 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
-        }
-      }
-    },
-    {
       "eventKey": "alstom-adp-cdg-metro-contract-20261210",
       "publishedAtUtc": "2026-12-10T17:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 18:00",
@@ -389,6 +389,31 @@
         "title": {
           "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
           "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
         }
       }
     },
@@ -493,31 +518,6 @@
       }
     },
     {
-      "eventKey": "european-shares-fed-ai-20261210",
-      "publishedAtUtc": "2026-12-10T08:18:39Z",
-      "publishedAtPrague": "10. 12. 2026, 09:18",
-      "time": "10. 12. 2026, 09:18",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-      "importanceScore": 80,
-      "category": "market",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Evropa / akcie | Podle aktualizované zprávy Reuters uzavřel STOXX 600 na 647,81 b., −1,3 %. Chemie −2,4 %, technologie −2,0 %, ASML −1,3 %, Aker −7,5 % po pozastavení stavby datacentra Nscale. Očekávání dalšího růstu sazeb a rizika financování AI oslabovala ochotu investorů přijímat riziko.",
-          "en": "Europe / equities | Reuters' updated report said the STOXX 600 closed at 647.81 points, down 1.3%. Chemicals fell 2.4%, technology 2.0%, ASML 1.3% and Aker 7.5% following the Nscale data-centre construction pause. Expectations of further rate rises and AI financing risks weighed on risk appetite."
-        }
-      }
-    },
-    {
       "eventKey": "ecb-bank-cyber-resilience-plans-20261210",
       "publishedAtUtc": "2026-12-10T16:54:00Z",
       "publishedAtPrague": "10. 12. 2026, 17:54",
@@ -593,6 +593,31 @@
         "title": {
           "cs": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
           "en": "UBI / refinancing | Tencent committed EUR 448m to Ubisoft and Vantage Studios through equity and convertible bonds to refinance debt and strengthen liquidity. Its original 26.32% economic interest in Vantage would rise to almost 30% after the share issue and nearly 33% on full conversion. Reuters reported Ubisoft shares up around 17% intraday. The deal is agreed, not fully completed."
+        }
+      }
+    },
+    {
+      "eventKey": "mhp-hotel-buyback-completed-20261211",
+      "publishedAtUtc": "2026-12-11T07:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:00",
+      "time": "11. 12. 2026, 08:00",
+      "source": "MHP Hotel AG / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de",
+      "sourceLinks": [
+        {
+          "label": "MHP Hotel AG / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
+      "importanceScore": 45,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
+          "en": "MHP Hotel / Germany | The company completed its voluntary public buyback offer and acquired 1,644,921 of its own shares between Nov 24 and Dec 8, approximately 3.55% of its EUR 46,352,945 share capital. Due to oversubscription, the allocation ratio was approximately 62.6%. The company intends to cancel the repurchased shares; relevant to its capital structure."
         }
       }
     },
@@ -697,31 +722,6 @@
       }
     },
     {
-      "eventKey": "factorial-kenjo-agyn-acquisitions-20261210",
-      "publishedAtUtc": "2026-12-10T08:05:00Z",
-      "publishedAtPrague": "10. 12. 2026, 09:05",
-      "time": "10. 12. 2026, 09:05",
-      "source": "Factorial / PRNewswire via EQS",
-      "url": "https://www.eqs-news.com/news/corporate/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab/bbc0b6a8-3cbb-4d2e-95e2-8c3b9768a0ee_en",
-      "sourceLinks": [
-        {
-          "label": "Factorial / PRNewswire via EQS",
-          "url": "https://www.eqs-news.com/news/corporate/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab/bbc0b6a8-3cbb-4d2e-95e2-8c3b9768a0ee_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Factorial / Německo a Španělsko | Factorial podepsala dohodu o koupi berlínského dodavatele HR softwaru Kenjo s přibližně 1 100 zákazníky převážně v logistice a výrobě; transakce zvýší tržby Factorial v Německu přibližně o 25 %. Společnost také koupila Agyn, dodavatele infrastruktury pro bezpečný provoz AI agentů v podnicích, a spouští Factorial AI Lab v Barceloně pod vedením zakladatelů Agyn. Finanční podmínky akvizice Kenjo nebyly zveřejněny. Relevantní pro digitalizaci evropského průmyslu.",
-      "importanceScore": 53,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Factorial / Německo a Španělsko | Factorial podepsala dohodu o koupi berlínského dodavatele HR softwaru Kenjo s přibližně 1 100 zákazníky převážně v logistice a výrobě; transakce zvýší tržby Factorial v Německu přibližně o 25 %. Společnost také koupila Agyn, dodavatele infrastruktury pro bezpečný provoz AI agentů v podnicích, a spouští Factorial AI Lab v Barceloně pod vedením zakladatelů Agyn. Finanční podmínky akvizice Kenjo nebyly zveřejněny. Relevantní pro digitalizaci evropského průmyslu.",
-          "en": "Factorial / Germany and Spain | Factorial signed an agreement to acquire Berlin-based HR software provider Kenjo, with around 1,100 customers mainly in logistics and manufacturing; the transaction will increase Factorial’s revenue in Germany by around 25%. The company also acquired Agyn, a provider of infrastructure for safely running AI agents in businesses, and is launching Factorial AI Lab in Barcelona under Agyn’s founders. Financial terms of the Kenjo acquisition were not disclosed. Relevant to the digitalisation of European industry."
-        }
-      }
-    },
-    {
       "eventKey": "blue-cap-share-buyback-20261210",
       "publishedAtUtc": "2026-12-10T13:50:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:50",
@@ -753,5 +753,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T07:58:00Z",
-  "lastAttemptAtUtc": "2026-12-11T07:58:00Z"
+  "lastAttemptAtUtc": "2026-12-11T08:19:59Z"
 }
