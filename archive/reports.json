@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 12:57 CET",
+      "reportAtUtc": "2026-12-11T11:57:20Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters popisuje tlak na AI financování a očekávání vyšších sazeb. Makro 6/6 ověřeno, EU kontrola částečná, futures mimo časový limit, hodinové bloky v limitu; Treasury k 10. 12. a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "VXN / Investing.com",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters popisuje tlak na AI financování a očekávání vyšších sazeb. Makro 6/6 ověřeno, EU kontrola částečná, futures mimo časový limit, hodinové bloky v limitu; Treasury k 10. 12. a Pages nezávisle nepotvrzeny.",
+          "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. Reuters describes pressure on AI financing and higher-rate expectations. All six macro figures verified, EU coverage partial, futures beyond freshness limit, hourly blocks within limit; Dec 10 Treasury and Pages not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 12:01 CET",
       "reportAtUtc": "2026-12-11T11:01:55Z",
       "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Globální výprodej pokračuje kvůli rizikům návratnosti a financování AI a vyšším sazbám. Makro 6/6 ověřeno, Treasury k 10. 12. nezávisle nepotvrzeno, EU kontrola částečná, futures a hodinové bloky mimo časový limit.",
