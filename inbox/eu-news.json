@@ -853,6 +853,31 @@
       }
     },
     {
+      "eventKey": "hwa-frankfurt-basic-board-delisting-20261211",
+      "publishedAtUtc": "2026-12-11T17:38:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:38",
+      "time": "11. 12. 2026, 18:38",
+      "source": "Investing.com (HWA / EQS ad-hoc)",
+      "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410",
+      "sourceLinks": [
+        {
+          "label": "Investing.com (HWA ad-hoc)",
+          "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
+      "importanceScore": 50,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
+          "en": "HWA / Germany | With supervisory board approval, the management board decided to terminate trading of its shares in the Frankfurt Open Market Basic Board segment effective March 31, 2027; the last trading day will be announced separately. The reasons are costs, administrative burden and the limited economic attractiveness of raising equity from public investors. The company is also considering a change of legal form, with no decision yet. Relevant to liquidity and access to capital for the German issuer; termination may restrict share tradability."
+        }
+      }
+    },
+    {
       "eventKey": "ericsson-ai-ran-commercial-deployment-20261211",
       "publishedAtUtc": "2026-12-11T07:18:00Z",
       "publishedAtPrague": "11. 12. 2026, 08:18",
@@ -1005,34 +1030,9 @@
           "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
         }
       }
-    },
-    {
-      "eventKey": "mhp-hotel-buyback-completed-20261211",
-      "publishedAtUtc": "2026-12-11T07:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:00",
-      "time": "11. 12. 2026, 08:00",
-      "source": "MHP Hotel AG / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de",
-      "sourceLinks": [
-        {
-          "label": "MHP Hotel AG / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
-          "en": "MHP Hotel / Germany | The company completed its voluntary public buyback offer and acquired 1,644,921 of its own shares between Nov 24 and Dec 8, approximately 3.55% of its EUR 46,352,945 share capital. Due to oversubscription, the allocation ratio was approximately 62.6%. The company intends to cancel the repurchased shares; relevant to its capital structure."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-11T23:03:12Z"
+  "lastAttemptAtUtc": "2026-12-11T23:25:00Z"
 }
