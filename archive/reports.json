@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 19:02 CET",
+      "reportAtUtc": "2026-12-11T18:02:46Z",
+      "summary": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – Fed",
+          "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
+        },
+        {
+          "label": "FRED – VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+          "en": "Cash NDX 26,440.35 points (+1.77%, 19:00:50 CET), chip recovery and falling oil prices; Goolsbee and Barkin flagged inflation risks. Dec 10 VXN 34.14 confirmed, all six macro figures verified. EU coverage partial, futures beyond freshness limit; Treasury, breadth and Pages not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 18:04 CET",
       "reportAtUtc": "2026-12-11T17:04:56Z",
       "summary": "Cash NDX 26 376,62 b. (+1,53 %, 18:03:40 CET), částečné zotavení čipů; Dell podle Reuters −7 % při obavách z financování Nscale. VXN 34,14 k 10. 12. potvrzen; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",

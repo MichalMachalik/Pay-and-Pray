@@ -1,63 +1,67 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T17:27:27.191318Z",
+  "generatedAtUtc": "2026-12-11T18:06:33.425156Z",
   "blocks": {
     "futures": {
-      "status": "ok",
+      "status": "failed",
+      "lastAttemptAtUtc": "2026-12-11T18:06:26.222054Z",
       "lastSuccessAtUtc": "2026-12-11T17:26:59.941174Z",
-      "lastAttemptAtUtc": "2026-12-11T17:26:59.759884Z",
-      "details": []
+      "details": [
+        "source updater exit 1: Quote update FAILED (no new data published): Both Yahoo chart hosts unavailable: HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"
+      ]
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:07:52.401087Z",
-      "lastAttemptAtUtc": "2026-12-11T17:07:50.289815Z",
+      "lastSuccessAtUtc": "2026-12-11T18:06:28.314286Z",
+      "lastAttemptAtUtc": "2026-12-11T18:06:26.421392Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:07:52.546273Z",
-      "lastAttemptAtUtc": "2026-12-11T17:07:52.423303Z",
+      "lastSuccessAtUtc": "2026-12-11T18:06:28.500602Z",
+      "lastAttemptAtUtc": "2026-12-11T18:06:28.342500Z",
       "details": []
     },
     "futures-ath": {
-      "status": "ok",
+      "status": "failed",
+      "lastAttemptAtUtc": "2026-12-11T18:06:29.599796Z",
       "lastSuccessAtUtc": "2026-12-11T17:07:54.477199Z",
-      "lastAttemptAtUtc": "2026-12-11T17:07:54.349175Z",
-      "details": []
+      "details": [
+        "source updater exit 1: NQ historical high update FAILED (reference kept): HTTP Error 429: Too Many Requests"
+      ]
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:07:54.943701Z",
-      "lastAttemptAtUtc": "2026-12-11T17:07:54.611295Z",
+      "lastSuccessAtUtc": "2026-12-11T18:06:30.309204Z",
+      "lastAttemptAtUtc": "2026-12-11T18:06:29.871978Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:07:55.591810Z",
-      "lastAttemptAtUtc": "2026-12-11T17:07:55.261098Z",
+      "lastSuccessAtUtc": "2026-12-11T18:06:31.173348Z",
+      "lastAttemptAtUtc": "2026-12-11T18:06:30.718390Z",
       "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:08:20.779620Z",
-      "lastAttemptAtUtc": "2026-12-11T17:08:20.647913Z",
+      "lastSuccessAtUtc": "2026-12-11T18:06:33.085595Z",
+      "lastAttemptAtUtc": "2026-12-11T18:06:32.921460Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:04:56Z",
+      "lastSuccessAtUtc": "2026-12-11T18:02:46Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-11T17:24:59Z"
+      "lastAttemptAtUtc": "2026-12-11T18:02:46Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T17:04:56Z",
+      "lastSuccessAtUtc": "2026-12-11T18:02:46Z",
       "details": []
     }
   }

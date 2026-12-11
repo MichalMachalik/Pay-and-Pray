@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "11. 12. 2026 18:04 CET",
+  "updatedAtPrague": "11. 12. 2026 19:02 CET",
   "marketStatus": "Cash NDX otevřen; intradenní kotace Investing.com.",
   "ndx": {
-    "value": 26376.62,
-    "changePercent": 1.53,
+    "value": 26440.35,
+    "changePercent": 1.77,
     "ath": 31361.37,
-    "asOf": "11. 12. 2026, 18:03:40 CET (intradenní)",
-    "quotedAtUtc": "2026-12-11T17:03:40Z",
+    "asOf": "11. 12. 2026, 19:00:50 CET (intradenní)",
+    "quotedAtUtc": "2026-12-11T18:00:50Z",
     "source": "Investing.com – Nasdaq 100 (NDX)",
     "sourceUrl": "https://www.investing.com/indices/nq-100",
     "isDailyClose": false,
@@ -15,10 +15,35 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "Cash NDX 11. 12. v 18:03:40 CET +1,53 %; denní RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100, breadth 35/101 (34,7 %) a VXN 34,14 (+18,25 %) k 10. 12. Denní trend nadále medvědí; breadth a RSI z posledního uloženého bloku."
+    "reason": "Cash NDX 11. 12. v 19:00:50 CET +1,77 %; denní RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100, breadth 35/101 (34,7 %) a VXN 34,14 (+18,25 %) k 10. 12. Denní trend nadále medvědí; breadth a RSI z posledního uloženého bloku."
   },
-  "driver": "Cash NDX 11. 12. v 18:03:40 CET na 26 376,62 b. (+1,53 %, −15,89 % od ATH), dle Investing.com. Částečné zotavení čipů při pokračujícím riziku AI financování; Reuters uvádí 7% pokles Dell a leasingovou expozici vůči Nscale kolem 2,54 mld. USD. VXN k 10. 12. nezávisle potvrzen, breadth a RSI převzaty z posledních denních bloků; NQ futures kontrolované 17:19 CET a hodinové bloky z 16:59 CET jsou mimo časové limity. Starší fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října; EU kontrola částečná, Pages nezávisle nepotvrzeny.",
+  "driver": "Cash NDX 11. 12. v 19:00:50 CET na 26 440,35 b. (+1,77 %, −15,69 % od ATH), dle Investing.com. Reuters uvádí zotavení čipů a pokles Brent futures přes 5 %, zatímco rizika financování AI a dalšího utahování Fedu přetrvávají. VXN k 10. 12. potvrzen FRED; RSI a breadth ponechány z denních bloků. Futures kontrolované v 18:26 CET jsou mimo pětiminutový limit; ostatní hodinové bloky z 18:07–18:08 CET jsou v době reportu na hranici limitu. Starší fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října; EU kontrola částečná, Pages nezávisle nepotvrzeny.",
   "news": [
+    {
+      "eventKey": "fed-barkin-goolsbee-inflation-20261211",
+      "publishedAtUtc": "2026-12-11T17:57:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:57",
+      "time": "11. 12. 2026, 18:57",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Fed / inflace | Prezidenti regionálních Fedů Austan Goolsbee a Thomas Barkin, kteří budou v roce 2027 hlasovat ve FOMC, vyjádřili obavy z dalšího růstu inflace. Goolsbee připustil potřebu agresivnějšího postupu, Barkin preferuje pozvolné úpravy sazeb a upozornil na snahu podniků promítnout nákladové tlaky do cen v Q1 2027. Po zvýšení sazeb o 25 bb 9. 12. zůstává další utahování rizikem pro diskontní sazby a ocenění růstových akcií NDX.",
+      "importanceScore": 83,
+      "category": "macro",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Fed / inflace | Prezidenti regionálních Fedů Austan Goolsbee a Thomas Barkin, kteří budou v roce 2027 hlasovat ve FOMC, vyjádřili obavy z dalšího růstu inflace. Goolsbee připustil potřebu agresivnějšího postupu, Barkin preferuje pozvolné úpravy sazeb a upozornil na snahu podniků promítnout nákladové tlaky do cen v Q1 2027. Po zvýšení sazeb o 25 bb 9. 12. zůstává další utahování rizikem pro diskontní sazby a ocenění růstových akcií NDX.",
+          "en": "Fed / inflation | Regional Fed presidents Austan Goolsbee and Thomas Barkin, who will vote on the FOMC in 2027, expressed concern about further inflation increases. Goolsbee indicated more aggressive action may be needed, while Barkin favors gradual rate adjustments and flagged businesses' efforts to pass cost pressures on to prices in Q1 2027. Following the 25 bp rate increase on Dec 9, further tightening remains a risk to discount rates and growth-stock valuations in the NDX."
+        }
+      }
+    },
     {
       "eventKey": "dell-nscale-financing-exposure-20261211",
       "publishedAtUtc": "2026-12-11T16:33:00Z",
@@ -264,18 +289,18 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 0.57,
-      "impact": "Intradenní kotace 11. 12. 17:40:50 CET dle Investing.com.",
+      "changePercent": 0.8,
+      "impact": "Intradenní kotace 11. 12. 18:38:17 CET dle Investing.com.",
       "sourceUrl": "https://www.investing.com/equities/nvidia-corp"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 6.15,
-      "impact": "Intradenní kotace 11. 12. 17:51:18 CET dle Investing.com.",
+      "changePercent": 7.81,
+      "impact": "Intradenní kotace 11. 12. 18:56:35 CET dle Investing.com.",
       "sourceUrl": "https://www.investing.com/equities/avago-technologies"
     }
   ],
-  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle posledních uložených hodnot 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; nezávislé ověření všech tří v tomto běhu nedostupné.",
+  "macro": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle uloženého bloku 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; FRED dosud zobrazuje 9. 12., shodné datum všech tří aktuálních hodnot nezávisle nepotvrzeno.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -285,7 +310,7 @@
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
     "downside": "−6,9 až −12,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 376,62 (11. 12. 18:03:40 CET): orientačně 24561 b. a 23168 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 440,35 (11. 12. 19:00:50 CET): orientačně 24620 b. a 23224 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
@@ -308,6 +333,31 @@
     }
   },
   "archive": [
+    {
+      "time": "11. 12. 2026 19:02 CET",
+      "reportAtUtc": "2026-12-11T18:02:46Z",
+      "summary": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – Fed",
+          "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
+        },
+        {
+          "label": "FRED – VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+          "en": "Cash NDX 26,440.35 points (+1.77%, 19:00:50 CET), chip recovery and falling oil prices; Goolsbee and Barkin flagged inflation risks. Dec 10 VXN 34.14 confirmed, all six macro figures verified. EU coverage partial, futures beyond freshness limit; Treasury, breadth and Pages not independently confirmed."
+        }
+      }
+    },
     {
       "time": "11. 12. 2026 18:04 CET",
       "reportAtUtc": "2026-12-11T17:04:56Z",
@@ -655,31 +705,6 @@
         "summary": {
           "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters popisuje pokračující výprodej v Asii, původní čas zprávy nepotvrzen. Makro 6/6 ověřeno, Treasury k 10. 12. v tomto běhu nepotvrzeno. EU kontrola částečná. Bloky mimo časový limit nebo s chybou: futures. Pages nepotvrzena.",
           "en": "NDX close of 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. Reuters reports continued selling in Asia; original publication time unconfirmed. All six macro figures verified; Dec 10 Treasury not confirmed in this run. EU coverage partial. Blocks beyond freshness limits or failed: futures. Pages unconfirmed."
-        }
-      }
-    },
-    {
-      "time": "11. 12. 2026 04:03 CET",
-      "reportAtUtc": "2026-12-11T03:03:06Z",
-      "summary": "NDX close 25 980,12 b. (−3,25 %) potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 a Treasury CMT 3/3 ověřeny. Bez nových kandidátů s ověřeným původním časem; EU kontrola částečná. Futures zastaralé, ostatní hodinové tržní bloky v limitu dle publisheru, některé fundamentální vstupy risk-modelu starší. Pages nepotvrzena.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "US Treasury",
-          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "NDX close 25 980,12 b. (−3,25 %) potvrzen Nasdaq a WSJ; VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Makro 6/6 a Treasury CMT 3/3 ověřeny. Bez nových kandidátů s ověřeným původním časem; EU kontrola částečná. Futures zastaralé, ostatní hodinové tržní bloky v limitu dle publisheru, některé fundamentální vstupy risk-modelu starší. Pages nepotvrzena.",
-          "en": "NDX close of 25,980.12 points (−3.25%) confirmed by Nasdaq and WSJ; VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. All six macro and all three Treasury CMT figures verified. No new candidates with verified original publication times; EU coverage partial. Futures stale, other hourly market blocks within the publisher's freshness limit, some fundamental risk-model inputs older. Pages unconfirmed."
         }
       }
     }
@@ -3596,7 +3621,7 @@
       "url": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
     },
     {
-      "name": "Reuters – Wall Street open",
+      "name": "Reuters – Wall Street",
       "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
     },
     {
@@ -3610,17 +3635,21 @@
     {
       "name": "Reuters – Dell a Nscale",
       "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/"
+    },
+    {
+      "name": "Reuters – Fed Barkin a Goolsbee",
+      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T17:04:56Z",
+  "reportAtUtc": "2026-12-11T18:02:46Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX 11. 12. v 18:03:40 CET na 26 376,62 b. (+1,53 %, −15,89 % od ATH), dle Investing.com. Částečné zotavení čipů při pokračujícím riziku AI financování; Reuters uvádí 7% pokles Dell a leasingovou expozici vůči Nscale kolem 2,54 mld. USD. VXN k 10. 12. nezávisle potvrzen, breadth a RSI převzaty z posledních denních bloků; NQ futures kontrolované 17:19 CET a hodinové bloky z 16:59 CET jsou mimo časové limity. Starší fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října; EU kontrola částečná, Pages nezávisle nepotvrzeny.",
-      "en": "Cash NDX on Dec 11 at 18:03:40 CET at 26,376.62 points (+1.53%, −15.89% from ATH), per Investing.com. Partial chip recovery amid continuing AI financing risk; Reuters reports a 7% Dell decline and roughly USD 2.54bn in lease exposure to Nscale. Dec 10 VXN independently confirmed; breadth and RSI retained from the latest daily blocks; NQ futures checked at 17:19 CET and hourly blocks from 16:59 CET exceed freshness limits. Older November risk-model fundamental inputs and October Fed rate; EU coverage partial, Pages not independently confirmed."
+      "cs": "Cash NDX 11. 12. v 19:00:50 CET na 26 440,35 b. (+1,77 %, −15,69 % od ATH), dle Investing.com. Reuters uvádí zotavení čipů a pokles Brent futures přes 5 %, zatímco rizika financování AI a dalšího utahování Fedu přetrvávají. VXN k 10. 12. potvrzen FRED; RSI a breadth ponechány z denních bloků. Futures kontrolované v 18:26 CET jsou mimo pětiminutový limit; ostatní hodinové bloky z 18:07–18:08 CET jsou v době reportu na hranici limitu. Starší fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října; EU kontrola částečná, Pages nezávisle nepotvrzeny.",
+      "en": "Cash NDX on Dec 11 at 19:00:50 CET at 26,440.35 points (+1.77%, -15.69% from ATH), per Investing.com. Reuters reports a chip recovery and a drop of more than 5% in Brent futures, while AI financing risks and further Fed tightening remain concerns. Dec 10 VXN confirmed via FRED; RSI and breadth retained from daily blocks. Futures checked at 18:26 CET exceed the five-minute limit; other hourly blocks from 18:07–18:08 CET are near the freshness limit at report time. Older November risk-model fundamental inputs and October Fed rate; EU coverage partial, Pages not independently confirmed."
     },
     "macro": {
-      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle posledních uložených hodnot 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; nezávislé ověření všech tří v tomto běhu nedostupné.",
-      "en": "US November CPI −0.1% m/m (October +0.4%), +3.7% y/y; core CPI +0.2% m/m and +2.9% y/y (BLS Dec 10, previously verified). Fed 4.00–4.25% (+25bp, effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB 2W repo 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%; all six figures checked against official sources. Dec 10 Treasury CMT according to last stored values: 2Y 4.78%, 10Y 4.93%, 30Y 5.30%; independent verification of all three unavailable in this run."
+      "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), změna −0,5 p. b.; +3,7 % y/y, jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS 10. 12.). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle uloženého bloku 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; FRED dosud zobrazuje 9. 12., shodné datum všech tří aktuálních hodnot nezávisle nepotvrzeno.",
+      "en": "US November CPI −0.1% m/m (October +0.4%), change −0.5 percentage points; +3.7% y/y, core CPI +0.2% m/m and +2.9% y/y (BLS Dec 10). Fed 4.00–4.25% (+25bp, effective Dec 10), ECB deposit rate 2.50% (Sep 16), CNB 2W repo 4.00% (Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7%; all six figures checked against official sources. Dec 10 Treasury CMT per stored block: 2Y 4.78%, 10Y 4.93%, 30Y 5.30%; FRED still shows Dec 9, so the common date of all three current values is not independently confirmed."
     }
   }
 }
