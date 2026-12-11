@@ -103,31 +103,6 @@
       }
     },
     {
-      "eventKey": "us-cpi-november-2026-20261210",
-      "publishedAtUtc": "2026-12-10T13:30:00Z",
-      "publishedAtPrague": "10. 12. 2026, 14:30",
-      "time": "10. 12. 2026, 14:30",
-      "source": "BLS",
-      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "sourceLinks": [
-        {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
-      "importanceScore": 93,
-      "category": "macroeconomics",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
-          "en": "US / CPI | November CPI fell 0.1% m/m after rising 0.4% in October and was up 3.7% y/y. Core CPI rose 0.2% m/m versus 0.3% previously and 2.9% y/y. Energy fell 4.6% m/m, gasoline 8.6%, while food rose 0.5% and shelter 0.4%. Softer headline monthly inflation reduces price pressure, but core inflation remains above the Fed's target."
-        }
-      }
-    },
-    {
       "eventKey": "sk-memory-demand-ai-agents-20261211",
       "publishedAtUtc": "2026-12-11T06:40:27Z",
       "publishedAtPrague": "11. 12. 2026, 07:40",
@@ -149,6 +124,31 @@
         "title": {
           "cs": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
           "en": "Chips | SK Group chairman Chey Tae-won expects strong memory-chip demand as AI agents and humanoid robots change memory usage. The group includes SK Hynix, the second-largest memory-chip maker; this is management's outlook, not confirmed orders, relevant to NDX chip suppliers."
+        }
+      }
+    },
+    {
+      "eventKey": "us-cpi-november-2026-20261210",
+      "publishedAtUtc": "2026-12-10T13:30:00Z",
+      "publishedAtPrague": "10. 12. 2026, 14:30",
+      "time": "10. 12. 2026, 14:30",
+      "source": "BLS",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "sourceLinks": [
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
+      "importanceScore": 93,
+      "category": "macroeconomics",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
+          "en": "US / CPI | November CPI fell 0.1% m/m after rising 0.4% in October and was up 3.7% y/y. Core CPI rose 0.2% m/m versus 0.3% previously and 2.9% y/y. Energy fell 4.6% m/m, gasoline 8.6%, while food rose 0.5% and shelter 0.4%. Softer headline monthly inflation reduces price pressure, but core inflation remains above the Fed's target."
         }
       }
     },
