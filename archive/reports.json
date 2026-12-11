@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 18:04 CET",
+      "reportAtUtc": "2026-12-11T17:04:56Z",
+      "summary": "Cash NDX 26 376,62 b. (+1,53 %, 18:03:40 CET), částečné zotavení čipů; Dell podle Reuters −7 % při obavách z financování Nscale. VXN 34,14 k 10. 12. potvrzen; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – Dell and Nscale",
+          "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/"
+        },
+        {
+          "label": "FRED – VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 376,62 b. (+1,53 %, 18:03:40 CET), částečné zotavení čipů; Dell podle Reuters −7 % při obavách z financování Nscale. VXN 34,14 k 10. 12. potvrzen; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+          "en": "Cash NDX 26,376.62 points (+1.53%, 18:03:40 CET), partial chip recovery; Dell down 7% per Reuters amid Nscale financing concerns. Dec 10 VXN 34.14 confirmed; all six macro figures verified. EU partial, futures and hourly blocks beyond limits; Treasury, breadth and Pages not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 16:57 CET",
       "reportAtUtc": "2026-12-11T15:57:20Z",
       "summary": "NDX intraday 26 243,85 b. (+1,01 %, 16:33:12 CET), částečné zotavení čipů při pokračujících rizicích AI financování a sazeb. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",

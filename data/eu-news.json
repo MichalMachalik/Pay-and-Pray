@@ -55,31 +55,6 @@
       }
     },
     {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
-        }
-      }
-    },
-    {
       "eventKey": "eu-edp-bulgaria-hungary-20261211",
       "publishedAtUtc": "2026-12-11T12:23:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:23",
@@ -105,6 +80,31 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
+        }
+      }
+    },
+    {
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -260,6 +260,35 @@
       }
     },
     {
+      "eventKey": "thyssenkrupp-nucera-tarragona-150mw-20261211",
+      "publishedAtUtc": "2026-12-11T14:49:00Z",
+      "publishedAtPrague": "11. 12. 2026, 15:49",
+      "time": "11. 12. 2026, 15:49",
+      "source": "thyssenkrupp nucera / EQS News",
+      "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en",
+      "sourceLinks": [
+        {
+          "label": "EQS regulatory announcement",
+          "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en"
+        },
+        {
+          "label": "EQS media release",
+          "url": "https://www.eqs-news.com/news/media/thyssenkrupp-nucera-to-supply-150-mw-of-scalum-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable/9366ce41-9407-4dd4-94cc-2a003765695d_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
+          "en": "thyssenkrupp nucera / Repsol | Following the final investment decision by Repsol and Enagás Renovable, thyssenkrupp nucera won an engineering, procurement, fabrication and supply contract for 150 MW of electrolyzers at Spain's Tarragona complex. Order intake is expected in the first half of FY 2026/27. The project is expected to produce over 22,000 tonnes of renewable hydrogen annually, mainly for renewable methanol and low-carbon products, and according to the company avoid up to 250,000 tonnes of CO₂ annually. Relevant to European industrial investment and hydrogen energy."
+        }
+      }
+    },
+    {
       "eventKey": "eu-ets-review-ministers-20261211",
       "publishedAtUtc": "2026-12-11T06:05:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:05",
@@ -381,31 +410,6 @@
         "title": {
           "cs": "PNE / Německo | PNE 11. 12. uvítala schválení novely EEG a balíčku pro připojení k síti německým Bundestagem. Místo rozsáhlého vyloučení kompenzací za omezení výroby mají vzniknout regionálně odstupňované limity připojovací kapacity. Firma podporuje lepší integraci akumulace a využití přebytků, kritizuje však možnost aktivovat strop nájemného 3,5 %. Průchod Bundesratem příští týden zatím není potvrzen; cílem je účinnost 1. 1. 2027 a první aukce v únoru. Relevantní pro investice do německých obnovitelných zdrojů.",
           "en": "PNE / Germany | On Dec 11, PNE welcomed the German Bundestag's approval of the EEG amendment and grid connection package. Regionally differentiated connection capacity limits are to replace the broad exclusion of compensation for curtailment. The company supports improved storage integration and use of surplus power but criticises the option to activate a 3.5% lease-payment cap. Passage through the Bundesrat next week is not yet confirmed; the targeted effective date is Jan 1, 2027, with the first auction in February. Relevant to German renewable energy investment."
-        }
-      }
-    },
-    {
-      "eventKey": "edf-epr2-final-investment-decision-20261210",
-      "publishedAtUtc": "2026-12-10T17:05:51Z",
-      "publishedAtPrague": "10. 12. 2026, 18:05",
-      "time": "10. 12. 2026, 18:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/frances-edf-approves-100-billion-plan-build-six-nuclear-reactors-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/frances-edf-approves-100-billion-plan-build-six-nuclear-reactors-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EDF / Francie | EDF schválila finální investiční rozhodnutí pro výstavbu šesti jaderných reaktorů EPR2 ve třech lokalitách; očekávané náklady přibližně 100 mld. EUR. Podle Reuters bude 60 % financováno státem zajištěnými bezúročnými úvěry a zbývajících 40 % komerčně; rámcová smlouva na stavební práce má hodnotu přibližně 12 mld. EUR. Evropská komise má definitivně schválit státní podporu začátkem roku 2027.",
-      "importanceScore": 89,
-      "category": "energy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EDF / Francie | EDF schválila finální investiční rozhodnutí pro výstavbu šesti jaderných reaktorů EPR2 ve třech lokalitách; očekávané náklady přibližně 100 mld. EUR. Podle Reuters bude 60 % financováno státem zajištěnými bezúročnými úvěry a zbývajících 40 % komerčně; rámcová smlouva na stavební práce má hodnotu přibližně 12 mld. EUR. Evropská komise má definitivně schválit státní podporu začátkem roku 2027.",
-          "en": "EDF / France | EDF approved the final investment decision to build six EPR2 nuclear reactors at three sites, with expected costs of about EUR 100bn. Reuters reports that state-backed zero-interest loans will finance 60%, with commercial borrowing funding the other 40%; a civil engineering framework agreement is worth about EUR 12bn. Final European Commission state-aid clearance is expected in early 2027."
         }
       }
     },
@@ -739,31 +743,6 @@
       }
     },
     {
-      "eventKey": "alstom-adp-cdg-metro-contract-20261210",
-      "publishedAtUtc": "2026-12-10T17:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:00",
-      "time": "10. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Alstom via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html",
-      "sourceLinks": [
-        {
-          "label": "Alstom via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html"
-        }
-      ],
-      "importanceScore": 75,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
-      "translations": {
-        "title": {
-          "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
-          "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
-        }
-      }
-    },
-    {
       "eventKey": "finexity-achtstein-loi-20261211",
       "publishedAtUtc": "2026-12-11T09:59:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:59",
@@ -793,31 +772,6 @@
       }
     },
     {
-      "eventKey": "vinci-ohla-zs-acquisition-20261210",
-      "publishedAtUtc": "2026-12-10T16:45:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:45",
-      "time": "10. 12. 2026, 17:45",
-      "publicationTimeVerified": true,
-      "source": "VINCI via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html",
-      "sourceLinks": [
-        {
-          "label": "VINCI via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html"
-        }
-      ],
-      "importanceScore": 72,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
-      "translations": {
-        "title": {
-          "cs": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
-          "en": "VINCI / Czechia | VINCI Construction signed an agreement to acquire OHLA ŽS from Spain's OHLA group. The company employs more than 1,700 people and generates annual revenue of approximately EUR 550m; it operates in railway, civil engineering and hydraulic works in Czechia and Slovakia. Completion is expected in 2027 subject to regulatory approvals; the purchase price was not disclosed in the announcement. Relevant to the Czech and European infrastructure sector."
-        }
-      }
-    },
-    {
       "eventKey": "accor-parvus-leadership-20261210",
       "publishedAtUtc": "2026-12-10T21:25:00Z",
       "publishedAtPrague": "10. 12. 2026, 22:25",
@@ -839,60 +793,6 @@
         "title": {
           "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
           "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
-        }
-      }
-    },
-    {
-      "eventKey": "ecb-bank-cyber-resilience-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:54:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:54",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecb-engaging-with-individual-banks-cyber-resilience-plans-supervisor-says-2026-12-10/",
-      "importanceScore": 65,
-      "category": "banking",
-      "title": "ECB / banky | Frank Elderson oznámil, že ECB obdržela plány kybernetické odolnosti od všech bank pod svým dohledem, vyžádané v červenci. Nyní je posuzuje individuálně a v roce 2027 chce zveřejnit příklady správné praxe. Banky mají urychlit zavádění kvantově odolné kryptografie a schopnost reagovat na nové hrozby spojené s AI; relevantní pro provozní riziko a technologické investice evropských bank. Nejde o nový závazný kapitálový požadavek.",
-      "time": "10. 12. 2026, 17:54",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecb-engaging-with-individual-banks-cyber-resilience-plans-supervisor-says-2026-12-10/"
-        },
-        {
-          "label": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/ecb-engaging-individual-banks-cyber-resilience-plans-supervisor-says"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB / banky | Frank Elderson oznámil, že ECB obdržela plány kybernetické odolnosti od všech bank pod svým dohledem, vyžádané v červenci. Nyní je posuzuje individuálně a v roce 2027 chce zveřejnit příklady správné praxe. Banky mají urychlit zavádění kvantově odolné kryptografie a schopnost reagovat na nové hrozby spojené s AI; relevantní pro provozní riziko a technologické investice evropských bank. Nejde o nový závazný kapitálový požadavek.",
-          "en": "ECB / banks | Frank Elderson said the ECB had received cyber resilience action plans from all banks under its supervision, requested in July. It is now assessing them individually and intends to publish examples of good practice in 2027. Banks should accelerate adoption of quantum-safe cryptography and their ability to respond to emerging AI-related threats; relevant to operational risk and technology investment at European banks. This is not a new binding capital requirement."
-        }
-      }
-    },
-    {
-      "eventKey": "austrian-post-seven-senders-20261210",
-      "publishedAtUtc": "2026-12-10T16:49:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:49",
-      "time": "10. 12. 2026, 17:49",
-      "source": "EQS / Austrian Post",
-      "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en",
-      "sourceLinks": [
-        {
-          "label": "EQS / Austrian Post",
-          "url": "https://www.eqs-news.com/news/ad-hoc/osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network/7cc451d2-676f-4ffc-96e8-cfa39c7e595a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Rakousko / logistika | Österreichische Post oznámila dohodu o nákupu 90 % berlínské platformy Seven Senders za přibližně 100 mil. EUR. Seven Senders očekává tržby přes 180 mil. EUR za FY2026, je zisková a působí ve 22 zemích. Zakladatelé si ponechají 10 %; dokončení se očekává v Q1 2027 po potřebných souhlasech. Akvizice rozšiřuje přeshraniční evropskou e-commerce logistiku.",
-          "en": "Austria / logistics | Austrian Post agreed to acquire 90% of Berlin-based Seven Senders for approximately EUR 100m. Seven Senders expects FY2026 revenue above EUR 180m, is profitable and operates in 22 countries. The founders will retain 10%; closing is expected in Q1 2027 subject to approvals. The acquisition expands European cross-border e-commerce logistics."
         }
       }
     },
@@ -974,5 +874,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T16:20:22.000Z"
+  "lastAttemptAtUtc": "2026-12-11T17:04:56Z"
 }
