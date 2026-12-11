@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "11. 12. 2026 07:57 CET",
+  "updatedAtPrague": "11. 12. 2026 08:58 CET",
   "marketStatus": "Cash NDX uzavřen; denní close 10. 12. 2026 potvrzen Nasdaq a Investing.com.",
   "ndx": {
     "value": 25980.12,
@@ -17,275 +17,8 @@
     "trend": "↓",
     "reason": "NDX close 10. 12. −3,25 %, RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100, breadth 35/101 (34,7 %; poskytovatel 34,65 %) a VXN 34,14 (+18,25 %), vše k 10. 12. Breadth updater obnoven."
   },
-  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %, −17,16 % od ATH); close znovu potvrzen Nasdaq a Investing.com. Reuters 11. 12. popisuje pokračující asijský výprodej kvůli financování AI a vyšším sazbám; původní čas této tržní zprávy nepotvrzen. Nová analýza Reuters v 07:11 CET upozorňuje na odhad emisí dluhopisů velkých technologických firem 320 mld. USD v roce 2026 a obdobně v roce 2027 a růst rizikových přirážek high-yield. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední uložená kontrola NQ futures 2026-12-11T06:18:15.774960Z, kotace 2026-12-11T06:08:04Z, status delayed; novější kotace nezávisle nepotvrzena. Futures mimo pětiminutový limit. Hodinové bloky mimo 55minutový limit: top10, markets, futures-ath, oversold, breadth, risk-model. Některé fundamentální vstupy risk-modelu jsou z listopadu a sazby Fedu v tomto souboru z října. EU kontrola částečná; Pages nezávisle nepotvrzena.",
-  "news": [
-    {
-      "eventKey": "ai-debt-credit-market-crowding-20261211",
-      "publishedAtUtc": "2026-12-11T06:11:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:11",
-      "time": "11. 12. 2026, 07:11",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-      "importanceScore": 85,
-      "category": "markets",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
-        }
-      }
-    },
-    {
-      "eventKey": "costco-q1-fy2027-results-20261210",
-      "publishedAtUtc": "2026-12-10T21:24:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:24",
-      "time": "10. 12. 2026, 22:24",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
-        },
-        {
-          "label": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210_htm.xml"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
-      "importanceScore": 88,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "COST | Costco za Q1 FY2027 vykázalo celkové tržby 75,77 mld. USD proti konsenzu LSEG 75,04 mld. USD (+1,0 %), vykázaný zisk na akcii 5,66 USD proti odhadu 4,95 USD; EPS obsahuje daňové přínosy 0,13 USD a 0,34 USD a čistý přínos vrácených cel IEEPA 0,26 USD na akcii. Srovnatelný očištěný EPS ani výhled nebyly ověřeny. Srovnatelné tržby bez vlivu cen pohonných hmot a měn vzrostly o 7,7 % y/y, čisté tržby o 12,7 % y/y a digitálně realizované tržby o 19,6 % y/y. Relevantní pro významnou složku NDX a spotřebitelskou poptávku.",
-          "en": "COST | Costco reported total Q1 FY2027 revenue of USD 75.77bn versus LSEG consensus of USD 75.04bn (+1.0%), and reported EPS of USD 5.66 versus an estimate of USD 4.95; EPS includes tax benefits of USD 0.13 and USD 0.34 and a net benefit of USD 0.26 per share from IEEPA tariff refunds. Comparable adjusted EPS and guidance were not verified. Comparable sales excluding gasoline price and currency effects rose 7.7% y/y, net sales 12.7% y/y and digitally enabled sales 19.6% y/y. Relevant to a significant NDX constituent and consumer demand."
-        }
-      }
-    },
-    {
-      "eventKey": "us-cpi-november-2026-20261210",
-      "publishedAtUtc": "2026-12-10T13:30:00Z",
-      "publishedAtPrague": "10. 12. 2026, 14:30",
-      "time": "10. 12. 2026, 14:30",
-      "source": "BLS",
-      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "sourceLinks": [
-        {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
-      "importanceScore": 93,
-      "category": "macroeconomics",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
-          "en": "US / CPI | November CPI fell 0.1% m/m after rising 0.4% in October and was up 3.7% y/y. Core CPI rose 0.2% m/m versus 0.3% previously and 2.9% y/y. Energy fell 4.6% m/m, gasoline 8.6%, while food rose 0.5% and shelter 0.4%. Softer headline monthly inflation reduces price pressure, but core inflation remains above the Fed's target."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-chip-ownership-export-controls-20261210",
-      "publishedAtUtc": "2026-12-10T11:04:46Z",
-      "publishedAtPrague": "10. 12. 2026, 12:04",
-      "time": "10. 12. 2026, 12:04",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "NVDA | NVIDIA oznámila, že si u vybraných zahraničních cloudových zákazníků ponechá vlastnictví dodávaných AI čipů, bude provádět kontroly jejich umístění a posílí dohled nad exportními pravidly. Zákonodárci obou stran opatření po neveřejném slyšení kritizovali jako opožděná; americké a singapurské úřady vyšetřují bývalého zákazníka Megaspeed kvůli podezření z nelegálního vývozu čipů do Číny. Relevantní pro exportní riziko a obchodní model významné složky NDX.",
-      "importanceScore": 85,
-      "category": "regulation",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "NVDA | NVIDIA oznámila, že si u vybraných zahraničních cloudových zákazníků ponechá vlastnictví dodávaných AI čipů, bude provádět kontroly jejich umístění a posílí dohled nad exportními pravidly. Zákonodárci obou stran opatření po neveřejném slyšení kritizovali jako opožděná; americké a singapurské úřady vyšetřují bývalého zákazníka Megaspeed kvůli podezření z nelegálního vývozu čipů do Číny. Relevantní pro exportní riziko a obchodní model významné složky NDX.",
-          "en": "NVDA | NVIDIA announced that it would retain ownership of AI chips supplied to selected foreign cloud customers, inspect their locations and strengthen export-control oversight. Lawmakers from both parties criticized the measures as late after a closed hearing; US and Singaporean authorities are investigating former customer Megaspeed over suspected illegal chip exports to China. Relevant to export risk and the business model of a major NDX constituent."
-        }
-      }
-    },
-    {
-      "eventKey": "anthropic-ai-research-risk-20261211",
-      "publishedAtUtc": "2026-12-11T01:10:04Z",
-      "publishedAtPrague": "11. 12. 2026, 02:10",
-      "time": "11. 12. 2026, 02:10",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI | Anthropic zvýšil hodnocení katastrofického rizika spojeného s využitím AI modelů při trénování jejich nástupců z nízkého na nejisté. Riziko jednání proti lidským záměrům se zvýšilo, ale zůstává hodnoceno jako nízké. Firma uvádí, že výzkum dosud plně neautomatizovala; některá zlepšení modely vytvářejí samostatně. Zahájení tréninku dalšího pokročilého modelu bylo odloženo na leden kvůli zabezpečení. Relevantní pro harmonogram AI vývoje, cloudovou poptávku a rizika AI investic společností NDX.",
-      "importanceScore": 69,
-      "category": "ai",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI | Anthropic zvýšil hodnocení katastrofického rizika spojeného s využitím AI modelů při trénování jejich nástupců z nízkého na nejisté. Riziko jednání proti lidským záměrům se zvýšilo, ale zůstává hodnoceno jako nízké. Firma uvádí, že výzkum dosud plně neautomatizovala; některá zlepšení modely vytvářejí samostatně. Zahájení tréninku dalšího pokročilého modelu bylo odloženo na leden kvůli zabezpečení. Relevantní pro harmonogram AI vývoje, cloudovou poptávku a rizika AI investic společností NDX.",
-          "en": "AI | Anthropic raised its assessment of catastrophic risk from using AI models to train their successors from low to uncertain. The risk of acting against human intentions has increased but remains classified as low. The company says research has not yet been fully automated, although models independently develop some improvements. Initial training of its next advanced model was postponed until January for security reasons. Relevant to AI development timelines, cloud demand and AI investment risks for NDX companies."
-        }
-      }
-    },
-    {
-      "eventKey": "wall-st-ai-financing-cpi-20261210",
-      "publishedAtUtc": "2026-12-10T10:54:14Z",
-      "publishedAtPrague": "10. 12. 2026, 11:54",
-      "time": "10. 12. 2026, 11:54",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / trhy | V aktualizaci Reuters k 14:16 ET klesal Nasdaq Composite o 2,79 %, S&P 500 o 2,67 % a Dow o 2,86 %. NVIDIA přibližně −5 %, Broadcom +3 %, Adobe −4,7 %; obavy o financování AI a další růst sazeb zatěžují růstové akcie. Jde o průběžný stav obchodování, nikoli závěr ani kotaci cash NDX.",
-      "importanceScore": 80,
-      "category": "market",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / trhy | V aktualizaci Reuters k 14:16 ET klesal Nasdaq Composite o 2,79 %, S&P 500 o 2,67 % a Dow o 2,86 %. NVIDIA přibližně −5 %, Broadcom +3 %, Adobe −4,7 %; obavy o financování AI a další růst sazeb zatěžují růstové akcie. Jde o průběžný stav obchodování, nikoli závěr ani kotaci cash NDX.",
-          "en": "U.S. / markets | In Reuters' 14:16 ET update, Nasdaq Composite fell 2.79%, S&P 500 2.67% and Dow 2.86%. NVIDIA about −5%, Broadcom +3%, Adobe −4.7%; AI financing concerns and further rate increases weigh on growth stocks. This is an intraday snapshot, not a close or cash NDX quote."
-        }
-      }
-    },
-    {
-      "eventKey": "us-treasury-november-deficit-20261210",
-      "publishedAtUtc": "2026-12-10T19:02:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:02",
-      "time": "10. 12. 2026, 20:02",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/us/us-racks-up-587-billion-deficit-first-two-months-fiscal-2027-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/us/us-racks-up-587-billion-deficit-first-two-months-fiscal-2027-2026-12-10/"
-        },
-        {
-          "label": "US Treasury",
-          "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / rozpočet | Listopadový federální deficit činil 183 mld. USD; za první dva měsíce FY2027 dosáhl 587 mld. USD (+129 mld., +28 % y/y). Výdaje za říjen a listopad vzrostly o 10 % na 1,313 bil. USD, příjmy klesly o 2 %; čisté celní příjmy klesly o 37 % na 39,1 mld. USD. Po očištění o kalendářní přesuny by listopadový deficit činil 301 mld. USD (+18 % y/y). Vyšší fiskální potřeby jsou relevantní pro výnosy dluhopisů a diskontní sazby růstových akcií.",
-      "importanceScore": 73,
-      "category": "macro",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / rozpočet | Listopadový federální deficit činil 183 mld. USD; za první dva měsíce FY2027 dosáhl 587 mld. USD (+129 mld., +28 % y/y). Výdaje za říjen a listopad vzrostly o 10 % na 1,313 bil. USD, příjmy klesly o 2 %; čisté celní příjmy klesly o 37 % na 39,1 mld. USD. Po očištění o kalendářní přesuny by listopadový deficit činil 301 mld. USD (+18 % y/y). Vyšší fiskální potřeby jsou relevantní pro výnosy dluhopisů a diskontní sazby růstových akcií.",
-          "en": "U.S. / budget | November federal deficit was USD 183bn; the first two months of FY2027 reached USD 587bn (+129bn, +28% y/y). October–November outlays increased 10% to USD 1.313tn, receipts fell 2%; net customs receipts fell 37% to USD 39.1bn. Adjusted for calendar shifts, November deficit would have been USD 301bn (+18% y/y). Higher fiscal financing needs are relevant to bond yields and growth-stock discount rates."
-        }
-      }
-    },
-    {
-      "eventKey": "us-jobless-claims-week-dec5-20261210",
-      "publishedAtUtc": "2026-12-10T13:42:00Z",
-      "publishedAtPrague": "10. 12. 2026, 14:42",
-      "time": "10. 12. 2026, 14:42",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-moderately-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-moderately-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / trh práce | Nové žádosti o podporu v nezaměstnanosti za týden do 5. 12. vzrostly o 12 tis. na 193 tis. po sezónním očištění proti konsenzu Reuters 191 tis. Pokračující žádosti za týden do 28. 11. klesly o 51 tis. na 1,661 mil.; medián délky nezaměstnanosti v listopadu vzrostl na 12,2 týdne z 11,9. Nízké počty žádostí nepřinášejí výrazný signál oslabení trhu práce, důležitý pro výhled sazeb a ocenění NDX.",
-      "importanceScore": 72,
-      "category": "macroeconomics",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / trh práce | Nové žádosti o podporu v nezaměstnanosti za týden do 5. 12. vzrostly o 12 tis. na 193 tis. po sezónním očištění proti konsenzu Reuters 191 tis. Pokračující žádosti za týden do 28. 11. klesly o 51 tis. na 1,661 mil.; medián délky nezaměstnanosti v listopadu vzrostl na 12,2 týdne z 11,9. Nízké počty žádostí nepřinášejí výrazný signál oslabení trhu práce, důležitý pro výhled sazeb a ocenění NDX.",
-          "en": "US / labor market | Seasonally adjusted initial jobless claims for the week through Dec 5 rose by 12,000 to 193,000 versus Reuters consensus of 191,000. Continuing claims for the week through Nov 28 fell by 51,000 to 1.661 million; median unemployment duration rose to 12.2 weeks in November from 11.9. Low claims do not signal marked labor market weakness, relevant to the rate outlook and NDX valuations."
-        }
-      }
-    },
-    {
-      "eventKey": "ciena-q4-fy2026-results-20261210",
-      "publishedAtUtc": "2026-12-10T12:01:00Z",
-      "publishedAtPrague": "10. 12. 2026, 13:01",
-      "time": "10. 12. 2026, 13:01",
-      "source": "Ciena / Business Wire",
-      "url": "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results",
-      "sourceLinks": [
-        {
-          "label": "Ciena / Business Wire",
-          "url": "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results"
-        },
-        {
-          "label": "SEC",
-          "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI / Ciena | Dodavatel optických sítí Ciena vykázal za Q4 FY2026 tržby 1,80 mld. USD (+33 % y/y), upravené EPS 1,89 USD a snížení hrubé marže o přibližně 3,4 procentního bodu zejména kvůli nepeněžnímu odpisu nadbytečných a zastaralých zásob. Výhled FY2027 zvýšil na 8,60 ± 0,20 mld. USD, výhled Q1 činí 1,85 ± 0,05 mld. USD; schválen odkup vlastních akcií až za 5 mld. USD. Výsledky jsou relevantní pro investice do optické konektivity AI datacenter; Ciena není členem NDX.",
-      "importanceScore": 73,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI / Ciena | Dodavatel optických sítí Ciena vykázal za Q4 FY2026 tržby 1,80 mld. USD (+33 % y/y), upravené EPS 1,89 USD a snížení hrubé marže o přibližně 3,4 procentního bodu zejména kvůli nepeněžnímu odpisu nadbytečných a zastaralých zásob. Výhled FY2027 zvýšil na 8,60 ± 0,20 mld. USD, výhled Q1 činí 1,85 ± 0,05 mld. USD; schválen odkup vlastních akcií až za 5 mld. USD. Výsledky jsou relevantní pro investice do optické konektivity AI datacenter; Ciena není členem NDX.",
-          "en": "AI / Ciena | Optical networking supplier Ciena reported Q4 FY2026 revenue of USD 1.80bn (+33% y/y), adjusted EPS of USD 1.89 and an approximately 3.4 percentage point gross margin impact primarily due to a non-cash excess and obsolete inventory charge. It raised FY2027 revenue guidance to USD 8.60 ± 0.20bn, with Q1 guidance of USD 1.85 ± 0.05bn; it authorized up to USD 5bn in share repurchases. Results are relevant to AI data-centre optical connectivity investment; Ciena is not an NDX constituent."
-        }
-      }
-    },
-    {
-      "eventKey": "fed-final-bank-capital-framework-20261210",
-      "publishedAtUtc": "2026-12-10T16:45:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:45",
-      "time": "10. 12. 2026, 17:45",
-      "publicationTimeVerified": true,
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "sourceLinks": [
-        {
-          "label": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
-        }
-      ],
-      "importanceScore": 60,
-      "category": "macroeconomics",
-      "ndxRelevant": true,
-      "title": "USA / bankovní kapitál | Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028; očekávají mírné snížení kapitálových požadavků u velkých bank a střední snížení u menších. U bank s aktivy od 100 mld. USD budou do kapitálu zahrnuty nerealizované zisky a ztráty z vybraných cenných papírů s přechodným obdobím. Změny mohou nepřímo ovlivnit dostupnost úvěrů a financování technologických investic; nejde o bezprostřední změnu sazeb.",
-      "translations": {
-        "title": {
-          "cs": "USA / bankovní kapitál | Americké bankovní úřady dokončily pravidla Basel III s účinností 1. 1. 2028; očekávají mírné snížení kapitálových požadavků u velkých bank a střední snížení u menších. U bank s aktivy od 100 mld. USD budou do kapitálu zahrnuty nerealizované zisky a ztráty z vybraných cenných papírů s přechodným obdobím. Změny mohou nepřímo ovlivnit dostupnost úvěrů a financování technologických investic; nejde o bezprostřední změnu sazeb.",
-          "en": "US / bank capital | US banking regulators finalized Basel III rules effective Jan 1, 2028; they expect modest reductions in capital requirements for large banks and moderate reductions for smaller banks. Banks with at least USD 100bn in assets will include unrealized gains and losses on certain securities in capital, with a transition period. The changes may indirectly affect credit availability and technology investment financing; they are not an immediate change in interest rates."
-        }
-      }
-    }
-  ],
+  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %, −17,16 % od ATH), potvrzeno Nasdaq a Investing.com; Nasdaq zobrazuje odlišnou bodovou změnu, procento je z denní řady Investing.com. Reuters 11. 12. popisuje pokračující asijský výprodej kvůli financování AI a vyšším sazbám. Nový průzkum Caliber zveřejněný Reuters ukazuje 52 % podpory a 33 % odporu vůči zavedení asistenčního systému Tesla v šesti evropských zemích před možným hlasováním EU 15. 12.; původní čas publikace nepotvrzen, proto nezařazeno do poolů. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední uložená kontrola NQ futures 07:19 UTC, kotace 07:09 UTC, delayed; futures mimo pětiminutový limit. Hodinové bloky kontrolované 07:01 UTC jsou mimo 55minutový limit. Některé fundamentální vstupy risk-modelu jsou z listopadu, sazby Fedu z října. EU kontrola částečná; Pages nepotvrzena.",
+  "news": [],
   "leaders": [
     {
       "ticker": "NVDA",
@@ -333,6 +66,31 @@
     }
   },
   "archive": [
+    {
+      "time": "11. 12. 2026 08:58 CET",
+      "reportAtUtc": "2026-12-11T07:58:00Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI. Průzkum Tesla v EU zveřejněný Reuters bez potvrzeného původního času. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Přetrvávají obavy o financování AI. Průzkum Tesla v EU zveřejněný Reuters bez potvrzeného původního času. Makro 6/6 ověřeno, Treasury nezávisle nepotvrzeno, EU kontrola částečná.",
+          "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. AI funding concerns persist. Tesla EU survey published by Reuters without confirmed original publication time. All six macro figures verified; Treasury not independently confirmed, EU coverage partial."
+        }
+      }
+    },
     {
       "time": "11. 12. 2026 07:57 CET",
       "reportAtUtc": "2026-12-11T06:57:00Z",
@@ -3345,7 +3103,7 @@
       "url": "https://ycharts.com/indices/%5EVXN/level"
     },
     {
-      "name": "Investing – NDX historie",
+      "name": "Investing.com NDX historical",
       "url": "https://www.investing.com/indices/nq-100-historical-data"
     },
     {
@@ -4875,13 +4633,17 @@
     {
       "name": "Reuters AI credit markets",
       "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T06:57:00Z",
+  "reportAtUtc": "2026-12-11T07:58:00Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %, −17,16 % od ATH); close znovu potvrzen Nasdaq a Investing.com. Reuters 11. 12. popisuje pokračující asijský výprodej kvůli financování AI a vyšším sazbám; původní čas této tržní zprávy nepotvrzen. Nová analýza Reuters v 07:11 CET upozorňuje na odhad emisí dluhopisů velkých technologických firem 320 mld. USD v roce 2026 a obdobně v roce 2027 a růst rizikových přirážek high-yield. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední uložená kontrola NQ futures 2026-12-11T06:18:15.774960Z, kotace 2026-12-11T06:08:04Z, status delayed; novější kotace nezávisle nepotvrzena. Futures mimo pětiminutový limit. Hodinové bloky mimo 55minutový limit: top10, markets, futures-ath, oversold, breadth, risk-model. Některé fundamentální vstupy risk-modelu jsou z listopadu a sazby Fedu v tomto souboru z října. EU kontrola částečná; Pages nezávisle nepotvrzena.",
-      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25%, −17.16% from ATH); the close was reconfirmed by Nasdaq and Investing.com. On Dec 11 Reuters reports continued Asian selling on AI financing concerns and higher rates; the original publication time of that market report is unconfirmed. New Reuters analysis at 07:11 CET highlights estimated bond issuance of USD 320bn by large technology companies in 2026 and a similar amount in 2027, and widening high-yield spreads. VXN 34.14 (+18.25%) and MA50 breadth 34.65% for Dec 10 independently confirmed; RSI14 39.95 and oversold 91.4/100 from the publisher. Last stored NQ futures check 2026-12-11T06:18:15.774960Z, quote 2026-12-11T06:08:04Z, status delayed; a newer quote was not independently confirmed. Futures beyond the five-minute limit. Hourly blocks beyond the 55-minute limit: top10, markets, futures-ath, oversold, breadth, risk-model. Some risk-model fundamental inputs date to November and the Fed rate in that file dates to October. EU coverage partial; Pages not independently confirmed."
+      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 %, −17,16 % od ATH), potvrzeno Nasdaq a Investing.com; Nasdaq zobrazuje odlišnou bodovou změnu, procento je z denní řady Investing.com. Reuters 11. 12. popisuje pokračující asijský výprodej kvůli financování AI a vyšším sazbám. Nový průzkum Caliber zveřejněný Reuters ukazuje 52 % podpory a 33 % odporu vůči zavedení asistenčního systému Tesla v šesti evropských zemích před možným hlasováním EU 15. 12.; původní čas publikace nepotvrzen, proto nezařazeno do poolů. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední uložená kontrola NQ futures 07:19 UTC, kotace 07:09 UTC, delayed; futures mimo pětiminutový limit. Hodinové bloky kontrolované 07:01 UTC jsou mimo 55minutový limit. Některé fundamentální vstupy risk-modelu jsou z listopadu, sazby Fedu z října. EU kontrola částečná; Pages nepotvrzena.",
+      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25%, −17.16% from ATH), confirmed by Nasdaq and Investing.com; Nasdaq displays a different point change, and the percentage is from the Investing.com daily series. Reuters reports continued Asian selling on Dec 11 amid AI financing concerns and higher rates. A new Caliber survey published by Reuters shows 52% support and 33% opposition to the rollout of Tesla's driver-assistance system across six European countries ahead of a possible EU vote on Dec 15; original publication time unconfirmed, so excluded from the pools. VXN 34.14 (+18.25%) and MA50 breadth 34.65% for Dec 10 independently reconfirmed; RSI14 39.95 and oversold 91.4/100 per publisher. Last stored NQ futures check 07:19 UTC, quote 07:09 UTC, delayed; futures beyond the five-minute limit. Hourly blocks checked at 07:01 UTC are beyond the 55-minute limit. Some risk-model fundamental inputs date to November, and Fed rates to October. EU coverage partial; Pages unconfirmed."
     },
     "macro": {
       "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů znovu ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle posledních uložených hodnot 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; nezávislé ověření všech tří v tomto běhu nedostupné.",
