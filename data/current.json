@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "11. 12. 2026 22:58 CET",
-  "marketStatus": "Cash NDX uzavřen; denní závěr 11. 12. potvrzen shodou Nasdaq a historických dat Investing.com.",
+  "updatedAtPrague": "12. 12. 2026 00:03 CET",
+  "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
     "changePercent": 1.28,
@@ -15,7 +15,7 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "↓",
-    "reason": "NDX 11. 12. zůstává 7,04 % pod MA50; její pětiseancový sklon −1,38 %. RSI14 42,93, nad MA50 36 z 101 titulů, VXN 34,14 z 10. 12."
+    "reason": "NDX 11. 12. zůstává 7,04 % pod MA50; její pětiseancový sklon −1,38 %. RSI14 42,93, nad MA50 36 z 101 titulů, VXN 31,02 (11. 12.; Cboe)."
   },
   "driver": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",
   "news": [
@@ -309,8 +309,8 @@
     },
     {
       "ticker": "AVGO",
-      "changePercent": 8.72,
-      "impact": "Denní závěr 11. 12. podle Investing.com.",
+      "changePercent": 8.65,
+      "impact": "Závěrečná kotace Investing.com 11. 12.; předchozí report uváděl +8,72 %.",
       "sourceUrl": "https://www.investing.com/equities/avago-technologies-historical-data"
     }
   ],
@@ -323,26 +323,26 @@
   "forecast": {
     "athReturnPercent": 16,
     "athReason": "Subjektivní šestiměsíční odhad 16 % ponechán; nejde o statisticky kalibrovanou pravděpodobnost.",
-    "downside": "−6,9 až −12,2 %",
-    "downsideReason": "25. percentil terminální ceny, VXN 34,14 (10. 12.), cash NDX 26 312,85 (potvrzený závěr 11. 12.): orientačně 24 501 b. a 23 112 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
+    "downside": "−6,2 až −11,0 %",
+    "downsideReason": "25. percentil terminální ceny, VXN 31,02 (11. 12.), cash NDX 26 312,85 (závěr 11. 12.): orientačně 24672 b. a 23416 b. za 1 a 3 měsíce. Nikoli směrová předpověď, empirická pravděpodobnost ani maximální drawdown.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-12-10",
+      "vxnAsOf": "2026-12-11",
       "cashNdxReferenceAsOf": "2026-12-11",
       "modelQuantile": 0.25,
-      "month1Pct": 6.9,
-      "month3Pct": 12.2,
+      "month1Pct": 6.2,
+      "month3Pct": 11,
       "warning": "Modelová 25% hladina terminální ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nejde o empiricky kalibrovanou pravděpodobnost, směrovou předpověď ani záruku."
     }
   },
   "catalyst": {
-    "event": "Nasdaq má po uzavření seance 11. 12. oznámit úplné výsledky roční rekonstituce NDX, přesný čas nezveřejnil; účinnost před otevřením 21. 12. Výsledky zatím neověřeny.",
+    "event": "Nasdaq potvrdil zařazení Anthropic od 21. 12.; úplný výsledek roční rekonstituce plánovaný po závěru 11. 12. se zatím nepodařilo ověřit.",
     "timePrague": "11. 12. 2026 po 22:00 CET (přesný čas neoznámen)",
     "translations": {
       "event": {
-        "cs": "Nasdaq má po uzavření seance 11. 12. oznámit úplné výsledky roční rekonstituce NDX, přesný čas nezveřejnil; účinnost před otevřením 21. 12. Výsledky zatím neověřeny.",
-        "en": "Nasdaq is scheduled to announce the full annual NDX reconstitution results after the Dec 11 close, exact time undisclosed; effective before the Dec 21 open. Results not yet verified."
+        "cs": "Nasdaq potvrdil zařazení Anthropic od 21. 12.; úplný výsledek roční rekonstituce plánovaný po závěru 11. 12. se zatím nepodařilo ověřit.",
+        "en": "Nasdaq confirmed Anthropic's inclusion effective Dec 21; the full annual reconstitution results scheduled after the Dec 11 close have not yet been verified."
       }
     }
   },
@@ -352,7 +352,7 @@
       "url": "https://indexes.nasdaq.com/index/Overview/NDX"
     },
     {
-      "name": "Cboe VXN",
+      "name": "Cboe",
       "url": "https://www.cboe.com/data/quotes/vxn/metrics"
     },
     {
@@ -1188,7 +1188,7 @@
       "url": "https://ycharts.com/indices/%5EVXN/level"
     },
     {
-      "name": "Investing.com – denní historie NDX",
+      "name": "Investing.com",
       "url": "https://www.investing.com/indices/nq-100-historical-data"
     },
     {
@@ -2752,7 +2752,7 @@
       "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T21:58:35Z",
+  "reportAtUtc": "2026-12-11T23:03:12Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",

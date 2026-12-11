@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 00:03 CET",
+      "reportAtUtc": "2026-12-11T23:03:12Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Cboe",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",
+          "en": "Weekend: cash NDX 26,312.85 (+1.28%), Dec 11 close reconfirmed. VXN declined to 31.02 (−9.14%), RSI14 42.93 and MA50 breadth 35.6%. Full reconstitution not yet confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 22:58 CET",
       "reportAtUtc": "2026-12-11T21:58:35Z",
       "summary": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
