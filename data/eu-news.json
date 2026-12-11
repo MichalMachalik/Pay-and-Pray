@@ -30,6 +30,31 @@
       }
     },
     {
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
+        }
+      }
+    },
+    {
       "eventKey": "eu-edp-bulgaria-hungary-20261211",
       "publishedAtUtc": "2026-12-11T12:23:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:23",
@@ -55,31 +80,6 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
-        }
-      }
-    },
-    {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -160,31 +160,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
-      "publishedAtUtc": "2026-12-11T08:41:00Z",
-      "publishedAtPrague": "11. 12. 2026, 09:41",
-      "time": "11. 12. 2026, 09:41",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-      "importanceScore": 76,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
-        }
-      }
-    },
-    {
       "eventKey": "eu-tobacco-excise-reform-20261211",
       "publishedAtUtc": "2026-12-11T10:25:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:25",
@@ -206,6 +181,31 @@
         "title": {
           "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
           "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
+      "publishedAtUtc": "2026-12-11T08:41:00Z",
+      "publishedAtPrague": "11. 12. 2026, 09:41",
+      "time": "11. 12. 2026, 09:41",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+      "importanceScore": 76,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
         }
       }
     },
@@ -285,31 +285,6 @@
       }
     },
     {
-      "eventKey": "ecb-december-rate-outlook-20261211",
-      "publishedAtUtc": "2026-12-11T05:02:51Z",
-      "publishedAtPrague": "11. 12. 2026, 06:02",
-      "time": "11. 12. 2026, 06:02",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
-      "importanceScore": 76,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
-          "en": "ECB | According to Reuters, markets and economists expect a 25bp deposit rate increase to 2.75% on Dec 17, the third increase in 2026. The subsequent path is uncertain: some economists expect the cycle to end, others see a possible March hike if inflation persists. This is an expectation, not an ECB decision; relevant to European bonds and equity valuations."
-        }
-      }
-    },
-    {
       "eventKey": "claas-fy2026-results-20261211",
       "publishedAtUtc": "2026-12-11T12:00:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:00",
@@ -331,6 +306,31 @@
         "title": {
           "cs": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
           "en": "CLAAS / Germany | The agricultural machinery maker reported FY2026 net sales growth of 8% to EUR 5.3 billion, consolidated net income of EUR 209.8 million and EBITDA of EUR 534.8 million (+2.2%). The equity ratio rose to 48.8%. New machinery sales, particularly tractors, drove growth; the family-owned company is investing in products, digitalisation and international facilities. Relevant to demand in European mechanical engineering; this is not a publicly traded stock."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-december-rate-outlook-20261211",
+      "publishedAtUtc": "2026-12-11T05:02:51Z",
+      "publishedAtPrague": "11. 12. 2026, 06:02",
+      "time": "11. 12. 2026, 06:02",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+          "en": "ECB | According to Reuters, markets and economists expect a 25bp deposit rate increase to 2.75% on Dec 17, the third increase in 2026. The subsequent path is uncertain: some economists expect the cycle to end, others see a possible March hike if inflation persists. This is an expectation, not an ECB decision; relevant to European bonds and equity valuations."
         }
       }
     },
@@ -460,31 +460,6 @@
       }
     },
     {
-      "eventKey": "zentiva-eu-wastewater-financing-review-20261211",
-      "publishedAtUtc": "2026-12-11T12:15:00Z",
-      "publishedAtPrague": "11. 12. 2026, 13:15",
-      "time": "11. 12. 2026, 13:15",
-      "source": "Zentiva / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/zentiva-welcomes-new-scientific-evidence-that-reinforces-call-to-pause-eu-wastewater-financing-rules-to-protect-access-to-affordable-medicines/1a23e89d-79af-4076-a45e-dd2410a3e012_en",
-      "sourceLinks": [
-        {
-          "label": "Zentiva / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/zentiva-welcomes-new-scientific-evidence-that-reinforces-call-to-pause-eu-wastewater-financing-rules-to-protect-access-to-affordable-medicines/1a23e89d-79af-4076-a45e-dd2410a3e012_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / farmacie | Zentiva 11. 12. podpořila výzvu k dočasnému pozastavení implementace článku 9 směrnice EU o čištění městských odpadních vod do přezkoumání vědeckých a ekonomických dopadů. Podle společnosti studie dvou řeckých čistíren odhadla podíl léčiv na vypočtené toxické zátěži na 7 %, zatímco posouzení dopadů Evropské komise uvádělo přibližně 66 %. Jde o stanovisko společnosti a omezenou studii, nikoli přijatou změnu legislativy; relevantní pro budoucí náklady evropských výrobců léčiv a dostupnost léčiv.",
-      "importanceScore": 55,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / farmacie | Zentiva 11. 12. podpořila výzvu k dočasnému pozastavení implementace článku 9 směrnice EU o čištění městských odpadních vod do přezkoumání vědeckých a ekonomických dopadů. Podle společnosti studie dvou řeckých čistíren odhadla podíl léčiv na vypočtené toxické zátěži na 7 %, zatímco posouzení dopadů Evropské komise uvádělo přibližně 66 %. Jde o stanovisko společnosti a omezenou studii, nikoli přijatou změnu legislativy; relevantní pro budoucí náklady evropských výrobců léčiv a dostupnost léčiv.",
-          "en": "EU / pharmaceuticals | On Dec 11 Zentiva backed a call to temporarily suspend implementation of Article 9 of the EU Urban Wastewater Treatment Directive pending reassessment of its scientific and economic impacts. According to the company, a study of two Greek wastewater plants estimated pharmaceuticals accounted for 7% of the calculated toxic load, compared with about 66% in the European Commission's impact assessment. This is a corporate position and a limited study, not an adopted legislative change; relevant to future costs for European pharmaceutical manufacturers and medicine availability."
-        }
-      }
-    },
-    {
       "eventKey": "novo-uk-clinical-trials-investment-20261211",
       "publishedAtUtc": "2026-12-11T00:03:08Z",
       "publishedAtPrague": "11. 12. 2026, 01:03",
@@ -535,6 +510,31 @@
         "title": {
           "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
           "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
+        }
+      }
+    },
+    {
+      "eventKey": "zentiva-eu-wastewater-financing-review-20261211",
+      "publishedAtUtc": "2026-12-11T12:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:15",
+      "time": "11. 12. 2026, 13:15",
+      "source": "Zentiva / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/zentiva-welcomes-new-scientific-evidence-that-reinforces-call-to-pause-eu-wastewater-financing-rules-to-protect-access-to-affordable-medicines/1a23e89d-79af-4076-a45e-dd2410a3e012_en",
+      "sourceLinks": [
+        {
+          "label": "Zentiva / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/zentiva-welcomes-new-scientific-evidence-that-reinforces-call-to-pause-eu-wastewater-financing-rules-to-protect-access-to-affordable-medicines/1a23e89d-79af-4076-a45e-dd2410a3e012_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / farmacie | Zentiva 11. 12. podpořila výzvu k dočasnému pozastavení implementace článku 9 směrnice EU o čištění městských odpadních vod do přezkoumání vědeckých a ekonomických dopadů. Podle společnosti studie dvou řeckých čistíren odhadla podíl léčiv na vypočtené toxické zátěži na 7 %, zatímco posouzení dopadů Evropské komise uvádělo přibližně 66 %. Jde o stanovisko společnosti a omezenou studii, nikoli přijatou změnu legislativy; relevantní pro budoucí náklady evropských výrobců léčiv a dostupnost léčiv.",
+      "importanceScore": 55,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / farmacie | Zentiva 11. 12. podpořila výzvu k dočasnému pozastavení implementace článku 9 směrnice EU o čištění městských odpadních vod do přezkoumání vědeckých a ekonomických dopadů. Podle společnosti studie dvou řeckých čistíren odhadla podíl léčiv na vypočtené toxické zátěži na 7 %, zatímco posouzení dopadů Evropské komise uvádělo přibližně 66 %. Jde o stanovisko společnosti a omezenou studii, nikoli přijatou změnu legislativy; relevantní pro budoucí náklady evropských výrobců léčiv a dostupnost léčiv.",
+          "en": "EU / pharmaceuticals | On Dec 11 Zentiva backed a call to temporarily suspend implementation of Article 9 of the EU Urban Wastewater Treatment Directive pending reassessment of its scientific and economic impacts. According to the company, a study of two Greek wastewater plants estimated pharmaceuticals accounted for 7% of the calculated toxic load, compared with about 66% in the European Commission's impact assessment. This is a corporate position and a limited study, not an adopted legislative change; relevant to future costs for European pharmaceutical manufacturers and medicine availability."
         }
       }
     },
@@ -610,31 +610,6 @@
         "title": {
           "cs": "VINCI / letiště | London Gatwick, v němž VINCI Airports vlastní 50,01 %, zveřejnilo plán investic 7 mld. GBP během 15 let, přibližně polovinu na rozšíření letiště; financování má být plně soukromé. Plán zahrnuje úpravu severní dráhy pro vzlety, rozšíření obou terminálů a silniční přístup. Kapacita má přesáhnout 80 mil. cestujících ročně proti očekávaným přibližně 41 mil. v roce 2026. Projekt severní dráhy byl schválen dříve v roce 2026; investiční plán je relevantní pro kapitálové výdaje francouzské skupiny VINCI.",
           "en": "VINCI / airports | London Gatwick, 50.01% owned by VINCI Airports, published a GBP 7bn investment plan over 15 years, with around half allocated to expansion; it is to be fully privately financed. The plan includes converting the Northern Runway for take-offs, extending both terminals and improving road access. Capacity is expected to exceed 80m passengers a year versus about 41m expected in 2026. The Northern Runway project was approved earlier in 2026; the investment plan is relevant to French group VINCI's capital expenditure."
-        }
-      }
-    },
-    {
-      "eventKey": "alstom-adp-cdg-metro-contract-20261210",
-      "publishedAtUtc": "2026-12-10T17:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:00",
-      "time": "10. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Alstom via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html",
-      "sourceLinks": [
-        {
-          "label": "Alstom via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html"
-        }
-      ],
-      "importanceScore": 75,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
-      "translations": {
-        "title": {
-          "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
-          "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
         }
       }
     },
@@ -735,6 +710,31 @@
         "title": {
           "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
           "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+        }
+      }
+    },
+    {
+      "eventKey": "alstom-adp-cdg-metro-contract-20261210",
+      "publishedAtUtc": "2026-12-10T17:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:00",
+      "time": "10. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Alstom via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html",
+      "sourceLinks": [
+        {
+          "label": "Alstom via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419522/0/en/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction.html"
+        }
+      ],
+      "importanceScore": 75,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+      "translations": {
+        "title": {
+          "cs": "Alstom / Francie | Groupe ADP zadala společnosti Alstom zakázku přibližně za 1,2 mld. EUR na projektování, modernizaci, provoz a údržbu automatizovaného metra letiště Paris-Charles de Gaulle. Zahrnuje 14 let provozu a údržby, prodloužení linky LISA, novou přestupní linku a 12 automatizovaných vlaků. Zakázka souvisí s regulačním kontraktem letiště na roky 2027–2034; relevantní pro zakázkovou knihu evropského dodavatele železničních technologií.",
+          "en": "Alstom / France | Groupe ADP awarded Alstom a contract worth approximately EUR 1.2bn for the design, modernisation, operation and maintenance of the automated metro at Paris-Charles de Gaulle airport. It includes 14 years of operation and maintenance, extension of the LISA line, a new passenger transfer line and 12 automated trains. The contract is linked to the airport's 2027–2034 regulatory contract; relevant to the European rail technology supplier's order book."
         }
       }
     },
