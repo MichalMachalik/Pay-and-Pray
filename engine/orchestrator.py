@@ -1,5 +1,6 @@
 """One coordinator, independent source checks, atomic publication and explicit health."""
 import argparse
+from datetime import timedelta
 import os
 import subprocess
 import sys
@@ -45,6 +46,10 @@ def inspect(block, now, previous=None):
             details.append("Daily observation differs from last completed Nasdaq session " + expected)
     if name == "risk-model":
         m = d["market"]
+        for field in ("ndxCloseAsOf", "highYieldOasAsOf", "qqqForwardPEAsOf", "nextFedMovePricingAsOf"):
+            value = m.get(field)
+            if not 0 <= age_minutes(str(value) + "T00:00:00Z", now) < (RULES["freshness"]["maxDailyObservationDays"] + 1) * 1440:
+                details.append(f"Review dated risk input {field}: {value}")
         if not -2 <= age_minutes(m.get("treasuryCheckedAtUtc"), now) <= RULES["freshness"]["sourceCheckMinutes"]:
             details.append("Treasury source check stale")
         if not -2 <= age_minutes(m.get("vxnCheckedAtUtc"), now) <= RULES["freshness"]["sourceCheckMinutes"]:
@@ -68,13 +73,15 @@ def restore(before):
             path.write_bytes(contents)
 
 
-def refresh(block, now, previous, force=False, project_only=False):
+def refresh(block, now, previous, force=False, project_only=False, requested=False):
     name = block["id"]
     try:
         status, times = inspect(block, now, previous)
     except Exception as exc:
         status, times = {"status": "failed", "details": [str(exc).split("\n")[0][:180]]}, []
-    due = force or not times or any(not -2 <= age_minutes(t, now) < block["intervalMinutes"] for t in times)
+    due = force or requested or not times or any(not -2 <= age_minutes(t, now) < block["intervalMinutes"] for t in times)
+    if not project_only and (previous or {}).get("status") == "failed":
+        due = True
     if project_only or not due:
         return status
     # Failed external feeds get a bounded retry delay, independently of other sources.
@@ -82,6 +89,9 @@ def refresh(block, now, previous, force=False, project_only=False):
     if not force and prior.get("status") in ("failed", "partial") and 0 <= age_minutes(prior.get("lastAttemptAtUtc"), now) < min(15, block["intervalMinutes"]):
         status["status"] = prior["status"]
         status["details"] = list(dict.fromkeys(status.get("details", []) + prior.get("details", [])))
+        retry = parse_utc(prior["lastAttemptAtUtc"]) + timedelta(minutes=min(15, block["intervalMinutes"]))
+        status["retryAfterUtc"] = iso_utc(retry)
+        print("Deferred", name, "until", status["retryAfterUtc"], flush=True)
         return status
     paths = [ROOT / p for p in block["outputs"]]
     before = {p: p.read_bytes() if p.exists() else None for p in paths}
@@ -94,7 +104,7 @@ def refresh(block, now, previous, force=False, project_only=False):
         if run.stderr:
             print(run.stderr, end="", file=sys.stderr, flush=True)
         if run.returncode not in (0, 2):
-            raise RuntimeError("source updater exit " + str(run.returncode) + ": " + (run.stderr or run.stdout)[-260:])
+            raise RuntimeError("source updater exit " + str(run.returncode) + ": " + ((run.stderr or run.stdout).strip().splitlines() or ["no error message"])[-1][:215])
         status, _ = inspect(block, utc_now(), previous)
         if run.returncode == 2:
             status["status"] = "partial"
@@ -111,10 +121,31 @@ def refresh(block, now, previous, force=False, project_only=False):
 def run(force=False, project_only=False):
     now = utc_now()
     old = read_json(ROOT / "data/status.json", {}).get("blocks", {})
+    try:
+        request = read_json(ROOT / "inbox/recheck.json", {})
+        stamp = request.get("requestedAtUtc")
+        names = request.get("blocks")
+        if not isinstance(names, list) or not 0 <= age_minutes(stamp, now) <= 65:
+            names = []
+    except (ValueError, AttributeError, OSError):
+        names = []
     status = {}
     for block in BLOCKS:
-        status[block["id"]] = refresh(block, now, old.get(block["id"]), force, project_only)
+        key = block["id"]
+        prior = old.get(key, {})
+        requested = (key in names and not project_only and
+                     age_minutes(prior.get("lastAttemptAtUtc"), now) > age_minutes(stamp, now))
+        status[key] = refresh(block, now, prior, force, project_only, requested=requested)
+        if key in names and not project_only:
+            row = status[key]
+            row["recheckRequestedAtUtc"] = stamp
+            row["recheckResult"] = ("deferred" if requested and "retryAfterUtc" in row
+                                    else "attempted" if requested else "already attempted")
+            print("Recheck", key, stamp, row["recheckResult"], row["status"], flush=True)
     publish_reports(ROOT, utc_now(), status)
+    eu = status.get("eu-news", {})
+    if eu.get("status") in ("partial", "stale") and not eu.get("details"):
+        eu["details"] = ["EU check incomplete or expired. Last full check: " + str(eu.get("lastSuccessAtUtc"))]
     result = {"schemaVersion": 1, "generatedAtUtc": iso_utc(utc_now()), "blocks": status}
     validate("status", result)
     atomic_json(ROOT / "data/status.json", result)
