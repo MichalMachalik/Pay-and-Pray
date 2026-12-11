@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "11. 12. 2026 10:03 CET",
+  "updatedAtPrague": "11. 12. 2026 10:57 CET",
   "marketStatus": "Cash NDX uzavřen; denní close 10. 12. 2026 potvrzen Nasdaq a Investing.com.",
   "ndx": {
     "value": 25980.12,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "NDX close 10. 12. −3,25 %, RSI14 39,95, MA50 −8,49 %, sklon MA50 −1,34 % za pět seancí, oversold 91,4/100, breadth 35/101 (34,7 %; poskytovatel 34,65 %) a VXN 34,14 (+18,25 %), vše k 10. 12. Breadth updater obnoven."
   },
-  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle denní řady Yahoo Finance, −17,16 % od ATH); Nasdaq potvrzuje hodnotu, ale uvádí odlišnou bodovou změnu. Reuters 11. 12. popisuje pokračující výprodej kvůli rizikům financování AI a vyšším sazbám. Předseda SK Group očekává silnou poptávku po pamětech díky AI agentům a humanoidním robotům. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední načtená kontrola NQ futures 08:21 UTC, kotace 08:11 UTC, zpožděná; kontrola mimo pětiminutový limit. Hodinové bloky z 08:01–08:02 UTC mimo 55minutový limit. Fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října jsou starší. EU kontrola částečná; Pages nepotvrzena.",
+  "driver": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle denní řady Yahoo Finance a Investing.com, −17,16 % od ATH); Nasdaq potvrzuje hodnotu, ale uvádí odlišnou bodovou změnu. Reuters 11. 12. popisuje pokračující globální výprodej kvůli rizikům financování AI a vyšším sazbám. UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu i březnu 2027 namísto jediného březnového zvýšení; jde o prognózu. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední načtená kontrola NQ futures 2026-12-11T09:20:33.503302Z, kotace 2026-12-11T09:10:31Z, zpožděná; kontrola mimo pětiminutový limit. Hodinové tržní bloky dle statusu v 55minutovém limitu. Fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října jsou starší. EU kontrola částečná; Pages nepotvrzena.",
   "news": [
     {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
@@ -41,6 +41,31 @@
         "title": {
           "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
           "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
+        }
+      }
+    },
+    {
+      "eventKey": "ubs-gwm-fed-two-hikes-20261211",
+      "publishedAtUtc": "2026-12-11T08:25:50Z",
+      "publishedAtPrague": "11. 12. 2026, 09:25",
+      "time": "11. 12. 2026, 09:25",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Fed / UBS | UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu a dalších 25 bb v březnu 2027, místo dříve očekávaného jediného březnového zvýšení. Důvodem jsou přetrvávající inflační tlaky. Jde o prognózu UBS, nikoli rozhodnutí Fedu; vyšší diskontní sazby mohou zatížit valuace technologických složek NDX.",
+      "importanceScore": 77,
+      "category": "macroeconomics",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Fed / UBS | UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu a dalších 25 bb v březnu 2027, místo dříve očekávaného jediného březnového zvýšení. Důvodem jsou přetrvávající inflační tlaky. Jde o prognózu UBS, nikoli rozhodnutí Fedu; vyšší diskontní sazby mohou zatížit valuace technologických složek NDX.",
+          "en": "Fed / UBS | UBS Global Wealth Management now expects the Fed to raise rates by 25bp in January and another 25bp in March 2027, instead of its previous forecast of a single March hike. Persistent inflation pressures are the reason. This is a UBS forecast, not a Fed decision; higher discount rates could weigh on valuations of NDX technology constituents."
         }
       }
     },
@@ -78,31 +103,6 @@
       }
     },
     {
-      "eventKey": "sk-memory-demand-ai-agents-20261211",
-      "publishedAtUtc": "2026-12-11T06:40:27Z",
-      "publishedAtPrague": "11. 12. 2026, 07:40",
-      "time": "11. 12. 2026, 07:40",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
-          "en": "Chips | SK Group chairman Chey Tae-won expects strong memory-chip demand as AI agents and humanoid robots change memory usage. The group includes SK Hynix, the second-largest memory-chip maker; this is management's outlook, not confirmed orders, relevant to NDX chip suppliers."
-        }
-      }
-    },
-    {
       "eventKey": "us-cpi-november-2026-20261210",
       "publishedAtUtc": "2026-12-10T13:30:00Z",
       "publishedAtPrague": "10. 12. 2026, 14:30",
@@ -124,6 +124,31 @@
         "title": {
           "cs": "USA / CPI | Listopadový CPI klesl o 0,1 % m/m po říjnovém růstu o 0,4 %; meziročně +3,7 %. Jádrový CPI vzrostl o 0,2 % m/m proti předchozím +0,3 % a o 2,9 % y/y. Energie −4,6 % m/m, benzín −8,6 %, potraviny +0,5 % a bydlení +0,4 %. Slabší celková měsíční inflace tlumí cenový tlak, ale jádrová inflace zůstává nad cílem Fedu.",
           "en": "US / CPI | November CPI fell 0.1% m/m after rising 0.4% in October and was up 3.7% y/y. Core CPI rose 0.2% m/m versus 0.3% previously and 2.9% y/y. Energy fell 4.6% m/m, gasoline 8.6%, while food rose 0.5% and shelter 0.4%. Softer headline monthly inflation reduces price pressure, but core inflation remains above the Fed's target."
+        }
+      }
+    },
+    {
+      "eventKey": "sk-memory-demand-ai-agents-20261211",
+      "publishedAtUtc": "2026-12-11T06:40:27Z",
+      "publishedAtPrague": "11. 12. 2026, 07:40",
+      "time": "11. 12. 2026, 07:40",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Čipy | Předseda SK Group Chey Tae-won očekává silnou poptávku po paměťových čipech díky změně jejich využití v AI agentech a humanoidních robotech. Skupina zahrnuje SK Hynix, druhého největšího výrobce pamětí; jde o výhled vedení, nikoli potvrzené objednávky, relevantní pro dodavatele čipů v NDX.",
+          "en": "Chips | SK Group chairman Chey Tae-won expects strong memory-chip demand as AI agents and humanoid robots change memory usage. The group includes SK Hynix, the second-largest memory-chip maker; this is management's outlook, not confirmed orders, relevant to NDX chip suppliers."
         }
       }
     },
@@ -358,6 +383,31 @@
     }
   },
   "archive": [
+    {
+      "time": "11. 12. 2026 10:57 CET",
+      "reportAtUtc": "2026-12-11T09:57:10Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. UBS GWM nově očekává dvě zvýšení sazeb Fedu o 25 bb v lednu a březnu 2027; obavy o financování AI pokračují. Makro 6/6 ověřeno, Treasury k 10. 12. nezávisle nepotvrzeno, EU kontrola částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. UBS GWM nově očekává dvě zvýšení sazeb Fedu o 25 bb v lednu a březnu 2027; obavy o financování AI pokračují. Makro 6/6 ověřeno, Treasury k 10. 12. nezávisle nepotvrzeno, EU kontrola částečná.",
+          "en": "NDX close 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% for Dec 10 confirmed. UBS GWM now expects two 25bp Fed hikes in January and March 2027; AI financing concerns persist. All six macro figures verified, Dec 10 Treasury not independently confirmed, EU coverage partial."
+        }
+      }
+    },
     {
       "time": "11. 12. 2026 10:03 CET",
       "reportAtUtc": "2026-12-11T09:03:08Z",
@@ -705,31 +755,6 @@
         "summary": {
           "cs": "Cash NDX 26 109,65 b. (−2,77 %) ve 20:30 CET; obavy o financování AI a sazby trvají. Deficit USA 587 mld. USD za říjen–listopad (+28 % y/y). VXN potvrzen k 9. 12.; breadth v repu 44,6 % vs. přímý zdroj 38,61 %, updater selhal. Makro 6/6 ověřeno, EU částečně, futures a tržní bloky zastaralé, Pages neověřena.",
           "en": "Cash NDX 26,109.65 points (−2.77%) at 20:30 CET; AI financing and rate concerns persist. U.S. October–November deficit USD 587bn (+28% y/y). VXN confirmed for Dec 9; repository breadth 44.6% vs direct source 38.61%, updater failed. All six macro figures verified, EU partial, futures and market blocks stale, Pages unverified."
-        }
-      }
-    },
-    {
-      "time": "10. 12. 2026 20:00 CET",
-      "reportAtUtc": "2026-12-10T19:00:43Z",
-      "summary": "Cash NDX 26 091,29 b. (−2,83 %) ve 20:00 CET; pokles se prohloubil. Žádosti o podporu v USA 193 tis. proti konsenzu 191 tis. Obavy o financování AI trvají; STOXX 600 uzavřel −1,3 %. VXN a breadth potvrzeny k 9. 12., makro 6/6 ověřeno; EU částečně, futures a tržní bloky zastaralé, Pages neověřena.",
-      "sourceLinks": [
-        {
-          "label": "WSJ NDX",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "Reuters US jobless claims",
-          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-moderately-2026-12-10/"
-        },
-        {
-          "label": "Reuters Europe",
-          "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 091,29 b. (−2,83 %) ve 20:00 CET; pokles se prohloubil. Žádosti o podporu v USA 193 tis. proti konsenzu 191 tis. Obavy o financování AI trvají; STOXX 600 uzavřel −1,3 %. VXN a breadth potvrzeny k 9. 12., makro 6/6 ověřeno; EU částečně, futures a tržní bloky zastaralé, Pages neověřena.",
-          "en": "Cash NDX 26,091.29 points (−2.83%) at 20:00 CET; decline deepened. US initial jobless claims 193,000 versus consensus of 191,000. AI financing concerns persist; STOXX 600 closed down 1.3%. VXN and breadth confirmed for Dec 9, all six official macro figures verified; EU partial, futures and market blocks stale, Pages unverified."
         }
       }
     }
@@ -1266,7 +1291,7 @@
       "url": "https://indexes.nasdaq.com/index/Overview/NDX"
     },
     {
-      "name": "Cboe",
+      "name": "Cboe VXN",
       "url": "https://www.cboe.com/data/quotes/vxn/metrics"
     },
     {
@@ -3640,13 +3665,17 @@
     {
       "name": "Reuters SK Group",
       "url": "https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/"
+    },
+    {
+      "name": "Reuters UBS GWM",
+      "url": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
     }
   ],
-  "reportAtUtc": "2026-12-11T09:03:08Z",
+  "reportAtUtc": "2026-12-11T09:57:10Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle denní řady Yahoo Finance, −17,16 % od ATH); Nasdaq potvrzuje hodnotu, ale uvádí odlišnou bodovou změnu. Reuters 11. 12. popisuje pokračující výprodej kvůli rizikům financování AI a vyšším sazbám. Předseda SK Group očekává silnou poptávku po pamětech díky AI agentům a humanoidním robotům. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. znovu nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední načtená kontrola NQ futures 08:21 UTC, kotace 08:11 UTC, zpožděná; kontrola mimo pětiminutový limit. Hodinové bloky z 08:01–08:02 UTC mimo 55minutový limit. Fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října jsou starší. EU kontrola částečná; Pages nepotvrzena.",
-      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25% per Yahoo Finance daily series, −17.16% from ATH); Nasdaq confirms the level but reports a different point change. Reuters reports continued selling on Dec 11 amid AI financing risks and higher rates. SK Group's chairman expects strong memory demand driven by AI agents and humanoid robots. VXN 34.14 (+18.25%) and MA50 breadth 34.65% for Dec 10 independently reconfirmed, RSI14 39.95 and oversold 91.4/100 per publisher. Last retrieved NQ futures check 08:21 UTC, delayed quote 08:11 UTC; check beyond the five-minute limit. Hourly blocks from 08:01–08:02 UTC beyond the 55-minute limit. Risk-model fundamentals from November and Fed rate from October are older. EU coverage partial; Pages unconfirmed."
+      "cs": "Cash NDX uzavřel 10. 12. na 25 980,12 b. (−3,25 % dle denní řady Yahoo Finance a Investing.com, −17,16 % od ATH); Nasdaq potvrzuje hodnotu, ale uvádí odlišnou bodovou změnu. Reuters 11. 12. popisuje pokračující globální výprodej kvůli rizikům financování AI a vyšším sazbám. UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu i březnu 2027 namísto jediného březnového zvýšení; jde o prognózu. VXN 34,14 (+18,25 %) a MA50 breadth 34,65 % k 10. 12. nezávisle potvrzeny, RSI14 39,95 a oversold 91,4/100 dle publisheru. Poslední načtená kontrola NQ futures 2026-12-11T09:20:33.503302Z, kotace 2026-12-11T09:10:31Z, zpožděná; kontrola mimo pětiminutový limit. Hodinové tržní bloky dle statusu v 55minutovém limitu. Fundamentální vstupy risk-modelu z listopadu a sazba Fedu z října jsou starší. EU kontrola částečná; Pages nepotvrzena.",
+      "en": "Cash NDX closed on Dec 10 at 25,980.12 points (−3.25% per Yahoo Finance and Investing.com daily series, −17.16% from ATH); Nasdaq confirms the level but reports a different point change. Reuters reports continued global selling on Dec 11 amid AI financing risks and higher rates. UBS Global Wealth Management now expects 25bp Fed hikes in both January and March 2027 rather than a single March hike; this is a forecast. VXN 34.14 (+18.25%) and MA50 breadth 34.65% for Dec 10 independently confirmed, RSI14 39.95 and oversold 91.4/100 per publisher. Last retrieved NQ futures check 2026-12-11T09:20:33.503302Z, delayed quote 2026-12-11T09:10:31Z; check beyond the five-minute limit. Hourly market blocks within the 55-minute limit according to status. Risk-model fundamentals from November and Fed rate from October are older. EU coverage partial; Pages unconfirmed."
     },
     "macro": {
       "cs": "USA listopad CPI −0,1 % m/m (říjen +0,4 %), +3,7 % y/y; jádrový CPI +0,2 % m/m a +2,9 % y/y (BLS, 10. 12., dříve ověřeno). Fed 4,00–4,25 % (+25 bb, účinné 10. 12.), ECB depozitní 2,50 % (16. 9.), ČNB 2W repo 4,00 % (6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 %; všech šest údajů znovu ověřeno u oficiálních zdrojů. Treasury CMT 10. 12. dle posledních uložených hodnot 2Y 4,78 %, 10Y 4,93 %, 30Y 5,30 %; nezávislé ověření všech tří v tomto běhu nedostupné.",
