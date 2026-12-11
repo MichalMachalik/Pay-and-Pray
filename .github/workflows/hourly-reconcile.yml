@@ -110,7 +110,7 @@ jobs:
             echo "::error::Unknown Pages build configuration"
             exit 1
           fi
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         if: steps.pages.outputs.build_type == 'workflow'
         with:
           path: _site
