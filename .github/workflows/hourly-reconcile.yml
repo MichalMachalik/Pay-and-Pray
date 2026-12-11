@@ -34,6 +34,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     outputs:
+      snapshot: ${{ steps.pages.outputs.snapshot }}
+      site: ${{ steps.pages.outputs.site }}
       build_type: ${{ steps.pages.outputs.build_type }}
       health: ${{ steps.publish.outputs.health }}
     steps:
@@ -92,7 +94,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          kind=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          pages=$(gh api "repos/$GITHUB_REPOSITORY/pages")
+          kind=$(jq -er .build_type <<< "$pages")
+          site=$(jq -er .html_url <<< "$pages")
+          echo "site=${site%/}" >> "$GITHUB_OUTPUT"
+          echo "snapshot=$(jq -er .generatedAtUtc data/status.json)" >> "$GITHUB_OUTPUT"
+          echo "Pages build: $kind, snapshot commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
           echo "build_type=$kind" >> "$GITHUB_OUTPUT"
           if [ "$kind" = "legacy" ]; then
             gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null
@@ -129,7 +136,31 @@ jobs:
       contents: read
     runs-on: ubuntu-latest
     steps:
+      - name: Verify the public Pages snapshot
+        env:
+          SITE: ${{ needs.refresh.outputs.site }}
+          EXPECTED: ${{ needs.refresh.outputs.snapshot }}
+          MODE: ${{ needs.refresh.outputs.build_type }}
+          DEPLOY: ${{ needs.deploy.result }}
+        run: |
+          set -euo pipefail
+          echo "Pages mode=$MODE deploy=$DEPLOY expected=$EXPECTED" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$MODE" = workflow ] && [ "$DEPLOY" != success ]; then
+            echo "::error::Workflow deployment did not succeed"
+            exit 1
+          fi
+          for attempt in {1..10}; do
+            actual=$(curl -fsSL --max-time 8 "$SITE/data/status.json?v=$EXPECTED" | jq -er .generatedAtUtc) || actual=""
+            if [ -n "$EXPECTED" ] && [ "$actual" = "$EXPECTED" ]; then
+              echo "Public data/status.json verified: $actual" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Public snapshot mismatch: expected $EXPECTED received $actual"
+          exit 1
       - name: Do not hide source or deployment failures
+        if: always()
         env:
           HEALTH: ${{ needs.refresh.outputs.health }}
           DEPLOY: ${{ needs.deploy.result }}
@@ -139,7 +170,7 @@ jobs:
             exit 1
           fi
           if [ "$HEALTH" != "0" ]; then
-            echo "::error::Partial or stale source blocks; valid snapshots published, see data/status.json"
+            echo "::error::Partial or stale source blocks; check Pages verification separately, see data/status.json"
             exit 1
           fi
           echo "All blocks checked and publication requested."
