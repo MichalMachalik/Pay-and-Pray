@@ -264,31 +264,6 @@
       }
     },
     {
-      "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
-      "publishedAtUtc": "2026-12-11T10:45:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:45",
-      "time": "11. 12. 2026, 11:45",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-          "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
-        }
-      }
-    },
-    {
       "eventKey": "ai-debt-credit-market-crowding-20261211",
       "publishedAtUtc": "2026-12-11T06:11:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:11",
@@ -313,6 +288,31 @@
         }
       },
       "euRelevant": true
+    },
+    {
+      "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
+      "publishedAtUtc": "2026-12-11T10:45:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:45",
+      "time": "11. 12. 2026, 11:45",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
+          "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
+        }
+      }
     },
     {
       "eventKey": "eu-tobacco-excise-reform-20261211",
@@ -544,31 +544,6 @@
       }
     },
     {
-      "eventKey": "ecb-december-rate-outlook-20261211",
-      "publishedAtUtc": "2026-12-11T05:02:51Z",
-      "publishedAtPrague": "11. 12. 2026, 06:02",
-      "time": "11. 12. 2026, 06:02",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
-      "importanceScore": 76,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
-          "en": "ECB | According to Reuters, markets and economists expect a 25bp deposit rate increase to 2.75% on Dec 17, the third increase in 2026. The subsequent path is uncertain: some economists expect the cycle to end, others see a possible March hike if inflation persists. This is an expectation, not an ECB decision; relevant to European bonds and equity valuations."
-        }
-      }
-    },
-    {
       "eventKey": "claas-fy2026-results-20261211",
       "publishedAtUtc": "2026-12-11T12:00:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:00",
@@ -590,6 +565,31 @@
         "title": {
           "cs": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
           "en": "CLAAS / Germany | The agricultural machinery maker reported FY2026 net sales growth of 8% to EUR 5.3 billion, consolidated net income of EUR 209.8 million and EBITDA of EUR 534.8 million (+2.2%). The equity ratio rose to 48.8%. New machinery sales, particularly tractors, drove growth; the family-owned company is investing in products, digitalisation and international facilities. Relevant to demand in European mechanical engineering; this is not a publicly traded stock."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-december-rate-outlook-20261211",
+      "publishedAtUtc": "2026-12-11T05:02:51Z",
+      "publishedAtPrague": "11. 12. 2026, 06:02",
+      "time": "11. 12. 2026, 06:02",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+          "en": "ECB | According to Reuters, markets and economists expect a 25bp deposit rate increase to 2.75% on Dec 17, the third increase in 2026. The subsequent path is uncertain: some economists expect the cycle to end, others see a possible March hike if inflation persists. This is an expectation, not an ECB decision; relevant to European bonds and equity valuations."
         }
       }
     },
@@ -770,6 +770,31 @@
         "title": {
           "cs": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
           "en": "UMG / Netherlands | Universal Music Group and Singapore's Temasek plan a joint venture, Strait Music, with an initial equity commitment of USD 800m to acquire and develop music catalogues from Greater China and the Chinese diaspora. UMG will manage and distribute the catalogues and its publishing division will administer publishing rights. Formation is subject to regulatory approvals; relevant to the European media group's capital investment."
+        }
+      }
+    },
+    {
+      "eventKey": "hwa-frankfurt-basic-board-delisting-20261211",
+      "publishedAtUtc": "2026-12-11T17:38:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:38",
+      "time": "11. 12. 2026, 18:38",
+      "source": "Investing.com (HWA / EQS ad-hoc)",
+      "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410",
+      "sourceLinks": [
+        {
+          "label": "Investing.com (HWA ad-hoc)",
+          "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
+      "importanceScore": 50,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
+          "en": "HWA / Germany | With supervisory board approval, the management board decided to terminate trading of its shares in the Frankfurt Open Market Basic Board segment effective March 31, 2027; the last trading day will be announced separately. The reasons are costs, administrative burden and the limited economic attractiveness of raising equity from public investors. The company is also considering a change of legal form, with no decision yet. Relevant to liquidity and access to capital for the German issuer; termination may restrict share tradability."
         }
       }
     },
@@ -1005,34 +1030,9 @@
           "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
         }
       }
-    },
-    {
-      "eventKey": "mhp-hotel-buyback-completed-20261211",
-      "publishedAtUtc": "2026-12-11T07:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:00",
-      "time": "11. 12. 2026, 08:00",
-      "source": "MHP Hotel AG / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de",
-      "sourceLinks": [
-        {
-          "label": "MHP Hotel AG / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
-          "en": "MHP Hotel / Germany | The company completed its voluntary public buyback offer and acquired 1,644,921 of its own shares between Nov 24 and Dec 8, approximately 3.55% of its EUR 46,352,945 share capital. Due to oversubscription, the allocation ratio was approximately 62.6%. The company intends to cancel the repurchased shares; relevant to its capital structure."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-11T23:03:12Z"
+  "lastAttemptAtUtc": "2026-12-11T23:25:00Z"
 }

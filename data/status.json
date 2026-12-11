@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T23:28:10.668411Z",
+  "generatedAtUtc": "2026-12-11T23:29:16.581589Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -8,7 +8,7 @@
       "lastAttemptAtUtc": "2026-12-11T23:28:03.120577Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "top10": {
       "status": "ok",
@@ -16,7 +16,7 @@
       "lastAttemptAtUtc": "2026-12-11T23:28:03.388735Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "markets": {
       "status": "ok",
@@ -24,7 +24,7 @@
       "lastAttemptAtUtc": "2026-12-11T23:28:05.220262Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "futures-ath": {
       "status": "ok",
@@ -32,7 +32,7 @@
       "lastAttemptAtUtc": "2026-12-11T23:28:07.365463Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "oversold": {
       "status": "ok",
@@ -63,7 +63,7 @@
       "details": [
         "EU check incomplete or expired. Last full check: 2026-12-11T21:27:49Z"
       ],
-      "lastAttemptAtUtc": "2026-12-11T23:03:12Z"
+      "lastAttemptAtUtc": "2026-12-11T23:25:00Z"
     },
     "economy": {
       "status": "ok",
