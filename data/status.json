@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T07:02:23.772297Z",
+  "generatedAtUtc": "2026-12-11T07:19:03.165247Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T07:01:20.880429Z",
-      "lastAttemptAtUtc": "2026-12-11T07:01:20.773749Z",
+      "lastSuccessAtUtc": "2026-12-11T07:19:02.956527Z",
+      "lastAttemptAtUtc": "2026-12-11T07:19:02.771849Z",
       "details": []
     },
     "top10": {
@@ -52,8 +52,10 @@
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
-      "details": [],
-      "lastAttemptAtUtc": "2026-12-11T06:57:00Z"
+      "details": [
+        "ats-hyperscaler-substrate-capacity-20261210: unapproved source"
+      ],
+      "lastAttemptAtUtc": "2026-12-11T07:17:59Z"
     },
     "economy": {
       "status": "ok",

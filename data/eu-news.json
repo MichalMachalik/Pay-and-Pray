@@ -131,6 +131,31 @@
       }
     },
     {
+      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
+      "publishedAtUtc": "2026-12-10T16:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:00",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+      "importanceScore": 86,
+      "category": "macro",
+      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+      "time": "10. 12. 2026, 17:00",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
+          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
+        }
+      }
+    },
+    {
       "eventKey": "novo-uk-clinical-trials-investment-20261211",
       "publishedAtUtc": "2026-12-11T00:03:08Z",
       "publishedAtPrague": "11. 12. 2026, 01:03",
@@ -160,31 +185,6 @@
       }
     },
     {
-      "eventKey": "eurogroup-2027-budgetary-plans-20261210",
-      "publishedAtUtc": "2026-12-10T16:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:00",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
-      "importanceScore": 86,
-      "category": "macro",
-      "title": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-      "time": "10. 12. 2026, 17:00",
-      "sourceLinks": [
-        {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
-          "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "leonardo-avio-stake-20261210",
       "publishedAtUtc": "2026-12-10T20:40:00Z",
       "publishedAtPrague": "10. 12. 2026, 21:40",
@@ -206,6 +206,31 @@
         "title": {
           "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
           "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-business-wallets-provisional-deal-20261211",
+      "publishedAtUtc": "2026-12-11T03:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 04:40",
+      "time": "11. 12. 2026, 04:40",
+      "source": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+      "sourceLinks": [
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+      "importanceScore": 65,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
         }
       }
     },
@@ -235,31 +260,6 @@
         "title": {
           "cs": "Polsko / Żabka | Kanadská Alimentation Couche-Tard dokončila nákup 958 711 398 akcií Żabky za 32 PLN za akcii v hotovosti a získala 95,58 % kapitálu a hlasovacích práv. Akvizici financovala vlastní hotovostí a čerpáním úvěru přibližně 6,8 mld. EUR. Plánuje nucený odkup zbývajících akcií a stažení Żabky z varšavské burzy. Očekává snížení EPS o nízké dvouciferné počty centů v každém ze dvou posledních kvartálů FY2027, zvýšení o střední jednociferný počet centů za FY2028 a synergie 25–30 mil. USD ve FY2028, 75–100 mil. USD ve FY2029 a potenciálně 250 mil. USD ročně ve třetím roce po dokončení. Transakce posiluje postavení skupiny v maloobchodu střední a východní Evropy.",
           "en": "Poland / Żabka | Canada's Alimentation Couche-Tard completed the acquisition of 958,711,398 Żabka shares at PLN 32 per share in cash, securing 95.58% of share capital and voting rights. It funded the acquisition with available cash and approximately EUR 6.8bn drawn under its credit facility. It intends to squeeze out the remaining shares and delist Żabka from the Warsaw Stock Exchange. It expects low-double-digit cents of EPS dilution in each of the final two quarters of FY2027, mid-single-digit cents of accretion for FY2028, and synergies of USD 25–30m in FY2028, USD 75–100m in FY2029, and potentially USD 250m annually in the third year after closing. The transaction strengthens the group's retail position in Central and Eastern Europe."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-business-wallets-provisional-deal-20261211",
-      "publishedAtUtc": "2026-12-11T03:40:00Z",
-      "publishedAtPrague": "11. 12. 2026, 04:40",
-      "time": "11. 12. 2026, 04:40",
-      "source": "Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-      "sourceLinks": [
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-      "importanceScore": 65,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
         }
       }
     },
@@ -468,31 +468,6 @@
       }
     },
     {
-      "eventKey": "eu-methane-import-rules-final-adoption-20261210",
-      "publishedAtUtc": "2026-12-10T10:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 11:00",
-      "time": "10. 12. 2026, 11:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
-      "importanceScore": 77,
-      "category": "energy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
-          "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
-        }
-      }
-    },
-    {
       "eventKey": "european-shares-fed-ai-20261210",
       "publishedAtUtc": "2026-12-10T08:18:39Z",
       "publishedAtPrague": "10. 12. 2026, 09:18",
@@ -518,31 +493,27 @@
       }
     },
     {
-      "eventKey": "germany-final-november-inflation-20261210",
-      "publishedAtUtc": "2026-12-10T07:07:33Z",
-      "publishedAtPrague": "10. 12. 2026, 08:07",
-      "time": "10. 12. 2026, 08:07",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/",
+      "eventKey": "eu-methane-import-rules-final-adoption-20261210",
+      "publishedAtUtc": "2026-12-10T10:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 11:00",
+      "time": "10. 12. 2026, 11:00",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/"
-        },
-        {
-          "label": "Destatis",
-          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
-      "importanceScore": 81,
-      "category": "macroeconomics",
+      "title": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
+      "importanceScore": 77,
+      "category": "energy",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Německo / inflace | Destatis potvrdil v listopadu harmonizovanou inflaci HICP 2,7 % y/y po 2,8 % v říjnu a −0,6 % m/m. Národní CPI 2,6 % y/y po 2,8 % a −0,5 % m/m, jádrová inflace 2,2 % po 2,1 %; energie +9,6 % y/y proti 12,7 % v říjnu. Mírnější celková inflace neznamená odeznění všech cenových tlaků; relevantní pro očekávání sazeb ECB.",
-          "en": "Germany / inflation | Destatis confirmed November harmonised HICP inflation at 2.7% y/y after 2.8% in October and −0.6% m/m. National CPI was 2.6% y/y after 2.8% and −0.5% m/m, core inflation 2.2% after 2.1%; energy was up 9.6% y/y versus 12.7% in October. Softer headline inflation does not eliminate all price pressures and is relevant to ECB rate expectations."
+          "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
+          "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
         }
       }
     },
@@ -701,31 +672,6 @@
       }
     },
     {
-      "eventKey": "qbeyond-logineer-galaxy-launch-20261210",
-      "publishedAtUtc": "2026-12-10T09:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 10:00",
-      "time": "10. 12. 2026, 10:00",
-      "source": "q.beyond AG (EQS News)",
-      "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en",
-      "sourceLinks": [
-        {
-          "label": "q.beyond AG / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
-      "importanceScore": 53,
-      "category": "technology",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
-          "en": "q.beyond / Germany | Subsidiary logineer launched its proprietary Galaxy AI platform for logistics companies, connecting enterprise, finance, CRM, transport and warehouse systems and enabling analysis of operational and financial metrics across countries. Cherry’s Logistics is the first customer; the intellectual property belongs to logineer. The contract value was not disclosed. Relevant to AI commercialisation among European small and medium-sized enterprises and the German IT sector."
-        }
-      }
-    },
-    {
       "eventKey": "dksh-sra-instruments-acquisition-20261210",
       "publishedAtUtc": "2026-12-10T07:30:00Z",
       "publishedAtPrague": "10. 12. 2026, 08:30",
@@ -747,6 +693,31 @@
         "title": {
           "cs": "DKSH / Itálie a Francie | Švýcarská DKSH podepsala dohodu o koupi 100 % SRA Instruments, dodavatele analytických přístrojů a softwaru s hlavními aktivitami v Itálii a Francii. SRA zaměstnává přibližně 80 specialistů a ve fiskálním roce do června 2026 dosáhla čistých tržeb přibližně 29 mil. CHF při dobré ziskovosti. Kupní cena nebyla zveřejněna; dokončení se očekává do konce Q1 2027 po splnění podmínek a regulatorních souhlasech. Akvizice rozšiřuje distribuci a integraci vědeckých přístrojů na trhu EU.",
           "en": "DKSH / Italy and France | Swiss DKSH signed an agreement to acquire 100% of SRA Instruments, a supplier of analytical instruments and software with principal operations in Italy and France. SRA employs around 80 specialists and generated net sales of approximately CHF 29 million at good profitability in the fiscal year ended June 2026. The purchase price was not disclosed; closing is expected by the end of Q1 2027, subject to closing conditions and regulatory approvals. The acquisition expands scientific instrument distribution and integration in the EU market."
+        }
+      }
+    },
+    {
+      "eventKey": "qbeyond-logineer-galaxy-launch-20261210",
+      "publishedAtUtc": "2026-12-10T09:00:00Z",
+      "publishedAtPrague": "10. 12. 2026, 10:00",
+      "time": "10. 12. 2026, 10:00",
+      "source": "q.beyond AG (EQS News)",
+      "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en",
+      "sourceLinks": [
+        {
+          "label": "q.beyond AG / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
+      "importanceScore": 53,
+      "category": "technology",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
+          "en": "q.beyond / Germany | Subsidiary logineer launched its proprietary Galaxy AI platform for logistics companies, connecting enterprise, finance, CRM, transport and warehouse systems and enabling analysis of operational and financial metrics across countries. Cherry’s Logistics is the first customer; the intellectual property belongs to logineer. The contract value was not disclosed. Relevant to AI commercialisation among European small and medium-sized enterprises and the German IT sector."
         }
       }
     },
@@ -786,22 +757,26 @@
         {
           "label": "Blue Cap AG / EQS via TradingView",
           "url": "https://www.tradingview.com/news/eqs:edd9af4ea094b:0-blue-cap-ag-launches-share-buyback-program/"
+        },
+        {
+          "label": "Blue Cap AG / EQS (follow-up)",
+          "url": "https://www.eqs-news.com/news/corporate/blue-cap-ag-approves-share-buyback-programme/ead60cdf-9493-4d2a-b77b-4abe5b3b782c_en"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale.",
+      "title": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale. Doplňující sdělení z 11. 12. v 07:00 CET uvádí NAV přibližně 26 EUR na akcii k 30. 6. 2026, závěrečnou cenu 13,45 EUR dne 10. 12. a čistou hotovost 54,6 mil. EUR dle pololetní zprávy.",
       "importanceScore": 42,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale.",
-          "en": "Blue Cap / Germany | Investment company Blue Cap AG approved a share buyback programme on Xetra worth up to EUR 1 million excluding incidental costs, starting on 11 December 2026 and ending no later than 21 June 2027. It intends to cancel the repurchased shares and reduce share capital, or may use them for an employee share ownership plan. The 2022 general meeting authorised repurchases of up to 10% of share capital in total over five years. Relevant to the capital allocation policy of the German company traded in the Scale segment."
+          "cs": "Blue Cap / Německo | Investiční společnost Blue Cap AG schválila program odkupu vlastních akcií na Xetře v objemu až 1 mil. EUR bez vedlejších nákladů, od 11. 12. 2026 nejdéle do 21. 6. 2027. Akcie má následně zrušit a snížit základní kapitál, případně je může využít pro zaměstnanecký akciový program. Valná hromada v roce 2022 povolila odkup celkem až 10 % základního kapitálu během pěti let. Relevantní pro kapitálovou politiku německé společnosti obchodované v segmentu Scale. Doplňující sdělení z 11. 12. v 07:00 CET uvádí NAV přibližně 26 EUR na akcii k 30. 6. 2026, závěrečnou cenu 13,45 EUR dne 10. 12. a čistou hotovost 54,6 mil. EUR dle pololetní zprávy.",
+          "en": "Blue Cap / Germany | Investment company Blue Cap AG approved a share buyback programme on Xetra worth up to EUR 1 million excluding incidental costs, starting on 11 December 2026 and ending no later than 21 June 2027. It intends to cancel the repurchased shares and reduce share capital, or may use them for an employee share ownership plan. The 2022 general meeting authorised repurchases of up to 10% of share capital in total over five years. Relevant to the capital allocation policy of the German company traded in the Scale segment. A follow-up announcement on Dec 11 at 07:00 CET reports NAV of approximately EUR 26 per share as of June 30, 2026, a Dec 10 closing price of EUR 13.45, and net cash of EUR 54.6 million according to the half-year report."
         }
       }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T06:57:00Z",
-  "lastAttemptAtUtc": "2026-12-11T06:57:00Z"
+  "lastAttemptAtUtc": "2026-12-11T07:17:59Z"
 }
