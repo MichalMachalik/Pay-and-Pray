@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T21:28:09.086750Z",
+  "generatedAtUtc": "2026-12-11T21:29:10.992520Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -43,14 +43,10 @@
       "recheckResult": "already attempted"
     },
     "risk-model": {
-      "status": "partial",
-      "lastSuccessAtUtc": "2026-12-11T21:25:49.829120Z",
-      "lastAttemptAtUtc": "2026-12-11T21:25:49.673178Z",
-      "details": [
-        "Review dated risk input highYieldOasAsOf: 2026-11-19",
-        "Review dated risk input qqqForwardPEAsOf: 2026-11-20",
-        "Review dated risk input nextFedMovePricingAsOf: 2026-11-19"
-      ],
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-11T21:29:09.783319Z",
+      "lastAttemptAtUtc": "2026-12-11T21:29:09.680665Z",
+      "details": [],
       "recheckRequestedAtUtc": "2026-12-11T21:25:26Z",
       "recheckResult": "already attempted"
     },
