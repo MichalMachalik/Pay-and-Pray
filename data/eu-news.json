@@ -5,6 +5,32 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "us-global-quantum-chip-export-licensing-20261211",
+      "publishedAtUtc": "2026-12-11T19:14:00Z",
+      "publishedAtPrague": "11. 12. 2026, 20:14",
+      "time": "11. 12. 2026, 20:14",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+      "importanceScore": 86,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+          "en": "US / export controls | According to a Federal Register notice, the US BIS is introducing worldwide licensing for selected quantum and semiconductor products, software and technologies, including large helium refrigeration systems, Cryo-ECAD, ultrastable resonator cavities and backside power delivery (BSPD) software and technology. Relevant to technology access for NDX semiconductor companies and European suppliers; the financial impact has not yet been quantified."
+        }
+      },
+      "euRelevant": true
+    },
+    {
       "eventKey": "puma-licensing-partner-impairment-20261211",
       "publishedAtUtc": "2026-12-11T17:51:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:51",
@@ -518,6 +544,36 @@
       }
     },
     {
+      "eventKey": "eu-ai-office-openai-anthropic-replies-20261211",
+      "publishedAtUtc": "2026-12-11T11:44:00Z",
+      "publishedAtPrague": "11. 12. 2026, 12:44",
+      "time": "11. 12. 2026, 12:44",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/"
+        },
+        {
+          "label": "Reuters via KFGO",
+          "url": "https://kfgo.com/2026/12/11/anthropic-openai-filed-replies-to-eus-questions-commission-spokesperson-says/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / AI regulace | OpenAI a Anthropic podle mluvčího Komise předložily odpovědi na žádosti evropského AI Office o informace. Úřad odpovědi vyhodnocuje; výsledek ani sankce nebyly oznámeny. Relevantní pro regulatorní rizika poskytovatelů AI v EU.",
+      "importanceScore": 65,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / AI regulace | OpenAI a Anthropic podle mluvčího Komise předložily odpovědi na žádosti evropského AI Office o informace. Úřad odpovědi vyhodnocuje; výsledek ani sankce nebyly oznámeny. Relevantní pro regulatorní rizika poskytovatelů AI v EU.",
+          "en": "EU / AI regulation | According to a Commission spokesperson, OpenAI and Anthropic submitted responses to the EU AI Office's information requests. The office is assessing the replies; no outcome or penalties were announced. Relevant to regulatory risks for AI providers in the EU."
+        }
+      },
+      "euRelevant": true
+    },
+    {
       "eventKey": "pne-germany-eeg-grid-package-20261211",
       "publishedAtUtc": "2026-12-11T09:07:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:07",
@@ -618,31 +674,6 @@
       }
     },
     {
-      "eventKey": "france-budget-cuts-lecornu-20261210",
-      "publishedAtUtc": "2026-12-10T19:44:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:44",
-      "time": "10. 12. 2026, 20:44",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-      "importanceScore": 80,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
-        }
-      }
-    },
-    {
       "eventKey": "novo-uk-clinical-trials-investment-20261211",
       "publishedAtUtc": "2026-12-11T00:03:08Z",
       "publishedAtPrague": "11. 12. 2026, 01:03",
@@ -722,31 +753,6 @@
       }
     },
     {
-      "eventKey": "auto1-bofa-instruments-threshold-20261208",
-      "title": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
-      "importanceScore": 48,
-      "category": "corporate",
-      "source": "AUTO1 Group / EQS News",
-      "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en",
-      "sourceLinks": [
-        {
-          "label": "AUTO1 Group / EQS News",
-          "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en"
-        }
-      ],
-      "time": "11. 12. 2026, 18:00",
-      "publishedAtPrague": "11. 12. 2026, 18:00",
-      "publishedAtUtc": "2026-12-11T17:00:00Z",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
-          "en": "AUTO1 Group / Germany | According to the Dec 11 announcement, Bank of America increased its aggregate position in AUTO1 Group from 9.47% to 10.08% as of Dec 8. Of this, 0.08% consists of voting rights attached to shares and approximately 10.00% of financial instruments, including 9.22% in cash-settled swaps. This is not direct ownership of 10.08% of the shares; relevant to transparency of the ownership structure and exposures to the German car retailer."
-        }
-      }
-    },
-    {
       "eventKey": "eu-business-wallets-provisional-deal-20261211",
       "publishedAtUtc": "2026-12-11T03:40:00Z",
       "publishedAtPrague": "11. 12. 2026, 04:40",
@@ -772,27 +778,27 @@
       }
     },
     {
-      "eventKey": "eurogroup-ai-productivity-policy-priorities-20261210",
-      "publishedAtUtc": "2026-12-10T19:43:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:43",
-      "time": "10. 12. 2026, 20:43",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/",
+      "eventKey": "auto1-bofa-instruments-threshold-20261208",
+      "title": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "source": "AUTO1 Group / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en",
       "sourceLinks": [
         {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/"
+          "label": "AUTO1 Group / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en"
         }
       ],
+      "time": "11. 12. 2026, 18:00",
+      "publishedAtPrague": "11. 12. 2026, 18:00",
+      "publishedAtUtc": "2026-12-11T17:00:00Z",
       "publicationTimeVerified": true,
-      "title": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
-      "importanceScore": 73,
-      "category": "macro",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
-          "en": "Euro area / AI and productivity | After the Dec 10 meeting, the Eurogroup president said ministers supported emphasising energy security and AI adoption in economic policy for 2027; they aim to agree on the final recommendation in February and present it to leaders in March 2027. In 2027 they intend to examine AI's implications for employment and public finances, including mobilising capital through the savings and investments union. According to the IMF, the Middle East conflict cost Europe half a percentage point of growth in 2026. These are policy priorities and an estimate, not an approved investment amount; relevant to European capital markets and productivity."
+          "cs": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
+          "en": "AUTO1 Group / Germany | According to the Dec 11 announcement, Bank of America increased its aggregate position in AUTO1 Group from 9.47% to 10.08% as of Dec 8. Of this, 0.08% consists of voting rights attached to shares and approximately 10.00% of financial instruments, including 9.22% in cash-settled swaps. This is not direct ownership of 10.08% of the shares; relevant to transparency of the ownership structure and exposures to the German car retailer."
         }
       }
     },
@@ -1003,5 +1009,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T13:57:49Z",
-  "lastAttemptAtUtc": "2026-12-11T19:20:18Z"
+  "lastAttemptAtUtc": "2026-12-11T20:02:07Z"
 }

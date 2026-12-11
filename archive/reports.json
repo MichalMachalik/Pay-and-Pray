@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 21:02 CET",
+      "reportAtUtc": "2026-12-11T20:02:07Z",
+      "summary": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – cash NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – exportní licence",
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+        },
+        {
+          "label": "StockCurry – breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
+          "en": "Cash NDX 26,364.97 points (+1.48%, 20:30:49 CET); chip recovery, new US export licensing. Dec 10 VXN 34.14 confirmed; breadth source 36.63% vs stored 34.7%, updater failed. All six macro figures verified, EU coverage partial, futures and market blocks beyond limits, Treasury and Pages unconfirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 20:03 CET",
       "reportAtUtc": "2026-12-11T19:03:04Z",
       "summary": "Cash NDX 26 440,95 b. (+1,77 %, 19:33:28 CET); zotavení polovodičů a nižší ropa, rizika financování AI přetrvávají. VXN 34,14 a breadth 34,7 % k 10. 12. potvrzeny, makro 6/6. EU kontrola částečná, futures a tržní bloky mimo limit; Treasury a Pages nepotvrzeny.",
