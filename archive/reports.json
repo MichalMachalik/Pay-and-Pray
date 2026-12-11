@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 16:57 CET",
+      "reportAtUtc": "2026-12-11T15:57:20Z",
+      "summary": "NDX intraday 26 243,85 b. (+1,01 %, 16:33:12 CET), částečné zotavení čipů při pokračujících rizicích AI financování a sazeb. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Nasdaq – NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Wall Street",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX intraday 26 243,85 b. (+1,01 %, 16:33:12 CET), částečné zotavení čipů při pokračujících rizicích AI financování a sazeb. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+          "en": "Intraday NDX 26,243.85 points (+1.01%, 16:33:12 CET), partial chip recovery amid persistent AI financing and interest-rate risks. VXN 34.14 and MA50 breadth 34.65% confirmed for Dec 10; all six macro figures verified. EU partial, futures and hourly blocks beyond limits; Treasury and Pages not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 15:56 CET",
       "reportAtUtc": "2026-12-11T14:56:40Z",
       "summary": "NDX intraday 25 972,35 b. (−0,03 %, 15:46:08 CET), smíšené otevření USA po částečném zotavení čipů; rizika financování AI a vyšších sazeb trvají. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
