@@ -31,31 +31,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-ets-review-ministers-20261211",
-      "publishedAtUtc": "2026-12-11T06:05:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:05",
-      "time": "11. 12. 2026, 07:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
-      "importanceScore": 78,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
-          "en": "EU / emissions allowances | Environment ministers are discussing their position on ETS reform today. Under the compromise proposal, 40% of auction revenues would support green investment and 40m of 75m additional free allowances would go to industries exposed to foreign competition. The proposal drops the ETS expansion to flights up to 5,000 km beyond Europe and adjusts provisions for small installations, shipping and incinerators. The reform has not been adopted; relevant to European industrial and energy costs."
-        }
-      }
-    },
-    {
       "eventKey": "edf-epr2-final-investment-decision-20261210",
       "publishedAtUtc": "2026-12-10T17:05:51Z",
       "publishedAtPrague": "10. 12. 2026, 18:05",
@@ -81,52 +56,77 @@
       }
     },
     {
-      "eventKey": "umg-temasek-strait-music-20261211",
-      "publishedAtUtc": "2026-12-11T06:14:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:14",
-      "time": "11. 12. 2026, 07:14",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/",
+      "eventKey": "france-hicp-final-november-20261211",
+      "publishedAtUtc": "2026-12-11T07:47:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:47",
+      "time": "11. 12. 2026, 08:47",
+      "source": "Reuters (INSEE)",
+      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/"
+          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
-          "en": "UMG / Netherlands | Universal Music Group and Singapore's Temasek plan a joint venture, Strait Music, with an initial equity commitment of USD 800m to acquire and develop music catalogues from Greater China and the Chinese diaspora. UMG will manage and distribute the catalogues and its publishing division will administer publishing rights. Formation is subject to regulatory approvals; relevant to the European media group's capital investment."
-        }
-      }
-    },
-    {
-      "eventKey": "france-budget-cuts-lecornu-20261210",
-      "publishedAtUtc": "2026-12-10T19:44:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:44",
-      "time": "10. 12. 2026, 20:44",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-      "importanceScore": 80,
+      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+      "importanceScore": 77,
       "category": "macro",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
-          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
+          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-ets-review-ministers-20261211",
+      "publishedAtUtc": "2026-12-11T06:05:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:05",
+      "time": "11. 12. 2026, 07:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
+      "importanceScore": 78,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
+          "en": "EU / emissions allowances | Environment ministers are discussing their position on ETS reform today. Under the compromise proposal, 40% of auction revenues would support green investment and 40m of 75m additional free allowances would go to industries exposed to foreign competition. The proposal drops the ETS expansion to flights up to 5,000 km beyond Europe and adjusts provisions for small installations, shipping and incinerators. The reform has not been adopted; relevant to European industrial and energy costs."
+        }
+      }
+    },
+    {
+      "eventKey": "ecb-december-rate-outlook-20261211",
+      "publishedAtUtc": "2026-12-11T05:02:51Z",
+      "publishedAtPrague": "11. 12. 2026, 06:02",
+      "time": "11. 12. 2026, 06:02",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ECB | Trhy a ekonomové podle Reuters očekávají 17. 12. zvýšení depozitní sazby o 25 bb na 2,75 %, třetí zvýšení v roce 2026. Další vývoj je nejistý; někteří ekonomové čekají konec cyklu, jiní připouštějí březnové zvýšení při přetrvávající inflaci. Jde o očekávání, nikoli rozhodnutí ECB; relevantní pro evropské dluhopisy a valuace akcií.",
+          "en": "ECB | According to Reuters, markets and economists expect a 25bp deposit rate increase to 2.75% on Dec 17, the third increase in 2026. The subsequent path is uncertain: some economists expect the cycle to end, others see a possible March hike if inflation persists. This is an expectation, not an ECB decision; relevant to European bonds and equity valuations."
         }
       }
     },
@@ -152,60 +152,6 @@
         "title": {
           "cs": "Eurozóna / fiskální politika | Euroskupina podpořila mírně restriktivní fiskální politiku pro rok 2027. Podzimní prognóza Komise předpokládá deficit eurozóny 3,5 % HDP v roce 2026 a 3,6 % v roce 2027, veřejný dluh 89,6 % a 90,5 % HDP. Inflace má v roce 2027 zůstat nad 2 %; vyšší výdaje na obranu a úroky zatěžují rozpočty. Německu a Finsku hrozí nesoulad s doporučeným růstem čistých výdajů, dalším sedmi zemím podstatný nesoulad. Jde o výhled a fiskální koordinaci, nikoli realizované výsledky; relevantní pro státní dluhopisy, veřejné investice a očekávání sazeb.",
           "en": "Euro area / fiscal policy | The Eurogroup endorsed a mildly contractionary fiscal stance for 2027. The Commission's autumn forecast projects euro area deficits of 3.5% of GDP in 2026 and 3.6% in 2027, and public debt of 89.6% and 90.5% of GDP, respectively. Inflation is expected to remain above 2% in 2027; higher defence and interest expenditure is putting pressure on budgets. Germany and Finland are at risk of non-compliance with recommended net expenditure growth, and seven other countries are at risk of material non-compliance. These are forecasts and fiscal coordination, not realised outcomes; relevant to sovereign bonds, public investment and rate expectations."
-        }
-      }
-    },
-    {
-      "eventKey": "novo-uk-clinical-trials-investment-20261211",
-      "publishedAtUtc": "2026-12-11T00:03:08Z",
-      "publishedAtPrague": "11. 12. 2026, 01:03",
-      "time": "11. 12. 2026, 01:03",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/novo-invest-over-260-million-uk-obesity-and-diabetes-research"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
-      "importanceScore": 72,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
-          "en": "NOVO / Denmark | Novo Nordisk announced an investment of more than GBP 200m (USD 260.20m) over five years in UK clinical trials for obesity and diabetes. The partnership aims to raise the share of UK patients in global trials from about 3.5% to 10% by the end of the decade; the company will also invest up to GBP 20m in NHS services for heart disease. Relevant to research investment and the competitiveness of Europe's pharmaceutical sector."
-        }
-      }
-    },
-    {
-      "eventKey": "leonardo-avio-stake-20261210",
-      "publishedAtUtc": "2026-12-10T20:40:00Z",
-      "publishedAtPrague": "10. 12. 2026, 21:40",
-      "time": "10. 12. 2026, 21:40",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-      "importanceScore": 77,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
-          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
         }
       }
     },
@@ -239,31 +185,6 @@
       }
     },
     {
-      "eventKey": "eu-business-wallets-provisional-deal-20261211",
-      "publishedAtUtc": "2026-12-11T03:40:00Z",
-      "publishedAtPrague": "11. 12. 2026, 04:40",
-      "time": "11. 12. 2026, 04:40",
-      "source": "Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-      "sourceLinks": [
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-      "importanceScore": 65,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
-        }
-      }
-    },
-    {
       "eventKey": "eu-mff-negotiations-postponed-20261210",
       "publishedAtUtc": "2026-12-10T12:38:00Z",
       "publishedAtPrague": "10. 12. 2026, 13:38",
@@ -293,27 +214,81 @@
       }
     },
     {
-      "eventKey": "eurogroup-ai-productivity-policy-priorities-20261210",
-      "publishedAtUtc": "2026-12-10T19:43:00Z",
-      "publishedAtPrague": "10. 12. 2026, 20:43",
-      "time": "10. 12. 2026, 20:43",
-      "source": "Eurogroup / Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/",
+      "eventKey": "france-budget-cuts-lecornu-20261210",
+      "publishedAtUtc": "2026-12-10T19:44:00Z",
+      "publishedAtPrague": "10. 12. 2026, 20:44",
+      "time": "10. 12. 2026, 20:44",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/",
       "sourceLinks": [
         {
-          "label": "Eurogroup / Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/french-pm-lecornu-plans-increase-spending-cuts-58-billion-2027-budget-2026-12-10/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
-      "importanceScore": 73,
+      "title": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+      "importanceScore": 80,
       "category": "macro",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
-          "en": "Euro area / AI and productivity | After the Dec 10 meeting, the Eurogroup president said ministers supported emphasising energy security and AI adoption in economic policy for 2027; they aim to agree on the final recommendation in February and present it to leaders in March 2027. In 2027 they intend to examine AI's implications for employment and public finances, including mobilising capital through the savings and investments union. According to the IMF, the Middle East conflict cost Europe half a percentage point of growth in 2026. These are policy priorities and an estimate, not an approved investment amount; relevant to European capital markets and productivity."
+          "cs": "Francie / rozpočet | Premiér oznámil plán zvýšit úspory ve státním rozpočtu na rok 2027 z 54 na 58 mld. EUR s cílem snížit deficit na 5 % HDP. Vláda podle Reuters zvažuje prosazení rozpočtu pomocí článku 49.3 ústavy bez hlasování, což umožňuje opozici podat návrh na vyslovení nedůvěry. Jde o návrh, nikoli schválený rozpočet; relevantní pro francouzské státní dluhopisy a fiskální výhled EU.",
+          "en": "France / budget | The prime minister announced a plan to increase 2027 budget spending cuts from EUR 54bn to 58bn, targeting a deficit of 5% of GDP. Reuters reports the government is expected to use constitutional Article 49.3 to pass the budget without a vote, allowing the opposition to bring a no-confidence motion. This is a proposal, not an adopted budget; relevant to French government bonds and the EU fiscal outlook."
+        }
+      }
+    },
+    {
+      "eventKey": "leonardo-avio-stake-20261210",
+      "publishedAtUtc": "2026-12-10T20:40:00Z",
+      "publishedAtPrague": "10. 12. 2026, 21:40",
+      "time": "10. 12. 2026, 21:40",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+      "importanceScore": 77,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Leonardo / Itálie | Představenstvo schválilo možnost zvýšit podíl v Avio z 18 % až na 29,9 % nákupy na trhu nebo deriváty. Finská Iceye usiluje o převzetí Avio za 2 mld. EUR; Leonardo konkurenční nabídku vyloučilo a italská vláda pokračuje v přezkumu strategické transakce. Nejde o dokončený nákup podílu; relevantní pro evropský obranný a kosmický průmysl.",
+          "en": "Leonardo / Italy | The board approved the possibility of increasing its stake in Avio from 18% to up to 29.9% through market purchases or derivatives. Finland's Iceye is pursuing a EUR 2 billion takeover of Avio; Leonardo ruled out a competing offer and the Italian government continues its strategic transaction review. The stake purchase is not completed; relevant to European defence and space industries."
+        }
+      }
+    },
+    {
+      "eventKey": "novo-uk-clinical-trials-investment-20261211",
+      "publishedAtUtc": "2026-12-11T00:03:08Z",
+      "publishedAtPrague": "11. 12. 2026, 01:03",
+      "time": "11. 12. 2026, 01:03",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/novo-invest-over-260-million-uk-obesity-and-diabetes-research"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
+      "importanceScore": 72,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
+          "en": "NOVO / Denmark | Novo Nordisk announced an investment of more than GBP 200m (USD 260.20m) over five years in UK clinical trials for obesity and diabetes. The partnership aims to raise the share of UK patients in global trials from about 3.5% to 10% by the end of the decade; the company will also invest up to GBP 20m in NHS services for heart disease. Relevant to research investment and the competitiveness of Europe's pharmaceutical sector."
         }
       }
     },
@@ -343,27 +318,52 @@
       }
     },
     {
-      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
-      "publishedAtUtc": "2026-12-10T17:52:00Z",
-      "publishedAtPrague": "10. 12. 2026, 18:52",
-      "time": "10. 12. 2026, 18:52",
+      "eventKey": "umg-temasek-strait-music-20261211",
+      "publishedAtUtc": "2026-12-11T06:14:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:14",
+      "time": "11. 12. 2026, 07:14",
       "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+          "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-      "importanceScore": 73,
+      "title": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
+      "importanceScore": 65,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
-          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+          "cs": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
+          "en": "UMG / Netherlands | Universal Music Group and Singapore's Temasek plan a joint venture, Strait Music, with an initial equity commitment of USD 800m to acquire and develop music catalogues from Greater China and the Chinese diaspora. UMG will manage and distribute the catalogues and its publishing division will administer publishing rights. Formation is subject to regulatory approvals; relevant to the European media group's capital investment."
+        }
+      }
+    },
+    {
+      "eventKey": "eurogroup-ai-productivity-policy-priorities-20261210",
+      "publishedAtUtc": "2026-12-10T19:43:00Z",
+      "publishedAtPrague": "10. 12. 2026, 20:43",
+      "time": "10. 12. 2026, 20:43",
+      "source": "Eurogroup / Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/",
+      "sourceLinks": [
+        {
+          "label": "Eurogroup / Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
+      "importanceScore": 73,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Eurozóna / AI a produktivita | Předseda Euroskupiny po jednání 10. 12. uvedl, že ministři podpořili důraz na energetickou bezpečnost a zavádění AI v hospodářské politice pro rok 2027; konečné doporučení chtějí dohodnout v únoru a předložit lídrům v březnu 2027. V roce 2027 se mají zabývat dopady AI na zaměstnanost a veřejné finance, včetně mobilizace kapitálu prostřednictvím unie úspor a investic. Podle MMF konflikt na Blízkém východě ubral Evropě v roce 2026 půl procentního bodu růstu. Jde o politické priority a odhad, nikoli schválený objem investic; relevantní pro evropské kapitálové trhy a produktivitu.",
+          "en": "Euro area / AI and productivity | After the Dec 10 meeting, the Eurogroup president said ministers supported emphasising energy security and AI adoption in economic policy for 2027; they aim to agree on the final recommendation in February and present it to leaders in March 2027. In 2027 they intend to examine AI's implications for employment and public finances, including mobilising capital through the savings and investments union. According to the IMF, the Middle East conflict cost Europe half a percentage point of growth in 2026. These are policy priorities and an estimate, not an approved investment amount; relevant to European capital markets and productivity."
         }
       }
     },
@@ -393,56 +393,6 @@
       }
     },
     {
-      "eventKey": "vinci-ohla-zs-acquisition-20261210",
-      "publishedAtUtc": "2026-12-10T16:45:00Z",
-      "publishedAtPrague": "10. 12. 2026, 17:45",
-      "time": "10. 12. 2026, 17:45",
-      "publicationTimeVerified": true,
-      "source": "VINCI via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html",
-      "sourceLinks": [
-        {
-          "label": "VINCI via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html"
-        }
-      ],
-      "importanceScore": 72,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
-      "translations": {
-        "title": {
-          "cs": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
-          "en": "VINCI / Czechia | VINCI Construction signed an agreement to acquire OHLA ŽS from Spain's OHLA group. The company employs more than 1,700 people and generates annual revenue of approximately EUR 550m; it operates in railway, civil engineering and hydraulic works in Czechia and Slovakia. Completion is expected in 2027 subject to regulatory approvals; the purchase price was not disclosed in the announcement. Relevant to the Czech and European infrastructure sector."
-        }
-      }
-    },
-    {
-      "eventKey": "accor-parvus-leadership-20261210",
-      "publishedAtUtc": "2026-12-10T21:25:00Z",
-      "publishedAtPrague": "10. 12. 2026, 22:25",
-      "time": "10. 12. 2026, 22:25",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-      "importanceScore": 64,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
-          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
-        }
-      }
-    },
-    {
       "eventKey": "eu-electricity-network-charges-position-20261210",
       "publishedAtUtc": "2026-12-10T11:32:00Z",
       "publishedAtPrague": "10. 12. 2026, 12:32",
@@ -468,6 +418,81 @@
       }
     },
     {
+      "eventKey": "mercedes-german-plants-labour-settlement-20261210",
+      "publishedAtUtc": "2026-12-10T17:52:00Z",
+      "publishedAtPrague": "10. 12. 2026, 18:52",
+      "time": "10. 12. 2026, 18:52",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/mercedes-board-approves-labour-deal-including-cuts-executive-bonuses-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz / Německo | Všechny zúčastněné strany schválily dohodu o zachování německých závodů. Dozorčí rada schválila snížení bonusů členů představenstva za rok 2026 o 20 % a zmrazení jejich odměňování v roce 2027, čtvrtým rokem v řadě; dohodu dříve schválili členové IG Metall. Dohoda je součástí snižování nákladů a ochrany německé výrobní základny.",
+          "en": "Mercedes-Benz / Germany | All stakeholders approved the settlement to safeguard German plants. The supervisory board approved a 20% cut to executive board members’ 2026 bonuses and a freeze in their remuneration in 2027, for a fourth consecutive year; IG Metall members approved the agreement earlier. The settlement forms part of cost reductions and protection of the German manufacturing base."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-business-wallets-provisional-deal-20261211",
+      "publishedAtUtc": "2026-12-11T03:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 04:40",
+      "time": "11. 12. 2026, 04:40",
+      "source": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+      "sourceLinks": [
+        {
+          "label": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+      "importanceScore": 65,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
+          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
+        }
+      }
+    },
+    {
+      "eventKey": "vinci-ohla-zs-acquisition-20261210",
+      "publishedAtUtc": "2026-12-10T16:45:00Z",
+      "publishedAtPrague": "10. 12. 2026, 17:45",
+      "time": "10. 12. 2026, 17:45",
+      "publicationTimeVerified": true,
+      "source": "VINCI via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html",
+      "sourceLinks": [
+        {
+          "label": "VINCI via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/en/vinci-strengthens-its-position-as-a-leading-infrastructure-player-in-the-czech-republic-with-the-acquisition-of-ohla-%C5%BEs.html"
+        }
+      ],
+      "importanceScore": 72,
+      "category": "corporate",
+      "euRelevant": true,
+      "title": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+      "translations": {
+        "title": {
+          "cs": "VINCI / ČR | VINCI Construction uzavřela smlouvu o převzetí OHLA ŽS od španělské skupiny OHLA. Společnost zaměstnává více než 1 700 lidí a dosahuje ročních tržeb přibližně 550 mil. EUR; působí v železničním stavitelství, inženýrských a vodohospodářských stavbách v ČR a na Slovensku. Dokončení se očekává v roce 2027 po souhlasech úřadů; kupní cena nebyla v oznámení uvedena. Relevantní pro český a evropský infrastrukturní sektor.",
+          "en": "VINCI / Czechia | VINCI Construction signed an agreement to acquire OHLA ŽS from Spain's OHLA group. The company employs more than 1,700 people and generates annual revenue of approximately EUR 550m; it operates in railway, civil engineering and hydraulic works in Czechia and Slovakia. Completion is expected in 2027 subject to regulatory approvals; the purchase price was not disclosed in the announcement. Relevant to the Czech and European infrastructure sector."
+        }
+      }
+    },
+    {
       "eventKey": "eu-methane-import-rules-final-adoption-20261210",
       "publishedAtUtc": "2026-12-10T10:00:00Z",
       "publishedAtPrague": "10. 12. 2026, 11:00",
@@ -489,6 +514,31 @@
         "title": {
           "cs": "EU / energetika | Rada EU definitivně schválila cílenou změnu nařízení o metanu, která o dva roky odkládá uplatnění vybraných povinností při dovozu ropy, zemního plynu a uhlí a současně posiluje rámec pro provádění nařízení. Cílem je zachovat bezpečnost dodávek při volatilitě globálních trhů a zároveň plnit cíle snižování emisí metanu. Novela má po zveřejnění v Úředním věstníku EU vstoupit v platnost do konce roku 2026; je relevantní pro náklady a dostupnost dovážených fosilních paliv v EU.",
           "en": "EU / energy | The Council of the EU gave final approval to a targeted amendment of the methane regulation, postponing selected obligations for imports of crude oil, natural gas and coal by two years while strengthening the implementation framework. The aim is to safeguard security of supply amid global market volatility while meeting methane emissions reduction objectives. Following publication in the Official Journal of the EU, the amendment is expected to enter into force by the end of 2026; it is relevant to the cost and availability of imported fossil fuels in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "accor-parvus-leadership-20261210",
+      "publishedAtUtc": "2026-12-10T21:25:00Z",
+      "publishedAtPrague": "10. 12. 2026, 22:25",
+      "time": "10. 12. 2026, 22:25",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/parvus-says-accor-needs-new-chief-executive-new-chairman-2026-12-10/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+      "importanceScore": 64,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Accor / Francie | Největší akcionář Parvus Asset Management s 15% podílem požaduje okamžité odvolání generálního ředitele Sébastiena Bazina a oddělení funkce předsedy představenstva od CEO. Kritizuje dlouhodobou slabou výkonnost a strategii; změna vedení nebyla schválena. Relevantní pro správu společnosti a ocenění evropské hotelové skupiny.",
+          "en": "Accor / France | Largest shareholder Parvus Asset Management, with a 15% stake, called for the immediate removal of CEO Sébastien Bazin and separation of the chair and CEO roles. It criticised prolonged underperformance and strategy; a leadership change has not been approved. Relevant to corporate governance and the European hotel group's valuation."
         }
       }
     },
@@ -547,77 +597,27 @@
       }
     },
     {
-      "eventKey": "ubisoft-tencent-refinancing-20261210",
-      "publishedAtUtc": "2026-12-10T08:39:08Z",
-      "publishedAtPrague": "10. 12. 2026, 09:39",
-      "time": "10. 12. 2026, 09:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/",
+      "eventKey": "mhp-hotel-buyback-completed-20261211",
+      "publishedAtUtc": "2026-12-11T07:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:00",
+      "time": "11. 12. 2026, 08:00",
+      "source": "MHP Hotel AG / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
+          "label": "MHP Hotel AG / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
-      "importanceScore": 76,
+      "title": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
+      "importanceScore": 45,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "UBI / refinancování | Tencent se zavázal investovat 448 mil. EUR do Ubisoftu a Vantage Studios prostřednictvím akcií a konvertibilních dluhopisů za účelem refinancování dluhu a posílení likvidity. Z původního ekonomického podílu 26,32 % v Vantage se má po emisi dostat téměř na 30 % a při plné konverzi téměř na 33 %. Akcie Ubisoftu podle Reuters během seance přidávaly přibližně 17 %. Transakce je dohodnutá, nikoli plně dokončená.",
-          "en": "UBI / refinancing | Tencent committed EUR 448m to Ubisoft and Vantage Studios through equity and convertible bonds to refinance debt and strengthen liquidity. Its original 26.32% economic interest in Vantage would rise to almost 30% after the share issue and nearly 33% on full conversion. Reuters reported Ubisoft shares up around 17% intraday. The deal is agreed, not fully completed."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-budget-italy-objections-20261210",
-      "publishedAtUtc": "2026-12-10T08:47:51Z",
-      "publishedAtPrague": "10. 12. 2026, 09:47",
-      "time": "10. 12. 2026, 09:47",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
-      "importanceScore": 68,
-      "category": "eu-policy",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / rozpočet | Itálie odmítá dosavadní návrh rozpočtu EU na roky 2028–2034 v objemu 1,6 bil. EUR kvůli omezení regionální podpory a nesouhlasí s využitím příjmů ETS k financování rozpočtu. Jednání pokračují před summitem 17.–18. 12.; nejde o schválenou změnu. Nejistota je relevantní pro budoucí evropské veřejné investice a náklady energeticky náročného průmyslu.",
-          "en": "EU / budget | Italy opposes the current EUR 1.6tn EU budget proposal for 2028–2034 over the reduction of regional aid and rejects using ETS proceeds to finance it. Negotiations continue ahead of the 17–18 December summit; no change has been approved. The uncertainty is relevant to future European public investment and costs for energy-intensive industry."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-macroeconomic-social-dialogue-20261210",
-      "publishedAtUtc": "2026-12-10T13:55:00Z",
-      "publishedAtPrague": "10. 12. 2026, 14:55",
-      "time": "10. 12. 2026, 14:55",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / investice a produktivita | Rada EU, ECB, Evropská komise a sociální partneři 10. 12. jednali o demografických změnách, trhu práce, produktivitě a udržitelnosti veřejných financí. Komisař Dombrovskis označil vysoké ceny energií, inflační tlaky a zmenšující se fiskální rezervy za přetrvávající rizika. Podle ETUC podniky v roce 2025 reinvestovaly 15 % čistých zisků proti 19 % v roce 2019 a více než polovinu vyplatily akcionářům. Jde o stanoviska účastníků dialogu, nikoli nově schválenou politiku; relevantní pro investice a fiskální výhled EU.",
-      "importanceScore": 50,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / investice a produktivita | Rada EU, ECB, Evropská komise a sociální partneři 10. 12. jednali o demografických změnách, trhu práce, produktivitě a udržitelnosti veřejných financí. Komisař Dombrovskis označil vysoké ceny energií, inflační tlaky a zmenšující se fiskální rezervy za přetrvávající rizika. Podle ETUC podniky v roce 2025 reinvestovaly 15 % čistých zisků proti 19 % v roce 2019 a více než polovinu vyplatily akcionářům. Jde o stanoviska účastníků dialogu, nikoli nově schválenou politiku; relevantní pro investice a fiskální výhled EU.",
-          "en": "EU / investment and productivity | On Dec 10, the Council of the EU, ECB, European Commission and social partners discussed demographic change, labour markets, productivity and fiscal sustainability. Commissioner Dombrovskis identified high energy prices, inflationary pressures and shrinking fiscal buffers as continuing risks. According to the ETUC, companies reinvested 15% of net profits in 2025 versus 19% in 2019 and paid more than half to shareholders. These are views expressed by participants in the dialogue, not newly adopted policy; relevant to EU investment and the fiscal outlook."
+          "cs": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
+          "en": "MHP Hotel / Germany | The company completed its voluntary public buyback offer and acquired 1,644,921 of its own shares between Nov 24 and Dec 8, approximately 3.55% of its EUR 46,352,945 share capital. Due to oversubscription, the allocation ratio was approximately 62.6%. The company intends to cancel the repurchased shares; relevant to its capital structure."
         }
       }
     },
@@ -647,27 +647,27 @@
       }
     },
     {
-      "eventKey": "qbeyond-logineer-galaxy-launch-20261210",
-      "publishedAtUtc": "2026-12-10T09:00:00Z",
-      "publishedAtPrague": "10. 12. 2026, 10:00",
-      "time": "10. 12. 2026, 10:00",
-      "source": "q.beyond AG (EQS News)",
-      "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en",
+      "eventKey": "eu-macroeconomic-social-dialogue-20261210",
+      "publishedAtUtc": "2026-12-10T13:55:00Z",
+      "publishedAtPrague": "10. 12. 2026, 14:55",
+      "time": "10. 12. 2026, 14:55",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/",
       "sourceLinks": [
         {
-          "label": "q.beyond AG / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/q-beyond-launches-logineer-galaxy-ai-platform-for-logistics-companies/0d2babad-f0c9-4eb1-9155-0747a98c81db_en"
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
-      "importanceScore": 53,
-      "category": "technology",
+      "title": "EU / investice a produktivita | Rada EU, ECB, Evropská komise a sociální partneři 10. 12. jednali o demografických změnách, trhu práce, produktivitě a udržitelnosti veřejných financí. Komisař Dombrovskis označil vysoké ceny energií, inflační tlaky a zmenšující se fiskální rezervy za přetrvávající rizika. Podle ETUC podniky v roce 2025 reinvestovaly 15 % čistých zisků proti 19 % v roce 2019 a více než polovinu vyplatily akcionářům. Jde o stanoviska účastníků dialogu, nikoli nově schválenou politiku; relevantní pro investice a fiskální výhled EU.",
+      "importanceScore": 50,
+      "category": "macro",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "q.beyond / Německo | Dceřiná společnost logineer uvedla na trh vlastní AI platformu Galaxy pro logistické podniky, která propojuje podnikové, finanční, CRM, přepravní a skladové systémy a umožňuje vyhodnocování provozních i finančních ukazatelů napříč zeměmi. Prvním zákazníkem je Cherry’s Logistics; duševní vlastnictví náleží logineer. Hodnota kontraktu nebyla zveřejněna. Relevantní pro komercializaci AI v evropských malých a středních podnicích a německý IT sektor.",
-          "en": "q.beyond / Germany | Subsidiary logineer launched its proprietary Galaxy AI platform for logistics companies, connecting enterprise, finance, CRM, transport and warehouse systems and enabling analysis of operational and financial metrics across countries. Cherry’s Logistics is the first customer; the intellectual property belongs to logineer. The contract value was not disclosed. Relevant to AI commercialisation among European small and medium-sized enterprises and the German IT sector."
+          "cs": "EU / investice a produktivita | Rada EU, ECB, Evropská komise a sociální partneři 10. 12. jednali o demografických změnách, trhu práce, produktivitě a udržitelnosti veřejných financí. Komisař Dombrovskis označil vysoké ceny energií, inflační tlaky a zmenšující se fiskální rezervy za přetrvávající rizika. Podle ETUC podniky v roce 2025 reinvestovaly 15 % čistých zisků proti 19 % v roce 2019 a více než polovinu vyplatily akcionářům. Jde o stanoviska účastníků dialogu, nikoli nově schválenou politiku; relevantní pro investice a fiskální výhled EU.",
+          "en": "EU / investment and productivity | On Dec 10, the Council of the EU, ECB, European Commission and social partners discussed demographic change, labour markets, productivity and fiscal sustainability. Commissioner Dombrovskis identified high energy prices, inflationary pressures and shrinking fiscal buffers as continuing risks. According to the ETUC, companies reinvested 15% of net profits in 2025 versus 19% in 2019 and paid more than half to shareholders. These are views expressed by participants in the dialogue, not newly adopted policy; relevant to EU investment and the fiscal outlook."
         }
       }
     },
@@ -699,59 +699,9 @@
           "en": "Blue Cap / Germany | Investment company Blue Cap AG approved a share buyback programme on Xetra worth up to EUR 1 million excluding incidental costs, starting on 11 December 2026 and ending no later than 21 June 2027. It intends to cancel the repurchased shares and reduce share capital, or may use them for an employee share ownership plan. The 2022 general meeting authorised repurchases of up to 10% of share capital in total over five years. Relevant to the capital allocation policy of the German company traded in the Scale segment. A follow-up announcement on Dec 11 at 07:00 CET reports NAV of approximately EUR 26 per share as of June 30, 2026, a Dec 10 closing price of EUR 13.45, and net cash of EUR 54.6 million according to the half-year report."
         }
       }
-    },
-    {
-      "eventKey": "france-hicp-final-november-20261211",
-      "publishedAtUtc": "2026-12-11T07:47:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:47",
-      "time": "11. 12. 2026, 08:47",
-      "source": "Reuters (INSEE)",
-      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
-        }
-      }
-    },
-    {
-      "eventKey": "mhp-hotel-buyback-completed-20261211",
-      "publishedAtUtc": "2026-12-11T07:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:00",
-      "time": "11. 12. 2026, 08:00",
-      "source": "MHP Hotel AG / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de",
-      "sourceLinks": [
-        {
-          "label": "MHP Hotel AG / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/mhp-hotel-ag-beendigung-des-aktienruckkaufangebots/bce5d56a-bca2-4256-b6d7-5c88cc82cd01_de"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
-      "importanceScore": 45,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "MHP Hotel / Německo | Společnost dokončila dobrovolnou veřejnou nabídku odkupu a mezi 24. 11. a 8. 12. získala 1 644 921 vlastních akcií, přibližně 3,55 % základního kapitálu ve výši 46 352 945 EUR. Kvůli převisu nabídky činil poměr přidělení přibližně 62,6 %. Společnost hodlá odkoupené akcie zrušit; relevantní pro její kapitálovou strukturu.",
-          "en": "MHP Hotel / Germany | The company completed its voluntary public buyback offer and acquired 1,644,921 of its own shares between Nov 24 and Dec 8, approximately 3.55% of its EUR 46,352,945 share capital. Due to oversubscription, the allocation ratio was approximately 62.6%. The company intends to cancel the repurchased shares; relevant to its capital structure."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T07:58:00Z",
-  "lastAttemptAtUtc": "2026-12-11T08:19:59Z"
+  "lastAttemptAtUtc": "2026-12-11T09:03:08Z"
 }
