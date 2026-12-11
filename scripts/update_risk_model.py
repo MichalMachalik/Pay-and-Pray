@@ -126,6 +126,28 @@ def parse_treasury(text, now):
         raise ValueError("No usable fresh US Treasury 2y/10y/30y daily data")
     return max(candidates, key=lambda item: item[0])
 
+def sync_verified_inputs(market, now):
+    from engine.calendar import last_completed_session
+    from engine.validation import validate
+    for name in ("oversold", "economy"):
+        try:
+            row = json.loads((OUT.parent / (name + ".json")).read_text(encoding="utf-8"))
+            validate(name, row)
+            if name == "oversold":
+                if (row["instrument"] == "^NDX" and row["asOf"] == last_completed_session(now).isoformat()
+                        and row["asOf"] > market.get("ndxCloseAsOf", "") and row["ndxClose"] > 1000):
+                    market.update(ndxClose=row["ndxClose"], ndxCloseAsOf=row["asOf"])
+            else:
+                fed = next(r for r in row["rates"] if r["id"] == "FED")
+                if (fed["url"].startswith("https://www.federalreserve.gov/")
+                        and market.get("fedPolicyAsOf", "") < fed["effectiveDate"] <= now.date().isoformat()
+                        and 0 <= fed["lowerPercent"] <= fed["upperPercent"] <= 100):
+                    market.update(fedLowerPct=fed["lowerPercent"], fedUpperPct=fed["upperPercent"],
+                                  fedPolicyAsOf=fed["effectiveDate"], fedPolicySource=fed["url"])
+        except Exception as exc:
+            print("Retaining risk input", name, str(exc).splitlines()[:1])
+
+
 def main():
     now = datetime.now(timezone.utc)
     model = json.loads(OUT.read_text(encoding="utf-8"))
@@ -176,6 +198,7 @@ def main():
     if len(checked) == 2:
         model["checkedAtUtc"] = checked_at
     if checked:
+        sync_verified_inputs(market, now)
         atomic_json(OUT, model)
     # A valid unchanged Saturday snapshot is fine. If both feeds failed, surface
     # the failure in Actions; do not overwrite the verified JSON.
