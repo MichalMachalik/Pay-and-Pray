@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "11. 12. 2026 14:57 CET",
+      "reportAtUtc": "2026-12-11T13:57:49Z",
+      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. ověřeny u dostupných poskytovatelů. Reuters: před otevřením částečné zotavení čipů, riziko financování AI a vyšších sazeb trvá; původní čas zprávy nepotvrzen. Makro 6/6 ověřeno; EU částečně, futures a hodinové bloky mimo limit, Treasury a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Investing.com – VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters – Wall Street premarket",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. ověřeny u dostupných poskytovatelů. Reuters: před otevřením částečné zotavení čipů, riziko financování AI a vyšších sazeb trvá; původní čas zprávy nepotvrzen. Makro 6/6 ověřeno; EU částečně, futures a hodinové bloky mimo limit, Treasury a Pages nezávisle nepotvrzeny.",
+          "en": "Dec 10 NDX close at 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% verified with available providers. Reuters: partial premarket chip recovery, AI financing and higher-rate risks persist; original publication time unconfirmed. All six macro figures verified; EU partial, futures and hourly blocks beyond limits, Treasury and Pages not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "11. 12. 2026 13:58 CET",
       "reportAtUtc": "2026-12-11T12:58:36Z",
       "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters: částečné zotavení futures před otevřením; americké akciové fondy vykázaly odliv 20,92 mld. USD v týdnu do 9. 12. Makro 6/6 ověřeno, EU kontrola částečná, futures a hodinové bloky mimo časové limity; Treasury a Pages nezávisle nepotvrzeny.",
