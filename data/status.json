@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T11:59:01.914283Z",
+  "generatedAtUtc": "2026-12-11T12:00:16.908419Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -10,38 +10,38 @@
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:04:35.726962Z",
-      "lastAttemptAtUtc": "2026-12-11T11:04:34.023533Z",
+      "lastSuccessAtUtc": "2026-12-11T11:59:47.623920Z",
+      "lastAttemptAtUtc": "2026-12-11T11:59:43.524160Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:04:35.901517Z",
-      "lastAttemptAtUtc": "2026-12-11T11:04:35.752091Z",
+      "lastSuccessAtUtc": "2026-12-11T11:59:47.796709Z",
+      "lastAttemptAtUtc": "2026-12-11T11:59:47.647296Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:04:37.493567Z",
-      "lastAttemptAtUtc": "2026-12-11T11:04:37.375996Z",
+      "lastSuccessAtUtc": "2026-12-11T11:59:50.090321Z",
+      "lastAttemptAtUtc": "2026-12-11T11:59:49.954038Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:04:38.096456Z",
-      "lastAttemptAtUtc": "2026-12-11T11:04:37.680896Z",
+      "lastSuccessAtUtc": "2026-12-11T11:59:50.713411Z",
+      "lastAttemptAtUtc": "2026-12-11T11:59:50.284253Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:04:38.902425Z",
-      "lastAttemptAtUtc": "2026-12-11T11:04:38.479758Z",
+      "lastSuccessAtUtc": "2026-12-11T11:59:51.529145Z",
+      "lastAttemptAtUtc": "2026-12-11T11:59:51.103030Z",
       "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:04:40.849789Z",
-      "lastAttemptAtUtc": "2026-12-11T11:04:40.695711Z",
+      "lastSuccessAtUtc": "2026-12-11T11:59:53.431223Z",
+      "lastAttemptAtUtc": "2026-12-11T11:59:53.275755Z",
       "details": []
     },
     "report": {
