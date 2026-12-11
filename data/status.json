@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T12:19:54.165160Z",
+  "generatedAtUtc": "2026-12-11T13:02:42.431555Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T12:19:53.953621Z",
-      "lastAttemptAtUtc": "2026-12-11T12:19:53.865300Z",
+      "lastSuccessAtUtc": "2026-12-11T13:02:12.313627Z",
+      "lastAttemptAtUtc": "2026-12-11T13:02:12.132734Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:59:47.623920Z",
-      "lastAttemptAtUtc": "2026-12-11T11:59:43.524160Z",
+      "lastSuccessAtUtc": "2026-12-11T13:02:14.315660Z",
+      "lastAttemptAtUtc": "2026-12-11T13:02:12.324115Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:59:47.796709Z",
-      "lastAttemptAtUtc": "2026-12-11T11:59:47.647296Z",
+      "lastSuccessAtUtc": "2026-12-11T13:02:14.427902Z",
+      "lastAttemptAtUtc": "2026-12-11T13:02:14.335165Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:59:50.090321Z",
-      "lastAttemptAtUtc": "2026-12-11T11:59:49.954038Z",
+      "lastSuccessAtUtc": "2026-12-11T13:02:16.466174Z",
+      "lastAttemptAtUtc": "2026-12-11T13:02:16.300232Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:59:50.713411Z",
-      "lastAttemptAtUtc": "2026-12-11T11:59:50.284253Z",
+      "lastSuccessAtUtc": "2026-12-11T13:02:16.815365Z",
+      "lastAttemptAtUtc": "2026-12-11T13:02:16.561860Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:59:51.529145Z",
-      "lastAttemptAtUtc": "2026-12-11T11:59:51.103030Z",
+      "lastSuccessAtUtc": "2026-12-11T13:02:17.408145Z",
+      "lastAttemptAtUtc": "2026-12-11T13:02:17.149340Z",
       "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:59:53.431223Z",
-      "lastAttemptAtUtc": "2026-12-11T11:59:53.275755Z",
+      "lastSuccessAtUtc": "2026-12-11T13:02:19.018508Z",
+      "lastAttemptAtUtc": "2026-12-11T13:02:18.923656Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:57:20Z",
+      "lastSuccessAtUtc": "2026-12-11T12:58:36Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-10T18:01:00.811Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-11T12:17:28Z"
+      "lastAttemptAtUtc": "2026-12-11T12:58:36Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T11:57:20Z",
+      "lastSuccessAtUtc": "2026-12-11T12:58:36Z",
       "details": []
     }
   }
