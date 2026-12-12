@@ -190,31 +190,6 @@
       }
     },
     {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
-        }
-      }
-    },
-    {
       "eventKey": "eu-edp-bulgaria-hungary-20261211",
       "publishedAtUtc": "2026-12-11T12:23:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:23",
@@ -240,6 +215,31 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
+        }
+      }
+    },
+    {
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -319,35 +319,6 @@
       }
     },
     {
-      "eventKey": "thyssenkrupp-nucera-tarragona-150mw-20261211",
-      "publishedAtUtc": "2026-12-11T14:49:00Z",
-      "publishedAtPrague": "11. 12. 2026, 15:49",
-      "time": "11. 12. 2026, 15:49",
-      "source": "thyssenkrupp nucera / EQS News",
-      "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en",
-      "sourceLinks": [
-        {
-          "label": "EQS regulatory announcement",
-          "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en"
-        },
-        {
-          "label": "EQS media release",
-          "url": "https://www.eqs-news.com/news/media/thyssenkrupp-nucera-to-supply-150-mw-of-scalum-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable/9366ce41-9407-4dd4-94cc-2a003765695d_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
-          "en": "thyssenkrupp nucera / Repsol | Following the final investment decision by Repsol and Enagás Renovable, thyssenkrupp nucera won an engineering, procurement, fabrication and supply contract for 150 MW of electrolyzers at Spain's Tarragona complex. Order intake is expected in the first half of FY 2026/27. The project is expected to produce over 22,000 tonnes of renewable hydrogen annually, mainly for renewable methanol and low-carbon products, and according to the company avoid up to 250,000 tonnes of CO₂ annually. Relevant to European industrial investment and hydrogen energy."
-        }
-      }
-    },
-    {
       "eventKey": "mbda-production-growth-20261211",
       "publishedAtUtc": "2026-12-11T12:12:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:12",
@@ -398,6 +369,35 @@
         "title": {
           "cs": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
           "en": "Deutsche Telekom / Germany | Between December 7 and 11, the company repurchased 3,306,359 of its own shares on Xetra for a total of EUR 89,675,336 excluding ancillary costs (the sum of five disclosed daily amounts). Since the programme began on August 10, 2026, 66,826,625 shares have been repurchased. The announcement does not state that the shares will subsequently be cancelled. Relevant to the capital allocation policy of a major European telecommunications company."
+        }
+      }
+    },
+    {
+      "eventKey": "thyssenkrupp-nucera-tarragona-150mw-20261211",
+      "publishedAtUtc": "2026-12-11T14:49:00Z",
+      "publishedAtPrague": "11. 12. 2026, 15:49",
+      "time": "11. 12. 2026, 15:49",
+      "source": "thyssenkrupp nucera / EQS News",
+      "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en",
+      "sourceLinks": [
+        {
+          "label": "EQS regulatory announcement",
+          "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en"
+        },
+        {
+          "label": "EQS media release",
+          "url": "https://www.eqs-news.com/news/media/thyssenkrupp-nucera-to-supply-150-mw-of-scalum-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable/9366ce41-9407-4dd4-94cc-2a003765695d_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
+          "en": "thyssenkrupp nucera / Repsol | Following the final investment decision by Repsol and Enagás Renovable, thyssenkrupp nucera won an engineering, procurement, fabrication and supply contract for 150 MW of electrolyzers at Spain's Tarragona complex. Order intake is expected in the first half of FY 2026/27. The project is expected to produce over 22,000 tonnes of renewable hydrogen annually, mainly for renewable methanol and low-carbon products, and according to the company avoid up to 250,000 tonnes of CO₂ annually. Relevant to European industrial investment and hydrogen energy."
         }
       }
     },
@@ -515,31 +515,6 @@
       }
     },
     {
-      "eventKey": "nagarro-goldman-sachs-instruments-threshold-20261207",
-      "publishedAtUtc": "2026-12-11T17:35:00Z",
-      "publishedAtPrague": "11. 12. 2026, 18:35",
-      "time": "11. 12. 2026, 18:35",
-      "source": "Nagarro / EQS News",
-      "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en",
-      "sourceLinks": [
-        {
-          "label": "Nagarro / EQS News",
-          "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
-      "importanceScore": 53,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
-          "en": "Nagarro / Germany | According to the regulatory disclosure of Dec 11, Goldman Sachs' combined position in Nagarro rose from 9.41% to 9.45% as of Dec 7. Voting rights attached to shares fell from 2.20% to 0.11%, while the share through financial instruments rose from 7.21% to 9.34%, mainly through rights to recall shares. This is not a direct holding of 9.45% of shares; relevant to the ownership transparency of the German IT services provider."
-        }
-      }
-    },
-    {
       "eventKey": "agrana-q3-fy202627-preliminary-ebit-20261211",
       "publishedAtUtc": "2026-12-11T11:27:00Z",
       "publishedAtPrague": "11. 12. 2026, 12:27",
@@ -586,6 +561,31 @@
         "title": {
           "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
           "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
+        }
+      }
+    },
+    {
+      "eventKey": "nagarro-goldman-sachs-instruments-threshold-20261207",
+      "publishedAtUtc": "2026-12-11T17:35:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:35",
+      "time": "11. 12. 2026, 18:35",
+      "source": "Nagarro / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en",
+      "sourceLinks": [
+        {
+          "label": "Nagarro / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
+          "en": "Nagarro / Germany | According to the regulatory disclosure of Dec 11, Goldman Sachs' combined position in Nagarro rose from 9.41% to 9.45% as of Dec 7. Voting rights attached to shares fell from 2.20% to 0.11%, while the share through financial instruments rose from 7.21% to 9.34%, mainly through rights to recall shares. This is not a direct holding of 9.45% of shares; relevant to the ownership transparency of the German IT services provider."
         }
       }
     },
