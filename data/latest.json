@@ -107,35 +107,6 @@
       }
     },
     {
-      "eventKey": "nvda-rubin-rental-export-compliance-20261211",
-      "publishedAtUtc": "2026-12-11T20:05:00Z",
-      "publishedAtPrague": "11. 12. 2026, 21:05",
-      "time": "11. 12. 2026, 21:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Investing.com – čas publikace",
-          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
-      "importanceScore": 84,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
-          "en": "Reuters analyzes NVIDIA's plan to offer Vera Rubin systems to overseas cloud providers exclusively through rentals, retaining ownership, checking locations and end users, and requiring export licenses. The shift could bring recurring revenue and ease customers' financing needs, but transfers hardware obsolescence risk to NVIDIA; the financial impact has not been quantified. Relevant to NVDA revenue, CAPEX and cash flow."
-        }
-      }
-    },
-    {
       "eventKey": "us-global-quantum-chip-export-licensing-20261211",
       "publishedAtUtc": "2026-12-11T19:14:00Z",
       "publishedAtPrague": "11. 12. 2026, 20:14",
@@ -188,6 +159,35 @@
         "title": {
           "cs": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
           "en": "The US announced a Section 232 investigation into imports of batteries, cells, anodes, cathodes, electrolytes, energy storage systems and related components. The investigation covers supplies for electric vehicles, the power grid and inverters; it could lead to higher tariffs, which have not yet been set. Relevant to costs for Tesla, data-centre energy storage and European battery suppliers."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-rubin-rental-export-compliance-20261211",
+      "publishedAtUtc": "2026-12-11T20:05:00Z",
+      "publishedAtPrague": "11. 12. 2026, 21:05",
+      "time": "11. 12. 2026, 21:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+      "importanceScore": 84,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+          "en": "Reuters analyzes NVIDIA's plan to offer Vera Rubin systems to overseas cloud providers exclusively through rentals, retaining ownership, checking locations and end users, and requiring export licenses. The shift could bring recurring revenue and ease customers' financing needs, but transfers hardware obsolescence risk to NVIDIA; the financial impact has not been quantified. Relevant to NVDA revenue, CAPEX and cash flow."
         }
       }
     },
