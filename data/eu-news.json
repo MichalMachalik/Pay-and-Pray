@@ -420,31 +420,6 @@
       }
     },
     {
-      "eventKey": "france-hicp-final-november-20261211",
-      "publishedAtUtc": "2026-12-11T07:47:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:47",
-      "time": "11. 12. 2026, 08:47",
-      "source": "Reuters (INSEE)",
-      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
-        }
-      }
-    },
-    {
       "eventKey": "eu-tobacco-excise-reform-20261211",
       "publishedAtUtc": "2026-12-11T10:25:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:25",
@@ -466,6 +441,31 @@
         "title": {
           "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
           "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "france-hicp-final-november-20261211",
+      "publishedAtUtc": "2026-12-11T07:47:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:47",
+      "time": "11. 12. 2026, 08:47",
+      "source": "Reuters (INSEE)",
+      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
         }
       }
     },
