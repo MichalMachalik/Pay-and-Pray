@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 04:02 CET",
+  "updatedAtPrague": "12. 12. 2026 04:59 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -380,11 +380,36 @@
       },
       "timePrague": {
         "cs": "14. 12. 2026 po uzavření trhu; hovor 23:00 CET",
-        "en": "December 14, 2026 after market close; conference call at 23:00 CET"
+        "en": "December 14, 2026 after market close; call at 23:00 CET"
       }
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 04:59 CET",
+      "reportAtUtc": "2026-12-12T03:59:48Z",
+      "summary": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) z 11. 12. znovu ověřeny; Rada EU se nad ránem nedohodla na revizi ETS. Bez další zásadní ověřené zprávy pro NDX.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) z 11. 12. znovu ověřeny; Rada EU se nad ránem nedohodla na revizi ETS. Bez další zásadní ověřené zprávy pro NDX.",
+          "en": "Weekend: the December 11 cash NDX close of 26,312.85 (+1.28%) and VXN of 31.02 (−9.14%) were reconfirmed; the EU Council failed to agree on the ETS revision in the early hours. No further major verified NDX news."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 04:02 CET",
       "reportAtUtc": "2026-12-12T03:02:02Z",
@@ -3734,7 +3759,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T03:02:02Z",
+  "reportAtUtc": "2026-12-12T03:59:48Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
