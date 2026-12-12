@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 04:59 CET",
+      "reportAtUtc": "2026-12-12T03:59:48Z",
+      "summary": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) z 11. 12. znovu ověřeny; Rada EU se nad ránem nedohodla na revizi ETS. Bez další zásadní ověřené zprávy pro NDX.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) z 11. 12. znovu ověřeny; Rada EU se nad ránem nedohodla na revizi ETS. Bez další zásadní ověřené zprávy pro NDX.",
+          "en": "Weekend: the December 11 cash NDX close of 26,312.85 (+1.28%) and VXN of 31.02 (−9.14%) were reconfirmed; the EU Council failed to agree on the ETS revision in the early hours. No further major verified NDX news."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 04:02 CET",
       "reportAtUtc": "2026-12-12T03:02:02Z",
       "summary": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) z 11. 12. znovu potvrzen, VXN 31,02 (−9,14 %). Nasdaq potvrdil pět přírůstků a pět vyřazení při rekonstituci 21. 12.; bez další zásadní ověřené novinky od předchozího reportu.",

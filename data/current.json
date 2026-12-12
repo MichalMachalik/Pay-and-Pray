@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 04:02 CET",
+  "updatedAtPrague": "12. 12. 2026 04:59 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -377,6 +377,10 @@
       "event": {
         "cs": "Oracle oznámí výsledky Q2 FY2027 14. 12. po uzavření trhu; konferenční hovor ve 23:00 CET. Americký PPI 15. 12. ve 14:30 CET; rekonstituce NDX 21. 12. před otevřením.",
         "en": "Oracle will report Q2 FY2027 results on December 14 after market close; conference call at 23:00 CET. US PPI on December 15 at 14:30 CET; NDX reconstitution on December 21 before market open."
+      },
+      "timePrague": {
+        "cs": "14. 12. 2026 po uzavření trhu; hovor 23:00 CET",
+        "en": "December 14, 2026 after market close; call at 23:00 CET"
       }
     }
   },
@@ -2810,7 +2814,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T03:02:02Z",
+  "reportAtUtc": "2026-12-12T03:59:48Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
