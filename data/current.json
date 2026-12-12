@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 02:57 CET",
+  "updatedAtPrague": "12. 12. 2026 03:26 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -2810,7 +2810,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T01:57:26Z",
+  "reportAtUtc": "2026-12-12T02:26:05Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -2829,7 +2829,7 @@
     },
     "qqqForwardPE": {
       "asOf": "2026-12-12",
-      "value": 18.44,
+      "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {

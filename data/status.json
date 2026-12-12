@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T02:25:52.083658Z",
+  "generatedAtUtc": "2026-12-12T02:27:16.269184Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -46,7 +46,7 @@
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-12T01:57:26Z",
+      "lastSuccessAtUtc": "2026-12-12T02:26:05Z",
       "details": []
     },
     "eu-news": {
