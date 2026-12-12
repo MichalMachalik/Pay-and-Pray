@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 01:58 CET",
+      "reportAtUtc": "2026-12-12T00:58:59Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 % podle denní historie), závěr 11. 12. znovu potvrzen. Polovodiče +4,2 %, Brent −6 %; podle závěrečného souhrnu Reuters trh oceňoval lednové zvýšení sazeb Fedu nejméně o 25 bb na 80,4 %. Bez nových zásadních ověřených událostí; úplná rekonstituce Nasdaq-100 zatím nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://ca.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 % podle denní historie), závěr 11. 12. znovu potvrzen. Polovodiče +4,2 %, Brent −6 %; podle závěrečného souhrnu Reuters trh oceňoval lednové zvýšení sazeb Fedu nejméně o 25 bb na 80,4 %. Bez nových zásadních ověřených událostí; úplná rekonstituce Nasdaq-100 zatím nepotvrzena.",
+          "en": "Weekend: cash NDX 26,312.85 (+1.28% according to daily history), Dec 11 close reconfirmed. Semiconductors +4.2%, Brent −6%; according to Reuters' closing wrap, markets priced an 80.4% chance of a January Fed hike of at least 25 bp. No new major verified events; full Nasdaq-100 reconstitution results remain unconfirmed."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 01:00 CET",
       "reportAtUtc": "2026-12-12T00:00:27Z",
       "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. potvrzen; VXN 31,02 (−9,14 %). USA oznámily šetření dovozu baterií podle Section 232, potenciální riziko cel. Lednové zvýšení sazeb Fedu nejméně o 25 bb trh podle závěrečného souhrnu Reuters oceňuje na 80,4 %.",

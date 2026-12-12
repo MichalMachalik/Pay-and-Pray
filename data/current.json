@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 01:00 CET",
+  "updatedAtPrague": "12. 12. 2026 01:58 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -367,12 +367,12 @@
     }
   },
   "catalyst": {
-    "event": "Nasdaq potvrdil zařazení Anthropic od 21. 12.; úplný výsledek roční rekonstituce plánovaný po závěru 11. 12. se zatím nepodařilo ověřit.",
+    "event": "Úplný výsledek roční rekonstituce Nasdaq-100 plánovaný po závěru 11. 12. stále nebyl ověřen; zařazení Anthropic od 21. 12. bylo oznámeno 3. 12.",
     "timePrague": "11. 12. 2026 po 22:00 CET (přesný čas neoznámen)",
     "translations": {
       "event": {
-        "cs": "Nasdaq potvrdil zařazení Anthropic od 21. 12.; úplný výsledek roční rekonstituce plánovaný po závěru 11. 12. se zatím nepodařilo ověřit.",
-        "en": "Nasdaq confirmed Anthropic's inclusion effective Dec 21; the full annual reconstitution results scheduled after the Dec 11 close have not yet been verified."
+        "cs": "Úplný výsledek roční rekonstituce Nasdaq-100 plánovaný po závěru 11. 12. stále nebyl ověřen; zařazení Anthropic od 21. 12. bylo oznámeno 3. 12.",
+        "en": "The full annual Nasdaq-100 reconstitution results scheduled after the Dec 11 close have still not been verified; Anthropic's inclusion effective Dec 21 was announced on Dec 3."
       }
     }
   },
@@ -2790,7 +2790,7 @@
       "url": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863"
     }
   ],
-  "reportAtUtc": "2026-12-12T00:00:27Z",
+  "reportAtUtc": "2026-12-12T00:58:59Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -2808,7 +2808,7 @@
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     "qqqForwardPE": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "value": 18.44,
       "source": "https://stockanalysis.com/etf/qqq/"
     },

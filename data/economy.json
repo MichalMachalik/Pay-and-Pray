@@ -25,7 +25,7 @@
       "valuePercent": 4,
       "effectiveDate": "2026-11-06",
       "source": "ČNB",
-      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1793865600000"
+      "url": "https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-zvysuje-urokove-sazby-00028/"
     }
   ],
   "gdp": [
@@ -57,5 +57,5 @@
       "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
     }
   ],
-  "checkedAtUtc": "2026-12-12T00:00:27Z"
+  "checkedAtUtc": "2026-12-12T00:58:59Z"
 }
