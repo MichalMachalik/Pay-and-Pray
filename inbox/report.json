@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 12:02 CET",
+  "updatedAtPrague": "12. 12. 2026 13:01 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -49,6 +49,35 @@
         "title": {
           "cs": "Nasdaq oznámil roční rekonstituci NDX účinnou před otevřením trhu 21. 12. 2026: přidá Anthropic (ANT, podle pravidla Fast Entry), General Motors (GM), Hilton (HLT), Kimberly-Clark (KMB) a Medline (MDLN); vyřadí Alnylam Pharmaceuticals (ALNY), CoreWeave (CRWV), DexCom (DXCM), Microchip Technology (MCHP) a Old Dominion Freight Line (ODFL). Relevantní pro změnu složení indexu a rebalancování pasivních fondů; nové váhy ani objemy toků nebyly v oznámení uvedeny.",
           "en": "Nasdaq announced the annual NDX reconstitution effective before market open on December 21, 2026: Anthropic (ANT, under the Fast Entry rule), General Motors (GM), Hilton (HLT), Kimberly-Clark (KMB) and Medline (MDLN) will be added; Alnylam Pharmaceuticals (ALNY), CoreWeave (CRWV), DexCom (DXCM), Microchip Technology (MCHP) and Old Dominion Freight Line (ODFL) will be removed. Relevant to index composition and passive fund rebalancing; new weights and flow volumes were not specified in the announcement."
+        }
+      }
+    },
+    {
+      "eventKey": "megaspeed-huang-longteng-reuters-investigation-20261212",
+      "publishedAtUtc": "2026-12-12T10:04:00Z",
+      "publishedAtPrague": "12. 12. 2026, 11:04",
+      "time": "12. 12. 2026, 11:04",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Reuters 12. 12. na základě firemních záznamů a dvou informovaných zdrojů uvádí, že Alice Huang po odchodu z vedení Megaspeed v srpnu 2025 dál řídila část jeho obchodů přes Shanghai Longteng až do svého sesazení v květnu 2026. Americké úřady vyšetřují podezření na obcházení vývozních omezení čipů NVIDIA do Číny; Huang nebyla obviněna a její současný vliv není potvrzen. Relevantní pro riziko regulace vývozu a distribučních kanálů NVDA.",
+      "importanceScore": 79,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Reuters 12. 12. na základě firemních záznamů a dvou informovaných zdrojů uvádí, že Alice Huang po odchodu z vedení Megaspeed v srpnu 2025 dál řídila část jeho obchodů přes Shanghai Longteng až do svého sesazení v květnu 2026. Americké úřady vyšetřují podezření na obcházení vývozních omezení čipů NVIDIA do Číny; Huang nebyla obviněna a její současný vliv není potvrzen. Relevantní pro riziko regulace vývozu a distribučních kanálů NVDA.",
+          "en": "On December 12, Reuters reported, citing company records and two informed sources, that Alice Huang continued directing part of Megaspeed's business through Shanghai Longteng after leaving Megaspeed's management in August 2025, until her ouster in May 2026. US authorities are investigating suspected circumvention of NVIDIA chip export restrictions to China; Huang has not been charged and her current influence is unconfirmed. Relevant to NVDA export regulation and distribution-channel risks."
         }
       }
     },
@@ -242,31 +271,6 @@
       }
     },
     {
-      "eventKey": "us-equity-fund-outflows-week-dec9-20261211",
-      "publishedAtUtc": "2026-12-11T11:57:38Z",
-      "publishedAtPrague": "11. 12. 2026, 12:57",
-      "time": "11. 12. 2026, 12:57",
-      "source": "Reuters / LSEG Lipper",
-      "url": "https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters / LSEG Lipper",
-          "url": "https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / fondové toky | Podle dat LSEG Lipper odteklo z amerických akciových fondů v týdnu do 9. 12. čistých 20,92 mld. USD, druhý týden odlivu ze tří. Fondy velkých, středních a malých společností zaznamenaly odliv 13,14 mld., 1,97 mld. a 1,34 mld. USD; technologické sektorové fondy 327 mil. USD. Dluhopisové fondy vykázaly čistý odliv 3,02 mld. USD, zatímco fondy peněžního trhu příliv 8,98 mld. USD. Data dokládají nižší ochotu nést riziko a jsou relevantní pro poptávku po technologických akciích NDX; nejde o měření přímých toků do samotného indexu.",
-      "importanceScore": 78,
-      "category": "markets",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / fondové toky | Podle dat LSEG Lipper odteklo z amerických akciových fondů v týdnu do 9. 12. čistých 20,92 mld. USD, druhý týden odlivu ze tří. Fondy velkých, středních a malých společností zaznamenaly odliv 13,14 mld., 1,97 mld. a 1,34 mld. USD; technologické sektorové fondy 327 mil. USD. Dluhopisové fondy vykázaly čistý odliv 3,02 mld. USD, zatímco fondy peněžního trhu příliv 8,98 mld. USD. Data dokládají nižší ochotu nést riziko a jsou relevantní pro poptávku po technologických akciích NDX; nejde o měření přímých toků do samotného indexu.",
-          "en": "US / fund flows | According to LSEG Lipper data, US equity funds saw net outflows of USD 20.92bn in the week to Dec 9, the second week of outflows in three. Large-, mid- and small-cap funds saw outflows of USD 13.14bn, USD 1.97bn and USD 1.34bn respectively; technology sector funds lost USD 327m. Bond funds recorded net outflows of USD 3.02bn, while money market funds attracted USD 8.98bn. The data indicate reduced risk appetite and are relevant to demand for NDX technology stocks; they do not measure flows directly into the index itself."
-        }
-      }
-    },
-    {
       "eventKey": "openai-consumer-hardware-reveal-delay-20261212",
       "publishedAtUtc": "2026-12-12T02:23:00Z",
       "publishedAtPrague": "12. 12. 2026, 03:23",
@@ -347,6 +351,31 @@
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 13:01 CET",
+      "reportAtUtc": "2026-12-12T12:01:17Z",
+      "summary": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Nové zjištění Reuters o Megaspeed zvyšuje pozornost k riziku vývozní regulace NVDA; dopad na tržby nebyl vyčíslen.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Nové zjištění Reuters o Megaspeed zvyšuje pozornost k riziku vývozní regulace NVDA; dopad na tržby nebyl vyčíslen.",
+          "en": "Weekend: cash NDX closed December 11 at 26,312.85 points (+1.28%), VXN 31.02 (−9.14%). QQQ forward P/E 18.36; OAS 3.76% as of December 10. New Reuters findings on Megaspeed draw renewed attention to NVDA export-regulation risk; the revenue impact has not been quantified."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 12:02 CET",
       "reportAtUtc": "2026-12-12T11:02:01Z",
@@ -3894,9 +3923,13 @@
     {
       "name": "ČNB",
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
     }
   ],
-  "reportAtUtc": "2026-12-12T11:02:01Z",
+  "reportAtUtc": "2026-12-12T12:01:17Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -3916,7 +3949,7 @@
     "qqqForwardPE": {
       "value": 18.36,
       "asOf": "2026-12-12",
-      "verifiedAtUtc": "2026-12-12T11:02:01Z",
+      "verifiedAtUtc": "2026-12-12T12:00:51Z",
       "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {
