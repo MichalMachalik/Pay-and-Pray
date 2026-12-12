@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 08:02 CET",
+      "reportAtUtc": "2026-12-12T07:02:44Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. znovu ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36, high-yield OAS 3,76 % k 10. 12. ECB zvažuje pružnou aktualizaci šifrování digitálního eura. Výnosy Treasury k 11. 12. nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        },
+        {
+          "label": "Reuters ECB",
+          "url": "https://www.reuters.com/legal/litigation/ecb-considers-cryptographic-agility-protect-digital-euro-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. znovu ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36, high-yield OAS 3,76 % k 10. 12. ECB zvažuje pružnou aktualizaci šifrování digitálního eura. Výnosy Treasury k 11. 12. nezávisle nepotvrzeny.",
+          "en": "Weekend: cash NDX of 26,312.85 points (+1.28%) and VXN of 31.02 (−9.14%) for December 11 reverified; all six macro figures unchanged. QQQ forward P/E 18.36, high-yield OAS 3.76% as of December 10. The ECB is considering flexible updates to digital euro encryption. December 11 Treasury yields not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 06:58 CET",
       "reportAtUtc": "2026-12-12T05:58:31Z",
       "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. potvrzeny. Reuters: NVIDIA mění zahraniční distribuci Vera Rubin na pronájem; OpenAI podle Fortune odsouvá představení AI zařízení na 2027. Makro 6/6 beze změny; QQQ forward P/E 18,36. Treasury za 11. 12. nezávisle nepotvrzeno.",

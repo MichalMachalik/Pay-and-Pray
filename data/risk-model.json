@@ -34,9 +34,9 @@
     "citadelNasdaqForwardPE": 19.1,
     "citadelNasdaqForwardPEAsOf": "2026-11-04",
     "citadelSource": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/november-the-setup-improves/?series=global-market-intelligence",
-    "vxnCheckedAtUtc": "2026-12-12T06:00:00.552192Z",
-    "treasuryCheckedAtUtc": "2026-12-12T06:00:00.552192Z",
-    "vxnRetrievedAtUtc": "2026-12-12T06:00:00.552192Z",
+    "vxnCheckedAtUtc": "2026-12-12T07:04:26.014646Z",
+    "treasuryCheckedAtUtc": "2026-12-12T07:04:26.014646Z",
+    "vxnRetrievedAtUtc": "2026-12-12T07:04:26.014646Z",
     "treasuryRetrievedAtUtc": "2026-12-11T21:07:13.754015Z",
     "vxnChangePercent": -9.14,
     "vxnPreviousClose": 34.14,
@@ -56,8 +56,8 @@
         "url": "https://fred.stlouisfed.org/series/DGS30"
       }
     ],
-    "qqqForwardPEReportAtUtc": "2026-12-12T05:58:31Z",
-    "qqqForwardPEVerifiedAtUtc": "2026-12-12T05:57:48Z"
+    "qqqForwardPEReportAtUtc": "2026-12-12T07:02:44Z",
+    "qqqForwardPEVerifiedAtUtc": "2026-12-12T07:02:44Z"
   },
   "earnings": [
     {
@@ -162,5 +162,5 @@
     ],
     "stalePolicy": "If VXN update is unavailable or older than 7 calendar days, keep the report's last authored scenario and display a stale-data warning. Never relabel an old VXN figure as current."
   },
-  "checkedAtUtc": "2026-12-12T06:00:00.552192Z"
+  "checkedAtUtc": "2026-12-12T07:04:26.014646Z"
 }
