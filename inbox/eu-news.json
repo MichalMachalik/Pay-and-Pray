@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T10:02:30Z",
+  "checkedAtUtc": "2026-12-12T11:02:01Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -194,31 +194,6 @@
       }
     },
     {
-      "eventKey": "eu-dac-tax-cooperation-recast-20261211",
-      "publishedAtUtc": "2026-12-11T10:31:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:31",
-      "time": "11. 12. 2026, 11:31",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Rada EU | Členské státy se 11. 12. dohodly na zjednodušení administrativní spolupráce v oblasti daní. Rada odhaduje roční úsporu administrativních nákladů podniků na přibližně 1,2 mld. EUR; hranice pro oznamování prodejců zboží na online platformách má vzrůst z 2 000 na 3 000 EUR a samostatný limit počtu transakcí má být odstraněn. Dohoda také omezuje duplicitní vykazování nadnárodních podniků a počítá s automatickým ověřováním daňových identifikačních čísel. Formální přijetí následuje po konzultaci s Evropským parlamentem; ustanovení mají nabíhat do roku 2032. Relevantní pro náklady podniků a digitálních platforem v EU.",
-      "importanceScore": 79,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Rada EU | Členské státy se 11. 12. dohodly na zjednodušení administrativní spolupráce v oblasti daní. Rada odhaduje roční úsporu administrativních nákladů podniků na přibližně 1,2 mld. EUR; hranice pro oznamování prodejců zboží na online platformách má vzrůst z 2 000 na 3 000 EUR a samostatný limit počtu transakcí má být odstraněn. Dohoda také omezuje duplicitní vykazování nadnárodních podniků a počítá s automatickým ověřováním daňových identifikačních čísel. Formální přijetí následuje po konzultaci s Evropským parlamentem; ustanovení mají nabíhat do roku 2032. Relevantní pro náklady podniků a digitálních platforem v EU.",
-          "en": "EU Council | On Dec 11, member states agreed to simplify administrative cooperation on taxation. The Council estimates annual business compliance and administrative savings of around EUR 1.2bn; the reporting threshold for online sellers of goods would rise from EUR 2,000 to EUR 3,000 and the separate transaction-count threshold would be removed. The agreement also reduces duplicative reporting by multinationals and provides for automated verification of tax identification numbers. Formal adoption follows consultation with the European Parliament; provisions are to enter into force progressively by 2032. Relevant to business and digital-platform costs in the EU."
-        }
-      }
-    },
-    {
       "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
       "publishedAtUtc": "2026-12-11T13:39:32Z",
       "publishedAtPrague": "11. 12. 2026, 14:39",
@@ -265,56 +240,6 @@
         "title": {
           "cs": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
           "en": "Italy / Finland | Leonardo CEO Lorenzo Mariani described Iceye's EUR 2bn offer for rocket maker Avio as strategically sensible and a potential alternative to SpaceX. Leonardo holds 18% of Avio and may increase its stake to 29.9%; Iceye is open to Leonardo remaining a shareholder and participating in governance. The transaction is subject to Italy's strategic asset review; an investment directly in Iceye is not currently a priority for Leonardo. Relevant to the European space and defense industry."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
-      "publishedAtUtc": "2026-12-11T10:45:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:45",
-      "time": "11. 12. 2026, 11:45",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
-          "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-tobacco-excise-reform-20261211",
-      "publishedAtUtc": "2026-12-11T10:25:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:25",
-      "time": "11. 12. 2026, 11:25",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "regulation",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
-        }
-      ],
-      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-      "translations": {
-        "title": {
-          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
         }
       }
     },
@@ -546,6 +471,10 @@
         {
           "label": "Financial Times",
           "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/data-breaches-hits-european-budget-airlines-including-ryanair-and-wizz-air"
         }
       ],
       "publicationTimeVerified": true,
@@ -557,31 +486,6 @@
         "title": {
           "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
           "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
-        }
-      }
-    },
-    {
-      "eventKey": "kirkbi-merlin-remaining-stake-20261211",
-      "publishedAtUtc": "2026-12-11T10:05:18Z",
-      "publishedAtPrague": "11. 12. 2026, 11:05",
-      "time": "11. 12. 2026, 11:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/lego-take-full-ownership-legoland-madame-tussauds-owner-merlin-2026-12-11/",
-      "publicationTimeVerified": true,
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "Dánská investiční společnost Kirkbi rodiny vlastnící Lego dohodla nákup zbývajícího 52,5% podílu v Merlin Entertainments od Blackstone a Canada Pension Plan Investment Board. Cena nebyla zveřejněna; dokončení se očekává v H1 2027. Merlin měl loni tržby téměř 2 mld. GBP. Relevantní pro evropské akvizice a spotřebitelský sektor.",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/lego-take-full-ownership-legoland-madame-tussauds-owner-merlin-2026-12-11/"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Dánská investiční společnost Kirkbi rodiny vlastnící Lego dohodla nákup zbývajícího 52,5% podílu v Merlin Entertainments od Blackstone a Canada Pension Plan Investment Board. Cena nebyla zveřejněna; dokončení se očekává v H1 2027. Merlin měl loni tržby téměř 2 mld. GBP. Relevantní pro evropské akvizice a spotřebitelský sektor.",
-          "en": "Danish investment company Kirkbi, owned by the Lego family, agreed to acquire the remaining 52.5% stake in Merlin Entertainments from Blackstone and Canada Pension Plan Investment Board. The price was not disclosed; closing is expected in H1 2027. Merlin generated nearly GBP 2 billion in revenue last year. Relevant to European acquisitions and the consumer sector."
         }
       }
     },
@@ -632,31 +536,6 @@
         "title": {
           "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
           "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
-        }
-      }
-    },
-    {
-      "eventKey": "vulcan-lithium-plant-construction-20261211",
-      "publishedAtUtc": "2026-12-11T10:09:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:09",
-      "time": "11. 12. 2026, 11:09",
-      "source": "Vulcan Energy Resources / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/vulcan-delivers-2027-construction-milestone-ahead-of-schedule-at-lithium-chemical-plant/ed669c82-cc8b-4dd0-b5f7-66c2293ce331_en",
-      "sourceLinks": [
-        {
-          "label": "Vulcan Energy / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/vulcan-delivers-2027-construction-milestone-ahead-of-schedule-at-lithium-chemical-plant/ed669c82-cc8b-4dd0-b5f7-66c2293ce331_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Vulcan Energy / Německo | Společnost zahájila pilotáž a další stavební práce v komerčním závodě na výrobu hydroxidu lithného dříve, než plánovala na rok 2027. Závod má zpracovávat lithium získané z geotermální solanky na hydroxid lithný bateriové kvality pro evropské výrobce baterií a elektromobilů. Dřívější zahájení snižuje časový tlak na další stavební práce; finanční dopad nebyl vyčíslen.",
-      "importanceScore": 60,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Vulcan Energy / Německo | Společnost zahájila pilotáž a další stavební práce v komerčním závodě na výrobu hydroxidu lithného dříve, než plánovala na rok 2027. Závod má zpracovávat lithium získané z geotermální solanky na hydroxid lithný bateriové kvality pro evropské výrobce baterií a elektromobilů. Dřívější zahájení snižuje časový tlak na další stavební práce; finanční dopad nebyl vyčíslen.",
-          "en": "Vulcan Energy / Germany | The company began piling and other civil construction at its commercial lithium hydroxide plant ahead of the originally planned 2027 start. The facility is designed to process lithium extracted from geothermal brine into battery-grade lithium hydroxide for European battery and electric vehicle manufacturers. The earlier start reduces scheduling pressure on subsequent construction activities; the financial impact was not quantified."
         }
       }
     },
@@ -815,31 +694,6 @@
       }
     },
     {
-      "eventKey": "fortec-ebit-guidance-cut-settlement-20261211",
-      "publishedAtUtc": "2026-12-11T10:35:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:35",
-      "time": "11. 12. 2026, 11:35",
-      "source": "FORTEC / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
-      "publicationTimeVerified": true,
-      "importanceScore": 52,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "FORTEC / Německo | Po soudním smíru s bývalým generálním ředitelem snížila FORTEC výhled konsolidovaného EBIT pro FY2026/27 z 1,4–2,1 mil. EUR na 0,6–1,3 mil. EUR včetně očekávaného jednorázového nákladu přibližně 750 tis. EUR. Výhled provozního EBIT očištěného o jednorázové vlivy se nemění za předpokladu nezměněných vnějších podmínek; výhled tržeb zůstává 78–84 mil. EUR. Relevantní pro ziskovost německého dodavatele elektroniky.",
-      "sourceLinks": [
-        {
-          "label": "FORTEC / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "FORTEC / Německo | Po soudním smíru s bývalým generálním ředitelem snížila FORTEC výhled konsolidovaného EBIT pro FY2026/27 z 1,4–2,1 mil. EUR na 0,6–1,3 mil. EUR včetně očekávaného jednorázového nákladu přibližně 750 tis. EUR. Výhled provozního EBIT očištěného o jednorázové vlivy se nemění za předpokladu nezměněných vnějších podmínek; výhled tržeb zůstává 78–84 mil. EUR. Relevantní pro ziskovost německého dodavatele elektroniky.",
-          "en": "FORTEC / Germany | After a court-mediated settlement with its former CEO, FORTEC cut FY2026/27 consolidated EBIT guidance from EUR 1.4–2.1m to EUR 0.6–1.3m, including an expected one-off charge of about EUR 750,000. Adjusted operating EBIT guidance is unchanged assuming unchanged external conditions; revenue guidance remains EUR 78–84m. Relevant to the profitability of the German electronics supplier."
-        }
-      }
-    },
-    {
       "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
       "publishedAtUtc": "2026-12-11T14:30:00Z",
       "publishedAtPrague": "11. 12. 2026, 15:30",
@@ -867,13 +721,13 @@
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T10:02:30Z",
+  "lastAttemptAtUtc": "2026-12-12T11:02:01Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
+      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
@@ -898,7 +752,6 @@
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
-      "https://live.euronext.com/en/listview/company-press-release/019493",
       "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
       "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
     ]
