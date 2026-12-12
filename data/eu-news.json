@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T04:22:40Z",
+  "checkedAtUtc": "2026-12-12T04:59:23Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -140,31 +140,6 @@
       }
     },
     {
-      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
-      "publishedAtUtc": "2026-12-11T15:56:00Z",
-      "publishedAtPrague": "11. 12. 2026, 16:56",
-      "time": "11. 12. 2026, 16:56",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-      "importanceScore": 76,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
-        }
-      }
-    },
-    {
       "eventKey": "iceye-avio-leonardo-ceo-endorsement-20261211",
       "publishedAtUtc": "2026-12-11T17:21:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:21",
@@ -186,6 +161,31 @@
         "title": {
           "cs": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
           "en": "Italy / Finland | Leonardo CEO Lorenzo Mariani described Iceye's EUR 2bn offer for rocket maker Avio as strategically sensible and a potential alternative to SpaceX. Leonardo holds 18% of Avio and may increase its stake to 29.9%; Iceye is open to Leonardo remaining a shareholder and participating in governance. The transaction is subject to Italy's strategic asset review; an investment directly in Iceye is not currently a priority for Leonardo. Relevant to the European space and defense industry."
+        }
+      }
+    },
+    {
+      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
+      "publishedAtUtc": "2026-12-11T15:56:00Z",
+      "publishedAtPrague": "11. 12. 2026, 16:56",
+      "time": "11. 12. 2026, 16:56",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
         }
       }
     },
@@ -215,6 +215,31 @@
       }
     },
     {
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
+        }
+      }
+    },
+    {
       "eventKey": "eu-edp-bulgaria-hungary-20261211",
       "publishedAtUtc": "2026-12-11T12:23:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:23",
@@ -240,31 +265,6 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
-        }
-      }
-    },
-    {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -395,31 +395,6 @@
       }
     },
     {
-      "eventKey": "eu-tobacco-excise-reform-20261211",
-      "publishedAtUtc": "2026-12-11T10:25:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:25",
-      "time": "11. 12. 2026, 11:25",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "regulation",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
-        }
-      ],
-      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-      "translations": {
-        "title": {
-          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
-        }
-      }
-    },
-    {
       "eventKey": "eu-omnibus-iv-final-adoption-20261211",
       "publishedAtUtc": "2026-12-11T08:41:00Z",
       "publishedAtPrague": "11. 12. 2026, 09:41",
@@ -441,6 +416,31 @@
         "title": {
           "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
           "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-tobacco-excise-reform-20261211",
+      "publishedAtUtc": "2026-12-11T10:25:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:25",
+      "time": "11. 12. 2026, 11:25",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "regulation",
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
+        }
+      ],
+      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+      "translations": {
+        "title": {
+          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
         }
       }
     },
@@ -578,6 +578,35 @@
       }
     },
     {
+      "eventKey": "ryanair-payment-provider-data-breach-20261211",
+      "publishedAtUtc": "2026-12-11T18:22:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:22",
+      "time": "11. 12. 2026, 19:22",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+        },
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
+      "importanceScore": 59,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
+          "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
+        }
+      }
+    },
+    {
       "eventKey": "eu-critical-medicines-act-adopted-20261211",
       "publishedAtUtc": "2026-12-11T09:00:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:00",
@@ -599,31 +628,6 @@
         "title": {
           "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
           "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
-        }
-      }
-    },
-    {
-      "eventKey": "ryanair-payment-provider-data-breach-20261211",
-      "publishedAtUtc": "2026-12-11T18:22:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:22",
-      "time": "11. 12. 2026, 19:22",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Ryanair / Irsko | Ryanair 11. 12. uvedla, že únik dat u externího poskytovatele platebních služeb zasáhl osobní údaje přibližně 500 000 zákazníků. Finanční dopad nebyl zveřejněn; relevantní pro regulatorní, provozní a reputační rizika evropské letecké společnosti.",
-      "importanceScore": 59,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Ryanair / Irsko | Ryanair 11. 12. uvedla, že únik dat u externího poskytovatele platebních služeb zasáhl osobní údaje přibližně 500 000 zákazníků. Finanční dopad nebyl zveřejněn; relevantní pro regulatorní, provozní a reputační rizika evropské letecké společnosti.",
-          "en": "Ryanair / Ireland | On Dec 11, Ryanair said a data breach at an external payment services provider affected the personal data of approximately 500,000 customers. Financial impact was not disclosed; relevant to regulatory, operational and reputational risks at the European airline."
         }
       }
     },
@@ -833,31 +837,6 @@
       }
     },
     {
-      "eventKey": "vulcan-lithium-plant-construction-20261211",
-      "publishedAtUtc": "2026-12-11T10:09:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:09",
-      "time": "11. 12. 2026, 11:09",
-      "source": "Vulcan Energy Resources / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/vulcan-delivers-2027-construction-milestone-ahead-of-schedule-at-lithium-chemical-plant/ed669c82-cc8b-4dd0-b5f7-66c2293ce331_en",
-      "sourceLinks": [
-        {
-          "label": "Vulcan Energy / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/vulcan-delivers-2027-construction-milestone-ahead-of-schedule-at-lithium-chemical-plant/ed669c82-cc8b-4dd0-b5f7-66c2293ce331_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Vulcan Energy / Německo | Společnost zahájila pilotáž a další stavební práce v komerčním závodě na výrobu hydroxidu lithného dříve, než plánovala na rok 2027. Závod má zpracovávat lithium získané z geotermální solanky na hydroxid lithný bateriové kvality pro evropské výrobce baterií a elektromobilů. Dřívější zahájení snižuje časový tlak na další stavební práce; finanční dopad nebyl vyčíslen.",
-      "importanceScore": 60,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Vulcan Energy / Německo | Společnost zahájila pilotáž a další stavební práce v komerčním závodě na výrobu hydroxidu lithného dříve, než plánovala na rok 2027. Závod má zpracovávat lithium získané z geotermální solanky na hydroxid lithný bateriové kvality pro evropské výrobce baterií a elektromobilů. Dřívější zahájení snižuje časový tlak na další stavební práce; finanční dopad nebyl vyčíslen.",
-          "en": "Vulcan Energy / Germany | The company began piling and other civil construction at its commercial lithium hydroxide plant ahead of the originally planned 2027 start. The facility is designed to process lithium extracted from geothermal brine into battery-grade lithium hydroxide for European battery and electric vehicle manufacturers. The earlier start reduces scheduling pressure on subsequent construction activities; the financial impact was not quantified."
-        }
-      }
-    },
-    {
       "eventKey": "umg-temasek-strait-music-20261211",
       "publishedAtUtc": "2026-12-11T06:14:00Z",
       "publishedAtPrague": "11. 12. 2026, 07:14",
@@ -879,6 +858,31 @@
         "title": {
           "cs": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
           "en": "UMG / Netherlands | Universal Music Group and Singapore's Temasek plan a joint venture, Strait Music, with an initial equity commitment of USD 800m to acquire and develop music catalogues from Greater China and the Chinese diaspora. UMG will manage and distribute the catalogues and its publishing division will administer publishing rights. Formation is subject to regulatory approvals; relevant to the European media group's capital investment."
+        }
+      }
+    },
+    {
+      "eventKey": "vulcan-lithium-plant-construction-20261211",
+      "publishedAtUtc": "2026-12-11T10:09:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:09",
+      "time": "11. 12. 2026, 11:09",
+      "source": "Vulcan Energy Resources / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/vulcan-delivers-2027-construction-milestone-ahead-of-schedule-at-lithium-chemical-plant/ed669c82-cc8b-4dd0-b5f7-66c2293ce331_en",
+      "sourceLinks": [
+        {
+          "label": "Vulcan Energy / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/vulcan-delivers-2027-construction-milestone-ahead-of-schedule-at-lithium-chemical-plant/ed669c82-cc8b-4dd0-b5f7-66c2293ce331_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Vulcan Energy / Německo | Společnost zahájila pilotáž a další stavební práce v komerčním závodě na výrobu hydroxidu lithného dříve, než plánovala na rok 2027. Závod má zpracovávat lithium získané z geotermální solanky na hydroxid lithný bateriové kvality pro evropské výrobce baterií a elektromobilů. Dřívější zahájení snižuje časový tlak na další stavební práce; finanční dopad nebyl vyčíslen.",
+      "importanceScore": 60,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Vulcan Energy / Německo | Společnost zahájila pilotáž a další stavební práce v komerčním závodě na výrobu hydroxidu lithného dříve, než plánovala na rok 2027. Závod má zpracovávat lithium získané z geotermální solanky na hydroxid lithný bateriové kvality pro evropské výrobce baterií a elektromobilů. Dřívější zahájení snižuje časový tlak na další stavební práce; finanční dopad nebyl vyčíslen.",
+          "en": "Vulcan Energy / Germany | The company began piling and other civil construction at its commercial lithium hydroxide plant ahead of the originally planned 2027 start. The facility is designed to process lithium extracted from geothermal brine into battery-grade lithium hydroxide for European battery and electric vehicle manufacturers. The earlier start reduces scheduling pressure on subsequent construction activities; the financial impact was not quantified."
         }
       }
     },
@@ -958,6 +962,31 @@
       }
     },
     {
+      "eventKey": "ericsson-ai-ran-commercial-deployment-20261211",
+      "publishedAtUtc": "2026-12-11T07:18:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:18",
+      "time": "11. 12. 2026, 08:18",
+      "source": "Ericsson / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html",
+      "sourceLinks": [
+        {
+          "label": "Ericsson / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
+      "importanceScore": 56,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
+          "en": "Ericsson / Sweden | Ericsson reports commercial deployment of AI radio-network features at more than 60,000 customer sites in North America, Asia, Europe and the Middle East. According to the company, the software uses existing infrastructure and improves download speeds, spectrum efficiency and automation with almost no additional energy consumption. These are company-reported figures without a disclosed financial impact; relevant to the competitiveness of the European telecommunications equipment supplier."
+        }
+      }
+    },
+    {
       "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
       "publishedAtUtc": "2026-12-11T14:30:00Z",
       "publishedAtPrague": "11. 12. 2026, 15:30",
@@ -1006,42 +1035,17 @@
           "en": "FORTEC / Germany | After a court-mediated settlement with its former CEO, FORTEC cut FY2026/27 consolidated EBIT guidance from EUR 1.4–2.1m to EUR 0.6–1.3m, including an expected one-off charge of about EUR 750,000. Adjusted operating EBIT guidance is unchanged assuming unchanged external conditions; revenue guidance remains EUR 78–84m. Relevant to the profitability of the German electronics supplier."
         }
       }
-    },
-    {
-      "eventKey": "ericsson-ai-ran-commercial-deployment-20261211",
-      "publishedAtUtc": "2026-12-11T07:18:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:18",
-      "time": "11. 12. 2026, 08:18",
-      "source": "Ericsson / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html",
-      "sourceLinks": [
-        {
-          "label": "Ericsson / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
-      "importanceScore": 56,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
-          "en": "Ericsson / Sweden | Ericsson reports commercial deployment of AI radio-network features at more than 60,000 customer sites in North America, Asia, Europe and the Middle East. According to the company, the software uses existing infrastructure and improves download speeds, spectrum efficiency and automation with almost no additional energy consumption. These are company-reported figures without a disclosed financial impact; relevant to the competitiveness of the European telecommunications equipment supplier."
-        }
-      }
     }
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-12T04:22:40Z",
+  "lastAttemptAtUtc": "2026-12-12T04:59:23Z",
   "coverageSources": {
     "centralBanks": [
-      "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/home/html/index.en.html",
+      "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/statscal/html/index.II.html",
-      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/?flavour=mobile"
+      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/?trk=article-ssr-frontend-pulse_little-text-block"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
@@ -1057,9 +1061,11 @@
       "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en"
     ],
     "marketsEnergy": [
-      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
       "https://live.euronext.com/en/financial-news",
-      "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+      "https://live.euronext.com/en/financial-news?page=1",
+      "https://live.euronext.com/en/financial-news?page=2",
+      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
+      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",

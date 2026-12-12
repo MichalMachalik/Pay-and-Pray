@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 05:59 CET",
+      "reportAtUtc": "2026-12-12T04:59:23Z",
+      "summary": "Víkend: cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) za 11. 12. znovu potvrzeny. Bez další zásadní ověřené novinky pro NDX; QQQ forward P/E 18,36, oficiální makro 6/6 beze změny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) za 11. 12. znovu potvrzeny. Bez další zásadní ověřené novinky pro NDX; QQQ forward P/E 18,36, oficiální makro 6/6 beze změny.",
+          "en": "Weekend: the December 11 cash NDX close of 26,312.85 (+1.28%) and VXN of 31.02 (−9.14%) were reconfirmed. No further major verified NDX news; QQQ forward P/E 18.36, all six official macro figures unchanged."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 04:59 CET",
       "reportAtUtc": "2026-12-12T03:59:48Z",
       "summary": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) z 11. 12. znovu ověřeny; Rada EU se nad ránem nedohodla na revizi ETS. Bez další zásadní ověřené zprávy pro NDX.",

@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 04:59 CET",
+  "updatedAtPrague": "12. 12. 2026 05:59 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -386,6 +386,31 @@
   },
   "archive": [
     {
+      "time": "12. 12. 2026 05:59 CET",
+      "reportAtUtc": "2026-12-12T04:59:23Z",
+      "summary": "Víkend: cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) za 11. 12. znovu potvrzeny. Bez další zásadní ověřené novinky pro NDX; QQQ forward P/E 18,36, oficiální makro 6/6 beze změny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) za 11. 12. znovu potvrzeny. Bez další zásadní ověřené novinky pro NDX; QQQ forward P/E 18,36, oficiální makro 6/6 beze změny.",
+          "en": "Weekend: the December 11 cash NDX close of 26,312.85 (+1.28%) and VXN of 31.02 (−9.14%) were reconfirmed. No further major verified NDX news; QQQ forward P/E 18.36, all six official macro figures unchanged."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 04:59 CET",
       "reportAtUtc": "2026-12-12T03:59:48Z",
       "summary": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) z 11. 12. znovu ověřeny; Rada EU se nad ránem nedohodla na revizi ETS. Bez další zásadní ověřené zprávy pro NDX.",
@@ -724,31 +749,6 @@
         "summary": {
           "cs": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
           "en": "Cash NDX 26,440.35 points (+1.77%, 19:00:50 CET), chip recovery and falling oil prices; Goolsbee and Barkin flagged inflation risks. Dec 10 VXN 34.14 confirmed, all six macro figures verified. EU coverage partial, futures beyond freshness limit; Treasury, breadth and Pages not independently confirmed."
-        }
-      }
-    },
-    {
-      "time": "11. 12. 2026 18:04 CET",
-      "reportAtUtc": "2026-12-11T17:04:56Z",
-      "summary": "Cash NDX 26 376,62 b. (+1,53 %, 18:03:40 CET), částečné zotavení čipů; Dell podle Reuters −7 % při obavách z financování Nscale. VXN 34,14 k 10. 12. potvrzen; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
-      "sourceLinks": [
-        {
-          "label": "Investing.com – NDX",
-          "url": "https://www.investing.com/indices/nq-100"
-        },
-        {
-          "label": "Reuters – Dell and Nscale",
-          "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/"
-        },
-        {
-          "label": "FRED – VXN",
-          "url": "https://fred.stlouisfed.org/series/VXNCLS"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 376,62 b. (+1,53 %, 18:03:40 CET), částečné zotavení čipů; Dell podle Reuters −7 % při obavách z financování Nscale. VXN 34,14 k 10. 12. potvrzen; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
-          "en": "Cash NDX 26,376.62 points (+1.53%, 18:03:40 CET), partial chip recovery; Dell down 7% per Reuters amid Nscale financing concerns. Dec 10 VXN 34.14 confirmed; all six macro figures verified. EU partial, futures and hourly blocks beyond limits; Treasury, breadth and Pages not independently confirmed."
         }
       }
     }
@@ -3709,7 +3709,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T03:59:48Z",
+  "reportAtUtc": "2026-12-12T04:59:23Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -3730,7 +3730,7 @@
       "asOf": "2026-12-12",
       "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/",
-      "verifiedAtUtc": "2026-12-12T04:19:07Z"
+      "verifiedAtUtc": "2026-12-12T04:58:35Z"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",
