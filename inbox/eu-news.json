@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T09:22:16Z",
+  "checkedAtUtc": "2026-12-12T10:02:30Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -586,31 +586,6 @@
       }
     },
     {
-      "eventKey": "aareal-bank-second-srt-20261211",
-      "publishedAtUtc": "2026-12-11T09:44:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:44",
-      "time": "11. 12. 2026, 10:44",
-      "source": "Aareal Bank / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en",
-      "sourceLinks": [
-        {
-          "label": "Aareal Bank / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-          "en": "Aareal Bank / Germany | The bank announced its second significant credit risk transfer (SRT) transaction, referencing EUR 2.5 billion of performing European commercial real estate loans in six currencies. The loans remain on its balance sheet, while investors assume part of the risk via guarantees and a credit-linked note. Closing is expected by year-end; relevant to European banks' capital capacity and real estate financing. EQS distribution is dated December 11, while the text's dateline says December 12."
-        }
-      }
-    },
-    {
       "eventKey": "ecb-digital-euro-cryptoagility-20261211",
       "publishedAtUtc": "2026-12-11T14:32:40Z",
       "publishedAtPrague": "11. 12. 2026, 15:32",
@@ -892,24 +867,24 @@
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T09:22:16Z",
+  "lastAttemptAtUtc": "2026-12-12T10:02:30Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
-      "https://www.insee.fr/fr/statistiques/9189458",
-      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html"
+      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
+      "https://www.insee.fr/fr/statistiques/9189458"
     ],
     "policyTrade": [
       "https://commission.europa.eu/news-and-media/news_en",
       "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/",
       "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+      "https://energy.ec.europa.eu/news/renewfm-8-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
       "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en"
     ],
     "marketsEnergy": [
@@ -917,17 +892,15 @@
       "https://live.euronext.com/en/financial-news?page=1",
       "https://live.euronext.com/en/financial-news?page=2",
       "https://live.euronext.com/en/financial-news?page=3",
-      "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
+      "https://live.euronext.com/en/listview/company-press-release/019493",
       "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
-      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
-      "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html",
-      "https://www.kbcancora.be/en/news/2026/20261211_pb_nieuwe_gedelegeerd_bestuurder",
-      "https://live.euronext.com/en/listview/company-press-release/091987"
+      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
     ]
   },
   "coverageGaps": []
