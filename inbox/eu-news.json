@@ -679,31 +679,27 @@
       }
     },
     {
-      "eventKey": "novo-uk-clinical-trials-investment-20261211",
-      "publishedAtUtc": "2026-12-11T00:03:08Z",
-      "publishedAtPrague": "11. 12. 2026, 01:03",
-      "time": "11. 12. 2026, 01:03",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/",
+      "eventKey": "aareal-bank-second-srt-20261211",
+      "publishedAtUtc": "2026-12-11T09:44:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:44",
+      "time": "11. 12. 2026, 10:44",
+      "source": "Aareal Bank / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/novo-invest-over-260-million-uk-obesity-and-diabetes-research"
+          "label": "Aareal Bank / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
-      "importanceScore": 72,
+      "title": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
+      "importanceScore": 65,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "NOVO / Dánsko | Novo Nordisk oznámil investici přes 200 mil. GBP (260,20 mil. USD) během pěti let do klinických studií obezity a diabetu v Británii. Partnerství má zvýšit podíl britských pacientů v globálních studiích z přibližně 3,5 % na 10 % do konce desetiletí; firma rovněž investuje až 20 mil. GBP do služeb NHS v oblasti srdečních onemocnění. Relevantní pro výzkumné investice a konkurenceschopnost evropského farmaceutického sektoru.",
-          "en": "NOVO / Denmark | Novo Nordisk announced an investment of more than GBP 200m (USD 260.20m) over five years in UK clinical trials for obesity and diabetes. The partnership aims to raise the share of UK patients in global trials from about 3.5% to 10% by the end of the decade; the company will also invest up to GBP 20m in NHS services for heart disease. Relevant to research investment and the competitiveness of Europe's pharmaceutical sector."
+          "cs": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
+          "en": "Aareal Bank / Germany | The bank announced its second significant credit risk transfer (SRT) transaction, referencing EUR 2.5 billion of performing European commercial real estate loans in six currencies. The loans remain on its balance sheet, while investors assume part of the risk via guarantees and a credit-linked note. Closing is expected by year-end; relevant to European banks' capital capacity and real estate financing. EQS distribution is dated December 11, while the text's dateline says December 12."
         }
       }
     },
@@ -1039,5 +1035,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-12T00:00:27Z"
+  "lastAttemptAtUtc": "2026-12-12T00:18:54Z"
 }
