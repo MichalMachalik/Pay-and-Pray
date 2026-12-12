@@ -405,17 +405,21 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/"
+        },
+        {
+          "label": "Rada EU – výsledek jednání",
+          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
+      "title": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o pozici k reformě ETS. Podle kompromisního návrhu mělo 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouštěl rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravoval podmínky pro malé provozy, lodní dopravu a spalovny. Podle následného oficiálního souhrnu Rady EU ministři v časných ranních hodinách 12. 12. dohody nedosáhli a jednání budou pokračovat. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
       "importanceScore": 78,
       "category": "regulation",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU / emisní povolenky | Ministři životního prostředí dnes jednají o pozici k reformě ETS. Podle kompromisního návrhu má 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouští rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravuje podmínky pro malé provozy, lodní dopravu a spalovny. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
-          "en": "EU / emissions allowances | Environment ministers are discussing their position on ETS reform today. Under the compromise proposal, 40% of auction revenues would support green investment and 40m of 75m additional free allowances would go to industries exposed to foreign competition. The proposal drops the ETS expansion to flights up to 5,000 km beyond Europe and adjusts provisions for small installations, shipping and incinerators. The reform has not been adopted; relevant to European industrial and energy costs."
+          "cs": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o pozici k reformě ETS. Podle kompromisního návrhu mělo 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouštěl rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravoval podmínky pro malé provozy, lodní dopravu a spalovny. Podle následného oficiálního souhrnu Rady EU ministři v časných ranních hodinách 12. 12. dohody nedosáhli a jednání budou pokračovat. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
+          "en": "EU / emissions allowances | Environment ministers discussed their position on ETS reform on December 11. Under the compromise proposal, 40% of auction revenues would support green investment and 40 million of 75 million additional free allowances would go to industries exposed to foreign competition. The proposal dropped the ETS expansion to flights up to 5,000 km beyond Europe and adjusted provisions for small installations, shipping and incinerators. According to the subsequent official Council of the EU summary, ministers failed to reach agreement in the early hours of December 12 and talks will continue. The reform has not been adopted; relevant to European industrial and energy costs."
         }
       }
     },
@@ -1031,5 +1035,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-12T03:02:02Z"
+  "lastAttemptAtUtc": "2026-12-12T03:19:42Z"
 }
