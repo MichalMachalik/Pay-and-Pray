@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T06:24:31Z",
+  "checkedAtUtc": "2026-12-12T07:02:44Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -61,31 +61,6 @@
       }
     },
     {
-      "eventKey": "unicredit-commerzbank-voting-rights-20261208",
-      "publishedAtUtc": "2026-12-11T09:10:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:10",
-      "time": "11. 12. 2026, 10:10",
-      "source": "Commerzbank / EQS News",
-      "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en",
-      "sourceLinks": [
-        {
-          "label": "Commerzbank / EQS News",
-          "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
-      "importanceScore": 86,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
-          "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
-        }
-      }
-    },
-    {
       "eventKey": "stoxx600-weekly-close-20261211",
       "publishedAtUtc": "2026-12-11T17:21:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:21",
@@ -140,6 +115,31 @@
       }
     },
     {
+      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
+      "publishedAtUtc": "2026-12-11T15:56:00Z",
+      "publishedAtPrague": "11. 12. 2026, 16:56",
+      "time": "11. 12. 2026, 16:56",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
+        }
+      }
+    },
+    {
       "eventKey": "france-budget-2027-tax-article493-20261211",
       "publishedAtUtc": "2026-12-11T15:41:00Z",
       "publishedAtPrague": "11. 12. 2026, 16:41",
@@ -161,6 +161,56 @@
         "title": {
           "cs": "Francie / rozpočet 2027 | Premiér Sébastien Lecornu využil článek 49.3 ústavy k prosazení daňové části návrhu státního rozpočtu na rok 2027 v dolní komoře bez hlasování. Vláda nemá parlamentní většinu a tento postup může vyvolat další hlasování o nedůvěře, které může vládu svrhnout. Relevantní pro riziko odkladu rozpočtu, francouzské veřejné finance a rizikovou přirážku státních dluhopisů.",
           "en": "France / 2027 budget | Prime Minister Sébastien Lecornu invoked Article 49.3 of the constitution to push the taxation section of the 2027 state budget bill through the lower house without a vote. The government lacks a parliamentary majority, and this procedure may trigger another no-confidence vote that could bring down the government. Relevant to the risk of a budget delay, French public finances and the sovereign bond risk premium."
+        }
+      }
+    },
+    {
+      "eventKey": "iceye-avio-leonardo-ceo-endorsement-20261211",
+      "publishedAtUtc": "2026-12-11T17:21:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:21",
+      "time": "11. 12. 2026, 18:21",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/iceye-bid-avio-makes-market-sense-leonardo-ceo-says-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/iceye-bid-avio-makes-market-sense-leonardo-ceo-says-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
+      "importanceScore": 73,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
+          "en": "Italy / Finland | Leonardo CEO Lorenzo Mariani described Iceye's EUR 2bn offer for rocket maker Avio as strategically sensible and a potential alternative to SpaceX. Leonardo holds 18% of Avio and may increase its stake to 29.9%; Iceye is open to Leonardo remaining a shareholder and participating in governance. The transaction is subject to Italy's strategic asset review; an investment directly in Iceye is not currently a priority for Leonardo. Relevant to the European space and defense industry."
+        }
+      }
+    },
+    {
+      "eventKey": "unicredit-commerzbank-voting-rights-20261208",
+      "publishedAtUtc": "2026-12-11T09:10:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:10",
+      "time": "11. 12. 2026, 10:10",
+      "source": "Commerzbank / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en",
+      "sourceLinks": [
+        {
+          "label": "Commerzbank / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+      "importanceScore": 86,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+          "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
         }
       }
     },
@@ -194,27 +244,27 @@
       }
     },
     {
-      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
-      "publishedAtUtc": "2026-12-11T15:56:00Z",
-      "publishedAtPrague": "11. 12. 2026, 16:56",
-      "time": "11. 12. 2026, 16:56",
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
       "importanceScore": 76,
-      "category": "macro",
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -244,56 +294,6 @@
       }
     },
     {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
-        }
-      }
-    },
-    {
-      "eventKey": "iceye-avio-leonardo-ceo-endorsement-20261211",
-      "publishedAtUtc": "2026-12-11T17:21:00Z",
-      "publishedAtPrague": "11. 12. 2026, 18:21",
-      "time": "11. 12. 2026, 18:21",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/iceye-bid-avio-makes-market-sense-leonardo-ceo-says-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/iceye-bid-avio-makes-market-sense-leonardo-ceo-says-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
-      "importanceScore": 73,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
-          "en": "Italy / Finland | Leonardo CEO Lorenzo Mariani described Iceye's EUR 2bn offer for rocket maker Avio as strategically sensible and a potential alternative to SpaceX. Leonardo holds 18% of Avio and may increase its stake to 29.9%; Iceye is open to Leonardo remaining a shareholder and participating in governance. The transaction is subject to Italy's strategic asset review; an investment directly in Iceye is not currently a priority for Leonardo. Relevant to the European space and defense industry."
-        }
-      }
-    },
-    {
       "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
       "publishedAtUtc": "2026-12-11T10:45:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:45",
@@ -315,81 +315,6 @@
         "title": {
           "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
           "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
-        }
-      }
-    },
-    {
-      "eventKey": "france-hicp-final-november-20261211",
-      "publishedAtUtc": "2026-12-11T07:47:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:47",
-      "time": "11. 12. 2026, 08:47",
-      "source": "Reuters (INSEE)",
-      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-      "importanceScore": 77,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
-          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
-      "publishedAtUtc": "2026-12-11T08:41:00Z",
-      "publishedAtPrague": "11. 12. 2026, 09:41",
-      "time": "11. 12. 2026, 09:41",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-      "importanceScore": 76,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-tobacco-excise-reform-20261211",
-      "publishedAtUtc": "2026-12-11T10:25:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:25",
-      "time": "11. 12. 2026, 11:25",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "regulation",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
-        }
-      ],
-      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-      "translations": {
-        "title": {
-          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
         }
       }
     },
@@ -419,60 +344,6 @@
       }
     },
     {
-      "eventKey": "eu-critical-medicines-act-adopted-20261211",
-      "publishedAtUtc": "2026-12-11T09:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:00",
-      "time": "11. 12. 2026, 10:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-      "importanceScore": 72,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
-        }
-      }
-    },
-    {
-      "eventKey": "mbda-production-growth-20261211",
-      "publishedAtUtc": "2026-12-11T12:12:00Z",
-      "publishedAtPrague": "11. 12. 2026, 13:12",
-      "time": "11. 12. 2026, 13:12",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
-      "importanceScore": 69,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
-          "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
-        }
-      }
-    },
-    {
       "eventKey": "ayvens-capital-reduction-cancellation-20261211",
       "publishedAtUtc": "2026-12-11T16:45:00Z",
       "publishedAtPrague": "11. 12. 2026, 17:45",
@@ -494,6 +365,131 @@
         "title": {
           "cs": "Ayvens / Francie | Představenstvo 11. 12. rozhodlo o snížení základního kapitálu: společnost od 31. 7. do 2. 12. odkoupila 31 444 556 vlastních akcií za 310 389 237,82 EUR a k 15. 12. je následně zruší. Po snížení činí kapitál 1 128 626 302,50 EUR, rozdělený na 752 417 535 kmenových akcií s nominální hodnotou 1,50 EUR. Odkupy mohou pokračovat v mezích pověření valné hromady. Relevantní pro kapitálovou strukturu francouzské leasingové skupiny, jejímž většinovým akcionářem je Société Générale.",
           "en": "Ayvens / France | On December 11 the board decided to reduce share capital: the company repurchased 31,444,556 of its own shares from July 31 through December 2 for EUR 310,389,237.82 and will subsequently cancel them effective December 15. Following the reduction, share capital amounts to EUR 1,128,626,302.50, divided into 752,417,535 ordinary shares with a nominal value of EUR 1.50 each. Buybacks may continue within the limits of the general meeting authorization. Relevant to the capital structure of the French leasing group, whose majority shareholder is Société Générale."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-tobacco-excise-reform-20261211",
+      "publishedAtUtc": "2026-12-11T10:25:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:25",
+      "time": "11. 12. 2026, 11:25",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "regulation",
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
+        }
+      ],
+      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+      "translations": {
+        "title": {
+          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
+      "publishedAtUtc": "2026-12-11T08:41:00Z",
+      "publishedAtPrague": "11. 12. 2026, 09:41",
+      "time": "11. 12. 2026, 09:41",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+      "importanceScore": 76,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
+          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
+        }
+      }
+    },
+    {
+      "eventKey": "france-hicp-final-november-20261211",
+      "publishedAtUtc": "2026-12-11T07:47:00Z",
+      "publishedAtPrague": "11. 12. 2026, 08:47",
+      "time": "11. 12. 2026, 08:47",
+      "source": "Reuters (INSEE)",
+      "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-inflation-slows-31-november-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+      "importanceScore": 77,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
+          "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "deutsche-telekom-buyback-dec7-11-20261211",
+      "publishedAtUtc": "2026-12-11T18:43:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:43",
+      "time": "11. 12. 2026, 19:43",
+      "source": "Deutsche Telekom / EQS",
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en",
+      "sourceLinks": [
+        {
+          "label": "Deutsche Telekom / EQS",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
+      "importanceScore": 60,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
+          "en": "Deutsche Telekom / Germany | Between December 7 and 11, the company repurchased 3,306,359 of its own shares on Xetra for a total of EUR 89,675,336 excluding ancillary costs (the sum of five disclosed daily amounts). Since the programme began on August 10, 2026, 66,826,625 shares have been repurchased. The announcement does not state that the shares will subsequently be cancelled. Relevant to the capital allocation policy of a major European telecommunications company."
+        }
+      }
+    },
+    {
+      "eventKey": "fresenius-medical-care-short-seller-response-20261211",
+      "publishedAtUtc": "2026-12-11T17:28:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:28",
+      "time": "11. 12. 2026, 18:28",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
+      "importanceScore": 62,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
+          "en": "Germany / Fresenius Medical Care | The dialysis products manufacturer and dialysis provider rejected allegations in the Dec 9 report by short seller Viceroy Research as misrepresenting its business. The company said the author had not contacted it before publication. This is a dispute over the reliability of information and valuation of a publicly traded German healthcare company, not a confirmed accounting violation."
         }
       }
     },
@@ -527,81 +523,85 @@
       }
     },
     {
-      "eventKey": "fresenius-medical-care-short-seller-response-20261211",
-      "publishedAtUtc": "2026-12-11T17:28:00Z",
-      "publishedAtPrague": "11. 12. 2026, 18:28",
-      "time": "11. 12. 2026, 18:28",
+      "eventKey": "mbda-production-growth-20261211",
+      "publishedAtUtc": "2026-12-11T12:12:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:12",
+      "time": "11. 12. 2026, 13:12",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/",
+      "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
-      "importanceScore": 62,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
-          "en": "Germany / Fresenius Medical Care | The dialysis products manufacturer and dialysis provider rejected allegations in the Dec 9 report by short seller Viceroy Research as misrepresenting its business. The company said the author had not contacted it before publication. This is a dispute over the reliability of information and valuation of a publicly traded German healthcare company, not a confirmed accounting violation."
-        }
-      }
-    },
-    {
-      "eventKey": "novo-nordisk-foundation-chair-ceo-20261211",
-      "publishedAtUtc": "2026-12-11T08:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 09:00",
-      "time": "11. 12. 2026, 09:00",
-      "source": "Novo Nordisk Foundation / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html",
-      "sourceLinks": [
-        {
-          "label": "Novo Nordisk Foundation / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html"
+          "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/novo-nordisk-foundation-appoints-new-board-chair-2026-12-11/"
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Novo Nordisk / Dánsko | Nadace Novo Nordisk oznámila, že od 1. 1. 2027 nahradí dosavadního předsedu své správní rady Larse Rebiena Sørensena její současný CEO Mads Krogsgaard Thomsen; novým CEO nadace bude Flemming Konradsen. Sørensen podle Reuters zůstává předsedou představenstva farmaceutické společnosti Novo Nordisk. Nadace podle Reuters kontroluje přibližně 77 % hlasovacích práv při podílu kolem 28 % na kapitálu společnosti. Oddělení funkcí reaguje na obavy o nezávislost správy společnosti; relevantní pro řízení a akcionářská rizika evropské farmaceutické skupiny. Finanční dopad nebyl vyčíslen.",
+      "title": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
       "importanceScore": 69,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Novo Nordisk / Dánsko | Nadace Novo Nordisk oznámila, že od 1. 1. 2027 nahradí dosavadního předsedu své správní rady Larse Rebiena Sørensena její současný CEO Mads Krogsgaard Thomsen; novým CEO nadace bude Flemming Konradsen. Sørensen podle Reuters zůstává předsedou představenstva farmaceutické společnosti Novo Nordisk. Nadace podle Reuters kontroluje přibližně 77 % hlasovacích práv při podílu kolem 28 % na kapitálu společnosti. Oddělení funkcí reaguje na obavy o nezávislost správy společnosti; relevantní pro řízení a akcionářská rizika evropské farmaceutické skupiny. Finanční dopad nebyl vyčíslen.",
-          "en": "Novo Nordisk / Denmark | The Novo Nordisk Foundation announced that its current CEO Mads Krogsgaard Thomsen will replace Lars Rebien Sørensen as chair of its board from January 1, 2027; Flemming Konradsen will become the foundation's CEO. According to Reuters, Sørensen will remain chair of the pharmaceutical company Novo Nordisk. Reuters reports that the foundation controls approximately 77% of voting rights while holding around 28% of the company's share capital. Separating the roles addresses concerns over independent governance; relevant to the European pharmaceutical group's governance and shareholder risks. The financial impact has not been quantified."
+          "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
+          "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
         }
       }
     },
     {
-      "eventKey": "deutsche-telekom-buyback-dec7-11-20261211",
-      "publishedAtUtc": "2026-12-11T18:43:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:43",
-      "time": "11. 12. 2026, 19:43",
-      "source": "Deutsche Telekom / EQS",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en",
+      "eventKey": "eu-critical-medicines-act-adopted-20261211",
+      "publishedAtUtc": "2026-12-11T09:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:00",
+      "time": "11. 12. 2026, 10:00",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
       "sourceLinks": [
         {
-          "label": "Deutsche Telekom / EQS",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en"
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
-      "importanceScore": 60,
+      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+      "importanceScore": 72,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
+        }
+      }
+    },
+    {
+      "eventKey": "ryanair-payment-provider-data-breach-20261211",
+      "publishedAtUtc": "2026-12-11T18:22:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:22",
+      "time": "11. 12. 2026, 19:22",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+        },
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
+      "importanceScore": 59,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
-          "en": "Deutsche Telekom / Germany | Between December 7 and 11, the company repurchased 3,306,359 of its own shares on Xetra for a total of EUR 89,675,336 excluding ancillary costs (the sum of five disclosed daily amounts). Since the programme began on August 10, 2026, 66,826,625 shares have been repurchased. The announcement does not state that the shares will subsequently be cancelled. Relevant to the capital allocation policy of a major European telecommunications company."
+          "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
+          "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
         }
       }
     },
@@ -661,31 +661,56 @@
       "euRelevant": true
     },
     {
-      "eventKey": "ryanair-payment-provider-data-breach-20261211",
-      "publishedAtUtc": "2026-12-11T18:22:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:22",
-      "time": "11. 12. 2026, 19:22",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+      "eventKey": "novo-nordisk-foundation-chair-ceo-20261211",
+      "publishedAtUtc": "2026-12-11T08:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 09:00",
+      "time": "11. 12. 2026, 09:00",
+      "source": "Novo Nordisk Foundation / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+          "label": "Novo Nordisk Foundation / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html"
         },
         {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/novo-nordisk-foundation-appoints-new-board-chair-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
-      "importanceScore": 59,
+      "title": "Novo Nordisk / Dánsko | Nadace Novo Nordisk oznámila, že od 1. 1. 2027 nahradí dosavadního předsedu své správní rady Larse Rebiena Sørensena její současný CEO Mads Krogsgaard Thomsen; novým CEO nadace bude Flemming Konradsen. Sørensen podle Reuters zůstává předsedou představenstva farmaceutické společnosti Novo Nordisk. Nadace podle Reuters kontroluje přibližně 77 % hlasovacích práv při podílu kolem 28 % na kapitálu společnosti. Oddělení funkcí reaguje na obavy o nezávislost správy společnosti; relevantní pro řízení a akcionářská rizika evropské farmaceutické skupiny. Finanční dopad nebyl vyčíslen.",
+      "importanceScore": 69,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
-          "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
+          "cs": "Novo Nordisk / Dánsko | Nadace Novo Nordisk oznámila, že od 1. 1. 2027 nahradí dosavadního předsedu své správní rady Larse Rebiena Sørensena její současný CEO Mads Krogsgaard Thomsen; novým CEO nadace bude Flemming Konradsen. Sørensen podle Reuters zůstává předsedou představenstva farmaceutické společnosti Novo Nordisk. Nadace podle Reuters kontroluje přibližně 77 % hlasovacích práv při podílu kolem 28 % na kapitálu společnosti. Oddělení funkcí reaguje na obavy o nezávislost správy společnosti; relevantní pro řízení a akcionářská rizika evropské farmaceutické skupiny. Finanční dopad nebyl vyčíslen.",
+          "en": "Novo Nordisk / Denmark | The Novo Nordisk Foundation announced that its current CEO Mads Krogsgaard Thomsen will replace Lars Rebien Sørensen as chair of its board from January 1, 2027; Flemming Konradsen will become the foundation's CEO. According to Reuters, Sørensen will remain chair of the pharmaceutical company Novo Nordisk. Reuters reports that the foundation controls approximately 77% of voting rights while holding around 28% of the company's share capital. Separating the roles addresses concerns over independent governance; relevant to the European pharmaceutical group's governance and shareholder risks. The financial impact has not been quantified."
+        }
+      }
+    },
+    {
+      "eventKey": "aareal-bank-second-srt-20261211",
+      "publishedAtUtc": "2026-12-11T09:44:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:44",
+      "time": "11. 12. 2026, 10:44",
+      "source": "Aareal Bank / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en",
+      "sourceLinks": [
+        {
+          "label": "Aareal Bank / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
+          "en": "Aareal Bank / Germany | The bank announced its second significant credit risk transfer (SRT) transaction, referencing EUR 2.5 billion of performing European commercial real estate loans in six currencies. The loans remain on its balance sheet, while investors assume part of the risk via guarantees and a credit-linked note. Closing is expected by year-end; relevant to European banks' capital capacity and real estate financing. EQS distribution is dated December 11, while the text's dateline says December 12."
         }
       }
     },
@@ -715,27 +740,52 @@
       }
     },
     {
-      "eventKey": "aareal-bank-second-srt-20261211",
-      "publishedAtUtc": "2026-12-11T09:44:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:44",
-      "time": "11. 12. 2026, 10:44",
-      "source": "Aareal Bank / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en",
+      "eventKey": "patrimoine-commerce-new-buyback-20261211",
+      "publishedAtUtc": "2026-12-11T18:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:15",
+      "time": "11. 12. 2026, 19:15",
+      "source": "Patrimoine & Commerce / EQS",
+      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
       "sourceLinks": [
         {
-          "label": "Aareal Bank / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en"
+          "label": "Patrimoine & Commerce / EQS",
+          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-      "importanceScore": 65,
+      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+      "importanceScore": 52,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-          "en": "Aareal Bank / Germany | The bank announced its second significant credit risk transfer (SRT) transaction, referencing EUR 2.5 billion of performing European commercial real estate loans in six currencies. The loans remain on its balance sheet, while investors assume part of the risk via guarantees and a credit-linked note. Closing is expected by year-end; relevant to European banks' capital capacity and real estate financing. EQS distribution is dated December 11, while the text's dateline says December 12."
+          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
+        }
+      }
+    },
+    {
+      "eventKey": "nagarro-goldman-sachs-instruments-threshold-20261207",
+      "publishedAtUtc": "2026-12-11T17:35:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:35",
+      "time": "11. 12. 2026, 18:35",
+      "source": "Nagarro / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en",
+      "sourceLinks": [
+        {
+          "label": "Nagarro / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
+          "en": "Nagarro / Germany | According to the regulatory disclosure of Dec 11, Goldman Sachs' combined position in Nagarro rose from 9.41% to 9.45% as of Dec 7. Voting rights attached to shares fell from 2.20% to 0.11%, while the share through financial instruments rose from 7.21% to 9.34%, mainly through rights to recall shares. This is not a direct holding of 9.45% of shares; relevant to the ownership transparency of the German IT services provider."
         }
       }
     },
@@ -790,52 +840,27 @@
       }
     },
     {
-      "eventKey": "nagarro-goldman-sachs-instruments-threshold-20261207",
-      "publishedAtUtc": "2026-12-11T17:35:00Z",
-      "publishedAtPrague": "11. 12. 2026, 18:35",
-      "time": "11. 12. 2026, 18:35",
-      "source": "Nagarro / EQS News",
-      "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en",
+      "eventKey": "hwa-frankfurt-basic-board-delisting-20261211",
+      "publishedAtUtc": "2026-12-11T17:38:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:38",
+      "time": "11. 12. 2026, 18:38",
+      "source": "Investing.com (HWA / EQS ad-hoc)",
+      "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410",
       "sourceLinks": [
         {
-          "label": "Nagarro / EQS News",
-          "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d973cdbd-646a-46ed-bae3-c536aca0b82a_en"
+          "label": "Investing.com (HWA ad-hoc)",
+          "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
-      "importanceScore": 53,
+      "title": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
+      "importanceScore": 50,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
-          "en": "Nagarro / Germany | According to the regulatory disclosure of Dec 11, Goldman Sachs' combined position in Nagarro rose from 9.41% to 9.45% as of Dec 7. Voting rights attached to shares fell from 2.20% to 0.11%, while the share through financial instruments rose from 7.21% to 9.34%, mainly through rights to recall shares. This is not a direct holding of 9.45% of shares; relevant to the ownership transparency of the German IT services provider."
-        }
-      }
-    },
-    {
-      "eventKey": "patrimoine-commerce-new-buyback-20261211",
-      "publishedAtUtc": "2026-12-11T18:15:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:15",
-      "time": "11. 12. 2026, 19:15",
-      "source": "Patrimoine & Commerce / EQS",
-      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
-      "sourceLinks": [
-        {
-          "label": "Patrimoine & Commerce / EQS",
-          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-      "importanceScore": 52,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
+          "cs": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
+          "en": "HWA / Germany | With supervisory board approval, the management board decided to terminate trading of its shares in the Frankfurt Open Market Basic Board segment effective March 31, 2027; the last trading day will be announced separately. The reasons are costs, administrative burden and the limited economic attractiveness of raising equity from public investors. The company is also considering a change of legal form, with no decision yet. Relevant to liquidity and access to capital for the German issuer; termination may restrict share tradability."
         }
       }
     },
@@ -865,27 +890,27 @@
       }
     },
     {
-      "eventKey": "hwa-frankfurt-basic-board-delisting-20261211",
-      "publishedAtUtc": "2026-12-11T17:38:00Z",
-      "publishedAtPrague": "11. 12. 2026, 18:38",
-      "time": "11. 12. 2026, 18:38",
-      "source": "Investing.com (HWA / EQS ad-hoc)",
-      "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410",
+      "eventKey": "auto1-bofa-instruments-threshold-20261208",
+      "title": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "source": "AUTO1 Group / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en",
       "sourceLinks": [
         {
-          "label": "Investing.com (HWA ad-hoc)",
-          "url": "https://de.investing.com/news/global-filings/hwa-ag-zieht-sich-vom-basic-board-frankfurt-zuruck--kundigung-zum-31-marz-2027-93CH-3809410"
+          "label": "AUTO1 Group / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en"
         }
       ],
+      "time": "11. 12. 2026, 18:00",
+      "publishedAtPrague": "11. 12. 2026, 18:00",
+      "publishedAtUtc": "2026-12-11T17:00:00Z",
       "publicationTimeVerified": true,
-      "title": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
-      "importanceScore": 50,
-      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "HWA / Německo | Představenstvo se souhlasem dozorčí rady rozhodlo ukončit obchodování akcií na segmentu Basic Board frankfurtského Open Market k 31. 3. 2027; poslední obchodní den bude oznámen zvlášť. Důvodem jsou náklady, administrativní zátěž a omezená ekonomická výhodnost získávání vlastního kapitálu od veřejných investorů. Společnost také zvažuje změnu právní formy, zatím bez rozhodnutí. Relevantní pro likviditu a přístup německého emitenta ke kapitálu; ukončení může omezit obchodovatelnost akcií.",
-          "en": "HWA / Germany | With supervisory board approval, the management board decided to terminate trading of its shares in the Frankfurt Open Market Basic Board segment effective March 31, 2027; the last trading day will be announced separately. The reasons are costs, administrative burden and the limited economic attractiveness of raising equity from public investors. The company is also considering a change of legal form, with no decision yet. Relevant to liquidity and access to capital for the German issuer; termination may restrict share tradability."
+          "cs": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
+          "en": "AUTO1 Group / Germany | According to the Dec 11 announcement, Bank of America increased its aggregate position in AUTO1 Group from 9.47% to 10.08% as of Dec 8. Of this, 0.08% consists of voting rights attached to shares and approximately 10.00% of financial instruments, including 9.22% in cash-settled swaps. This is not direct ownership of 10.08% of the shares; relevant to transparency of the ownership structure and exposures to the German car retailer."
         }
       }
     },
@@ -915,27 +940,27 @@
       }
     },
     {
-      "eventKey": "auto1-bofa-instruments-threshold-20261208",
-      "title": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
-      "importanceScore": 48,
-      "category": "corporate",
-      "source": "AUTO1 Group / EQS News",
-      "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en",
+      "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
+      "publishedAtUtc": "2026-12-11T14:30:00Z",
+      "publishedAtPrague": "11. 12. 2026, 15:30",
+      "time": "11. 12. 2026, 15:30",
+      "source": "AS LHV Group / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
       "sourceLinks": [
         {
-          "label": "AUTO1 Group / EQS News",
-          "url": "https://www.eqs-news.com/news/voting-rights/bank-of-america-corporation-wilmington-de-united-states-of-america-usa/76530438-221b-400b-b30a-6cc2649a91cc_en"
+          "label": "AS LHV Group / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
         }
       ],
-      "time": "11. 12. 2026, 18:00",
-      "publishedAtPrague": "11. 12. 2026, 18:00",
-      "publishedAtUtc": "2026-12-11T17:00:00Z",
       "publicationTimeVerified": true,
+      "title": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
+      "importanceScore": 48,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "AUTO1 Group / Německo | Bank of America podle oznámení z 11. 12. zvýšila k 8. 12. souhrnnou pozici v AUTO1 Group z 9,47 % na 10,08 %. Z toho 0,08 % připadá na hlasovací práva z akcií a přibližně 10,00 % na finanční nástroje, včetně 9,22 % v hotovostně vypořádávaných swapech. Nejde o přímé vlastnictví 10,08 % akcií; relevantní pro transparentnost vlastnické struktury a expozic vůči německému prodejci automobilů.",
-          "en": "AUTO1 Group / Germany | According to the Dec 11 announcement, Bank of America increased its aggregate position in AUTO1 Group from 9.47% to 10.08% as of Dec 8. Of this, 0.08% consists of voting rights attached to shares and approximately 10.00% of financial instruments, including 9.22% in cash-settled swaps. This is not direct ownership of 10.08% of the shares; relevant to transparency of the ownership structure and exposures to the German car retailer."
+          "cs": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
+          "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
         }
       }
     },
@@ -965,40 +990,41 @@
       }
     },
     {
-      "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
-      "publishedAtUtc": "2026-12-11T14:30:00Z",
-      "publishedAtPrague": "11. 12. 2026, 15:30",
-      "time": "11. 12. 2026, 15:30",
-      "source": "AS LHV Group / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+      "eventKey": "ecb-digital-euro-cryptoagility-20261211",
+      "publishedAtUtc": "2026-12-11T14:32:40Z",
+      "publishedAtPrague": "11. 12. 2026, 15:32",
+      "time": "11. 12. 2026, 15:32",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/ecb-considers-cryptographic-agility-protect-digital-euro-2026-12-11/",
       "sourceLinks": [
         {
-          "label": "AS LHV Group / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ecb-considers-cryptographic-agility-protect-digital-euro-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
-      "importanceScore": 48,
-      "category": "corporate",
+      "title": "Člen Výkonné rady ECB Piero Cipollone 11. 12. uvedl, že digitální euro má od počátku používat kvantově odolné šifrování a ECB zvažuje architekturu umožňující rychlou výměnu kryptografických algoritmů. Odhaduje čtyři až šest měsíců do účinnosti legislativy; pilot je plánován na září 2027, plné spuštění na rok 2029. Relevantní pro investice do platební infrastruktury a kybernetické odolnosti bank.",
+      "importanceScore": 60,
+      "category": "central-bank",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
-          "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
+          "cs": "Člen Výkonné rady ECB Piero Cipollone 11. 12. uvedl, že digitální euro má od počátku používat kvantově odolné šifrování a ECB zvažuje architekturu umožňující rychlou výměnu kryptografických algoritmů. Odhaduje čtyři až šest měsíců do účinnosti legislativy; pilot je plánován na září 2027, plné spuštění na rok 2029. Relevantní pro investice do platební infrastruktury a kybernetické odolnosti bank.",
+          "en": "ECB Executive Board member Piero Cipollone said on December 11 that the digital euro would use quantum-resistant encryption from the outset and that the ECB is considering an architecture allowing cryptographic algorithms to be replaced rapidly. He estimates four to six months until the legislation enters into force; a pilot is planned for September 2027, with full launch targeted for 2029. Relevant to investment in payment infrastructure and banks' cyber resilience."
         }
       }
     }
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T06:24:31Z",
+  "lastAttemptAtUtc": "2026-12-12T07:02:44Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
+      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html",
+      "https://www.reuters.com/legal/litigation/ecb-considers-cryptographic-agility-protect-digital-euro-2026-12-11/"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
@@ -1012,8 +1038,7 @@
       "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/",
       "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
       "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
-      "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
-      "https://oceans-and-fisheries.ec.europa.eu/news/commission-approves-changes-and-eur29-million-increase-french-state-aid-scheme-fishing-companies-2026-12-11_en"
+      "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en"
     ],
     "marketsEnergy": [
       "https://live.euronext.com/en/financial-news",
@@ -1029,7 +1054,6 @@
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=3",
-      "https://live.euronext.com/en/listview/company-press-release/FR0012432516?page=0",
       "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
     ]
   },
