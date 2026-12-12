@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 02:21 CET",
+      "reportAtUtc": "2026-12-12T01:21:41Z",
+      "summary": "Nasdaq ve 02:00 CET oznámil roční rekonstituci NDX účinnou před otevřením 21. 12.: pět společností včetně Anthropic a GM přibude, pět včetně CoreWeave a Microchip Technology bude vyřazeno. Víkend, poslední uložený závěr cash NDX 26 312,85 b. z 11. 12.; nové váhy ani objem pasivních toků nebyly oznámeny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Nasdaq ve 02:00 CET oznámil roční rekonstituci NDX účinnou před otevřením 21. 12.: pět společností včetně Anthropic a GM přibude, pět včetně CoreWeave a Microchip Technology bude vyřazeno. Víkend, poslední uložený závěr cash NDX 26 312,85 b. z 11. 12.; nové váhy ani objem pasivních toků nebyly oznámeny.",
+          "en": "At 02:00 CET Nasdaq announced the annual NDX reconstitution effective before the opening on December 21: five companies including Anthropic and GM will be added, and five including CoreWeave and Microchip Technology will be removed. Weekend; last stored cash NDX close 26,312.85 on December 11; new weights and passive flow volumes were not announced."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 01:58 CET",
       "reportAtUtc": "2026-12-12T00:58:59Z",
       "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 % podle denní historie), závěr 11. 12. znovu potvrzen. Polovodiče +4,2 %, Brent −6 %; podle závěrečného souhrnu Reuters trh oceňoval lednové zvýšení sazeb Fedu nejméně o 25 bb na 80,4 %. Bez nových zásadních ověřených událostí; úplná rekonstituce Nasdaq-100 zatím nepotvrzena.",
