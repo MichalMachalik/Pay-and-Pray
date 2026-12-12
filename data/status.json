@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T09:22:12.073547Z",
+  "generatedAtUtc": "2026-12-12T09:23:19.372995Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -8,7 +8,7 @@
       "lastAttemptAtUtc": "2026-12-12T09:22:11.576798Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-12T09:21:04Z",
-      "recheckResult": "attempted"
+      "recheckResult": "already attempted"
     },
     "top10": {
       "status": "ok",
@@ -52,12 +52,10 @@
       "details": []
     },
     "eu-news": {
-      "status": "partial",
-      "lastSuccessAtUtc": "2026-12-12T08:03:54Z",
-      "details": [
-        "EU coverage gap: issuerDisclosures"
-      ],
-      "lastAttemptAtUtc": "2026-12-12T09:00:44Z"
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-12T09:22:16Z",
+      "details": [],
+      "lastAttemptAtUtc": "2026-12-12T09:22:16Z"
     },
     "economy": {
       "status": "ok",

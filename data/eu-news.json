@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T08:03:54Z",
+  "checkedAtUtc": "2026-12-12T09:22:16Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -115,31 +115,6 @@
       }
     },
     {
-      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
-      "publishedAtUtc": "2026-12-11T15:56:00Z",
-      "publishedAtPrague": "11. 12. 2026, 16:56",
-      "time": "11. 12. 2026, 16:56",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-      "importanceScore": 76,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
-        }
-      }
-    },
-    {
       "eventKey": "france-budget-2027-tax-article493-20261211",
       "publishedAtUtc": "2026-12-11T15:41:00Z",
       "publishedAtPrague": "11. 12. 2026, 16:41",
@@ -186,6 +161,31 @@
         "title": {
           "cs": "Itálie / Finsko | CEO Leonardo Lorenzo Mariani označil nabídku Iceye na převzetí výrobce raket Avio za 2 mld. EUR za strategicky smysluplnou a možnou alternativu ke SpaceX. Leonardo drží 18 % Avio a může podíl zvýšit až na 29,9 %; Iceye připouští jeho další účast v akcionářské struktuře a správě společnosti. Transakce podléhá italskému přezkumu strategických aktiv; investice přímo do Iceye nyní není prioritou Leonardo. Relevantní pro evropský kosmický a obranný průmysl.",
           "en": "Italy / Finland | Leonardo CEO Lorenzo Mariani described Iceye's EUR 2bn offer for rocket maker Avio as strategically sensible and a potential alternative to SpaceX. Leonardo holds 18% of Avio and may increase its stake to 29.9%; Iceye is open to Leonardo remaining a shareholder and participating in governance. The transaction is subject to Italy's strategic asset review; an investment directly in Iceye is not currently a priority for Leonardo. Relevant to the European space and defense industry."
+        }
+      }
+    },
+    {
+      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
+      "publishedAtUtc": "2026-12-11T15:56:00Z",
+      "publishedAtPrague": "11. 12. 2026, 16:56",
+      "time": "11. 12. 2026, 16:56",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
         }
       }
     },
@@ -269,31 +269,6 @@
       }
     },
     {
-      "eventKey": "latecoere-fy2026-outlook-cut-20261211",
-      "publishedAtUtc": "2026-12-11T18:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:00",
-      "time": "11. 12. 2026, 19:00",
-      "source": "Latecoere / Euronext",
-      "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher",
-      "sourceLinks": [
-        {
-          "label": "Euronext – oznámení emitenta",
-          "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
-      "importanceScore": 66,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
-          "en": "Latecoere / France | The aerospace supplier lowered its FY2026 outlook: despite record delivery volumes to Airbus, Boeing, Dassault and Embraer, it expects lower full-year underlying profitability than in 2025, although profitability is forecast to improve in the second half versus the first. Inflation and additional costs in a constrained supply chain are the reasons. Higher working capital requirements as production ramps up and lower profitability have reduced operating free cash flow compared with 2025; full-year operating cash flow is expected to be negative. Relevant to the profitability of European aerospace suppliers."
-        }
-      }
-    },
-    {
       "eventKey": "eu-ukraine-facility-tenth-payment-20261211",
       "publishedAtUtc": "2026-12-11T10:45:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:45",
@@ -315,6 +290,31 @@
         "title": {
           "cs": "EU / veřejné finance | Rada EU 11. 12. schválila desátou platbu v rámci Ukraine Facility ve výši necelých 3 mld. EUR, z nichž více než dvě třetiny pocházejí z Ukraine Support Loan. Ukrajina splnila sedm reformních podmínek této platby, čtyři dříve nesplněné a tři s předstihem. Po vyplacení přesáhne kumulativní podpora v rámci Ukraine Plan od poloviny roku 2024 částku 43 mld. EUR. Relevantní pro makrofinanční stabilitu, rozpočtové závazky EU a obnovu; jde o schválení, nikoli již provedenou platbu.",
           "en": "EU / public finances | On Dec 11 the Council approved the tenth Ukraine Facility payment of just under EUR 3bn, more than two-thirds of which comes from the Ukraine Support Loan. Ukraine completed seven reform milestones linked to this payment, four previously outstanding milestones and three ahead of schedule. Once disbursed, cumulative Ukraine Plan support since mid-2024 will exceed EUR 43bn. Relevant to macro-financial stability, EU budget commitments and reconstruction; this is approval, not a payment already made."
+        }
+      }
+    },
+    {
+      "eventKey": "latecoere-fy2026-outlook-cut-20261211",
+      "publishedAtUtc": "2026-12-11T18:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:00",
+      "time": "11. 12. 2026, 19:00",
+      "source": "Latecoere / Euronext",
+      "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher",
+      "sourceLinks": [
+        {
+          "label": "Euronext – oznámení emitenta",
+          "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
+      "importanceScore": 66,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
+          "en": "Latecoere / France | The aerospace supplier lowered its FY2026 outlook: despite record delivery volumes to Airbus, Boeing, Dassault and Embraer, it expects lower full-year underlying profitability than in 2025, although profitability is forecast to improve in the second half versus the first. Inflation and additional costs in a constrained supply chain are the reasons. Higher working capital requirements as production ramps up and lower profitability have reduced operating free cash flow compared with 2025; full-year operating cash flow is expected to be negative. Relevant to the profitability of European aerospace suppliers."
         }
       }
     },
@@ -711,6 +711,35 @@
       }
     },
     {
+      "eventKey": "kbc-ancora-cera-ceo-appointment-20261211",
+      "publishedAtUtc": "2026-12-11T16:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 17:40",
+      "time": "11. 12. 2026, 17:40",
+      "source": "KBC Ancora / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html",
+      "sourceLinks": [
+        {
+          "label": "KBC Ancora (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html"
+        },
+        {
+          "label": "Euronext",
+          "url": "https://live.euronext.com/en/listview/company-press-release/091987"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "KBC Ancora / Belgie | Statutární správci Cera a KBC Ancora jmenovali Dirka Vanderschricka výkonným ředitelem a CEO na plný úvazek s účinností od 1. 2. 2027. Franky Depickere ukončí své mandáty včetně pověření za Cera ve skupině KBC koncem dubna 2027 po více než 45 letech ve finančním sektoru. Změna je relevantní pro kontinuitu řízení významného akcionáře KBC Group; finanční dopad nebyl vyčíslen.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "KBC Ancora / Belgie | Statutární správci Cera a KBC Ancora jmenovali Dirka Vanderschricka výkonným ředitelem a CEO na plný úvazek s účinností od 1. 2. 2027. Franky Depickere ukončí své mandáty včetně pověření za Cera ve skupině KBC koncem dubna 2027 po více než 45 letech ve finančním sektoru. Změna je relevantní pro kontinuitu řízení významného akcionáře KBC Group; finanční dopad nebyl vyčíslen.",
+          "en": "KBC Ancora / Belgium | The statutory managers of Cera and KBC Ancora appointed Dirk Vanderschrick as full-time managing director and CEO effective February 1, 2027. Franky Depickere will end his mandates, including assignments on behalf of Cera within KBC Group, at the end of April 2027 after more than 45 years in finance. The change is relevant to management continuity at a major shareholder of KBC Group; the financial impact has not been quantified."
+        }
+      }
+    },
+    {
       "eventKey": "vulcan-lithium-plant-construction-20261211",
       "publishedAtUtc": "2026-12-11T10:09:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:09",
@@ -861,15 +890,16 @@
       }
     }
   ],
-  "checkStatus": "partial",
+  "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T09:00:44Z",
+  "lastAttemptAtUtc": "2026-12-12T09:22:16Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1793865600000/"
+      "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
@@ -884,16 +914,21 @@
     ],
     "marketsEnergy": [
       "https://live.euronext.com/en/financial-news",
-      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
-      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      "https://live.euronext.com/en/financial-news?page=1",
+      "https://live.euronext.com/en/financial-news?page=2",
+      "https://live.euronext.com/en/financial-news?page=3",
+      "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
       "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
-      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
+      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+      "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html",
+      "https://www.kbcancora.be/en/news/2026/20261211_pb_nieuwe_gedelegeerd_bestuurder",
+      "https://live.euronext.com/en/listview/company-press-release/091987"
     ]
   },
-  "coverageGaps": [
-    "issuerDisclosures"
-  ]
+  "coverageGaps": []
 }
