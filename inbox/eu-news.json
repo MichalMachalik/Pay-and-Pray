@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T08:03:54Z",
+  "checkedAtUtc": "2026-12-12T09:22:16Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -57,31 +57,6 @@
         "title": {
           "cs": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
           "en": "The US announced a Section 232 investigation into imports of batteries, cells, anodes, cathodes, electrolytes, energy storage systems and related components. The investigation covers supplies for electric vehicles, the power grid and inverters; it could lead to higher tariffs, which have not yet been set. Relevant to costs for Tesla, data-centre energy storage and European battery suppliers."
-        }
-      }
-    },
-    {
-      "eventKey": "unicredit-commerzbank-voting-rights-20261208",
-      "publishedAtUtc": "2026-12-11T09:10:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:10",
-      "time": "11. 12. 2026, 10:10",
-      "source": "Commerzbank / EQS News",
-      "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en",
-      "sourceLinks": [
-        {
-          "label": "Commerzbank / EQS News",
-          "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
-      "importanceScore": 86,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
-          "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
         }
       }
     },
@@ -586,31 +561,6 @@
       }
     },
     {
-      "eventKey": "pne-germany-eeg-grid-package-20261211",
-      "publishedAtUtc": "2026-12-11T09:07:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:07",
-      "source": "PNE / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/pne-welcomes-adoption-of-eeg-amendment-and-grid-connection-package-and-calls-for-swift-implementation/12276e90-73e3-4396-bb9e-ab9ae71b274b_en",
-      "title": "PNE / Německo | PNE 11. 12. uvítala schválení novely EEG a balíčku pro připojení k síti německým Bundestagem. Místo rozsáhlého vyloučení kompenzací za omezení výroby mají vzniknout regionálně odstupňované limity připojovací kapacity. Firma podporuje lepší integraci akumulace a využití přebytků, kritizuje však možnost aktivovat strop nájemného 3,5 %. Průchod Bundesratem příští týden zatím není potvrzen; cílem je účinnost 1. 1. 2027 a první aukce v únoru. Relevantní pro investice do německých obnovitelných zdrojů.",
-      "importanceScore": 66,
-      "category": "energy",
-      "time": "11. 12. 2026, 10:07",
-      "sourceLinks": [
-        {
-          "label": "PNE / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/pne-welcomes-adoption-of-eeg-amendment-and-grid-connection-package-and-calls-for-swift-implementation/12276e90-73e3-4396-bb9e-ab9ae71b274b_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "PNE / Německo | PNE 11. 12. uvítala schválení novely EEG a balíčku pro připojení k síti německým Bundestagem. Místo rozsáhlého vyloučení kompenzací za omezení výroby mají vzniknout regionálně odstupňované limity připojovací kapacity. Firma podporuje lepší integraci akumulace a využití přebytků, kritizuje však možnost aktivovat strop nájemného 3,5 %. Průchod Bundesratem příští týden zatím není potvrzen; cílem je účinnost 1. 1. 2027 a první aukce v únoru. Relevantní pro investice do německých obnovitelných zdrojů.",
-          "en": "PNE / Germany | On Dec 11, PNE welcomed the German Bundestag's approval of the EEG amendment and grid connection package. Regionally differentiated connection capacity limits are to replace the broad exclusion of compensation for curtailment. The company supports improved storage integration and use of surplus power but criticises the option to activate a 3.5% lease-payment cap. Passage through the Bundesrat next week is not yet confirmed; the targeted effective date is Jan 1, 2027, with the first auction in February. Relevant to German renewable energy investment."
-        }
-      }
-    },
-    {
       "eventKey": "kirkbi-merlin-remaining-stake-20261211",
       "publishedAtUtc": "2026-12-11T10:05:18Z",
       "publishedAtPrague": "11. 12. 2026, 11:05",
@@ -786,6 +736,35 @@
       }
     },
     {
+      "eventKey": "kbc-ancora-cera-ceo-appointment-20261211",
+      "publishedAtUtc": "2026-12-11T16:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 17:40",
+      "time": "11. 12. 2026, 17:40",
+      "source": "KBC Ancora / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html",
+      "sourceLinks": [
+        {
+          "label": "KBC Ancora (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html"
+        },
+        {
+          "label": "Euronext",
+          "url": "https://live.euronext.com/en/listview/company-press-release/091987"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "KBC Ancora / Belgie | Statutární správci Cera a KBC Ancora jmenovali Dirka Vanderschricka výkonným ředitelem a CEO na plný úvazek s účinností od 1. 2. 2027. Franky Depickere ukončí své mandáty včetně pověření za Cera ve skupině KBC koncem dubna 2027 po více než 45 letech ve finančním sektoru. Změna je relevantní pro kontinuitu řízení významného akcionáře KBC Group; finanční dopad nebyl vyčíslen.",
+      "importanceScore": 53,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "KBC Ancora / Belgie | Statutární správci Cera a KBC Ancora jmenovali Dirka Vanderschricka výkonným ředitelem a CEO na plný úvazek s účinností od 1. 2. 2027. Franky Depickere ukončí své mandáty včetně pověření za Cera ve skupině KBC koncem dubna 2027 po více než 45 letech ve finančním sektoru. Změna je relevantní pro kontinuitu řízení významného akcionáře KBC Group; finanční dopad nebyl vyčíslen.",
+          "en": "KBC Ancora / Belgium | The statutory managers of Cera and KBC Ancora appointed Dirk Vanderschrick as full-time managing director and CEO effective February 1, 2027. Franky Depickere will end his mandates, including assignments on behalf of Cera within KBC Group, at the end of April 2027 after more than 45 years in finance. The change is relevant to management continuity at a major shareholder of KBC Group; the financial impact has not been quantified."
+        }
+      }
+    },
+    {
       "eventKey": "zentiva-eu-wastewater-financing-review-20261211",
       "publishedAtUtc": "2026-12-11T12:15:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:15",
@@ -911,15 +890,16 @@
       }
     }
   ],
-  "checkStatus": "partial",
+  "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T09:00:44Z",
+  "lastAttemptAtUtc": "2026-12-12T09:22:16Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1793865600000/"
+      "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
@@ -934,16 +914,21 @@
     ],
     "marketsEnergy": [
       "https://live.euronext.com/en/financial-news",
-      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
-      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      "https://live.euronext.com/en/financial-news?page=1",
+      "https://live.euronext.com/en/financial-news?page=2",
+      "https://live.euronext.com/en/financial-news?page=3",
+      "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
       "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
-      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
+      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+      "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html",
+      "https://www.kbcancora.be/en/news/2026/20261211_pb_nieuwe_gedelegeerd_bestuurder",
+      "https://live.euronext.com/en/listview/company-press-release/091987"
     ]
   },
-  "coverageGaps": [
-    "issuerDisclosures"
-  ]
+  "coverageGaps": []
 }
