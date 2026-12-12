@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T11:02:01Z",
+  "checkedAtUtc": "2026-12-12T12:01:17Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -402,61 +402,6 @@
       }
     },
     {
-      "eventKey": "claas-fy2026-results-20261211",
-      "publishedAtUtc": "2026-12-11T12:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 13:00",
-      "time": "11. 12. 2026, 13:00",
-      "source": "CLAAS / EQS",
-      "url": "https://www.eqs-news.com/news/media/claas-strengthens-global-market-position/0ce23a2b-d957-4d1f-99d2-dbc0d529985e_en",
-      "sourceLinks": [
-        {
-          "label": "CLAAS / EQS",
-          "url": "https://www.eqs-news.com/news/media/claas-strengthens-global-market-position/0ce23a2b-d957-4d1f-99d2-dbc0d529985e_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
-          "en": "CLAAS / Germany | The agricultural machinery maker reported FY2026 net sales growth of 8% to EUR 5.3 billion, consolidated net income of EUR 209.8 million and EBITDA of EUR 534.8 million (+2.2%). The equity ratio rose to 48.8%. New machinery sales, particularly tractors, drove growth; the family-owned company is investing in products, digitalisation and international facilities. Relevant to demand in European mechanical engineering; this is not a publicly traded stock."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-ai-office-openai-anthropic-replies-20261211",
-      "publishedAtUtc": "2026-12-11T11:44:00Z",
-      "publishedAtPrague": "11. 12. 2026, 12:44",
-      "time": "11. 12. 2026, 12:44",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/"
-        },
-        {
-          "label": "Reuters via KFGO",
-          "url": "https://kfgo.com/2026/12/11/anthropic-openai-filed-replies-to-eus-questions-commission-spokesperson-says/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / AI regulace | OpenAI a Anthropic podle mluvčího Komise předložily odpovědi na žádosti evropského AI Office o informace. Úřad odpovědi vyhodnocuje; výsledek ani sankce nebyly oznámeny. Relevantní pro regulatorní rizika poskytovatelů AI v EU.",
-      "importanceScore": 65,
-      "category": "regulation",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / AI regulace | OpenAI a Anthropic podle mluvčího Komise předložily odpovědi na žádosti evropského AI Office o informace. Úřad odpovědi vyhodnocuje; výsledek ani sankce nebyly oznámeny. Relevantní pro regulatorní rizika poskytovatelů AI v EU.",
-          "en": "EU / AI regulation | According to a Commission spokesperson, OpenAI and Anthropic submitted responses to the EU AI Office's information requests. The office is assessing the replies; no outcome or penalties were announced. Relevant to regulatory risks for AI providers in the EU."
-        }
-      },
-      "euRelevant": true
-    },
-    {
       "eventKey": "ryanair-payment-provider-data-breach-20261211",
       "publishedAtUtc": "2026-12-11T18:22:00Z",
       "publishedAtPrague": "11. 12. 2026, 19:22",
@@ -511,31 +456,6 @@
         "title": {
           "cs": "Člen Výkonné rady ECB Piero Cipollone 11. 12. uvedl, že digitální euro má od počátku používat kvantově odolné šifrování a ECB zvažuje architekturu umožňující rychlou výměnu kryptografických algoritmů. Odhaduje čtyři až šest měsíců do účinnosti legislativy; pilot je plánován na září 2027, plné spuštění na rok 2029. Relevantní pro investice do platební infrastruktury a kybernetické odolnosti bank.",
           "en": "ECB Executive Board member Piero Cipollone said on December 11 that the digital euro would use quantum-resistant encryption from the outset and that the ECB is considering an architecture allowing cryptographic algorithms to be replaced rapidly. He estimates four to six months until the legislation enters into force; a pilot is planned for September 2027, with full launch targeted for 2029. Relevant to investment in payment infrastructure and banks' cyber resilience."
-        }
-      }
-    },
-    {
-      "eventKey": "agrana-q3-fy202627-preliminary-ebit-20261211",
-      "publishedAtUtc": "2026-12-11T11:27:00Z",
-      "publishedAtPrague": "11. 12. 2026, 12:27",
-      "time": "11. 12. 2026, 12:27",
-      "source": "AGRANA / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en",
-      "publicationTimeVerified": true,
-      "importanceScore": 60,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
-      "sourceLinks": [
-        {
-          "label": "AGRANA / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
-          "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
         }
       }
     },
@@ -721,7 +641,7 @@
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T11:02:01Z",
+  "lastAttemptAtUtc": "2026-12-12T12:01:17Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
@@ -746,13 +666,13 @@
       "https://live.euronext.com/en/financial-news?page=1",
       "https://live.euronext.com/en/financial-news?page=2",
       "https://live.euronext.com/en/financial-news?page=3",
+      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
       "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
-      "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
       "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
     ]
   },
