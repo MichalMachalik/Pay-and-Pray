@@ -377,6 +377,10 @@
       "event": {
         "cs": "Oracle oznámí výsledky Q2 FY2027 14. 12. po uzavření trhu; konferenční hovor ve 23:00 CET. Americký PPI 15. 12. ve 14:30 CET; rekonstituce NDX 21. 12. před otevřením.",
         "en": "Oracle will report Q2 FY2027 results on December 14 after market close; conference call at 23:00 CET. US PPI on December 15 at 14:30 CET; NDX reconstitution on December 21 before market open."
+      },
+      "timePrague": {
+        "cs": "14. 12. 2026 po uzavření trhu; hovor 23:00 CET",
+        "en": "December 14, 2026 after market close; conference call at 23:00 CET"
       }
     }
   },

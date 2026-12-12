@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-11T21:27:49Z",
+  "checkedAtUtc": "2026-12-12T03:59:26Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -808,31 +808,6 @@
       }
     },
     {
-      "eventKey": "eu-business-wallets-provisional-deal-20261211",
-      "publishedAtUtc": "2026-12-11T03:40:00Z",
-      "publishedAtPrague": "11. 12. 2026, 04:40",
-      "time": "11. 12. 2026, 04:40",
-      "source": "Council of the EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-      "sourceLinks": [
-        {
-          "label": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-      "importanceScore": 65,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / jednotný trh | Rada EU a Evropský parlament dosáhly předběžné dohody o evropských podnikových digitálních peněženkách založených na rámci EUDI. Firmy a OSVČ mají moci digitálně prokazovat totožnost a oprávnění zástupců, spravovat a sdílet ověřené dokumenty, elektronicky podepisovat, bezpečně komunikovat a přenášet data mezi poskytovateli. Společné požadavky EU se mají vztahovat na bezpečnost, funkčnost a spolehlivost poskytovatelů. Dohodu ještě musí potvrdit a formálně přijmout obě instituce; relevantní pro administrativní náklady a digitalizaci podnikání na jednotném trhu.",
-          "en": "EU / single market | The Council of the EU and European Parliament reached a provisional agreement on European business wallets based on the EUDI framework. Companies and self-employed individuals would be able to digitally prove their identity and representatives' authorisations, manage and share verified documents, sign electronically, communicate securely and transfer data between providers. Common EU requirements would cover provider security, functionality and reliability. Both institutions still need to endorse and formally adopt the agreement; relevant to administrative costs and business digitalisation in the single market."
-        }
-      }
-    },
-    {
       "eventKey": "nagarro-goldman-sachs-instruments-threshold-20261207",
       "publishedAtUtc": "2026-12-11T17:35:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:35",
@@ -1031,9 +1006,59 @@
           "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
         }
       }
+    },
+    {
+      "eventKey": "kbc-ancora-cera-ceo-20261211",
+      "publishedAtUtc": "2026-12-11T16:40:00Z",
+      "publishedAtPrague": "11. 12. 2026, 17:40",
+      "time": "11. 12. 2026, 17:40",
+      "source": "KBC Ancora",
+      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3420158/0/en/new-managing-director-for-cera-and-kbc-ancora-dirk-vanderschrick-becomes-new-ceo-of-cera-group.html",
+      "sourceLinks": [
+        {
+          "label": "KBC Ancora / GlobeNewswire",
+          "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3420158/0/en/new-managing-director-for-cera-and-kbc-ancora-dirk-vanderschrick-becomes-new-ceo-of-cera-group.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "KBC Ancora a Cera oznámily jmenování Dirka Vanderschricka do vedení skupiny Cera od 1. února 2027. Franky Depickere ukončí své mandáty za Ceru ve skupině KBC na konci dubna 2027.",
+      "importanceScore": 42,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "KBC Ancora a Cera oznámily jmenování Dirka Vanderschricka do vedení skupiny Cera od 1. února 2027. Franky Depickere ukončí své mandáty za Ceru ve skupině KBC na konci dubna 2027.",
+          "en": "KBC Ancora and Cera announced the appointment of Dirk Vanderschrick as managing director and CEO of Cera Group effective February 1, 2027. Franky Depickere will end his mandates for Cera in KBC Group at the end of April 2027."
+        }
+      }
     }
   ],
-  "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-12T03:19:42Z"
+  "checkStatus": "complete",
+  "contentCommittedAtUtc": "2026-12-12T03:59:26Z",
+  "lastAttemptAtUtc": "2026-12-12T03:59:26Z",
+  "coverageSources": {
+    "centralBanks": [
+      "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "https://www.ecb.europa.eu/press/calendars/statscal/html/index.II.html",
+      "https://www.cnb.cz/cs/menova-politika/mp-nastroje/"
+    ],
+    "statistics": [
+      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
+      "https://www.insee.fr/fr/statistiques/9161375"
+    ],
+    "policy": [
+      "https://commission.europa.eu/news-and-media/news_en",
+      "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/"
+    ],
+    "marketsAndEnergy": [
+      "https://live.euronext.com/en/financial-news",
+      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
+      "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+    ],
+    "issuers": [
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt/405/all",
+      "https://www.globenewswire.com/de/news-release/2026/12/11/3420158/0/en/new-managing-director-for-cera-and-kbc-ancora-dirk-vanderschrick-becomes-new-ceo-of-cera-group.html"
+    ]
+  },
+  "coverageGaps": []
 }
