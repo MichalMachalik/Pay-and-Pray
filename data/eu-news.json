@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T09:22:16Z",
+  "checkedAtUtc": "2026-12-12T10:02:30Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -115,6 +115,31 @@
       }
     },
     {
+      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
+      "publishedAtUtc": "2026-12-11T15:56:00Z",
+      "publishedAtPrague": "11. 12. 2026, 16:56",
+      "time": "11. 12. 2026, 16:56",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
+        }
+      }
+    },
+    {
       "eventKey": "france-budget-2027-tax-article493-20261211",
       "publishedAtUtc": "2026-12-11T15:41:00Z",
       "publishedAtPrague": "11. 12. 2026, 16:41",
@@ -165,27 +190,27 @@
       }
     },
     {
-      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
-      "publishedAtUtc": "2026-12-11T15:56:00Z",
-      "publishedAtPrague": "11. 12. 2026, 16:56",
-      "time": "11. 12. 2026, 16:56",
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
       "importanceScore": 76,
-      "category": "macro",
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -215,31 +240,6 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
-        }
-      }
-    },
-    {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -369,31 +369,6 @@
       }
     },
     {
-      "eventKey": "deutsche-telekom-buyback-dec7-11-20261211",
-      "publishedAtUtc": "2026-12-11T18:43:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:43",
-      "time": "11. 12. 2026, 19:43",
-      "source": "Deutsche Telekom / EQS",
-      "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en",
-      "sourceLinks": [
-        {
-          "label": "Deutsche Telekom / EQS",
-          "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
-      "importanceScore": 60,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
-          "en": "Deutsche Telekom / Germany | Between December 7 and 11, the company repurchased 3,306,359 of its own shares on Xetra for a total of EUR 89,675,336 excluding ancillary costs (the sum of five disclosed daily amounts). Since the programme began on August 10, 2026, 66,826,625 shares have been repurchased. The announcement does not state that the shares will subsequently be cancelled. Relevant to the capital allocation policy of a major European telecommunications company."
-        }
-      }
-    },
-    {
       "eventKey": "fresenius-medical-care-short-seller-response-20261211",
       "publishedAtUtc": "2026-12-11T17:28:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:28",
@@ -415,35 +390,6 @@
         "title": {
           "cs": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
           "en": "Germany / Fresenius Medical Care | The dialysis products manufacturer and dialysis provider rejected allegations in the Dec 9 report by short seller Viceroy Research as misrepresenting its business. The company said the author had not contacted it before publication. This is a dispute over the reliability of information and valuation of a publicly traded German healthcare company, not a confirmed accounting violation."
-        }
-      }
-    },
-    {
-      "eventKey": "thyssenkrupp-nucera-tarragona-150mw-20261211",
-      "publishedAtUtc": "2026-12-11T14:49:00Z",
-      "publishedAtPrague": "11. 12. 2026, 15:49",
-      "time": "11. 12. 2026, 15:49",
-      "source": "thyssenkrupp nucera / EQS News",
-      "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en",
-      "sourceLinks": [
-        {
-          "label": "EQS regulatory announcement",
-          "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en"
-        },
-        {
-          "label": "EQS media release",
-          "url": "https://www.eqs-news.com/news/media/thyssenkrupp-nucera-to-supply-150-mw-of-scalum-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable/9366ce41-9407-4dd4-94cc-2a003765695d_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
-          "en": "thyssenkrupp nucera / Repsol | Following the final investment decision by Repsol and Enagás Renovable, thyssenkrupp nucera won an engineering, procurement, fabrication and supply contract for 150 MW of electrolyzers at Spain's Tarragona complex. Order intake is expected in the first half of FY 2026/27. The project is expected to produce over 22,000 tonnes of renewable hydrogen annually, mainly for renewable methanol and low-carbon products, and according to the company avoid up to 250,000 tonnes of CO₂ annually. Relevant to European industrial investment and hydrogen energy."
         }
       }
     },
@@ -473,6 +419,60 @@
         "title": {
           "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
           "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
+        }
+      }
+    },
+    {
+      "eventKey": "deutsche-telekom-buyback-dec7-11-20261211",
+      "publishedAtUtc": "2026-12-11T18:43:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:43",
+      "time": "11. 12. 2026, 19:43",
+      "source": "Deutsche Telekom / EQS",
+      "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en",
+      "sourceLinks": [
+        {
+          "label": "Deutsche Telekom / EQS",
+          "url": "https://www.eqs-news.com/news/other-capital-market-information/deutsche-telekom-ag-release-of-a-capital-market-information/407701b6-482b-4d8f-a51d-f04d4aa80b01_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
+      "importanceScore": 60,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
+          "en": "Deutsche Telekom / Germany | Between December 7 and 11, the company repurchased 3,306,359 of its own shares on Xetra for a total of EUR 89,675,336 excluding ancillary costs (the sum of five disclosed daily amounts). Since the programme began on August 10, 2026, 66,826,625 shares have been repurchased. The announcement does not state that the shares will subsequently be cancelled. Relevant to the capital allocation policy of a major European telecommunications company."
+        }
+      }
+    },
+    {
+      "eventKey": "thyssenkrupp-nucera-tarragona-150mw-20261211",
+      "publishedAtUtc": "2026-12-11T14:49:00Z",
+      "publishedAtPrague": "11. 12. 2026, 15:49",
+      "time": "11. 12. 2026, 15:49",
+      "source": "thyssenkrupp nucera / EQS News",
+      "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en",
+      "sourceLinks": [
+        {
+          "label": "EQS regulatory announcement",
+          "url": "https://www.eqs-news.com/news/ad-hoc/thyssenkrupp-nucera-ag-co-kgaa-awarded-contract-for-150-mw-hydrogen-project-in-spain/86802ebc-1251-486c-a217-5650cfffcf14_en"
+        },
+        {
+          "label": "EQS media release",
+          "url": "https://www.eqs-news.com/news/media/thyssenkrupp-nucera-to-supply-150-mw-of-scalum-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable/9366ce41-9407-4dd4-94cc-2a003765695d_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
+          "en": "thyssenkrupp nucera / Repsol | Following the final investment decision by Repsol and Enagás Renovable, thyssenkrupp nucera won an engineering, procurement, fabrication and supply contract for 150 MW of electrolyzers at Spain's Tarragona complex. Order intake is expected in the first half of FY 2026/27. The project is expected to produce over 22,000 tonnes of renewable hydrogen annually, mainly for renewable methanol and low-carbon products, and according to the company avoid up to 250,000 tonnes of CO₂ annually. Relevant to European industrial investment and hydrogen energy."
         }
       }
     },
@@ -611,27 +611,27 @@
       }
     },
     {
-      "eventKey": "aareal-bank-second-srt-20261211",
-      "publishedAtUtc": "2026-12-11T09:44:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:44",
-      "time": "11. 12. 2026, 10:44",
-      "source": "Aareal Bank / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en",
-      "sourceLinks": [
-        {
-          "label": "Aareal Bank / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en"
-        }
-      ],
+      "eventKey": "agrana-q3-fy202627-preliminary-ebit-20261211",
+      "publishedAtUtc": "2026-12-11T11:27:00Z",
+      "publishedAtPrague": "11. 12. 2026, 12:27",
+      "time": "11. 12. 2026, 12:27",
+      "source": "AGRANA / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en",
       "publicationTimeVerified": true,
-      "title": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-      "importanceScore": 65,
+      "importanceScore": 60,
       "category": "corporate",
       "euRelevant": true,
+      "title": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
+      "sourceLinks": [
+        {
+          "label": "AGRANA / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en"
+        }
+      ],
       "translations": {
         "title": {
-          "cs": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-          "en": "Aareal Bank / Germany | The bank announced its second significant credit risk transfer (SRT) transaction, referencing EUR 2.5 billion of performing European commercial real estate loans in six currencies. The loans remain on its balance sheet, while investors assume part of the risk via guarantees and a credit-linked note. Closing is expected by year-end; relevant to European banks' capital capacity and real estate financing. EQS distribution is dated December 11, while the text's dateline says December 12."
+          "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
+          "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
         }
       }
     },
@@ -682,31 +682,6 @@
         "title": {
           "cs": "Nagarro / Německo | Podle regulatorního oznámení z 11. 12. se souhrnná pozice Goldman Sachs v Nagarro k 7. 12. zvýšila z 9,41 % na 9,45 %. Hlasovací práva spojená s akciemi klesla z 2,20 % na 0,11 %, zatímco podíl prostřednictvím finančních nástrojů vzrostl ze 7,21 % na 9,34 %, převážně díky právům na zpětné vyžádání akcií. Nejde o přímé držení 9,45 % akcií; relevantní pro transparentnost vlastnické struktury německého poskytovatele IT služeb.",
           "en": "Nagarro / Germany | According to the regulatory disclosure of Dec 11, Goldman Sachs' combined position in Nagarro rose from 9.41% to 9.45% as of Dec 7. Voting rights attached to shares fell from 2.20% to 0.11%, while the share through financial instruments rose from 7.21% to 9.34%, mainly through rights to recall shares. This is not a direct holding of 9.45% of shares; relevant to the ownership transparency of the German IT services provider."
-        }
-      }
-    },
-    {
-      "eventKey": "agrana-q3-fy202627-preliminary-ebit-20261211",
-      "publishedAtUtc": "2026-12-11T11:27:00Z",
-      "publishedAtPrague": "11. 12. 2026, 12:27",
-      "time": "11. 12. 2026, 12:27",
-      "source": "AGRANA / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en",
-      "publicationTimeVerified": true,
-      "importanceScore": 60,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
-      "sourceLinks": [
-        {
-          "label": "AGRANA / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
-          "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
         }
       }
     },
@@ -892,24 +867,24 @@
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T09:22:16Z",
+  "lastAttemptAtUtc": "2026-12-12T10:02:30Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
-      "https://www.insee.fr/fr/statistiques/9189458",
-      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html"
+      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
+      "https://www.insee.fr/fr/statistiques/9189458"
     ],
     "policyTrade": [
       "https://commission.europa.eu/news-and-media/news_en",
       "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/",
       "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+      "https://energy.ec.europa.eu/news/renewfm-8-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
       "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en"
     ],
     "marketsEnergy": [
@@ -917,17 +892,15 @@
       "https://live.euronext.com/en/financial-news?page=1",
       "https://live.euronext.com/en/financial-news?page=2",
       "https://live.euronext.com/en/financial-news?page=3",
-      "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
+      "https://live.euronext.com/en/listview/company-press-release/019493",
       "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
-      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
-      "https://www.globenewswire.com/news-release/2026/12/11/3420158/0/nl/nieuwe-gedelegeerd-bestuurder-voor-cera-en-kbc-ancora-dirk-vanderschrick-wordt-nieuwe-ceo-cera-groep.html",
-      "https://www.kbcancora.be/en/news/2026/20261211_pb_nieuwe_gedelegeerd_bestuurder",
-      "https://live.euronext.com/en/listview/company-press-release/091987"
+      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
     ]
   },
   "coverageGaps": []

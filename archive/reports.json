@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 11:02 CET",
+      "reportAtUtc": "2026-12-12T10:02:30Z",
+      "summary": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36. Oficiální výnosy amerických státních dluhopisů 2/10/30 let za 11. 12. potvrzeny na 4,74/4,88/5,26 %. Reuters informuje o uvedení GPT-6.3 Astra 11. 12.; přesný původní čas zprávy se nepodařilo potvrdit.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36. Oficiální výnosy amerických státních dluhopisů 2/10/30 let za 11. 12. potvrzeny na 4,74/4,88/5,26 %. Reuters informuje o uvedení GPT-6.3 Astra 11. 12.; přesný původní čas zprávy se nepodařilo potvrdit.",
+          "en": "Weekend: cash NDX closed December 11 at 26,312.85 points (+1.28%), VXN 31.02 (−9.14%). QQQ forward P/E 18.36. Official US Treasury 2/10/30-year yields for December 11 confirmed at 4.74/4.88/5.26%. Reuters reports the launch of GPT-6.3 Astra on December 11; the exact original publication time could not be confirmed."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 10:00 CET",
       "reportAtUtc": "2026-12-12T09:00:44Z",
       "summary": "Víkend: cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %), breadth 35,6 %. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. Makro 6/6 beze změny; bez dalších zásadních ověřených novinek pro NDX.",

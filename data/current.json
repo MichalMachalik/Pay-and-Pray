@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 10:00 CET",
+  "updatedAtPrague": "12. 12. 2026 11:02 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -74,6 +74,32 @@
       }
     },
     {
+      "eventKey": "us-global-quantum-chip-export-licensing-20261211",
+      "publishedAtUtc": "2026-12-11T19:14:00Z",
+      "publishedAtPrague": "11. 12. 2026, 20:14",
+      "time": "11. 12. 2026, 20:14",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+      "importanceScore": 86,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+          "en": "US / export controls | According to a Federal Register notice, the US BIS is introducing worldwide licensing for selected quantum and semiconductor products, software and technologies, including large helium refrigeration systems, Cryo-ECAD, ultrastable resonator cavities and backside power delivery (BSPD) software and technology. Relevant to technology access for NDX semiconductor companies and European suppliers; the financial impact has not yet been quantified."
+        }
+      },
+      "euRelevant": true
+    },
+    {
       "eventKey": "nvda-rubin-rental-export-compliance-20261211",
       "publishedAtUtc": "2026-12-11T20:05:00Z",
       "publishedAtPrague": "11. 12. 2026, 21:05",
@@ -101,32 +127,6 @@
           "en": "Reuters analyzes NVIDIA's plan to offer Vera Rubin systems to overseas cloud providers exclusively through rentals, retaining ownership, checking locations and end users, and requiring export licenses. The shift could bring recurring revenue and ease customers' financing needs, but transfers hardware obsolescence risk to NVIDIA; the financial impact has not been quantified. Relevant to NVDA revenue, CAPEX and cash flow."
         }
       }
-    },
-    {
-      "eventKey": "us-global-quantum-chip-export-licensing-20261211",
-      "publishedAtUtc": "2026-12-11T19:14:00Z",
-      "publishedAtPrague": "11. 12. 2026, 20:14",
-      "time": "11. 12. 2026, 20:14",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
-      "importanceScore": 86,
-      "category": "regulation",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
-          "en": "US / export controls | According to a Federal Register notice, the US BIS is introducing worldwide licensing for selected quantum and semiconductor products, software and technologies, including large helium refrigeration systems, Cryo-ECAD, ultrastable resonator cavities and backside power delivery (BSPD) software and technology. Relevant to technology access for NDX semiconductor companies and European suppliers; the financial impact has not yet been quantified."
-        }
-      },
-      "euRelevant": true
     },
     {
       "eventKey": "us-section232-batteries-storage-investigation-20261211",
@@ -2797,7 +2797,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T09:00:44Z",
+  "reportAtUtc": "2026-12-12T10:02:30Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -2815,10 +2815,10 @@
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     "qqqForwardPE": {
-      "asOf": "2026-12-12",
       "value": 18.36,
-      "source": "https://stockanalysis.com/etf/qqq/",
-      "verifiedAtUtc": "2026-12-12T08:59:04Z"
+      "asOf": "2026-12-12",
+      "verifiedAtUtc": "2026-12-12T10:02:05Z",
+      "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",
