@@ -31,6 +31,36 @@
       "euRelevant": true
     },
     {
+      "eventKey": "us-section232-batteries-storage-investigation-20261211",
+      "publishedAtUtc": "2026-12-11T22:30:00Z",
+      "publishedAtPrague": "11. 12. 2026, 23:30",
+      "time": "11. 12. 2026, 23:30",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Investing.com – publication time",
+          "url": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
+      "importanceScore": 79,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
+          "en": "The US announced a Section 232 investigation into imports of batteries, cells, anodes, cathodes, electrolytes, energy storage systems and related components. The investigation covers supplies for electric vehicles, the power grid and inverters; it could lead to higher tariffs, which have not yet been set. Relevant to costs for Tesla, data-centre energy storage and European battery suppliers."
+        }
+      }
+    },
+    {
       "eventKey": "unicredit-commerzbank-voting-rights-20261208",
       "publishedAtUtc": "2026-12-11T09:10:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:10",
@@ -1005,34 +1035,9 @@
           "en": "FINEXITY / Germany | FINEXITY signed a letter of intent for an asset deal to acquire Achtstein Invest's investor base, distribution relationships, administration of issuances, brand and domains. It covers administration of seven ongoing real estate financings with around EUR 1.7m outstanding and the option for approximately 600 investors to register with VolksInvest. The letter is largely non-binding, with a definitive agreement targeted for mid-January 2027; the transaction has not closed. Relevant to consolidation of German digital investment platforms."
         }
       }
-    },
-    {
-      "eventKey": "cairn-homes-share-buyback-20261210",
-      "publishedAtUtc": "2026-12-11T07:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:00",
-      "time": "11. 12. 2026, 08:00",
-      "source": "EQS / Cairn Homes",
-      "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/",
-      "sourceLinks": [
-        {
-          "label": "EQS – regulatory announcement",
-          "url": "https://www.tradingview.com/news/eqs%3A84955e218094b%3A0-cairn-homes-plc-transaction-in-own-shares/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
-      "importanceScore": 48,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Cairn Homes / Irsko | Společnost 10. 12. odkoupila 97 222 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,7705 EUR a 27 222 v Londýně za 2,3126 GBP. Všechny odkoupené akcie následně zruší; po vypořádání a zrušení bude mít 621 259 242 vydaných akcií. Jde o součást programu oznámeného 2. 9. 2026, relevantní pro kapitálovou politiku irské stavební společnosti.",
-          "en": "Cairn Homes / Ireland | On 10 December the company repurchased 97,222 of its own shares: 70,000 in Dublin at a volume-weighted average price of EUR 2.7705 and 27,222 in London at GBP 2.3126. It will subsequently cancel all repurchased shares; following settlement and cancellation it will have 621,259,242 shares in issue. This is part of the programme announced on 2 September 2026 and is relevant to the Irish homebuilder's capital allocation."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-11T23:25:00Z"
+  "lastAttemptAtUtc": "2026-12-12T00:00:27Z"
 }
