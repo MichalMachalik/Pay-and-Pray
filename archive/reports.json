@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 09:03 CET",
+      "reportAtUtc": "2026-12-12T08:03:54Z",
+      "summary": "Víkend: závěr cash NDX 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %) a breadth 35,6 % k 11. 12. ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. EU: dohodnut nákup zbývajícího 52,5% podílu v Merlin Entertainments společností Kirkbi.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: závěr cash NDX 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %) a breadth 35,6 % k 11. 12. ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. EU: dohodnut nákup zbývajícího 52,5% podílu v Merlin Entertainments společností Kirkbi.",
+          "en": "Weekend: cash NDX close of 26,312.85 points (+1.28%), VXN of 31.02 (−9.14%) and breadth of 35.6% for December 11 verified; all six macro figures unchanged. QQQ forward P/E 18.36; Reuters reports an 80.4% probability of a January Fed rate hike of at least 25 bp. EU: Kirkbi agreed to acquire the remaining 52.5% stake in Merlin Entertainments."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 08:02 CET",
       "reportAtUtc": "2026-12-12T07:02:44Z",
       "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. znovu ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36, high-yield OAS 3,76 % k 10. 12. ECB zvažuje pružnou aktualizaci šifrování digitálního eura. Výnosy Treasury k 11. 12. nezávisle nepotvrzeny.",

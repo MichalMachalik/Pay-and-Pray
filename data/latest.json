@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 08:02 CET",
+  "updatedAtPrague": "12. 12. 2026 09:03 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -394,6 +394,31 @@
   },
   "archive": [
     {
+      "time": "12. 12. 2026 09:03 CET",
+      "reportAtUtc": "2026-12-12T08:03:54Z",
+      "summary": "Víkend: závěr cash NDX 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %) a breadth 35,6 % k 11. 12. ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. EU: dohodnut nákup zbývajícího 52,5% podílu v Merlin Entertainments společností Kirkbi.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: závěr cash NDX 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %) a breadth 35,6 % k 11. 12. ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. EU: dohodnut nákup zbývajícího 52,5% podílu v Merlin Entertainments společností Kirkbi.",
+          "en": "Weekend: cash NDX close of 26,312.85 points (+1.28%), VXN of 31.02 (−9.14%) and breadth of 35.6% for December 11 verified; all six macro figures unchanged. QQQ forward P/E 18.36; Reuters reports an 80.4% probability of a January Fed rate hike of at least 25 bp. EU: Kirkbi agreed to acquire the remaining 52.5% stake in Merlin Entertainments."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 08:02 CET",
       "reportAtUtc": "2026-12-12T07:02:44Z",
       "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. znovu ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36, high-yield OAS 3,76 % k 10. 12. ECB zvažuje pružnou aktualizaci šifrování digitálního eura. Výnosy Treasury k 11. 12. nezávisle nepotvrzeny.",
@@ -732,31 +757,6 @@
         "summary": {
           "cs": "Cash NDX 26 312,85 b. (+1,28 %, 21:59:59 CET), definitivní close nepotvrzen kvůli rozporu zdrojů. Zotavení čipů, rizika financování AI přetrvávají. Breadth zdroj 35,64 % k 11. 12. bez potvrzení finality, updater selhal; makro 6/6, EU částečně, futures a tržní bloky mimo limit.",
           "en": "Cash NDX 26,312.85 points (+1.28%, 21:59:59 CET), final close unconfirmed due to conflicting sources. Chips recover, AI financing risks persist. Breadth source 35.64% for Dec 11 without confirmed finality, updater failed; macro 6/6, EU partial, futures and market blocks beyond limits."
-        }
-      }
-    },
-    {
-      "time": "11. 12. 2026 21:02 CET",
-      "reportAtUtc": "2026-12-11T20:02:07Z",
-      "summary": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
-      "sourceLinks": [
-        {
-          "label": "Investing.com – cash NDX",
-          "url": "https://www.investing.com/indices/nq-100"
-        },
-        {
-          "label": "Reuters – exportní licence",
-          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
-        },
-        {
-          "label": "StockCurry – breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
-          "en": "Cash NDX 26,364.97 points (+1.48%, 20:30:49 CET); chip recovery, new US export licensing. Dec 10 VXN 34.14 confirmed; breadth source 36.63% vs stored 34.7%, updater failed. All six macro figures verified, EU coverage partial, futures and market blocks beyond limits, Treasury and Pages unconfirmed."
         }
       }
     }
@@ -3717,7 +3717,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T07:02:44Z",
+  "reportAtUtc": "2026-12-12T08:03:54Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -3738,7 +3738,7 @@
       "asOf": "2026-12-12",
       "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/",
-      "verifiedAtUtc": "2026-12-12T07:02:44Z"
+      "verifiedAtUtc": "2026-12-12T08:03:24Z"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",
