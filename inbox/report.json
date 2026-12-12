@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 02:57 CET",
+  "updatedAtPrague": "12. 12. 2026 03:26 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -381,6 +381,31 @@
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 03:26 CET",
+      "reportAtUtc": "2026-12-12T02:26:05Z",
+      "summary": "Víkendová kontrola: Stock Analysis při kontrole 12. 12. uvádí QQQ forward P/E 18,36 oproti dříve uloženým 18,44. High Yield OAS 3,76 % k 10. 12. potvrzen; závěrečný souhrn Reuters z 11. 12. potvrzuje 80,4% tržní pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb.",
+      "sourceLinks": [
+        {
+          "label": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkendová kontrola: Stock Analysis při kontrole 12. 12. uvádí QQQ forward P/E 18,36 oproti dříve uloženým 18,44. High Yield OAS 3,76 % k 10. 12. potvrzen; závěrečný souhrn Reuters z 11. 12. potvrzuje 80,4% tržní pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb.",
+          "en": "Weekend check: Stock Analysis shows QQQ forward P/E of 18.36 at the December 12 check, versus the previously stored 18.44. High Yield OAS of 3.76% as of December 10 is confirmed; Reuters' December 11 closing wrap confirms an 80.4% market-implied probability of a January Fed hike of at least 25 bp."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 02:57 CET",
       "reportAtUtc": "2026-12-12T01:57:26Z",
@@ -3405,7 +3430,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T01:57:26Z",
+  "reportAtUtc": "2026-12-12T02:26:05Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -3424,7 +3449,7 @@
     },
     "qqqForwardPE": {
       "asOf": "2026-12-12",
-      "value": 18.44,
+      "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {
