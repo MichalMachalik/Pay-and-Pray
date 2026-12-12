@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 11:02 CET",
+  "updatedAtPrague": "12. 12. 2026 12:02 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -24,9 +24,13 @@
       "publishedAtUtc": "2026-12-12T01:00:00Z",
       "publishedAtPrague": "12. 12. 2026, 02:00",
       "time": "12. 12. 2026, 02:00",
-      "source": "Nasdaq / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+      "source": "Nasdaq",
+      "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
       "sourceLinks": [
+        {
+          "label": "Nasdaq – official release",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+        },
         {
           "label": "Nasdaq (GlobeNewswire)",
           "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
@@ -343,6 +347,31 @@
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 12:02 CET",
+      "reportAtUtc": "2026-12-12T11:02:01Z",
+      "summary": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Oficiální oznámení Nasdaq potvrzuje pět přírůstků a pět vyřazení z NDX s účinností 21. 12.; bez dalších zásadních nových ověřených událostí pro NDX.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Nasdaq – official reconstitution",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Oficiální oznámení Nasdaq potvrzuje pět přírůstků a pět vyřazení z NDX s účinností 21. 12.; bez dalších zásadních nových ověřených událostí pro NDX.",
+          "en": "Weekend: cash NDX closed December 11 at 26,312.85 points (+1.28%), VXN 31.02 (−9.14%). QQQ forward P/E 18.36; OAS 3.76% as of December 10. Nasdaq’s official announcement confirms five additions and five removals from NDX effective December 21; no additional major verified new NDX events."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 11:02 CET",
       "reportAtUtc": "2026-12-12T10:02:30Z",
@@ -682,31 +711,6 @@
         "summary": {
           "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",
           "en": "Weekend: cash NDX 26,312.85 (+1.28%), Dec 11 close reconfirmed. VXN declined to 31.02 (−9.14%), RSI14 42.93 and MA50 breadth 35.6%. Full reconstitution not yet confirmed."
-        }
-      }
-    },
-    {
-      "time": "11. 12. 2026 22:58 CET",
-      "reportAtUtc": "2026-12-11T21:58:35Z",
-      "summary": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Investing.com – NDX history",
-          "url": "https://www.investing.com/indices/nq-100-historical-data"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
-          "en": "Semiconductors recovered (SOX +4.2%), Brent oil fell 6%; concerns about AI financing and further rate increases persist. Cash NDX closed Dec 11 at 26,312.85 (+1.28%), confirmed by Nasdaq and Investing.com daily history. RSI14 42.93 and breadth 35.6% (Dec 11)."
         }
       }
     }
@@ -3667,7 +3671,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T10:02:30Z",
+  "reportAtUtc": "2026-12-12T11:02:01Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -3687,7 +3691,7 @@
     "qqqForwardPE": {
       "value": 18.36,
       "asOf": "2026-12-12",
-      "verifiedAtUtc": "2026-12-12T10:02:05Z",
+      "verifiedAtUtc": "2026-12-12T11:02:01Z",
       "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {

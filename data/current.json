@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 11:02 CET",
+  "updatedAtPrague": "12. 12. 2026 12:02 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -24,9 +24,13 @@
       "publishedAtUtc": "2026-12-12T01:00:00Z",
       "publishedAtPrague": "12. 12. 2026, 02:00",
       "time": "12. 12. 2026, 02:00",
-      "source": "Nasdaq / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+      "source": "Nasdaq",
+      "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
       "sourceLinks": [
+        {
+          "label": "Nasdaq – official release",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+        },
         {
           "label": "Nasdaq (GlobeNewswire)",
           "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
@@ -2772,7 +2776,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T10:02:30Z",
+  "reportAtUtc": "2026-12-12T11:02:01Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -2792,7 +2796,7 @@
     "qqqForwardPE": {
       "value": 18.36,
       "asOf": "2026-12-12",
-      "verifiedAtUtc": "2026-12-12T10:02:05Z",
+      "verifiedAtUtc": "2026-12-12T11:02:01Z",
       "source": "https://stockanalysis.com/etf/qqq/"
     },
     "nextFedMovePricing": {

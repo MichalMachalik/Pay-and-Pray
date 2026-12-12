@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 12:02 CET",
+      "reportAtUtc": "2026-12-12T11:02:01Z",
+      "summary": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Oficiální oznámení Nasdaq potvrzuje pět přírůstků a pět vyřazení z NDX s účinností 21. 12.; bez dalších zásadních nových ověřených událostí pro NDX.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Nasdaq – official reconstitution",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Oficiální oznámení Nasdaq potvrzuje pět přírůstků a pět vyřazení z NDX s účinností 21. 12.; bez dalších zásadních nových ověřených událostí pro NDX.",
+          "en": "Weekend: cash NDX closed December 11 at 26,312.85 points (+1.28%), VXN 31.02 (−9.14%). QQQ forward P/E 18.36; OAS 3.76% as of December 10. Nasdaq’s official announcement confirms five additions and five removals from NDX effective December 21; no additional major verified new NDX events."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 11:02 CET",
       "reportAtUtc": "2026-12-12T10:02:30Z",
       "summary": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36. Oficiální výnosy amerických státních dluhopisů 2/10/30 let za 11. 12. potvrzeny na 4,74/4,88/5,26 %. Reuters informuje o uvedení GPT-6.3 Astra 11. 12.; přesný původní čas zprávy se nepodařilo potvrdit.",
