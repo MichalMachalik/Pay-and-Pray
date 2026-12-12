@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 00:03 CET",
+  "updatedAtPrague": "12. 12. 2026 01:00 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -17,7 +17,7 @@
     "trend": "↓",
     "reason": "NDX 11. 12. zůstává 7,04 % pod MA50; její pětiseancový sklon −1,38 %. RSI14 42,93, nad MA50 36 z 101 titulů, VXN 31,02 (11. 12.; Cboe)."
   },
-  "driver": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",
+  "driver": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
   "news": [
     {
       "eventKey": "ny-fed-reserve-management-purchases-20261211",
@@ -92,6 +92,36 @@
         "title": {
           "cs": "Fed / inflace | Prezidenti regionálních Fedů Austan Goolsbee a Thomas Barkin, kteří budou v roce 2027 hlasovat ve FOMC, vyjádřili obavy z dalšího růstu inflace. Goolsbee připustil potřebu agresivnějšího postupu, Barkin preferuje pozvolné úpravy sazeb a upozornil na snahu podniků promítnout nákladové tlaky do cen v Q1 2027. Po zvýšení sazeb o 25 bb 9. 12. zůstává další utahování rizikem pro diskontní sazby a ocenění růstových akcií NDX.",
           "en": "Fed / inflation | Regional Fed presidents Austan Goolsbee and Thomas Barkin, who will vote on the FOMC in 2027, expressed concern about further inflation increases. Goolsbee indicated more aggressive action may be needed, while Barkin favors gradual rate adjustments and flagged businesses' efforts to pass cost pressures on to prices in Q1 2027. Following the 25 bp rate increase on Dec 9, further tightening remains a risk to discount rates and growth-stock valuations in the NDX."
+        }
+      }
+    },
+    {
+      "eventKey": "us-section232-batteries-storage-investigation-20261211",
+      "publishedAtUtc": "2026-12-11T22:30:00Z",
+      "publishedAtPrague": "11. 12. 2026, 23:30",
+      "time": "11. 12. 2026, 23:30",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Investing.com – publication time",
+          "url": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
+      "importanceScore": 79,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
+          "en": "The US announced a Section 232 investigation into imports of batteries, cells, anodes, cathodes, electrolytes, energy storage systems and related components. The investigation covers supplies for electric vehicles, the power grid and inverters; it could lead to higher tariffs, which have not yet been set. Relevant to costs for Tesla, data-centre energy storage and European battery suppliers."
         }
       }
     },
@@ -348,27 +378,27 @@
   },
   "archive": [
     {
-      "time": "12. 12. 2026 00:03 CET",
-      "reportAtUtc": "2026-12-11T23:03:12Z",
-      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",
+      "time": "12. 12. 2026 01:00 CET",
+      "reportAtUtc": "2026-12-12T00:00:27Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. potvrzen; VXN 31,02 (−9,14 %). USA oznámily šetření dovozu baterií podle Section 232, potenciální riziko cel. Lednové zvýšení sazeb Fedu nejméně o 25 bb trh podle závěrečného souhrnu Reuters oceňuje na 80,4 %.",
       "sourceLinks": [
         {
           "label": "Nasdaq",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/indices/nq-100-historical-data"
+          "label": "Reuters – batteries",
+          "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/"
         },
         {
-          "label": "Cboe",
-          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+          "label": "Reuters – market wrap",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",
-          "en": "Weekend: cash NDX 26,312.85 (+1.28%), Dec 11 close reconfirmed. VXN declined to 31.02 (−9.14%), RSI14 42.93 and MA50 breadth 35.6%. Full reconstitution not yet confirmed."
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. potvrzen; VXN 31,02 (−9,14 %). USA oznámily šetření dovozu baterií podle Section 232, potenciální riziko cel. Lednové zvýšení sazeb Fedu nejméně o 25 bb trh podle závěrečného souhrnu Reuters oceňuje na 80,4 %.",
+          "en": "Weekend: cash NDX 26,312.85 (+1.28%), Dec 11 close confirmed; VXN 31.02 (−9.14%). The US announced a Section 232 battery import investigation, a potential tariff risk. According to Reuters' closing wrap, markets price an 80.4% chance of a January Fed hike of at least 25 bp."
         }
       }
     }
@@ -3303,13 +3333,21 @@
     {
       "name": "Reuters – Fed Barkin a Goolsbee",
       "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863"
     }
   ],
-  "reportAtUtc": "2026-12-11T23:03:12Z",
+  "reportAtUtc": "2026-12-12T00:00:27Z",
   "translations": {
     "driver": {
-      "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com.",
-      "en": "Semiconductors recovered (SOX +4.2%), Brent oil fell 6%; concerns about AI financing and further rate increases persist. Cash NDX closed Dec 11 at 26,312.85 (+1.28%), confirmed by Nasdaq and Investing.com daily history."
+      "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
+      "en": "Semiconductors recovered on Dec 11 (SOX +4.2%), Brent fell 6%; AI financing concerns persist. Reuters' closing wrap reports that the market-implied probability of a January Fed hike of at least 25 bp rose to 80.4% from 75.8% in the prior session."
     },
     "macro": {
       "cs": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 % (Eurostat 7. 12., ČSÚ 1. 12.); všech šest údajů ověřeno.",
@@ -3329,8 +3367,8 @@
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",
-      "value": "Reuters 11. 12. uvádí podle CME FedWatch přibližně 69% pravděpodobnost lednového zvýšení sazeb Fedu o 25 bb. Jde o časově omezený tržní odhad.",
-      "source": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
+      "value": "Reuters v závěrečném tržním souhrnu 11. 12. uvádí podle CME FedWatch 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb (předchozí seance 75,8 %); jde o časově omezený tržní odhad.",
+      "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     }
   }
 }
