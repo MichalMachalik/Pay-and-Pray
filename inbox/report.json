@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 08:02 CET",
+  "updatedAtPrague": "12. 12. 2026 09:03 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -74,6 +74,32 @@
       }
     },
     {
+      "eventKey": "us-global-quantum-chip-export-licensing-20261211",
+      "publishedAtUtc": "2026-12-11T19:14:00Z",
+      "publishedAtPrague": "11. 12. 2026, 20:14",
+      "time": "11. 12. 2026, 20:14",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+      "importanceScore": 86,
+      "category": "regulation",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
+          "en": "US / export controls | According to a Federal Register notice, the US BIS is introducing worldwide licensing for selected quantum and semiconductor products, software and technologies, including large helium refrigeration systems, Cryo-ECAD, ultrastable resonator cavities and backside power delivery (BSPD) software and technology. Relevant to technology access for NDX semiconductor companies and European suppliers; the financial impact has not yet been quantified."
+        }
+      },
+      "euRelevant": true
+    },
+    {
       "eventKey": "nvda-rubin-rental-export-compliance-20261211",
       "publishedAtUtc": "2026-12-11T20:05:00Z",
       "publishedAtPrague": "11. 12. 2026, 21:05",
@@ -103,30 +129,29 @@
       }
     },
     {
-      "eventKey": "us-global-quantum-chip-export-licensing-20261211",
-      "publishedAtUtc": "2026-12-11T19:14:00Z",
-      "publishedAtPrague": "11. 12. 2026, 20:14",
-      "time": "11. 12. 2026, 20:14",
+      "eventKey": "fed-barkin-goolsbee-inflation-20261211",
+      "publishedAtUtc": "2026-12-11T17:57:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:57",
+      "time": "11. 12. 2026, 18:57",
       "source": "Reuters",
-      "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+          "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
-      "importanceScore": 86,
-      "category": "regulation",
+      "title": "Fed / inflace | Prezidenti regionálních Fedů Austan Goolsbee a Thomas Barkin, kteří budou v roce 2027 hlasovat ve FOMC, vyjádřili obavy z dalšího růstu inflace. Goolsbee připustil potřebu agresivnějšího postupu, Barkin preferuje pozvolné úpravy sazeb a upozornil na snahu podniků promítnout nákladové tlaky do cen v Q1 2027. Po zvýšení sazeb o 25 bb 9. 12. zůstává další utahování rizikem pro diskontní sazby a ocenění růstových akcií NDX.",
+      "importanceScore": 83,
+      "category": "macro",
       "ndxRelevant": true,
       "translations": {
         "title": {
-          "cs": "USA / exportní kontroly | Americký BIS podle oznámení ve Federal Register zavádí celosvětovou licenční povinnost pro vybrané kvantové a polovodičové produkty, software a technologie, včetně velkých heliových chladicích systémů, Cryo-ECAD, vysoce stabilních rezonátorů a softwaru a technologií BSPD (napájení ze zadní strany čipu). Relevantní pro přístup polovodičových firem NDX i evropských dodavatelů k technologiím; rozsah finančního dopadu zatím nevyčíslen.",
-          "en": "US / export controls | According to a Federal Register notice, the US BIS is introducing worldwide licensing for selected quantum and semiconductor products, software and technologies, including large helium refrigeration systems, Cryo-ECAD, ultrastable resonator cavities and backside power delivery (BSPD) software and technology. Relevant to technology access for NDX semiconductor companies and European suppliers; the financial impact has not yet been quantified."
+          "cs": "Fed / inflace | Prezidenti regionálních Fedů Austan Goolsbee a Thomas Barkin, kteří budou v roce 2027 hlasovat ve FOMC, vyjádřili obavy z dalšího růstu inflace. Goolsbee připustil potřebu agresivnějšího postupu, Barkin preferuje pozvolné úpravy sazeb a upozornil na snahu podniků promítnout nákladové tlaky do cen v Q1 2027. Po zvýšení sazeb o 25 bb 9. 12. zůstává další utahování rizikem pro diskontní sazby a ocenění růstových akcií NDX.",
+          "en": "Fed / inflation | Regional Fed presidents Austan Goolsbee and Thomas Barkin, who will vote on the FOMC in 2027, expressed concern about further inflation increases. Goolsbee indicated more aggressive action may be needed, while Barkin favors gradual rate adjustments and flagged businesses' efforts to pass cost pressures on to prices in Q1 2027. Following the 25 bp rate increase on Dec 9, further tightening remains a risk to discount rates and growth-stock valuations in the NDX."
         }
-      },
-      "euRelevant": true
+      }
     },
     {
       "eventKey": "us-section232-batteries-storage-investigation-20261211",
@@ -155,31 +180,6 @@
         "title": {
           "cs": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
           "en": "The US announced a Section 232 investigation into imports of batteries, cells, anodes, cathodes, electrolytes, energy storage systems and related components. The investigation covers supplies for electric vehicles, the power grid and inverters; it could lead to higher tariffs, which have not yet been set. Relevant to costs for Tesla, data-centre energy storage and European battery suppliers."
-        }
-      }
-    },
-    {
-      "eventKey": "fed-barkin-goolsbee-inflation-20261211",
-      "publishedAtUtc": "2026-12-11T17:57:00Z",
-      "publishedAtPrague": "11. 12. 2026, 18:57",
-      "time": "11. 12. 2026, 18:57",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Fed / inflace | Prezidenti regionálních Fedů Austan Goolsbee a Thomas Barkin, kteří budou v roce 2027 hlasovat ve FOMC, vyjádřili obavy z dalšího růstu inflace. Goolsbee připustil potřebu agresivnějšího postupu, Barkin preferuje pozvolné úpravy sazeb a upozornil na snahu podniků promítnout nákladové tlaky do cen v Q1 2027. Po zvýšení sazeb o 25 bb 9. 12. zůstává další utahování rizikem pro diskontní sazby a ocenění růstových akcií NDX.",
-      "importanceScore": 83,
-      "category": "macro",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Fed / inflace | Prezidenti regionálních Fedů Austan Goolsbee a Thomas Barkin, kteří budou v roce 2027 hlasovat ve FOMC, vyjádřili obavy z dalšího růstu inflace. Goolsbee připustil potřebu agresivnějšího postupu, Barkin preferuje pozvolné úpravy sazeb a upozornil na snahu podniků promítnout nákladové tlaky do cen v Q1 2027. Po zvýšení sazeb o 25 bb 9. 12. zůstává další utahování rizikem pro diskontní sazby a ocenění růstových akcií NDX.",
-          "en": "Fed / inflation | Regional Fed presidents Austan Goolsbee and Thomas Barkin, who will vote on the FOMC in 2027, expressed concern about further inflation increases. Goolsbee indicated more aggressive action may be needed, while Barkin favors gradual rate adjustments and flagged businesses' efforts to pass cost pressures on to prices in Q1 2027. Following the 25 bp rate increase on Dec 9, further tightening remains a risk to discount rates and growth-stock valuations in the NDX."
         }
       }
     },
@@ -238,35 +238,6 @@
       }
     },
     {
-      "eventKey": "openai-consumer-hardware-reveal-delay-20261212",
-      "publishedAtUtc": "2026-12-12T02:23:00Z",
-      "publishedAtPrague": "12. 12. 2026, 03:23",
-      "time": "12. 12. 2026, 03:23",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
-        },
-        {
-          "label": "Reuters / Investing.com – čas publikace",
-          "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
-      "importanceScore": 60,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
-          "en": "According to Fortune, cited by Reuters, OpenAI is delaying the unveiling of its first consumer AI device developed with Jony Ive from 2026 to 2027. This is not a confirmed sales launch date; the reason for the delay was not disclosed and OpenAI did not immediately respond to Reuters. Relevant to the timing of competition in Apple's hardware market and AI monetization."
-        }
-      }
-    },
-    {
       "eventKey": "us-equity-fund-outflows-week-dec9-20261211",
       "publishedAtUtc": "2026-12-11T11:57:38Z",
       "publishedAtPrague": "11. 12. 2026, 12:57",
@@ -313,6 +284,35 @@
         "title": {
           "cs": "Fed / UBS | UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu a dalších 25 bb v březnu 2027, místo dříve očekávaného jediného březnového zvýšení. Důvodem jsou přetrvávající inflační tlaky. Jde o prognózu UBS, nikoli rozhodnutí Fedu; vyšší diskontní sazby mohou zatížit valuace technologických složek NDX.",
           "en": "Fed / UBS | UBS Global Wealth Management now expects the Fed to raise rates by 25bp in January and another 25bp in March 2027, instead of its previous forecast of a single March hike. Persistent inflation pressures are the reason. This is a UBS forecast, not a Fed decision; higher discount rates could weigh on valuations of NDX technology constituents."
+        }
+      }
+    },
+    {
+      "eventKey": "openai-consumer-hardware-reveal-delay-20261212",
+      "publishedAtUtc": "2026-12-12T02:23:00Z",
+      "publishedAtPrague": "12. 12. 2026, 03:23",
+      "time": "12. 12. 2026, 03:23",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
+      "importanceScore": 60,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
+          "en": "According to Fortune, cited by Reuters, OpenAI is delaying the unveiling of its first consumer AI device developed with Jony Ive from 2026 to 2027. This is not a confirmed sales launch date; the reason for the delay was not disclosed and OpenAI did not immediately respond to Reuters. Relevant to the timing of competition in Apple's hardware market and AI monetization."
         }
       }
     },
@@ -393,6 +393,31 @@
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 09:03 CET",
+      "reportAtUtc": "2026-12-12T08:03:54Z",
+      "summary": "Víkend: závěr cash NDX 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %) a breadth 35,6 % k 11. 12. ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. EU: dohodnut nákup zbývajícího 52,5% podílu v Merlin Entertainments společností Kirkbi.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: závěr cash NDX 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %) a breadth 35,6 % k 11. 12. ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. EU: dohodnut nákup zbývajícího 52,5% podílu v Merlin Entertainments společností Kirkbi.",
+          "en": "Weekend: cash NDX close of 26,312.85 points (+1.28%), VXN of 31.02 (−9.14%) and breadth of 35.6% for December 11 verified; all six macro figures unchanged. QQQ forward P/E 18.36; Reuters reports an 80.4% probability of a January Fed rate hike of at least 25 bp. EU: Kirkbi agreed to acquire the remaining 52.5% stake in Merlin Entertainments."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 08:02 CET",
       "reportAtUtc": "2026-12-12T07:02:44Z",
@@ -3842,7 +3867,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T07:02:44Z",
+  "reportAtUtc": "2026-12-12T08:03:54Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -3863,7 +3888,7 @@
       "asOf": "2026-12-12",
       "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/",
-      "verifiedAtUtc": "2026-12-12T07:02:44Z"
+      "verifiedAtUtc": "2026-12-12T08:03:24Z"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",
