@@ -51,7 +51,10 @@ if(Number.isFinite(n.value)&&n.value>0&&percentages.length>=2&&percentages[0]>0&
 }else{
   set('forecast-down-points',tr('Bodový rozsah zatím neověřen'));
 }
-set('forecast-down-reason',tr('Modelový 25. percentil · neověřený poslední scénář'));let c=d.catalyst||{};setSentences('catalyst',[c.event?editorial(c,'event'):null,c.timePrague].filter(Boolean).join(' • ')||tr('Zatím nezveřejněno'));
+set('forecast-down-reason',tr('Modelový 25. percentil · neověřený poslední scénář'));
+const c=d.catalyst||{};
+const timing=c.timePrague ? editorial(c,'timePrague') : null;
+setSentences('catalyst',[c.event?editorial(c,'event'):null,timing].filter(Boolean).join(' • ')||tr('Zatím nezveřejněno'));
 }
 
 export { renderMarketSentiment, render };

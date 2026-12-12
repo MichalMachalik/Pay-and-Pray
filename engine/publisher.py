@@ -115,12 +115,17 @@ def ingest_eu(root, now, status):
                 raise ValueError("complete check must use actual successful check time")
             if kind != "complete" and complete != parse_utc(old.get("checkedAtUtc")):
                 raise ValueError("partial check cannot advance complete-check timestamp")
+            if kind == "complete" and candidate.get("coverageGaps"):
+                raise ValueError("EU coverage gaps remain")
             if kind == "complete":
                 dates = [news_time(x) for x in candidate["news"] if isinstance(x, dict)]
                 if any(t and t > complete + timedelta(minutes=1) for t in dates):
                     raise ValueError("news after purported complete check")
             if not prev_attempt or attempt >= prev_attempt:
                 row = {**old, **candidate}
+                for key in ("coverageGaps", "coverageSources"):
+                    if key not in candidate:
+                        row.pop(key, None)
                 if kind != "complete":
                     # Retain previously verified in-window events after partial outages.
                     keyed = {x.get("eventKey"): x for x in old.get("news", []) if isinstance(x, dict)}
@@ -143,6 +148,9 @@ def ingest_eu(root, now, status):
     info["lastAttemptAtUtc"] = row.get("lastAttemptAtUtc")
     if row.get("checkStatus") != "complete" or error or problems:
         info["status"] = "partial" if valid else "stale"
+        gaps = row.get("coverageGaps")
+        if isinstance(gaps, list):
+            info["details"].extend("EU coverage gap: " + gap[:140] for gap in gaps[:8] if isinstance(gap, str))
     status["eu-news"] = info
 
 
