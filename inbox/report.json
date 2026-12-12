@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 03:26 CET",
+  "updatedAtPrague": "12. 12. 2026 04:02 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -25,15 +25,15 @@
       "publishedAtPrague": "12. 12. 2026, 02:00",
       "time": "12. 12. 2026, 02:00",
       "source": "Nasdaq / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
       "sourceLinks": [
         {
-          "label": "Nasdaq IR",
-          "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+          "label": "Nasdaq (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
         },
         {
-          "label": "Nasdaq (GlobeNewswire)",
-          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+          "label": "Nasdaq / RTTNews",
+          "url": "https://www.nasdaq.com/articles/nasdaq-revamps-nasdaq-100-index-adds-anthropic-gm-hilton-kimberly-clark-medline"
         }
       ],
       "publicationTimeVerified": true,
@@ -382,6 +382,31 @@
   },
   "archive": [
     {
+      "time": "12. 12. 2026 04:02 CET",
+      "reportAtUtc": "2026-12-12T03:02:02Z",
+      "summary": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) z 11. 12. znovu potvrzen, VXN 31,02 (−9,14 %). Nasdaq potvrdil pět přírůstků a pět vyřazení při rekonstituci 21. 12.; bez další zásadní ověřené novinky od předchozího reportu.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Nasdaq (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) z 11. 12. znovu potvrzen, VXN 31,02 (−9,14 %). Nasdaq potvrdil pět přírůstků a pět vyřazení při rekonstituci 21. 12.; bez další zásadní ověřené novinky od předchozího reportu.",
+          "en": "Weekend: the December 11 cash NDX close of 26,312.85 (+1.28%) was reconfirmed; VXN 31.02 (−9.14%). Nasdaq confirmed five additions and five removals in the December 21 reconstitution; no further major verified news since the preceding report."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 03:26 CET",
       "reportAtUtc": "2026-12-12T02:26:05Z",
       "summary": "Víkendová kontrola: Stock Analysis při kontrole 12. 12. uvádí QQQ forward P/E 18,36 oproti dříve uloženým 18,44. High Yield OAS 3,76 % k 10. 12. potvrzen; závěrečný souhrn Reuters z 11. 12. potvrzuje 80,4% tržní pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb.",
@@ -470,6 +495,281 @@
         "summary": {
           "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 % podle denní historie), závěr 11. 12. znovu potvrzen. Polovodiče +4,2 %, Brent −6 %; podle závěrečného souhrnu Reuters trh oceňoval lednové zvýšení sazeb Fedu nejméně o 25 bb na 80,4 %. Bez nových zásadních ověřených událostí; úplná rekonstituce Nasdaq-100 zatím nepotvrzena.",
           "en": "Weekend: cash NDX 26,312.85 (+1.28% according to daily history), Dec 11 close reconfirmed. Semiconductors +4.2%, Brent −6%; according to Reuters' closing wrap, markets priced an 80.4% chance of a January Fed hike of at least 25 bp. No new major verified events; full Nasdaq-100 reconstitution results remain unconfirmed."
+        }
+      }
+    },
+    {
+      "time": "12. 12. 2026 01:00 CET",
+      "reportAtUtc": "2026-12-12T00:00:27Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. potvrzen; VXN 31,02 (−9,14 %). USA oznámily šetření dovozu baterií podle Section 232, potenciální riziko cel. Lednové zvýšení sazeb Fedu nejméně o 25 bb trh podle závěrečného souhrnu Reuters oceňuje na 80,4 %.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – batteries",
+          "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/"
+        },
+        {
+          "label": "Reuters – market wrap",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. potvrzen; VXN 31,02 (−9,14 %). USA oznámily šetření dovozu baterií podle Section 232, potenciální riziko cel. Lednové zvýšení sazeb Fedu nejméně o 25 bb trh podle závěrečného souhrnu Reuters oceňuje na 80,4 %.",
+          "en": "Weekend: cash NDX 26,312.85 (+1.28%), Dec 11 close confirmed; VXN 31.02 (−9.14%). The US announced a Section 232 battery import investigation, a potential tariff risk. According to Reuters' closing wrap, markets price an 80.4% chance of a January Fed hike of at least 25 bp."
+        }
+      }
+    },
+    {
+      "time": "12. 12. 2026 00:03 CET",
+      "reportAtUtc": "2026-12-11T23:03:12Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Cboe",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",
+          "en": "Weekend: cash NDX 26,312.85 (+1.28%), Dec 11 close reconfirmed. VXN declined to 31.02 (−9.14%), RSI14 42.93 and MA50 breadth 35.6%. Full reconstitution not yet confirmed."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 22:58 CET",
+      "reportAtUtc": "2026-12-11T21:58:35Z",
+      "summary": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com – NDX history",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Polovodiče se zotavily (SOX +4,2 %), ropa Brent zlevnila o 6 %; pokračují obavy z financování AI a dalšího růstu sazeb. Cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), potvrzeno Nasdaq a denní historií Investing.com. RSI14 42,93 a breadth 35,6 % (11. 12.).",
+          "en": "Semiconductors recovered (SOX +4.2%), Brent oil fell 6%; concerns about AI financing and further rate increases persist. Cash NDX closed Dec 11 at 26,312.85 (+1.28%), confirmed by Nasdaq and Investing.com daily history. RSI14 42.93 and breadth 35.6% (Dec 11)."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 22:27 CET",
+      "reportAtUtc": "2026-12-11T21:27:49Z",
+      "summary": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50. Starší údaje o kreditních spreadech, ocenění QQQ a očekávání sazeb vyžadují novou kontrolu.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – časovaná kotace NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "NDX history",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "StockCurry – breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 312,85 b. (+1,28 % v 21:59:59 SEČ). Závěrečné kotace se rozcházejí, hodnotu nepovažujeme za potvrzený close. Denní bloky k 11. 12. uvádějí RSI14 42,93, skóre přeprodanosti 77,6/100 a 36 ze 101 titulů nad MA50. Starší údaje o kreditních spreadech, ocenění QQQ a očekávání sazeb vyžadují novou kontrolu.",
+          "en": "Cash NDX 26,312.85 (+1.28% at 21:59:59 CET). Closing quotes disagree, so the close remains unconfirmed. The Dec 11 daily feeds show RSI14 at 42.93, an oversold score of 77.6/100 and 36 of 101 securities above their 50-day average. Credit spreads, QQQ valuation and rate expectations need fresh checks."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 22:04 CET",
+      "reportAtUtc": "2026-12-11T21:04:23Z",
+      "summary": "Cash NDX 26 312,85 b. (+1,28 %, 21:59:59 CET), definitivní close nepotvrzen kvůli rozporu zdrojů. Zotavení čipů, rizika financování AI přetrvávají. Breadth zdroj 35,64 % k 11. 12. bez potvrzení finality, updater selhal; makro 6/6, EU částečně, futures a tržní bloky mimo limit.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – časovaná kotace NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Investing.com – denní historie NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "StockCurry – breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 312,85 b. (+1,28 %, 21:59:59 CET), definitivní close nepotvrzen kvůli rozporu zdrojů. Zotavení čipů, rizika financování AI přetrvávají. Breadth zdroj 35,64 % k 11. 12. bez potvrzení finality, updater selhal; makro 6/6, EU částečně, futures a tržní bloky mimo limit.",
+          "en": "Cash NDX 26,312.85 points (+1.28%, 21:59:59 CET), final close unconfirmed due to conflicting sources. Chips recover, AI financing risks persist. Breadth source 35.64% for Dec 11 without confirmed finality, updater failed; macro 6/6, EU partial, futures and market blocks beyond limits."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 21:02 CET",
+      "reportAtUtc": "2026-12-11T20:02:07Z",
+      "summary": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – cash NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – exportní licence",
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+        },
+        {
+          "label": "StockCurry – breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 364,97 b. (+1,48 %, 20:30:49 CET); zotavení čipů, nové exportní licence USA. VXN 34,14 k 10. 12. potvrzen; breadth zdroj 36,63 % vs uložených 34,7 %, updater selhal. Makro 6/6, EU kontrola částečná, futures a tržní bloky mimo limit, Treasury a Pages nepotvrzeny.",
+          "en": "Cash NDX 26,364.97 points (+1.48%, 20:30:49 CET); chip recovery, new US export licensing. Dec 10 VXN 34.14 confirmed; breadth source 36.63% vs stored 34.7%, updater failed. All six macro figures verified, EU coverage partial, futures and market blocks beyond limits, Treasury and Pages unconfirmed."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 20:03 CET",
+      "reportAtUtc": "2026-12-11T19:03:04Z",
+      "summary": "Cash NDX 26 440,95 b. (+1,77 %, 19:33:28 CET); zotavení polovodičů a nižší ropa, rizika financování AI přetrvávají. VXN 34,14 a breadth 34,7 % k 10. 12. potvrzeny, makro 6/6. EU kontrola částečná, futures a tržní bloky mimo limit; Treasury a Pages nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – cash NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – trhy",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        },
+        {
+          "label": "FRED – VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 440,95 b. (+1,77 %, 19:33:28 CET); zotavení polovodičů a nižší ropa, rizika financování AI přetrvávají. VXN 34,14 a breadth 34,7 % k 10. 12. potvrzeny, makro 6/6. EU kontrola částečná, futures a tržní bloky mimo limit; Treasury a Pages nepotvrzeny.",
+          "en": "Cash NDX 26,440.95 points (+1.77%, 19:33:28 CET); semiconductor recovery and lower oil prices, AI financing risks persist. Dec 10 VXN 34.14 and breadth 34.7% confirmed, all six macro figures verified. EU coverage partial, futures and market blocks beyond freshness limits; Treasury and Pages not confirmed."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 19:02 CET",
+      "reportAtUtc": "2026-12-11T18:02:46Z",
+      "summary": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – Fed",
+          "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
+        },
+        {
+          "label": "FRED – VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 440,35 b. (+1,77 %, 19:00:50 CET), zotavení čipů a pokles cen ropy; Goolsbee a Barkin upozornili na inflační rizika. VXN 34,14 k 10. 12. potvrzen, makro 6/6 ověřeno. EU částečně, futures mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+          "en": "Cash NDX 26,440.35 points (+1.77%, 19:00:50 CET), chip recovery and falling oil prices; Goolsbee and Barkin flagged inflation risks. Dec 10 VXN 34.14 confirmed, all six macro figures verified. EU coverage partial, futures beyond freshness limit; Treasury, breadth and Pages not independently confirmed."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 18:04 CET",
+      "reportAtUtc": "2026-12-11T17:04:56Z",
+      "summary": "Cash NDX 26 376,62 b. (+1,53 %, 18:03:40 CET), částečné zotavení čipů; Dell podle Reuters −7 % při obavách z financování Nscale. VXN 34,14 k 10. 12. potvrzen; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – Dell and Nscale",
+          "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/"
+        },
+        {
+          "label": "FRED – VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 376,62 b. (+1,53 %, 18:03:40 CET), částečné zotavení čipů; Dell podle Reuters −7 % při obavách z financování Nscale. VXN 34,14 k 10. 12. potvrzen; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury, breadth a Pages nezávisle nepotvrzeny.",
+          "en": "Cash NDX 26,376.62 points (+1.53%, 18:03:40 CET), partial chip recovery; Dell down 7% per Reuters amid Nscale financing concerns. Dec 10 VXN 34.14 confirmed; all six macro figures verified. EU partial, futures and hourly blocks beyond limits; Treasury, breadth and Pages not independently confirmed."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 16:57 CET",
+      "reportAtUtc": "2026-12-11T15:57:20Z",
+      "summary": "NDX intraday 26 243,85 b. (+1,01 %, 16:33:12 CET), částečné zotavení čipů při pokračujících rizicích AI financování a sazeb. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Nasdaq – NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Wall Street",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX intraday 26 243,85 b. (+1,01 %, 16:33:12 CET), částečné zotavení čipů při pokračujících rizicích AI financování a sazeb. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+          "en": "Intraday NDX 26,243.85 points (+1.01%, 16:33:12 CET), partial chip recovery amid persistent AI financing and interest-rate risks. VXN 34.14 and MA50 breadth 34.65% confirmed for Dec 10; all six macro figures verified. EU partial, futures and hourly blocks beyond limits; Treasury and Pages not independently confirmed."
+        }
+      }
+    },
+    {
+      "time": "11. 12. 2026 15:56 CET",
+      "reportAtUtc": "2026-12-11T14:56:40Z",
+      "summary": "NDX intraday 25 972,35 b. (−0,03 %, 15:46:08 CET), smíšené otevření USA po částečném zotavení čipů; rizika financování AI a vyšších sazeb trvají. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters – Wall Street open",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        },
+        {
+          "label": "Investing.com – VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX intraday 25 972,35 b. (−0,03 %, 15:46:08 CET), smíšené otevření USA po částečném zotavení čipů; rizika financování AI a vyšších sazeb trvají. VXN 34,14 a MA50 breadth 34,65 % potvrzeny k 10. 12.; makro 6/6 ověřeno. EU částečně, futures a hodinové bloky mimo limit; Treasury a Pages nezávisle nepotvrzeny.",
+          "en": "Intraday NDX 25,972.35 points (−0.03%, 15:46:08 CET), mixed US open following a partial chip recovery; AI financing and higher-rate risks persist. VXN 34.14 and MA50 breadth 34.65% confirmed for Dec 10; all six macro figures verified. EU partial, futures and hourly blocks beyond limits; Treasury and Pages not independently confirmed."
         }
       }
     }
@@ -3430,7 +3730,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T02:26:05Z",
+  "reportAtUtc": "2026-12-12T03:02:02Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
