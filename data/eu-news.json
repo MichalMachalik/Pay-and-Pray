@@ -215,31 +215,6 @@
       }
     },
     {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
-        }
-      }
-    },
-    {
       "eventKey": "eu-edp-bulgaria-hungary-20261211",
       "publishedAtUtc": "2026-12-11T12:23:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:23",
@@ -269,6 +244,31 @@
       }
     },
     {
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
+        }
+      }
+    },
+    {
       "eventKey": "eu-dac-tax-cooperation-recast-20261211",
       "publishedAtUtc": "2026-12-11T10:31:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:31",
@@ -290,31 +290,6 @@
         "title": {
           "cs": "Rada EU | Členské státy se 11. 12. dohodly na zjednodušení administrativní spolupráce v oblasti daní. Rada odhaduje roční úsporu administrativních nákladů podniků na přibližně 1,2 mld. EUR; hranice pro oznamování prodejců zboží na online platformách má vzrůst z 2 000 na 3 000 EUR a samostatný limit počtu transakcí má být odstraněn. Dohoda také omezuje duplicitní vykazování nadnárodních podniků a počítá s automatickým ověřováním daňových identifikačních čísel. Formální přijetí následuje po konzultaci s Evropským parlamentem; ustanovení mají nabíhat do roku 2032. Relevantní pro náklady podniků a digitálních platforem v EU.",
           "en": "EU Council | On Dec 11, member states agreed to simplify administrative cooperation on taxation. The Council estimates annual business compliance and administrative savings of around EUR 1.2bn; the reporting threshold for online sellers of goods would rise from EUR 2,000 to EUR 3,000 and the separate transaction-count threshold would be removed. The agreement also reduces duplicative reporting by multinationals and provides for automated verification of tax identification numbers. Formal adoption follows consultation with the European Parliament; provisions are to enter into force progressively by 2032. Relevant to business and digital-platform costs in the EU."
-        }
-      }
-    },
-    {
-      "eventKey": "latecoere-fy2026-outlook-cut-20261211",
-      "publishedAtUtc": "2026-12-11T18:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:00",
-      "time": "11. 12. 2026, 19:00",
-      "source": "Latecoere / Euronext",
-      "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher",
-      "sourceLinks": [
-        {
-          "label": "Euronext – oznámení emitenta",
-          "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
-      "importanceScore": 66,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
-          "en": "Latecoere / France | The aerospace supplier lowered its FY2026 outlook: despite record delivery volumes to Airbus, Boeing, Dassault and Embraer, it expects lower full-year underlying profitability than in 2025, although profitability is forecast to improve in the second half versus the first. Inflation and additional costs in a constrained supply chain are the reasons. Higher working capital requirements as production ramps up and lower profitability have reduced operating free cash flow compared with 2025; full-year operating cash flow is expected to be negative. Relevant to the profitability of European aerospace suppliers."
         }
       }
     },
@@ -344,6 +319,31 @@
       }
     },
     {
+      "eventKey": "latecoere-fy2026-outlook-cut-20261211",
+      "publishedAtUtc": "2026-12-11T18:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:00",
+      "time": "11. 12. 2026, 19:00",
+      "source": "Latecoere / Euronext",
+      "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher",
+      "sourceLinks": [
+        {
+          "label": "Euronext – oznámení emitenta",
+          "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
+      "importanceScore": 66,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
+          "en": "Latecoere / France | The aerospace supplier lowered its FY2026 outlook: despite record delivery volumes to Airbus, Boeing, Dassault and Embraer, it expects lower full-year underlying profitability than in 2025, although profitability is forecast to improve in the second half versus the first. Inflation and additional costs in a constrained supply chain are the reasons. Higher working capital requirements as production ramps up and lower profitability have reduced operating free cash flow compared with 2025; full-year operating cash flow is expected to be negative. Relevant to the profitability of European aerospace suppliers."
+        }
+      }
+    },
+    {
       "eventKey": "ayvens-capital-reduction-cancellation-20261211",
       "publishedAtUtc": "2026-12-11T16:45:00Z",
       "publishedAtPrague": "11. 12. 2026, 17:45",
@@ -365,6 +365,31 @@
         "title": {
           "cs": "Ayvens / Francie | Představenstvo 11. 12. rozhodlo o snížení základního kapitálu: společnost od 31. 7. do 2. 12. odkoupila 31 444 556 vlastních akcií za 310 389 237,82 EUR a k 15. 12. je následně zruší. Po snížení činí kapitál 1 128 626 302,50 EUR, rozdělený na 752 417 535 kmenových akcií s nominální hodnotou 1,50 EUR. Odkupy mohou pokračovat v mezích pověření valné hromady. Relevantní pro kapitálovou strukturu francouzské leasingové skupiny, jejímž většinovým akcionářem je Société Générale.",
           "en": "Ayvens / France | On December 11 the board decided to reduce share capital: the company repurchased 31,444,556 of its own shares from July 31 through December 2 for EUR 310,389,237.82 and will subsequently cancel them effective December 15. Following the reduction, share capital amounts to EUR 1,128,626,302.50, divided into 752,417,535 ordinary shares with a nominal value of EUR 1.50 each. Buybacks may continue within the limits of the general meeting authorization. Relevant to the capital structure of the French leasing group, whose majority shareholder is Société Générale."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-tobacco-excise-reform-20261211",
+      "publishedAtUtc": "2026-12-11T10:25:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:25",
+      "time": "11. 12. 2026, 11:25",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "regulation",
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
+        }
+      ],
+      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+      "translations": {
+        "title": {
+          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
         }
       }
     },
@@ -415,31 +440,6 @@
         "title": {
           "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
           "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-tobacco-excise-reform-20261211",
-      "publishedAtUtc": "2026-12-11T10:25:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:25",
-      "time": "11. 12. 2026, 11:25",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "regulation",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
-        }
-      ],
-      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-      "translations": {
-        "title": {
-          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
         }
       }
     },
@@ -715,6 +715,31 @@
       }
     },
     {
+      "eventKey": "pne-germany-eeg-grid-package-20261211",
+      "publishedAtUtc": "2026-12-11T09:07:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:07",
+      "source": "PNE / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/pne-welcomes-adoption-of-eeg-amendment-and-grid-connection-package-and-calls-for-swift-implementation/12276e90-73e3-4396-bb9e-ab9ae71b274b_en",
+      "title": "PNE / Německo | PNE 11. 12. uvítala schválení novely EEG a balíčku pro připojení k síti německým Bundestagem. Místo rozsáhlého vyloučení kompenzací za omezení výroby mají vzniknout regionálně odstupňované limity připojovací kapacity. Firma podporuje lepší integraci akumulace a využití přebytků, kritizuje však možnost aktivovat strop nájemného 3,5 %. Průchod Bundesratem příští týden zatím není potvrzen; cílem je účinnost 1. 1. 2027 a první aukce v únoru. Relevantní pro investice do německých obnovitelných zdrojů.",
+      "importanceScore": 66,
+      "category": "energy",
+      "time": "11. 12. 2026, 10:07",
+      "sourceLinks": [
+        {
+          "label": "PNE / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/pne-welcomes-adoption-of-eeg-amendment-and-grid-connection-package-and-calls-for-swift-implementation/12276e90-73e3-4396-bb9e-ab9ae71b274b_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "PNE / Německo | PNE 11. 12. uvítala schválení novely EEG a balíčku pro připojení k síti německým Bundestagem. Místo rozsáhlého vyloučení kompenzací za omezení výroby mají vzniknout regionálně odstupňované limity připojovací kapacity. Firma podporuje lepší integraci akumulace a využití přebytků, kritizuje však možnost aktivovat strop nájemného 3,5 %. Průchod Bundesratem příští týden zatím není potvrzen; cílem je účinnost 1. 1. 2027 a první aukce v únoru. Relevantní pro investice do německých obnovitelných zdrojů.",
+          "en": "PNE / Germany | On Dec 11, PNE welcomed the German Bundestag's approval of the EEG amendment and grid connection package. Regionally differentiated connection capacity limits are to replace the broad exclusion of compensation for curtailment. The company supports improved storage integration and use of surplus power but criticises the option to activate a 3.5% lease-payment cap. Passage through the Bundesrat next week is not yet confirmed; the targeted effective date is Jan 1, 2027, with the first auction in February. Relevant to German renewable energy investment."
+        }
+      }
+    },
+    {
       "eventKey": "aareal-bank-second-srt-20261211",
       "publishedAtUtc": "2026-12-11T09:44:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:44",
@@ -740,27 +765,27 @@
       }
     },
     {
-      "eventKey": "pne-germany-eeg-grid-package-20261211",
-      "publishedAtUtc": "2026-12-11T09:07:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:07",
-      "source": "PNE / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/pne-welcomes-adoption-of-eeg-amendment-and-grid-connection-package-and-calls-for-swift-implementation/12276e90-73e3-4396-bb9e-ab9ae71b274b_en",
-      "title": "PNE / Německo | PNE 11. 12. uvítala schválení novely EEG a balíčku pro připojení k síti německým Bundestagem. Místo rozsáhlého vyloučení kompenzací za omezení výroby mají vzniknout regionálně odstupňované limity připojovací kapacity. Firma podporuje lepší integraci akumulace a využití přebytků, kritizuje však možnost aktivovat strop nájemného 3,5 %. Průchod Bundesratem příští týden zatím není potvrzen; cílem je účinnost 1. 1. 2027 a první aukce v únoru. Relevantní pro investice do německých obnovitelných zdrojů.",
-      "importanceScore": 66,
-      "category": "energy",
-      "time": "11. 12. 2026, 10:07",
+      "eventKey": "patrimoine-commerce-new-buyback-20261211",
+      "publishedAtUtc": "2026-12-11T18:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:15",
+      "time": "11. 12. 2026, 19:15",
+      "source": "Patrimoine & Commerce / EQS",
+      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
       "sourceLinks": [
         {
-          "label": "PNE / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/pne-welcomes-adoption-of-eeg-amendment-and-grid-connection-package-and-calls-for-swift-implementation/12276e90-73e3-4396-bb9e-ab9ae71b274b_en"
+          "label": "Patrimoine & Commerce / EQS",
+          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
         }
       ],
       "publicationTimeVerified": true,
+      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+      "importanceScore": 52,
+      "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "PNE / Německo | PNE 11. 12. uvítala schválení novely EEG a balíčku pro připojení k síti německým Bundestagem. Místo rozsáhlého vyloučení kompenzací za omezení výroby mají vzniknout regionálně odstupňované limity připojovací kapacity. Firma podporuje lepší integraci akumulace a využití přebytků, kritizuje však možnost aktivovat strop nájemného 3,5 %. Průchod Bundesratem příští týden zatím není potvrzen; cílem je účinnost 1. 1. 2027 a první aukce v únoru. Relevantní pro investice do německých obnovitelných zdrojů.",
-          "en": "PNE / Germany | On Dec 11, PNE welcomed the German Bundestag's approval of the EEG amendment and grid connection package. Regionally differentiated connection capacity limits are to replace the broad exclusion of compensation for curtailment. The company supports improved storage integration and use of surplus power but criticises the option to activate a 3.5% lease-payment cap. Passage through the Bundesrat next week is not yet confirmed; the targeted effective date is Jan 1, 2027, with the first auction in February. Relevant to German renewable energy investment."
+          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
         }
       }
     },
@@ -811,31 +836,6 @@
         "title": {
           "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
           "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
-        }
-      }
-    },
-    {
-      "eventKey": "patrimoine-commerce-new-buyback-20261211",
-      "publishedAtUtc": "2026-12-11T18:15:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:15",
-      "time": "11. 12. 2026, 19:15",
-      "source": "Patrimoine & Commerce / EQS",
-      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
-      "sourceLinks": [
-        {
-          "label": "Patrimoine & Commerce / EQS",
-          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-      "importanceScore": 52,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
         }
       }
     },
@@ -986,31 +986,6 @@
         "title": {
           "cs": "FORTEC / Německo | Po soudním smíru s bývalým generálním ředitelem snížila FORTEC výhled konsolidovaného EBIT pro FY2026/27 z 1,4–2,1 mil. EUR na 0,6–1,3 mil. EUR včetně očekávaného jednorázového nákladu přibližně 750 tis. EUR. Výhled provozního EBIT očištěného o jednorázové vlivy se nemění za předpokladu nezměněných vnějších podmínek; výhled tržeb zůstává 78–84 mil. EUR. Relevantní pro ziskovost německého dodavatele elektroniky.",
           "en": "FORTEC / Germany | After a court-mediated settlement with its former CEO, FORTEC cut FY2026/27 consolidated EBIT guidance from EUR 1.4–2.1m to EUR 0.6–1.3m, including an expected one-off charge of about EUR 750,000. Adjusted operating EBIT guidance is unchanged assuming unchanged external conditions; revenue guidance remains EUR 78–84m. Relevant to the profitability of the German electronics supplier."
-        }
-      }
-    },
-    {
-      "eventKey": "ericsson-ai-ran-commercial-deployment-20261211",
-      "publishedAtUtc": "2026-12-11T07:18:00Z",
-      "publishedAtPrague": "11. 12. 2026, 08:18",
-      "time": "11. 12. 2026, 08:18",
-      "source": "Ericsson / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html",
-      "sourceLinks": [
-        {
-          "label": "Ericsson / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964310.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
-      "importanceScore": 56,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Ericsson / Švédsko | Ericsson uvádí komerční nasazení AI funkcí rádiových sítí na více než 60 000 lokalitách zákazníků v Severní Americe, Asii, Evropě a na Blízkém východě. Podle společnosti software využívá stávající infrastrukturu, zvyšuje rychlost stahování, efektivitu spektra a automatizaci při téměř nulové dodatečné spotřebě energie. Jde o údaje společnosti bez zveřejněného finančního dopadu; relevantní pro konkurenceschopnost evropského dodavatele telekomunikačních sítí.",
-          "en": "Ericsson / Sweden | Ericsson reports commercial deployment of AI radio-network features at more than 60,000 customer sites in North America, Asia, Europe and the Middle East. According to the company, the software uses existing infrastructure and improves download speeds, spectrum efficiency and automation with almost no additional energy consumption. These are company-reported figures without a disclosed financial impact; relevant to the competitiveness of the European telecommunications equipment supplier."
         }
       }
     }
