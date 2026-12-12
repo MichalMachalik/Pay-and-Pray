@@ -165,6 +165,31 @@
       }
     },
     {
+      "eventKey": "unicredit-commerzbank-voting-rights-20261208",
+      "publishedAtUtc": "2026-12-11T09:10:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:10",
+      "time": "11. 12. 2026, 10:10",
+      "source": "Commerzbank / EQS News",
+      "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en",
+      "sourceLinks": [
+        {
+          "label": "Commerzbank / EQS News",
+          "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+      "importanceScore": 86,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
+          "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
+        }
+      }
+    },
+    {
       "eventKey": "iceye-avio-leonardo-ceo-endorsement-20261211",
       "publishedAtUtc": "2026-12-11T17:21:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:21",
@@ -190,27 +215,27 @@
       }
     },
     {
-      "eventKey": "unicredit-commerzbank-voting-rights-20261208",
-      "publishedAtUtc": "2026-12-11T09:10:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:10",
-      "time": "11. 12. 2026, 10:10",
-      "source": "Commerzbank / EQS News",
-      "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en",
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
       "sourceLinks": [
         {
-          "label": "Commerzbank / EQS News",
-          "url": "https://www.eqs-news.com/news/voting-rights/unicredit-s-p-a-piazza-gae-aulenti-3-tower-a-20154-milano-italy/3a72e753-e327-43c0-9048-891416b2161f_en"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
-      "importanceScore": 86,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
-          "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -240,31 +265,6 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
-        }
-      }
-    },
-    {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -369,31 +369,6 @@
       }
     },
     {
-      "eventKey": "eu-omnibus-iv-final-adoption-20261211",
-      "publishedAtUtc": "2026-12-11T08:41:00Z",
-      "publishedAtPrague": "11. 12. 2026, 09:41",
-      "time": "11. 12. 2026, 09:41",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/cs/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-      "importanceScore": 76,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / podniky | Rada EU definitivně schválila pravidla balíčku Omnibus IV. Kategorie menších středně kapitalizovaných podniků zahrnuje firmy s méně než 1 000 zaměstnanci a tržbami do 200 mil. EUR nebo aktivy do 172 mil. EUR; rozšiřuje na ně vybrané úlevy pro MSP. Digitalizace dokumentace a společné specifikace zasahují 20 předpisů o výrobcích. Nařízení vstupují v platnost 20 dnů po zveřejnění; směrnice mají transpoziční lhůty 15 měsíců, resp. 24–30 měsíců. Relevantní pro náklady na dodržování předpisů a růst evropských podniků.",
-          "en": "EU / businesses | The EU Council gave final approval to Omnibus IV rules. The small mid-cap category includes companies with fewer than 1,000 employees and revenue of up to EUR 200m or assets of up to EUR 172m, extending selected SME relief measures to them. Digital documentation and common specifications affect 20 product laws. The regulations enter into force 20 days after publication; the directives have transposition periods of 15 months and 24–30 months respectively. Relevant to regulatory compliance costs and growth of European businesses."
-        }
-      }
-    },
-    {
       "eventKey": "eu-tobacco-excise-reform-20261211",
       "publishedAtUtc": "2026-12-11T10:25:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:25",
@@ -415,6 +390,35 @@
         "title": {
           "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
           "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "mbda-production-growth-20261211",
+      "publishedAtUtc": "2026-12-11T12:12:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:12",
+      "time": "11. 12. 2026, 13:12",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
+      "importanceScore": 69,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
+          "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
         }
       }
     },
@@ -498,35 +502,6 @@
       }
     },
     {
-      "eventKey": "mbda-production-growth-20261211",
-      "publishedAtUtc": "2026-12-11T12:12:00Z",
-      "publishedAtPrague": "11. 12. 2026, 13:12",
-      "time": "11. 12. 2026, 13:12",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
-      "importanceScore": 69,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
-          "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
-        }
-      }
-    },
-    {
       "eventKey": "ryanair-payment-provider-data-breach-20261211",
       "publishedAtUtc": "2026-12-11T18:22:00Z",
       "publishedAtPrague": "11. 12. 2026, 19:22",
@@ -552,31 +527,6 @@
         "title": {
           "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
           "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-critical-medicines-act-adopted-20261211",
-      "publishedAtUtc": "2026-12-11T09:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:00",
-      "time": "11. 12. 2026, 10:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-      "importanceScore": 72,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
         }
       }
     },
@@ -736,6 +686,31 @@
       }
     },
     {
+      "eventKey": "patrimoine-commerce-new-buyback-20261211",
+      "publishedAtUtc": "2026-12-11T18:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:15",
+      "time": "11. 12. 2026, 19:15",
+      "source": "Patrimoine & Commerce / EQS",
+      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
+      "sourceLinks": [
+        {
+          "label": "Patrimoine & Commerce / EQS",
+          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+      "importanceScore": 52,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
+        }
+      }
+    },
+    {
       "eventKey": "nagarro-goldman-sachs-instruments-threshold-20261207",
       "publishedAtUtc": "2026-12-11T17:35:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:35",
@@ -782,31 +757,6 @@
         "title": {
           "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
           "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
-        }
-      }
-    },
-    {
-      "eventKey": "patrimoine-commerce-new-buyback-20261211",
-      "publishedAtUtc": "2026-12-11T18:15:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:15",
-      "time": "11. 12. 2026, 19:15",
-      "source": "Patrimoine & Commerce / EQS",
-      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
-      "sourceLinks": [
-        {
-          "label": "Patrimoine & Commerce / EQS",
-          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-      "importanceScore": 52,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
         }
       }
     },
@@ -911,31 +861,6 @@
       }
     },
     {
-      "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
-      "publishedAtUtc": "2026-12-11T14:30:00Z",
-      "publishedAtPrague": "11. 12. 2026, 15:30",
-      "time": "11. 12. 2026, 15:30",
-      "source": "AS LHV Group / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
-      "sourceLinks": [
-        {
-          "label": "AS LHV Group / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
-      "importanceScore": 48,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
-          "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
-        }
-      }
-    },
-    {
       "eventKey": "fortec-ebit-guidance-cut-settlement-20261211",
       "publishedAtUtc": "2026-12-11T10:35:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:35",
@@ -959,48 +884,66 @@
           "en": "FORTEC / Germany | After a court-mediated settlement with its former CEO, FORTEC cut FY2026/27 consolidated EBIT guidance from EUR 1.4–2.1m to EUR 0.6–1.3m, including an expected one-off charge of about EUR 750,000. Adjusted operating EBIT guidance is unchanged assuming unchanged external conditions; revenue guidance remains EUR 78–84m. Relevant to the profitability of the German electronics supplier."
         }
       }
+    },
+    {
+      "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
+      "publishedAtUtc": "2026-12-11T14:30:00Z",
+      "publishedAtPrague": "11. 12. 2026, 15:30",
+      "time": "11. 12. 2026, 15:30",
+      "source": "AS LHV Group / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+      "sourceLinks": [
+        {
+          "label": "AS LHV Group / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
+          "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
+        }
+      }
     }
   ],
-  "checkStatus": "complete",
+  "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T08:03:54Z",
+  "lastAttemptAtUtc": "2026-12-12T09:00:44Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/"
+      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1793865600000/"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
       "https://www.insee.fr/fr/statistiques/9189458",
-      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
-      "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026",
-      "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap"
+      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html"
     ],
     "policyTrade": [
       "https://commission.europa.eu/news-and-media/news_en",
       "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/",
       "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
-      "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
-      "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en"
+      "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en"
     ],
     "marketsEnergy": [
       "https://live.euronext.com/en/financial-news",
-      "https://live.euronext.com/en/financial-news?page=1",
-      "https://live.euronext.com/en/financial-news?page=2",
-      "https://live.euronext.com/en/financial-news?page=3",
-      "https://live.euronext.com/en/financial-news?page=4",
-      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
-      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/"
+      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
+      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
-      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
-      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
-      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=3",
-      "https://live.euronext.com/en/listview/company-press-release/019493"
+      "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
+      "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
     ]
   },
-  "coverageGaps": []
+  "coverageGaps": [
+    "issuerDisclosures"
+  ]
 }

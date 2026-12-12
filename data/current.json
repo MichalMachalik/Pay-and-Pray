@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 09:03 CET",
+  "updatedAtPrague": "12. 12. 2026 10:00 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -74,6 +74,35 @@
       }
     },
     {
+      "eventKey": "nvda-rubin-rental-export-compliance-20261211",
+      "publishedAtUtc": "2026-12-11T20:05:00Z",
+      "publishedAtPrague": "11. 12. 2026, 21:05",
+      "time": "11. 12. 2026, 21:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+      "importanceScore": 84,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+          "en": "Reuters analyzes NVIDIA's plan to offer Vera Rubin systems to overseas cloud providers exclusively through rentals, retaining ownership, checking locations and end users, and requiring export licenses. The shift could bring recurring revenue and ease customers' financing needs, but transfers hardware obsolescence risk to NVIDIA; the financial impact has not been quantified. Relevant to NVDA revenue, CAPEX and cash flow."
+        }
+      }
+    },
+    {
       "eventKey": "us-global-quantum-chip-export-licensing-20261211",
       "publishedAtUtc": "2026-12-11T19:14:00Z",
       "publishedAtPrague": "11. 12. 2026, 20:14",
@@ -126,35 +155,6 @@
         "title": {
           "cs": "USA oznámily šetření dovozu baterií, článků, anod, katod, elektrolytů, úložišť energie a souvisejících komponent podle Section 232. Šetření zahrnuje dodávky pro elektromobily, elektrickou síť a měniče; může vést k vyšším clům, která zatím nebyla stanovena. Relevantní pro náklady Tesly, energetických úložišť datových center a evropské dodavatele baterií.",
           "en": "The US announced a Section 232 investigation into imports of batteries, cells, anodes, cathodes, electrolytes, energy storage systems and related components. The investigation covers supplies for electric vehicles, the power grid and inverters; it could lead to higher tariffs, which have not yet been set. Relevant to costs for Tesla, data-centre energy storage and European battery suppliers."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-rubin-rental-export-compliance-20261211",
-      "publishedAtUtc": "2026-12-11T20:05:00Z",
-      "publishedAtPrague": "11. 12. 2026, 21:05",
-      "time": "11. 12. 2026, 21:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Investing.com – čas publikace",
-          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
-      "importanceScore": 84,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
-          "en": "Reuters analyzes NVIDIA's plan to offer Vera Rubin systems to overseas cloud providers exclusively through rentals, retaining ownership, checking locations and end users, and requiring export licenses. The shift could bring recurring revenue and ease customers' financing needs, but transfers hardware obsolescence risk to NVIDIA; the financial impact has not been quantified. Relevant to NVDA revenue, CAPEX and cash flow."
         }
       }
     },
@@ -288,31 +288,6 @@
         "title": {
           "cs": "USA / fondové toky | Podle dat LSEG Lipper odteklo z amerických akciových fondů v týdnu do 9. 12. čistých 20,92 mld. USD, druhý týden odlivu ze tří. Fondy velkých, středních a malých společností zaznamenaly odliv 13,14 mld., 1,97 mld. a 1,34 mld. USD; technologické sektorové fondy 327 mil. USD. Dluhopisové fondy vykázaly čistý odliv 3,02 mld. USD, zatímco fondy peněžního trhu příliv 8,98 mld. USD. Data dokládají nižší ochotu nést riziko a jsou relevantní pro poptávku po technologických akciích NDX; nejde o měření přímých toků do samotného indexu.",
           "en": "US / fund flows | According to LSEG Lipper data, US equity funds saw net outflows of USD 20.92bn in the week to Dec 9, the second week of outflows in three. Large-, mid- and small-cap funds saw outflows of USD 13.14bn, USD 1.97bn and USD 1.34bn respectively; technology sector funds lost USD 327m. Bond funds recorded net outflows of USD 3.02bn, while money market funds attracted USD 8.98bn. The data indicate reduced risk appetite and are relevant to demand for NDX technology stocks; they do not measure flows directly into the index itself."
-        }
-      }
-    },
-    {
-      "eventKey": "ubs-gwm-fed-two-hikes-20261211",
-      "publishedAtUtc": "2026-12-11T08:25:50Z",
-      "publishedAtPrague": "11. 12. 2026, 09:25",
-      "time": "11. 12. 2026, 09:25",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-2027-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Fed / UBS | UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu a dalších 25 bb v březnu 2027, místo dříve očekávaného jediného březnového zvýšení. Důvodem jsou přetrvávající inflační tlaky. Jde o prognózu UBS, nikoli rozhodnutí Fedu; vyšší diskontní sazby mohou zatížit valuace technologických složek NDX.",
-      "importanceScore": 77,
-      "category": "macroeconomics",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Fed / UBS | UBS Global Wealth Management nově očekává zvýšení sazeb Fedu o 25 bb v lednu a dalších 25 bb v březnu 2027, místo dříve očekávaného jediného březnového zvýšení. Důvodem jsou přetrvávající inflační tlaky. Jde o prognózu UBS, nikoli rozhodnutí Fedu; vyšší diskontní sazby mohou zatížit valuace technologických složek NDX.",
-          "en": "Fed / UBS | UBS Global Wealth Management now expects the Fed to raise rates by 25bp in January and another 25bp in March 2027, instead of its previous forecast of a single March hike. Persistent inflation pressures are the reason. This is a UBS forecast, not a Fed decision; higher discount rates could weigh on valuations of NDX technology constituents."
         }
       }
     },
@@ -2822,7 +2797,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T08:03:54Z",
+  "reportAtUtc": "2026-12-12T09:00:44Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -2843,7 +2818,7 @@
       "asOf": "2026-12-12",
       "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/",
-      "verifiedAtUtc": "2026-12-12T08:03:24Z"
+      "verifiedAtUtc": "2026-12-12T08:59:04Z"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",

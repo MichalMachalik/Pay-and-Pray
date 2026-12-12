@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 10:00 CET",
+      "reportAtUtc": "2026-12-12T09:00:44Z",
+      "summary": "Víkend: cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %), breadth 35,6 %. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. Makro 6/6 beze změny; bez dalších zásadních ověřených novinek pro NDX.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX uzavřel 11. 12. na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %), breadth 35,6 %. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. Makro 6/6 beze změny; bez dalších zásadních ověřených novinek pro NDX.",
+          "en": "Weekend: cash NDX closed December 11 at 26,312.85 points (+1.28%), VXN 31.02 (−9.14%), breadth 35.6%. QQQ forward P/E 18.36; Reuters reports an 80.4% probability of a January Fed rate hike of at least 25 bp. All six macro figures unchanged; no further major verified NDX news."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 09:03 CET",
       "reportAtUtc": "2026-12-12T08:03:54Z",
       "summary": "Víkend: závěr cash NDX 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %) a breadth 35,6 % k 11. 12. ověřeny; makro 6/6 beze změny. QQQ forward P/E 18,36; Reuters uvádí 80,4% pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb. EU: dohodnut nákup zbývajícího 52,5% podílu v Merlin Entertainments společností Kirkbi.",
