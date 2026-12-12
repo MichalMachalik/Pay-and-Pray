@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T04:01:21Z",
+  "checkedAtUtc": "2026-12-12T04:22:40Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -524,6 +524,31 @@
       }
     },
     {
+      "eventKey": "ayvens-capital-reduction-cancellation-20261211",
+      "publishedAtUtc": "2026-12-11T16:45:00Z",
+      "publishedAtPrague": "11. 12. 2026, 17:45",
+      "time": "11. 12. 2026, 17:45",
+      "source": "Ayvens / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420157/0/en/capital-reduction-by-cancellation-of-treasury-shares.html",
+      "sourceLinks": [
+        {
+          "label": "Ayvens / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420157/0/en/capital-reduction-by-cancellation-of-treasury-shares.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Ayvens / Francie | Představenstvo 11. 12. rozhodlo o snížení základního kapitálu: společnost od 31. 7. do 2. 12. odkoupila 31 444 556 vlastních akcií za 310 389 237,82 EUR a k 15. 12. je následně zruší. Po snížení činí kapitál 1 128 626 302,50 EUR, rozdělený na 752 417 535 kmenových akcií s nominální hodnotou 1,50 EUR. Odkupy mohou pokračovat v mezích pověření valné hromady. Relevantní pro kapitálovou strukturu francouzské leasingové skupiny, jejímž většinovým akcionářem je Société Générale.",
+      "importanceScore": 65,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Ayvens / Francie | Představenstvo 11. 12. rozhodlo o snížení základního kapitálu: společnost od 31. 7. do 2. 12. odkoupila 31 444 556 vlastních akcií za 310 389 237,82 EUR a k 15. 12. je následně zruší. Po snížení činí kapitál 1 128 626 302,50 EUR, rozdělený na 752 417 535 kmenových akcií s nominální hodnotou 1,50 EUR. Odkupy mohou pokračovat v mezích pověření valné hromady. Relevantní pro kapitálovou strukturu francouzské leasingové skupiny, jejímž většinovým akcionářem je Société Générale.",
+          "en": "Ayvens / France | On December 11 the board decided to reduce share capital: the company repurchased 31,444,556 of its own shares from July 31 through December 2 for EUR 310,389,237.82 and will subsequently cancel them effective December 15. Following the reduction, share capital amounts to EUR 1,128,626,302.50, divided into 752,417,535 ordinary shares with a nominal value of EUR 1.50 each. Buybacks may continue within the limits of the general meeting authorization. Relevant to the capital structure of the French leasing group, whose majority shareholder is Société Générale."
+        }
+      }
+    },
+    {
       "eventKey": "thyssenkrupp-nucera-tarragona-150mw-20261211",
       "publishedAtUtc": "2026-12-11T14:49:00Z",
       "publishedAtPrague": "11. 12. 2026, 15:49",
@@ -1006,53 +1031,30 @@
           "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
         }
       }
-    },
-    {
-      "eventKey": "kbc-ancora-cera-ceo-20261211",
-      "publishedAtUtc": "2026-12-11T16:40:00Z",
-      "publishedAtPrague": "11. 12. 2026, 17:40",
-      "time": "11. 12. 2026, 17:40",
-      "source": "KBC Ancora",
-      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3420158/0/en/new-managing-director-for-cera-and-kbc-ancora-dirk-vanderschrick-becomes-new-ceo-of-cera-group.html",
-      "sourceLinks": [
-        {
-          "label": "KBC Ancora / GlobeNewswire",
-          "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3420158/0/en/new-managing-director-for-cera-and-kbc-ancora-dirk-vanderschrick-becomes-new-ceo-of-cera-group.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "KBC Ancora a Cera oznámily jmenování Dirka Vanderschricka do vedení skupiny Cera od 1. února 2027. Franky Depickere ukončí své mandáty za Ceru ve skupině KBC na konci dubna 2027.",
-      "importanceScore": 42,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "KBC Ancora a Cera oznámily jmenování Dirka Vanderschricka do vedení skupiny Cera od 1. února 2027. Franky Depickere ukončí své mandáty za Ceru ve skupině KBC na konci dubna 2027.",
-          "en": "KBC Ancora and Cera announced the appointment of Dirk Vanderschrick as managing director and CEO of Cera Group effective February 1, 2027. Franky Depickere will end his mandates for Cera in KBC Group at the end of April 2027."
-        }
-      }
     }
   ],
   "checkStatus": "complete",
-  "contentCommittedAtUtc": "2026-12-12T03:59:26Z",
-  "lastAttemptAtUtc": "2026-12-12T04:01:21Z",
+  "contentCommittedAtUtc": "2026-12-12T04:22:40Z",
+  "lastAttemptAtUtc": "2026-12-12T04:22:40Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
-      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/index.html",
       "https://www.ecb.europa.eu/home/html/index.en.html",
-      "https://www.ecb.europa.eu/press/calendars/statscal/html/index.II.html"
+      "https://www.ecb.europa.eu/press/calendars/statscal/html/index.II.html",
+      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/?flavour=mobile"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
-      "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026",
+      "https://www.insee.fr/fr/statistiques/9189458",
       "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
-      "https://www.insee.fr/fr/statistiques/9161375"
+      "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
     ],
     "policyTrade": [
       "https://commission.europa.eu/news-and-media/news_en",
       "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
-      "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/"
+      "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/",
+      "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+      "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en"
     ],
     "marketsEnergy": [
       "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
@@ -1061,8 +1063,10 @@
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
-      "https://live.euronext.com/en/listview/company-press-releases-by-mkt/405/all",
-      "https://www.globenewswire.com/de/news-release/2026/12/11/3420158/0/en/new-managing-director-for-cera-and-kbc-ancora-dirk-vanderschrick-becomes-new-ceo-of-cera-group.html"
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
+      "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=3",
+      "https://www.globenewswire.com/news-release/2026/12/11/3420157/0/en/capital-reduction-by-cancellation-of-treasury-shares.html"
     ]
   },
   "coverageGaps": []
