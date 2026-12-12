@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 05:59 CET",
+  "updatedAtPrague": "12. 12. 2026 06:58 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -98,6 +98,35 @@
         }
       },
       "euRelevant": true
+    },
+    {
+      "eventKey": "nvda-rubin-rental-export-compliance-20261211",
+      "publishedAtUtc": "2026-12-11T20:05:00Z",
+      "publishedAtPrague": "11. 12. 2026, 21:05",
+      "time": "11. 12. 2026, 21:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+      "importanceScore": 84,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+          "en": "Reuters analyzes NVIDIA's plan to offer Vera Rubin systems to overseas cloud providers exclusively through rentals, retaining ownership, checking locations and end users, and requiring export licenses. The shift could bring recurring revenue and ease customers' financing needs, but transfers hardware obsolescence risk to NVIDIA; the financial impact has not been quantified. Relevant to NVDA revenue, CAPEX and cash flow."
+        }
+      }
     },
     {
       "eventKey": "fed-barkin-goolsbee-inflation-20261211",
@@ -284,6 +313,35 @@
       }
     },
     {
+      "eventKey": "openai-consumer-hardware-reveal-delay-20261212",
+      "publishedAtUtc": "2026-12-12T02:23:00Z",
+      "publishedAtPrague": "12. 12. 2026, 03:23",
+      "time": "12. 12. 2026, 03:23",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
+      "importanceScore": 60,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
+          "en": "According to Fortune, cited by Reuters, OpenAI is delaying the unveiling of its first consumer AI device developed with Jony Ive from 2026 to 2027. This is not a confirmed sales launch date; the reason for the delay was not disclosed and OpenAI did not immediately respond to Reuters. Relevant to the timing of competition in Apple's hardware market and AI monetization."
+        }
+      }
+    },
+    {
       "eventKey": "us-tech-earnings-export-oversight-week-ahead-20261211",
       "publishedAtUtc": "2026-12-11T10:10:23Z",
       "publishedAtPrague": "11. 12. 2026, 11:10",
@@ -385,6 +443,31 @@
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 06:58 CET",
+      "reportAtUtc": "2026-12-12T05:58:31Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. potvrzeny. Reuters: NVIDIA mění zahraniční distribuci Vera Rubin na pronájem; OpenAI podle Fortune odsouvá představení AI zařízení na 2027. Makro 6/6 beze změny; QQQ forward P/E 18,36. Treasury za 11. 12. nezávisle nepotvrzeno.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters NVIDIA",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+        },
+        {
+          "label": "Reuters OpenAI",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. potvrzeny. Reuters: NVIDIA mění zahraniční distribuci Vera Rubin na pronájem; OpenAI podle Fortune odsouvá představení AI zařízení na 2027. Makro 6/6 beze změny; QQQ forward P/E 18,36. Treasury za 11. 12. nezávisle nepotvrzeno.",
+          "en": "Weekend: cash NDX of 26,312.85 points (+1.28%) and VXN of 31.02 (−9.14%) for December 11 confirmed. Reuters: NVIDIA is switching overseas Vera Rubin distribution to rentals; according to Fortune, OpenAI is delaying its AI device unveiling to 2027. All six macro figures unchanged; QQQ forward P/E 18.36. December 11 Treasury yields not independently confirmed."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 05:59 CET",
       "reportAtUtc": "2026-12-12T04:59:23Z",
@@ -3784,7 +3867,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T04:59:23Z",
+  "reportAtUtc": "2026-12-12T05:58:31Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -3805,7 +3888,7 @@
       "asOf": "2026-12-12",
       "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/",
-      "verifiedAtUtc": "2026-12-12T04:58:35Z"
+      "verifiedAtUtc": "2026-12-12T05:57:48Z"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",
