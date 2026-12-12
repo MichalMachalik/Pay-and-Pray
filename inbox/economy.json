@@ -25,7 +25,7 @@
       "valuePercent": 4,
       "effectiveDate": "2026-11-06",
       "source": "ČNB",
-      "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
+      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1793865600000"
     }
   ],
   "gdp": [
@@ -45,7 +45,7 @@
       "valuePercent": 1.5,
       "releaseDate": "2026-12-07",
       "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-07122026-ap"
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap"
     },
     {
       "id": "ČR",
@@ -57,5 +57,5 @@
       "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
     }
   ],
-  "checkedAtUtc": "2026-12-11T23:03:12Z"
+  "checkedAtUtc": "2026-12-12T00:00:27Z"
 }
