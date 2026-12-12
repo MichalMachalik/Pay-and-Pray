@@ -292,31 +292,6 @@
       }
     },
     {
-      "eventKey": "ai-debt-credit-market-crowding-20261211",
-      "publishedAtUtc": "2026-12-11T06:11:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:11",
-      "time": "11. 12. 2026, 07:11",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-      "importanceScore": 85,
-      "category": "markets",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
-        }
-      }
-    },
-    {
       "eventKey": "ubs-gwm-fed-two-hikes-20261211",
       "publishedAtUtc": "2026-12-11T08:25:50Z",
       "publishedAtPrague": "11. 12. 2026, 09:25",
