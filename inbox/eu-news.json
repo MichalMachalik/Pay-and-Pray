@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T05:58:31Z",
+  "checkedAtUtc": "2026-12-12T06:24:31Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -138,32 +138,6 @@
           "en": "PUMA / Germany | PUMA expects FY2026 EBIT below its previous loss guidance of EUR 80–130m because of an expected impairment of roughly EUR 30m in receivables from its US and Canadian licensing partner, which cannot meet payment obligations. Reuters identifies the partner as United Legwear; group royalty and commission income was EUR 92.4m in 2025, and the partner accounts for a significant share. An impact is also expected in 2027 but cannot yet be quantified. Relevant to profitability and restructuring risk at a European consumer company."
         }
       }
-    },
-    {
-      "eventKey": "ai-debt-credit-market-crowding-20261211",
-      "publishedAtUtc": "2026-12-11T06:11:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:11",
-      "time": "11. 12. 2026, 07:11",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-      "importanceScore": 85,
-      "category": "markets",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI / úvěrové trhy | Deutsche Bank odhaduje emise dluhopisů velkých technologických firem na přibližně 320 mld. USD v roce 2026 a obdobný objem v roce 2027. Podle ICE BofA vzrostla riziková přirážka amerických high-yield dluhopisů za tři měsíce o 117 bb na 377 bb koncem listopadu. ECB upozorňuje na možné vytěsňování ostatních dlužníků emisemi AI dluhu. Jde o odhad a historická pozorování, nikoli novou kotaci; relevantní pro náklady financování a valuace technologických složek NDX.",
-          "en": "AI / credit markets | Deutsche Bank estimates bond issuance by large technology companies at approximately USD 320bn in 2026 and a similar amount in 2027. According to ICE BofA, US high-yield bond spreads widened by 117bp over three months to 377bp in late November. The ECB warns that AI debt issuance may crowd out other borrowers. These are estimates and historical observations, not a new quote; relevant to financing costs and valuations of NDX technology constituents."
-        }
-      },
-      "euRelevant": true
     },
     {
       "eventKey": "france-budget-2027-tax-article493-20261211",
@@ -395,35 +369,6 @@
       }
     },
     {
-      "eventKey": "eu-ets-review-ministers-20261211",
-      "publishedAtUtc": "2026-12-11T06:05:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:05",
-      "time": "11. 12. 2026, 07:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/"
-        },
-        {
-          "label": "Rada EU – výsledek jednání",
-          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
-      "importanceScore": 78,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
-          "en": "EU / emissions allowances | Environment ministers met on December 11 to discuss the ETS revision intended to align the market with the target of reducing net emissions by 90% by 2040 versus 1990. According to the subsequent official Council outcome, they failed to reach agreement in the early hours of December 12; talks will continue. Uncertainty over allowance costs persists for energy-intensive industry, with no quantified financial impact."
-        }
-      }
-    },
-    {
       "eventKey": "eu-tobacco-excise-reform-20261211",
       "publishedAtUtc": "2026-12-11T10:25:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:25",
@@ -495,6 +440,35 @@
         "title": {
           "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
           "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
+        }
+      }
+    },
+    {
+      "eventKey": "mbda-production-growth-20261211",
+      "publishedAtUtc": "2026-12-11T12:12:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:12",
+      "time": "11. 12. 2026, 13:12",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
+      "importanceScore": 69,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
+          "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
         }
       }
     },
@@ -766,31 +740,6 @@
       }
     },
     {
-      "eventKey": "umg-temasek-strait-music-20261211",
-      "publishedAtUtc": "2026-12-11T06:14:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:14",
-      "time": "11. 12. 2026, 07:14",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/temasek-universal-music-group-launch-800-million-venture-invest-chinese-music-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "UMG / Nizozemsko | Universal Music Group a singapurský Temasek plánují společný podnik Strait Music s počátečním kapitálovým závazkem 800 mil. USD na akvizice a rozvoj hudebních katalogů z oblasti Velké Číny a čínské diaspory. UMG bude katalogy spravovat a distribuovat a její vydavatelská divize bude spravovat autorská práva. Vznik podniku podléhá regulatorním souhlasům; relevantní pro kapitálové investice evropské mediální skupiny.",
-          "en": "UMG / Netherlands | Universal Music Group and Singapore's Temasek plan a joint venture, Strait Music, with an initial equity commitment of USD 800m to acquire and develop music catalogues from Greater China and the Chinese diaspora. UMG will manage and distribute the catalogues and its publishing division will administer publishing rights. Formation is subject to regulatory approvals; relevant to the European media group's capital investment."
-        }
-      }
-    },
-    {
       "eventKey": "agrana-q3-fy202627-preliminary-ebit-20261211",
       "publishedAtUtc": "2026-12-11T11:27:00Z",
       "publishedAtPrague": "11. 12. 2026, 12:27",
@@ -1042,18 +991,18 @@
     }
   ],
   "checkStatus": "complete",
-  "contentCommittedAtUtc": "2026-12-12T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-12T05:58:31Z",
+  "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
+  "lastAttemptAtUtc": "2026-12-12T06:24:31Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.cnb.cz/en/monetary-policy/instruments/index.html",
-      "https://www.reuters.com/legal/litigation/ecb-considers-cryptographic-agility-protect-digital-euro-2026-12-11/"
+      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
+      "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap",
       "https://www.insee.fr/fr/statistiques/9189458",
       "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
       "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
@@ -1063,7 +1012,8 @@
       "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/",
       "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
       "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
-      "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en"
+      "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
+      "https://oceans-and-fisheries.ec.europa.eu/news/commission-approves-changes-and-eur29-million-increase-french-state-aid-scheme-fishing-companies-2026-12-11_en"
     ],
     "marketsEnergy": [
       "https://live.euronext.com/en/financial-news",
@@ -1079,7 +1029,8 @@
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=3",
-      "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html"
+      "https://live.euronext.com/en/listview/company-press-release/FR0012432516?page=0",
+      "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
     ]
   },
   "coverageGaps": []
