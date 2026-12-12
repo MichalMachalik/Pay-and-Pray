@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T04:01:02.853955Z",
+  "generatedAtUtc": "2026-12-12T04:02:07.142938Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -52,12 +52,10 @@
       "details": []
     },
     "eu-news": {
-      "status": "partial",
-      "lastSuccessAtUtc": "2026-12-11T21:27:49Z",
-      "details": [
-        "EU inbox: partial check cannot advance complete-check timestamp"
-      ],
-      "lastAttemptAtUtc": "2026-12-12T03:19:42Z"
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-12T04:01:21Z",
+      "details": [],
+      "lastAttemptAtUtc": "2026-12-12T04:01:21Z"
     },
     "economy": {
       "status": "ok",
