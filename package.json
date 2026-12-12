@@ -11,7 +11,7 @@
     "check:types": "tsc -p tsconfig.json && node scripts/check-generated.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.52.0",
+    "@playwright/test": "1.65.2",
     "eslint": "9.28.0",
     "typescript": "5.8.3"
   }
