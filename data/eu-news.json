@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T05:19:18Z",
+  "checkedAtUtc": "2026-12-12T05:58:31Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -115,31 +115,6 @@
       }
     },
     {
-      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
-      "publishedAtUtc": "2026-12-11T15:56:00Z",
-      "publishedAtPrague": "11. 12. 2026, 16:56",
-      "time": "11. 12. 2026, 16:56",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-      "importanceScore": 76,
-      "category": "macro",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
-          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
-        }
-      }
-    },
-    {
       "eventKey": "france-budget-2027-tax-article493-20261211",
       "publishedAtUtc": "2026-12-11T15:41:00Z",
       "publishedAtPrague": "11. 12. 2026, 16:41",
@@ -190,6 +165,31 @@
       }
     },
     {
+      "eventKey": "germany-care-fuel-price-cap-reform-20261211",
+      "publishedAtUtc": "2026-12-11T15:56:00Z",
+      "publishedAtPrague": "11. 12. 2026, 16:56",
+      "time": "11. 12. 2026, 16:56",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/germanys-lower-house-passes-care-reform-fuel-price-cap-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+      "importanceScore": 76,
+      "category": "macro",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / fiskální a energetická politika | Spolkový sněm schválil reformu pojištění dlouhodobé péče, dočasný strop cen pohonných hmot a změny příspěvku na bydlení. Bez reformy vláda očekávala schodek pojištění péče 7,6–8 mld. EUR v roce 2027 a přibližně 15 mld. EUR v roce 2028; cílem je udržet obecnou sazbu pojistného na 3,6 % zdanitelného příjmu. Plán kombinuje úspory s vyššími odvody, mimo jiné pro bezdětné osoby a zvýšením příjmového stropu pro odvody. Cenový strop pohonných hmot má platit od začátku roku 2027 čtyři měsíce s možností tříměsíčního prodlužování do konce roku; plánované zvýšení příspěvku na bydlení v roce 2027 bylo pozastaveno. Relevantní pro německé veřejné finance, spotřebitelské ceny a energetický sektor.",
+          "en": "Germany / fiscal and energy policy | The Bundestag approved long-term care insurance reform, a temporary fuel price cap and changes to housing benefits. Without reform the government projected care insurance deficits of EUR 7.6–8bn in 2027 and around EUR 15bn in 2028; the aim is to keep the general contribution rate at 3.6% of taxable income. The plan combines spending cuts with higher contributions, including for childless people and through a higher contribution income ceiling. The fuel price cap is due to apply from the start of 2027 for four months, with possible three-month extensions through year-end; the planned 2027 housing benefit increase was suspended. Relevant to German public finances, consumer prices and the energy sector."
+        }
+      }
+    },
+    {
       "eventKey": "unicredit-commerzbank-voting-rights-20261208",
       "publishedAtUtc": "2026-12-11T09:10:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:10",
@@ -211,6 +211,31 @@
         "title": {
           "cs": "UniCredit / Commerzbank | Podle regulatorního oznámení z 11. 12. zvýšila UniCredit k 8. 12. přímý podíl na hlasovacích právech Commerzbank z 46,29 % na 46,69 % (504 678 255 hlasovacích práv). Dalších 3,36 % připadá na total return swapy; součet přímých hlasovacích práv a finančních nástrojů vzrostl z 49,65 % na 50,05 %. Nejde o potvrzení většiny přímo držených hlasovacích práv ani dokončené převzetí; relevantní pro konsolidaci evropského bankovního sektoru.",
           "en": "UniCredit / Commerzbank | According to the regulatory disclosure of Dec 11, UniCredit increased its direct share of Commerzbank voting rights from 46.29% to 46.69% (504,678,255 voting rights) as of Dec 8. A further 3.36% is attributable to total return swaps; the combined direct voting rights and financial instruments increased from 49.65% to 50.05%. This does not confirm a majority of directly held voting rights or a completed takeover; relevant to European banking-sector consolidation."
+        }
+      }
+    },
+    {
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -240,31 +265,6 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
-        }
-      }
-    },
-    {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -395,31 +395,6 @@
       }
     },
     {
-      "eventKey": "eu-tobacco-excise-reform-20261211",
-      "publishedAtUtc": "2026-12-11T10:25:00Z",
-      "publishedAtPrague": "11. 12. 2026, 11:25",
-      "time": "11. 12. 2026, 11:25",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "regulation",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
-        }
-      ],
-      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-      "translations": {
-        "title": {
-          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
-          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
-        }
-      }
-    },
-    {
       "eventKey": "eu-omnibus-iv-final-adoption-20261211",
       "publishedAtUtc": "2026-12-11T08:41:00Z",
       "publishedAtPrague": "11. 12. 2026, 09:41",
@@ -466,6 +441,60 @@
         "title": {
           "cs": "Francie / inflace | Podle údajů INSEE citovaných Reuters zpomalila harmonizovaná inflace v listopadu na +3,1 % y/y z říjnových +3,7 % y/y. Konečný údaj je o 0,1 procentního bodu nižší než předběžný odhad. Relevantní pro inflační výhled eurozóny a očekávání sazeb ECB.",
           "en": "France / inflation | According to INSEE data cited by Reuters, harmonised inflation slowed to +3.1% y/y in November from +3.7% y/y in October. The final figure is 0.1 percentage point below the preliminary estimate. Relevant to the euro area inflation outlook and ECB rate expectations."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-tobacco-excise-reform-20261211",
+      "publishedAtUtc": "2026-12-11T10:25:00Z",
+      "publishedAtPrague": "11. 12. 2026, 11:25",
+      "time": "11. 12. 2026, 11:25",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "regulation",
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/"
+        }
+      ],
+      "title": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+      "translations": {
+        "title": {
+          "cs": "EU / spotřební daně | Rada EU se dohodla na reformě zdanění tabáku a nikotinových výrobků. Referenční unijní sazba pro cigarety má postupně vzrůst z nynějšího minima 90 EUR na 200 EUR za 1 000 kusů od roku 2032; nové referenční sazby zahrnou náplně e-cigaret (0,36 EUR/ml), zahřívaný tabák (55 % maloobchodní ceny, 240 EUR/kg nebo 80 EUR za 1 000 kusů) a další nikotinové výrobky. U nikotinových sáčků si státy mohou zvolit sazbu. Formální přijetí následuje po konzultaci s Evropským parlamentem; transpozice do konce roku 2027 a postupný náběh v letech 2028–2032. Relevantní pro spotřebitelské ceny, daňové příjmy a marže výrobců v EU.",
+          "en": "EU / excise duties | The EU Council agreed to reform the taxation of tobacco and nicotine products. The EU reference rate for cigarettes is to gradually increase from the current minimum of EUR 90 to EUR 200 per 1,000 cigarettes from 2032; new reference rates will cover e-cigarette liquids (EUR 0.36/ml), heated tobacco (55% of retail price, EUR 240/kg or EUR 80 per 1,000 items) and other nicotine products. Member states may choose the rate for nicotine pouches. Formal adoption follows consultation with the European Parliament; transposition by the end of 2027 and phased implementation in 2028–2032. Relevant to consumer prices, tax revenues and manufacturers' margins in the EU."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-ets-review-ministers-20261211",
+      "publishedAtUtc": "2026-12-11T06:05:00Z",
+      "publishedAtPrague": "11. 12. 2026, 07:05",
+      "time": "11. 12. 2026, 07:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/"
+        },
+        {
+          "label": "Rada EU – výsledek jednání",
+          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
+      "importanceScore": 78,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
+          "en": "EU / emissions allowances | Environment ministers met on December 11 to discuss the ETS revision intended to align the market with the target of reducing net emissions by 90% by 2040 versus 1990. According to the subsequent official Council outcome, they failed to reach agreement in the early hours of December 12; talks will continue. Uncertainty over allowance costs persists for energy-intensive industry, with no quantified financial impact."
         }
       }
     },
@@ -549,60 +578,6 @@
       }
     },
     {
-      "eventKey": "eu-ets-review-ministers-20261211",
-      "publishedAtUtc": "2026-12-11T06:05:00Z",
-      "publishedAtPrague": "11. 12. 2026, 07:05",
-      "time": "11. 12. 2026, 07:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/cop/eu-ministers-meet-negotiate-carbon-market-review-2026-12-11/"
-        },
-        {
-          "label": "Rada EU – výsledek jednání",
-          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
-      "importanceScore": 78,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
-          "en": "EU / emissions allowances | Environment ministers met on December 11 to discuss the ETS revision intended to align the market with the target of reducing net emissions by 90% by 2040 versus 1990. According to the subsequent official Council outcome, they failed to reach agreement in the early hours of December 12; talks will continue. Uncertainty over allowance costs persists for energy-intensive industry, with no quantified financial impact."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-critical-medicines-act-adopted-20261211",
-      "publishedAtUtc": "2026-12-11T09:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:00",
-      "time": "11. 12. 2026, 10:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-      "importanceScore": 72,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
-        }
-      }
-    },
-    {
       "eventKey": "ryanair-payment-provider-data-breach-20261211",
       "publishedAtUtc": "2026-12-11T18:22:00Z",
       "publishedAtPrague": "11. 12. 2026, 19:22",
@@ -628,6 +603,31 @@
         "title": {
           "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
           "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-critical-medicines-act-adopted-20261211",
+      "publishedAtUtc": "2026-12-11T09:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:00",
+      "time": "11. 12. 2026, 10:00",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+      "importanceScore": 72,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
         }
       }
     },
@@ -716,31 +716,6 @@
       }
     },
     {
-      "eventKey": "aareal-bank-second-srt-20261211",
-      "publishedAtUtc": "2026-12-11T09:44:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:44",
-      "time": "11. 12. 2026, 10:44",
-      "source": "Aareal Bank / EQS News",
-      "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en",
-      "sourceLinks": [
-        {
-          "label": "Aareal Bank / EQS News",
-          "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
-          "en": "Aareal Bank / Germany | The bank announced its second significant credit risk transfer (SRT) transaction, referencing EUR 2.5 billion of performing European commercial real estate loans in six currencies. The loans remain on its balance sheet, while investors assume part of the risk via guarantees and a credit-linked note. Closing is expected by year-end; relevant to European banks' capital capacity and real estate financing. EQS distribution is dated December 11, while the text's dateline says December 12."
-        }
-      }
-    },
-    {
       "eventKey": "pne-germany-eeg-grid-package-20261211",
       "publishedAtUtc": "2026-12-11T09:07:00Z",
       "publishedAtPrague": "11. 12. 2026, 10:07",
@@ -766,27 +741,27 @@
       }
     },
     {
-      "eventKey": "patrimoine-commerce-new-buyback-20261211",
-      "publishedAtUtc": "2026-12-11T18:15:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:15",
-      "time": "11. 12. 2026, 19:15",
-      "source": "Patrimoine & Commerce / EQS",
-      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
+      "eventKey": "aareal-bank-second-srt-20261211",
+      "publishedAtUtc": "2026-12-11T09:44:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:44",
+      "time": "11. 12. 2026, 10:44",
+      "source": "Aareal Bank / EQS News",
+      "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en",
       "sourceLinks": [
         {
-          "label": "Patrimoine & Commerce / EQS",
-          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
+          "label": "Aareal Bank / EQS News",
+          "url": "https://www.eqs-news.com/news/corporate/aareal-bank-executes-second-srt-transaction/83b20c85-02d6-4bf6-8312-7577905aef1a_en"
         }
       ],
       "publicationTimeVerified": true,
-      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-      "importanceScore": 52,
+      "title": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
+      "importanceScore": 65,
       "category": "corporate",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
+          "cs": "Aareal Bank / Německo | Banka oznámila druhou transakci významného přenosu úvěrového rizika (SRT) s referenčním portfoliem řádně splácených evropských komerčních realitních úvěrů v objemu 2,5 mld. EUR v šesti měnách. Úvěry zůstávají v bilanci, investoři přebírají část rizika prostřednictvím záruk a úvěrově vázaného dluhopisu. Uzavření transakce se očekává do konce roku; relevantní pro kapitálovou kapacitu evropských bank a realitní financování. Čas distribuce EQS je 11. 12., datace v textu uvádí 12. 12.",
+          "en": "Aareal Bank / Germany | The bank announced its second significant credit risk transfer (SRT) transaction, referencing EUR 2.5 billion of performing European commercial real estate loans in six currencies. The loans remain on its balance sheet, while investors assume part of the risk via guarantees and a credit-linked note. Closing is expected by year-end; relevant to European banks' capital capacity and real estate financing. EQS distribution is dated December 11, while the text's dateline says December 12."
         }
       }
     },
@@ -837,6 +812,31 @@
         "title": {
           "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
           "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
+        }
+      }
+    },
+    {
+      "eventKey": "patrimoine-commerce-new-buyback-20261211",
+      "publishedAtUtc": "2026-12-11T18:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:15",
+      "time": "11. 12. 2026, 19:15",
+      "source": "Patrimoine & Commerce / EQS",
+      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
+      "sourceLinks": [
+        {
+          "label": "Patrimoine & Commerce / EQS",
+          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+      "importanceScore": 52,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
         }
       }
     },
@@ -966,31 +966,6 @@
       }
     },
     {
-      "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
-      "publishedAtUtc": "2026-12-11T14:30:00Z",
-      "publishedAtPrague": "11. 12. 2026, 15:30",
-      "time": "11. 12. 2026, 15:30",
-      "source": "AS LHV Group / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
-      "sourceLinks": [
-        {
-          "label": "AS LHV Group / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
-      "importanceScore": 48,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
-          "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
-        }
-      }
-    },
-    {
       "eventKey": "fortec-ebit-guidance-cut-settlement-20261211",
       "publishedAtUtc": "2026-12-11T10:35:00Z",
       "publishedAtPrague": "11. 12. 2026, 11:35",
@@ -1039,17 +1014,43 @@
           "en": "Ericsson / Sweden | Ericsson reports commercial deployment of AI radio-network features at more than 60,000 customer sites in North America, Asia, Europe and the Middle East. According to the company, the software uses existing infrastructure and improves download speeds, spectrum efficiency and automation with almost no additional energy consumption. These are company-reported figures without a disclosed financial impact; relevant to the competitiveness of the European telecommunications equipment supplier."
         }
       }
+    },
+    {
+      "eventKey": "lhv-group-share-buyback-dec4-10-20261211",
+      "publishedAtUtc": "2026-12-11T14:30:00Z",
+      "publishedAtPrague": "11. 12. 2026, 15:30",
+      "time": "11. 12. 2026, 15:30",
+      "source": "AS LHV Group / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+      "sourceLinks": [
+        {
+          "label": "AS LHV Group / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
+      "importanceScore": 48,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "LHV Group / Estonsko | Podle oznámení z 11. 12. skupina v období 4.–10. 12. odkoupila na Nasdaq Tallinn celkem 37 635 vlastních akcií ve čtyřech obchodních dnech za denní vážené průměrné ceny 3,11–3,145 EUR. Odkup probíhá podle usnesení valné hromady z 26. 3. 2025 a podmínek dozorčí rady; oznámení neuvádí následné zrušení akcií. Relevantní pro kapitálovou politiku estonské finanční skupiny.",
+          "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
+        }
+      }
     }
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-12T05:19:18Z",
+  "lastAttemptAtUtc": "2026-12-12T05:58:31Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
-      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
+      "https://www.cnb.cz/en/monetary-policy/instruments/index.html",
+      "https://www.reuters.com/legal/litigation/ecb-considers-cryptographic-agility-protect-digital-euro-2026-12-11/"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
@@ -1068,15 +1069,17 @@
       "https://live.euronext.com/en/financial-news",
       "https://live.euronext.com/en/financial-news?page=1",
       "https://live.euronext.com/en/financial-news?page=2",
-      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      "https://live.euronext.com/en/financial-news?page=3",
+      "https://live.euronext.com/en/financial-news?page=4",
+      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=3",
-      "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html",
-      "https://www.reuters.com/legal/transactional/novo-nordisk-foundation-appoints-new-board-chair-2026-12-11/"
+      "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html"
     ]
   },
   "coverageGaps": []

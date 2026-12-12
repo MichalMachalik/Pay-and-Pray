@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 05:59 CET",
+  "updatedAtPrague": "12. 12. 2026 06:58 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -70,6 +70,35 @@
         "title": {
           "cs": "Newyorský Fed obnoví nákupy krátkodobých státních poukázek za přibližně 10 mld. USD od 14. 12. do 14. 1. a uskuteční reinvestice za 12,4 mld. USD. Cílem je dostatek bankovních rezerv a stabilita krátkodobých sazeb, nikoli změna měnové politiky; relevantní pro likviditu a ocenění NDX.",
           "en": "The New York Fed will resume purchases of short-term Treasury bills of approximately USD 10 billion from December 14 through January 14 and make USD 12.4 billion in reinvestment purchases. The aim is sufficient bank reserves and stable short-term rates, not a change in monetary policy; relevant to NDX liquidity and valuations."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-rubin-rental-export-compliance-20261211",
+      "publishedAtUtc": "2026-12-11T20:05:00Z",
+      "publishedAtPrague": "11. 12. 2026, 21:05",
+      "time": "11. 12. 2026, 21:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+      "importanceScore": 84,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Reuters analyzuje plán NVIDIA nabízet zahraničním cloudovým poskytovatelům systémy Vera Rubin pouze formou pronájmu se zachováním vlastnictví NVIDIA, kontrolou umístění a koncových uživatelů a požadovanými exportními licencemi. Přechod může přinést opakované výnosy a ulehčit financování zákazníků, ale přesouvá riziko zastarávání hardwaru na NVIDIA; finanční dopad nebyl vyčíslen. Relevantní pro výnosy, CAPEX a cash flow NVDA.",
+          "en": "Reuters analyzes NVIDIA's plan to offer Vera Rubin systems to overseas cloud providers exclusively through rentals, retaining ownership, checking locations and end users, and requiring export licenses. The shift could bring recurring revenue and ease customers' financing needs, but transfers hardware obsolescence risk to NVIDIA; the financial impact has not been quantified. Relevant to NVDA revenue, CAPEX and cash flow."
         }
       }
     },
@@ -205,6 +234,35 @@
         "title": {
           "cs": "AI / konkurence | OpenAI podle Reuters uvedla nový model GPT-6.3 Astra s možností dlouhotrvající práce na úloze a přímým zpracováním zvuku a videa. API ceny zůstávají 8 USD za milion vstupních a 40 USD za milion výstupních tokenů; limity Plus, Pro a Business se podle zprávy ztrojnásobují. Relevantní pro konkurenční tlak a poptávku po výpočetní infrastruktuře firem NDX; konkrétní finanční dopad není znám.",
           "en": "AI / competition | Reuters reports that OpenAI launched GPT-6.3 Astra, with long-running task capabilities and direct audio and video processing. API prices remain USD 8 per million input tokens and USD 40 per million output tokens; reported Plus, Pro and Business usage limits triple. Relevant to competitive pressure and demand for NDX companies' compute infrastructure; the specific financial impact is unknown."
+        }
+      }
+    },
+    {
+      "eventKey": "openai-consumer-hardware-reveal-delay-20261212",
+      "publishedAtUtc": "2026-12-12T02:23:00Z",
+      "publishedAtPrague": "12. 12. 2026, 03:23",
+      "time": "12. 12. 2026, 03:23",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+        },
+        {
+          "label": "Reuters / Investing.com – čas publikace",
+          "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
+      "importanceScore": 60,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Podle Fortune, kterou cituje Reuters, OpenAI odkládá představení svého prvního spotřebitelského AI zařízení vyvíjeného s Jonym Ivem z roku 2026 na 2027. Nejde o potvrzený termín zahájení prodeje; důvod odkladu nebyl zveřejněn a OpenAI Reuters bezprostředně neodpověděla. Relevantní pro načasování konkurence v hardwaru Apple a monetizaci AI.",
+          "en": "According to Fortune, cited by Reuters, OpenAI is delaying the unveiling of its first consumer AI device developed with Jony Ive from 2026 to 2027. This is not a confirmed sales launch date; the reason for the delay was not disclosed and OpenAI did not immediately respond to Reuters. Relevant to the timing of competition in Apple's hardware market and AI monetization."
         }
       }
     },
@@ -2814,7 +2872,7 @@
       "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T04:59:23Z",
+  "reportAtUtc": "2026-12-12T05:58:31Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
@@ -2835,7 +2893,7 @@
       "asOf": "2026-12-12",
       "value": 18.36,
       "source": "https://stockanalysis.com/etf/qqq/",
-      "verifiedAtUtc": "2026-12-12T04:58:35Z"
+      "verifiedAtUtc": "2026-12-12T05:57:48Z"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",

@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 06:58 CET",
+      "reportAtUtc": "2026-12-12T05:58:31Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. potvrzeny. Reuters: NVIDIA mění zahraniční distribuci Vera Rubin na pronájem; OpenAI podle Fortune odsouvá představení AI zařízení na 2027. Makro 6/6 beze změny; QQQ forward P/E 18,36. Treasury za 11. 12. nezávisle nepotvrzeno.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters NVIDIA",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+        },
+        {
+          "label": "Reuters OpenAI",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %) a VXN 31,02 (−9,14 %) k 11. 12. potvrzeny. Reuters: NVIDIA mění zahraniční distribuci Vera Rubin na pronájem; OpenAI podle Fortune odsouvá představení AI zařízení na 2027. Makro 6/6 beze změny; QQQ forward P/E 18,36. Treasury za 11. 12. nezávisle nepotvrzeno.",
+          "en": "Weekend: cash NDX of 26,312.85 points (+1.28%) and VXN of 31.02 (−9.14%) for December 11 confirmed. Reuters: NVIDIA is switching overseas Vera Rubin distribution to rentals; according to Fortune, OpenAI is delaying its AI device unveiling to 2027. All six macro figures unchanged; QQQ forward P/E 18.36. December 11 Treasury yields not independently confirmed."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 05:59 CET",
       "reportAtUtc": "2026-12-12T04:59:23Z",
       "summary": "Víkend: cash NDX 26 312,85 (+1,28 %) a VXN 31,02 (−9,14 %) za 11. 12. znovu potvrzeny. Bez další zásadní ověřené novinky pro NDX; QQQ forward P/E 18,36, oficiální makro 6/6 beze změny.",
