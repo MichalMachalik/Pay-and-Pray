@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T11:02:01Z",
+  "checkedAtUtc": "2026-12-12T12:01:17Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -190,6 +190,31 @@
       }
     },
     {
+      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
+      "publishedAtUtc": "2026-12-11T13:39:32Z",
+      "publishedAtPrague": "11. 12. 2026, 14:39",
+      "time": "11. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+      "importanceScore": 76,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
+          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
+        }
+      }
+    },
+    {
       "eventKey": "eu-edp-bulgaria-hungary-20261211",
       "publishedAtUtc": "2026-12-11T12:23:00Z",
       "publishedAtPrague": "11. 12. 2026, 13:23",
@@ -215,31 +240,6 @@
         "title": {
           "cs": "EU / fiskální politika | Rada EU rozhodla, že Bulharsko a Maďarsko nepřijaly účinná opatření k nápravě nadměrných deficitů. Podle Reuters může Bulharsku hrozit první pokuta za porušení fiskálních pravidel EU až 0,02 % HDP předchozího roku (asi 23 mil. EUR), obnovitelná po šesti měsících; pokuta zatím nebyla uložena. Listopadová prognóza Komise pro Bulharsko očekává deficity 5,0 % HDP v roce 2026, 4,0 % v roce 2027 a 4,8 % v roce 2028. Komise může navrhnout nové trajektorie fiskální nápravy a případné sankce. Relevantní pro fiskální disciplínu a státní dluhopisy EU.",
           "en": "EU / fiscal policy | The Council of the EU decided that Bulgaria and Hungary had not taken effective action to correct excessive deficits. According to Reuters, Bulgaria could face the first fine for breaching EU fiscal rules, of up to 0.02% of the previous year's GDP (around EUR 23 million), renewable every six months; no fine has yet been imposed. The Commission's November forecast for Bulgaria projects deficits of 5.0% of GDP in 2026, 4.0% in 2027 and 4.8% in 2028. The Commission may propose revised fiscal adjustment paths and possible sanctions. Relevant to EU fiscal discipline and sovereign bonds."
-        }
-      }
-    },
-    {
-      "eventKey": "volvo-cars-staff-meeting-shares-record-low-20261211",
-      "publishedAtUtc": "2026-12-11T13:39:32Z",
-      "publishedAtPrague": "11. 12. 2026, 14:39",
-      "time": "11. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-      "importanceScore": 76,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Volvo Cars / Švédsko | Podle Göteborgs-Posten, citovaného Reuters, automobilka svolala zaměstnance na pondělní jednání kvůli údajně kritické situaci; mluvčí potvrdil jednání, další podrobnosti nesdělil. Akcie klesly až o 14 % na rekordní minimum a ve 14:29 CET ztrácely 9,5 %. Firma čelí kolísavé poptávce po elektromobilech, clům a obtížnému čínskému trhu; v říjnu vykázala vyšší než očekávanou provozní ztrátu za Q3 a oznámila dalších 2 500 rušených pracovních míst, převážně ve Švédsku. Relevantní pro evropské automobilky; obsah pondělního jednání není potvrzen.",
-          "en": "Volvo Cars / Sweden | According to Göteborgs-Posten, cited by Reuters, the automaker called employees to a Monday meeting over an reportedly critical situation; a spokesperson confirmed the meeting but gave no further details. Shares fell as much as 14% to a record low and were down 9.5% at 14:29 CET. The company faces uneven EV demand, tariffs and difficult Chinese market conditions; in October it reported a larger-than-expected Q3 operating loss and announced another 2,500 job cuts, mainly in Sweden. Relevant to European automakers; the content of Monday's meeting is unconfirmed."
         }
       }
     },
@@ -294,60 +294,6 @@
       }
     },
     {
-      "eventKey": "fresenius-medical-care-short-seller-response-20261211",
-      "publishedAtUtc": "2026-12-11T17:28:00Z",
-      "publishedAtPrague": "11. 12. 2026, 18:28",
-      "time": "11. 12. 2026, 18:28",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
-      "importanceScore": 62,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
-          "en": "Germany / Fresenius Medical Care | The dialysis products manufacturer and dialysis provider rejected allegations in the Dec 9 report by short seller Viceroy Research as misrepresenting its business. The company said the author had not contacted it before publication. This is a dispute over the reliability of information and valuation of a publicly traded German healthcare company, not a confirmed accounting violation."
-        }
-      }
-    },
-    {
-      "eventKey": "mbda-production-growth-20261211",
-      "publishedAtUtc": "2026-12-11T12:12:00Z",
-      "publishedAtPrague": "11. 12. 2026, 13:12",
-      "time": "11. 12. 2026, 13:12",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
-      "importanceScore": 69,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
-          "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
-        }
-      }
-    },
-    {
       "eventKey": "deutsche-telekom-buyback-dec7-11-20261211",
       "publishedAtUtc": "2026-12-11T18:43:00Z",
       "publishedAtPrague": "11. 12. 2026, 19:43",
@@ -369,6 +315,31 @@
         "title": {
           "cs": "Deutsche Telekom / Německo | Společnost od 7. do 11. 12. odkoupila na Xetře 3 306 359 vlastních akcií za celkem 89 675 336 EUR bez vedlejších nákladů (součet pěti zveřejněných denních částek). Od zahájení programu 10. 8. 2026 bylo odkoupeno 66 826 625 akcií. Oznámení neuvádí jejich následné zrušení. Relevantní pro kapitálovou politiku významné evropské telekomunikační společnosti.",
           "en": "Deutsche Telekom / Germany | Between December 7 and 11, the company repurchased 3,306,359 of its own shares on Xetra for a total of EUR 89,675,336 excluding ancillary costs (the sum of five disclosed daily amounts). Since the programme began on August 10, 2026, 66,826,625 shares have been repurchased. The announcement does not state that the shares will subsequently be cancelled. Relevant to the capital allocation policy of a major European telecommunications company."
+        }
+      }
+    },
+    {
+      "eventKey": "fresenius-medical-care-short-seller-response-20261211",
+      "publishedAtUtc": "2026-12-11T17:28:00Z",
+      "publishedAtPrague": "11. 12. 2026, 18:28",
+      "time": "11. 12. 2026, 18:28",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fresenius-medical-care-rejects-short-seller-allegations-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
+      "importanceScore": 62,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Německo / Fresenius Medical Care | Výrobce dialyzačních produktů a poskytovatel dialýzy odmítl tvrzení ze zprávy short sellera Viceroy Research z 9. 12. jako zkreslující jeho podnikání. Společnost uvedla, že autor ji před zveřejněním nekontaktoval. Jde o spor o důvěryhodnost informací a ocenění německého veřejně obchodovaného zdravotnického podniku, nikoli o potvrzené účetní pochybení.",
+          "en": "Germany / Fresenius Medical Care | The dialysis products manufacturer and dialysis provider rejected allegations in the Dec 9 report by short seller Viceroy Research as misrepresenting its business. The company said the author had not contacted it before publication. This is a dispute over the reliability of information and valuation of a publicly traded German healthcare company, not a confirmed accounting violation."
         }
       }
     },
@@ -398,6 +369,35 @@
         "title": {
           "cs": "thyssenkrupp nucera / Repsol | Po konečném investičním rozhodnutí Repsolu a Enagás Renovable získala thyssenkrupp nucera zakázku na projektování, nákup, výrobu a dodávku elektrolyzérů o výkonu 150 MW pro španělský komplex Tarragona. Zaúčtování objednávky očekává v prvním pololetí FY 2026/27. Projekt má ročně produkovat přes 22 000 tun obnovitelného vodíku, zejména pro výrobu obnovitelného metanolu a nízkouhlíkových produktů, a podle firmy ušetřit až 250 000 tun CO₂ ročně. Relevantní pro evropské průmyslové investice a vodíkovou energetiku.",
           "en": "thyssenkrupp nucera / Repsol | Following the final investment decision by Repsol and Enagás Renovable, thyssenkrupp nucera won an engineering, procurement, fabrication and supply contract for 150 MW of electrolyzers at Spain's Tarragona complex. Order intake is expected in the first half of FY 2026/27. The project is expected to produce over 22,000 tonnes of renewable hydrogen annually, mainly for renewable methanol and low-carbon products, and according to the company avoid up to 250,000 tonnes of CO₂ annually. Relevant to European industrial investment and hydrogen energy."
+        }
+      }
+    },
+    {
+      "eventKey": "mbda-production-growth-20261211",
+      "publishedAtUtc": "2026-12-11T12:12:00Z",
+      "publishedAtPrague": "11. 12. 2026, 13:12",
+      "time": "11. 12. 2026, 13:12",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/european-missile-maker-mbda-increases-production-by-40-2026-its-ceo-says-2026-12-11/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/european-missile-maker-mbda-increases-production-40-2026-its-ceo-says"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
+      "importanceScore": 69,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "MBDA / evropský obranný průmysl | Podle generálního ředitele Jean-Brice Dumonta zvýšila skupina v roce 2026 výrobu střel o 40 % a zdvojnásobila výrobu střel Aster. Evropa nyní tvoří větší část objednávek i výroby; objem tržeb ani marže oznámeny nebyly. Relevantní pro akcionáře Airbus, Leonardo a BAE Systems a pro evropskou obrannou výrobu.",
+          "en": "MBDA / European defence industry | According to CEO Jean-Brice Dumont, the group increased missile production by 40% in 2026 and doubled Aster missile production. Europe now accounts for a larger share of orders and production; revenue and margins were not disclosed. Relevant to shareholders Airbus, Leonardo and BAE Systems and to European defence manufacturing."
         }
       }
     },
@@ -435,61 +435,6 @@
       }
     },
     {
-      "eventKey": "claas-fy2026-results-20261211",
-      "publishedAtUtc": "2026-12-11T12:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 13:00",
-      "time": "11. 12. 2026, 13:00",
-      "source": "CLAAS / EQS",
-      "url": "https://www.eqs-news.com/news/media/claas-strengthens-global-market-position/0ce23a2b-d957-4d1f-99d2-dbc0d529985e_en",
-      "sourceLinks": [
-        {
-          "label": "CLAAS / EQS",
-          "url": "https://www.eqs-news.com/news/media/claas-strengthens-global-market-position/0ce23a2b-d957-4d1f-99d2-dbc0d529985e_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
-      "importanceScore": 65,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "CLAAS / Německo | Výrobce zemědělské techniky za FY2026 vykázal růst čistých tržeb o 8 % na 5,3 mld. EUR, čistý konsolidovaný zisk 209,8 mil. EUR a EBITDA 534,8 mil. EUR (+2,2 %). Podíl vlastního kapitálu se zvýšil na 48,8 %. Růst táhl prodej nových strojů, zejména traktorů; rodinná společnost investuje do produktů, digitalizace a mezinárodních závodů. Relevantní pro poptávku v evropském strojírenství; nejde o burzovně obchodovanou akcii.",
-          "en": "CLAAS / Germany | The agricultural machinery maker reported FY2026 net sales growth of 8% to EUR 5.3 billion, consolidated net income of EUR 209.8 million and EBITDA of EUR 534.8 million (+2.2%). The equity ratio rose to 48.8%. New machinery sales, particularly tractors, drove growth; the family-owned company is investing in products, digitalisation and international facilities. Relevant to demand in European mechanical engineering; this is not a publicly traded stock."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-ai-office-openai-anthropic-replies-20261211",
-      "publishedAtUtc": "2026-12-11T11:44:00Z",
-      "publishedAtPrague": "11. 12. 2026, 12:44",
-      "time": "11. 12. 2026, 12:44",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/"
-        },
-        {
-          "label": "Reuters via KFGO",
-          "url": "https://kfgo.com/2026/12/11/anthropic-openai-filed-replies-to-eus-questions-commission-spokesperson-says/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / AI regulace | OpenAI a Anthropic podle mluvčího Komise předložily odpovědi na žádosti evropského AI Office o informace. Úřad odpovědi vyhodnocuje; výsledek ani sankce nebyly oznámeny. Relevantní pro regulatorní rizika poskytovatelů AI v EU.",
-      "importanceScore": 65,
-      "category": "regulation",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / AI regulace | OpenAI a Anthropic podle mluvčího Komise předložily odpovědi na žádosti evropského AI Office o informace. Úřad odpovědi vyhodnocuje; výsledek ani sankce nebyly oznámeny. Relevantní pro regulatorní rizika poskytovatelů AI v EU.",
-          "en": "EU / AI regulation | According to a Commission spokesperson, OpenAI and Anthropic submitted responses to the EU AI Office's information requests. The office is assessing the replies; no outcome or penalties were announced. Relevant to regulatory risks for AI providers in the EU."
-        }
-      },
-      "euRelevant": true
-    },
-    {
       "eventKey": "ecb-digital-euro-cryptoagility-20261211",
       "publishedAtUtc": "2026-12-11T14:32:40Z",
       "publishedAtPrague": "11. 12. 2026, 15:32",
@@ -511,31 +456,6 @@
         "title": {
           "cs": "Člen Výkonné rady ECB Piero Cipollone 11. 12. uvedl, že digitální euro má od počátku používat kvantově odolné šifrování a ECB zvažuje architekturu umožňující rychlou výměnu kryptografických algoritmů. Odhaduje čtyři až šest měsíců do účinnosti legislativy; pilot je plánován na září 2027, plné spuštění na rok 2029. Relevantní pro investice do platební infrastruktury a kybernetické odolnosti bank.",
           "en": "ECB Executive Board member Piero Cipollone said on December 11 that the digital euro would use quantum-resistant encryption from the outset and that the ECB is considering an architecture allowing cryptographic algorithms to be replaced rapidly. He estimates four to six months until the legislation enters into force; a pilot is planned for September 2027, with full launch targeted for 2029. Relevant to investment in payment infrastructure and banks' cyber resilience."
-        }
-      }
-    },
-    {
-      "eventKey": "agrana-q3-fy202627-preliminary-ebit-20261211",
-      "publishedAtUtc": "2026-12-11T11:27:00Z",
-      "publishedAtPrague": "11. 12. 2026, 12:27",
-      "time": "11. 12. 2026, 12:27",
-      "source": "AGRANA / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en",
-      "publicationTimeVerified": true,
-      "importanceScore": 60,
-      "category": "corporate",
-      "euRelevant": true,
-      "title": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
-      "sourceLinks": [
-        {
-          "label": "AGRANA / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/agrana-beteiligungs-aktiengesellschaft-agranas-ebit-in-third-quarter-of-202627-below-comparable-figure-in-prior-year-forecast-of-a-very-significant-ebit-increase-in-the-202627-financial-y/2b4671e4-dcdc-4182-9c9a-bc8609078da2_en"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
-          "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
         }
       }
     },
@@ -721,7 +641,7 @@
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T06:24:31Z",
-  "lastAttemptAtUtc": "2026-12-12T11:02:01Z",
+  "lastAttemptAtUtc": "2026-12-12T12:01:17Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
@@ -746,13 +666,13 @@
       "https://live.euronext.com/en/financial-news?page=1",
       "https://live.euronext.com/en/financial-news?page=2",
       "https://live.euronext.com/en/financial-news?page=3",
+      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
       "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     ],
     "issuerDisclosures": [
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
-      "https://www.eqs-news.com/news/ad-hoc/fortec-elektronik-aktiengesellschaft-adjustment-to-the-forecast-for-consolidated-ebit-for-the-2026-2027-financial-year/4d8d4419-7dee-45d5-86b1-5e25ca1476da_en",
       "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html"
     ]
   },

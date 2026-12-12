@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 13:01 CET",
+      "reportAtUtc": "2026-12-12T12:01:17Z",
+      "summary": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Nové zjištění Reuters o Megaspeed zvyšuje pozornost k riziku vývozní regulace NVDA; dopad na tržby nebyl vyčíslen.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
+        },
+        {
+          "label": "Stock Analysis QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Nové zjištění Reuters o Megaspeed zvyšuje pozornost k riziku vývozní regulace NVDA; dopad na tržby nebyl vyčíslen.",
+          "en": "Weekend: cash NDX closed December 11 at 26,312.85 points (+1.28%), VXN 31.02 (−9.14%). QQQ forward P/E 18.36; OAS 3.76% as of December 10. New Reuters findings on Megaspeed draw renewed attention to NVDA export-regulation risk; the revenue impact has not been quantified."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 12:02 CET",
       "reportAtUtc": "2026-12-12T11:02:01Z",
       "summary": "Víkend: cash NDX 11. 12. uzavřel na 26 312,85 b. (+1,28 %), VXN 31,02 (−9,14 %). QQQ forward P/E 18,36; OAS 3,76 % k 10. 12. Oficiální oznámení Nasdaq potvrzuje pět přírůstků a pět vyřazení z NDX s účinností 21. 12.; bez dalších zásadních nových ověřených událostí pro NDX.",
