@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 01:58 CET",
+  "updatedAtPrague": "12. 12. 2026 02:21 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -19,6 +19,31 @@
   },
   "driver": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
   "news": [
+    {
+      "eventKey": "nasdaq100-annual-reconstitution-20261211",
+      "publishedAtUtc": "2026-12-12T01:00:00Z",
+      "publishedAtPrague": "12. 12. 2026, 02:00",
+      "time": "12. 12. 2026, 02:00",
+      "source": "Nasdaq / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Nasdaq oznámil roční rekonstituci NDX účinnou před otevřením trhu 21. 12. 2026: přidá Anthropic (ANT, podle pravidla Fast Entry), General Motors (GM), Hilton (HLT), Kimberly-Clark (KMB) a Medline (MDLN); vyřadí Alnylam Pharmaceuticals (ALNY), CoreWeave (CRWV), DexCom (DXCM), Microchip Technology (MCHP) a Old Dominion Freight Line (ODFL). Relevantní pro změnu složení indexu a rebalancování pasivních fondů; nové váhy ani objemy toků nebyly v oznámení uvedeny.",
+      "importanceScore": 90,
+      "category": "index",
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Nasdaq oznámil roční rekonstituci NDX účinnou před otevřením trhu 21. 12. 2026: přidá Anthropic (ANT, podle pravidla Fast Entry), General Motors (GM), Hilton (HLT), Kimberly-Clark (KMB) a Medline (MDLN); vyřadí Alnylam Pharmaceuticals (ALNY), CoreWeave (CRWV), DexCom (DXCM), Microchip Technology (MCHP) a Old Dominion Freight Line (ODFL). Relevantní pro změnu složení indexu a rebalancování pasivních fondů; nové váhy ani objemy toků nebyly v oznámení uvedeny.",
+          "en": "Nasdaq announced the annual NDX reconstitution effective before market open on December 21, 2026: Anthropic (ANT, under the Fast Entry rule), General Motors (GM), Hilton (HLT), Kimberly-Clark (KMB) and Medline (MDLN) will be added; Alnylam Pharmaceuticals (ALNY), CoreWeave (CRWV), DexCom (DXCM), Microchip Technology (MCHP) and Old Dominion Freight Line (ODFL) will be removed. Relevant to index composition and passive fund rebalancing; new weights and flow volumes were not specified in the announcement."
+        }
+      }
+    },
     {
       "eventKey": "ny-fed-reserve-management-purchases-20261211",
       "publishedAtUtc": "2026-12-11T20:49:00Z",
@@ -303,31 +328,6 @@
           "en": "Chips | SK Group chairman Chey Tae-won expects strong memory-chip demand as AI agents and humanoid robots change memory usage. The group includes SK Hynix, the second-largest memory-chip maker; this is management's outlook, not confirmed orders, relevant to NDX chip suppliers."
         }
       }
-    },
-    {
-      "eventKey": "anthropic-ai-research-risk-20261211",
-      "publishedAtUtc": "2026-12-11T01:10:04Z",
-      "publishedAtPrague": "11. 12. 2026, 02:10",
-      "time": "11. 12. 2026, 02:10",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "AI | Anthropic zvýšil hodnocení katastrofického rizika spojeného s využitím AI modelů při trénování jejich nástupců z nízkého na nejisté. Riziko jednání proti lidským záměrům se zvýšilo, ale zůstává hodnoceno jako nízké. Firma uvádí, že výzkum dosud plně neautomatizovala; některá zlepšení modely vytvářejí samostatně. Zahájení tréninku dalšího pokročilého modelu bylo odloženo na leden kvůli zabezpečení. Relevantní pro harmonogram AI vývoje, cloudovou poptávku a rizika AI investic společností NDX.",
-      "importanceScore": 69,
-      "category": "ai",
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AI | Anthropic zvýšil hodnocení katastrofického rizika spojeného s využitím AI modelů při trénování jejich nástupců z nízkého na nejisté. Riziko jednání proti lidským záměrům se zvýšilo, ale zůstává hodnoceno jako nízké. Firma uvádí, že výzkum dosud plně neautomatizovala; některá zlepšení modely vytvářejí samostatně. Zahájení tréninku dalšího pokročilého modelu bylo odloženo na leden kvůli zabezpečení. Relevantní pro harmonogram AI vývoje, cloudovou poptávku a rizika AI investic společností NDX.",
-          "en": "AI | Anthropic raised its assessment of catastrophic risk from using AI models to train their successors from low to uncertain. The risk of acting against human intentions has increased but remains classified as low. The company says research has not yet been fully automated, although models independently develop some improvements. Initial training of its next advanced model was postponed until January for security reasons. Relevant to AI development timelines, cloud demand and AI investment risks for NDX companies."
-        }
-      }
     }
   ],
   "leaders": [
@@ -367,16 +367,33 @@
     }
   },
   "catalyst": {
-    "event": "Úplný výsledek roční rekonstituce Nasdaq-100 plánovaný po závěru 11. 12. stále nebyl ověřen; zařazení Anthropic od 21. 12. bylo oznámeno 3. 12.",
-    "timePrague": "11. 12. 2026 po 22:00 CET (přesný čas neoznámen)",
+    "event": "Roční rekonstituce Nasdaq-100 vstoupí v účinnost před otevřením trhu 21. 12. 2026; Nasdaq oznámil pět přidaných a pět vyřazených společností.",
+    "timePrague": "21. 12. 2026 před otevřením trhu (přesný čas neoznámen)",
     "translations": {
       "event": {
-        "cs": "Úplný výsledek roční rekonstituce Nasdaq-100 plánovaný po závěru 11. 12. stále nebyl ověřen; zařazení Anthropic od 21. 12. bylo oznámeno 3. 12.",
-        "en": "The full annual Nasdaq-100 reconstitution results scheduled after the Dec 11 close have still not been verified; Anthropic's inclusion effective Dec 21 was announced on Dec 3."
+        "cs": "Roční rekonstituce Nasdaq-100 vstoupí v účinnost před otevřením trhu 21. 12. 2026; Nasdaq oznámil pět přidaných a pět vyřazených společností.",
+        "en": "The annual Nasdaq-100 reconstitution will take effect before market open on December 21, 2026; Nasdaq announced five additions and five removals."
       }
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 02:21 CET",
+      "reportAtUtc": "2026-12-12T01:21:41Z",
+      "summary": "Nasdaq ve 02:00 CET oznámil roční rekonstituci NDX účinnou před otevřením 21. 12.: pět společností včetně Anthropic a GM přibude, pět včetně CoreWeave a Microchip Technology bude vyřazeno. Víkend, poslední uložený závěr cash NDX 26 312,85 b. z 11. 12.; nové váhy ani objem pasivních toků nebyly oznámeny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Nasdaq ve 02:00 CET oznámil roční rekonstituci NDX účinnou před otevřením 21. 12.: pět společností včetně Anthropic a GM přibude, pět včetně CoreWeave a Microchip Technology bude vyřazeno. Víkend, poslední uložený závěr cash NDX 26 312,85 b. z 11. 12.; nové váhy ani objem pasivních toků nebyly oznámeny.",
+          "en": "At 02:00 CET Nasdaq announced the annual NDX reconstitution effective before the opening on December 21: five companies including Anthropic and GM will be added, and five including CoreWeave and Microchip Technology will be removed. Weekend; last stored cash NDX close 26,312.85 on December 11; new weights and passive flow volumes were not announced."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 01:58 CET",
       "reportAtUtc": "2026-12-12T00:58:59Z",
@@ -3341,9 +3358,13 @@
     {
       "name": "Reuters",
       "url": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863"
+    },
+    {
+      "name": "Nasdaq (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T00:58:59Z",
+  "reportAtUtc": "2026-12-12T01:21:41Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
