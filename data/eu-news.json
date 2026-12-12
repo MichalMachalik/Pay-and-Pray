@@ -527,31 +527,6 @@
       }
     },
     {
-      "eventKey": "eu-critical-medicines-act-adopted-20261211",
-      "publishedAtUtc": "2026-12-11T09:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:00",
-      "time": "11. 12. 2026, 10:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-      "importanceScore": 72,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
-        }
-      }
-    },
-    {
       "eventKey": "ryanair-payment-provider-data-breach-20261211",
       "publishedAtUtc": "2026-12-11T18:22:00Z",
       "publishedAtPrague": "11. 12. 2026, 19:22",
@@ -577,6 +552,31 @@
         "title": {
           "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
           "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-critical-medicines-act-adopted-20261211",
+      "publishedAtUtc": "2026-12-11T09:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:00",
+      "time": "11. 12. 2026, 10:00",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+      "importanceScore": 72,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
         }
       }
     },
@@ -736,31 +736,6 @@
       }
     },
     {
-      "eventKey": "patrimoine-commerce-new-buyback-20261211",
-      "publishedAtUtc": "2026-12-11T18:15:00Z",
-      "publishedAtPrague": "11. 12. 2026, 19:15",
-      "time": "11. 12. 2026, 19:15",
-      "source": "Patrimoine & Commerce / EQS",
-      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
-      "sourceLinks": [
-        {
-          "label": "Patrimoine & Commerce / EQS",
-          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-      "importanceScore": 52,
-      "category": "corporate",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
-          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
-        }
-      }
-    },
-    {
       "eventKey": "nagarro-goldman-sachs-instruments-threshold-20261207",
       "publishedAtUtc": "2026-12-11T17:35:00Z",
       "publishedAtPrague": "11. 12. 2026, 18:35",
@@ -807,6 +782,31 @@
         "title": {
           "cs": "AGRANA / Rakousko | Předběžný EBIT za Q3 2026/27 dosáhl 17,3 mil. EUR, pod očekáváním společnosti kvůli přesunu výnosu z prodeje neprovozních aktiv do Q4; oznámení uvádí srovnávací hodnotu 20,4 mil. EUR, ale její označení období je nekonzistentní. Za prvních devět měsíců vzrostl EBIT na 80,8 mil. EUR z 48,4 mil. EUR díky cukernému segmentu a tržby na 2 536,8 mil. EUR z 2 494,0 mil. EUR. Celoroční výhled EBIT 90–110 mil. EUR proti 3,2 mil. EUR v předchozím roce a mírný růst tržeb potvrzeny; podrobnosti 14. 1. 2027. Relevantní pro evropské potravinářské akcie.",
           "en": "AGRANA / Austria | Preliminary Q3 2026/27 EBIT reached EUR 17.3m, below company expectations because proceeds from disposal of non-operating assets were deferred to Q4; the release cites a comparative figure of EUR 20.4m but labels its period inconsistently. Nine-month EBIT rose to EUR 80.8m from EUR 48.4m due to the sugar segment, and revenue to EUR 2,536.8m from EUR 2,494.0m. Full-year EBIT guidance of EUR 90–110m versus EUR 3.2m the previous year and modest revenue growth were confirmed; details on Jan 14, 2027. Relevant to European food-sector shares."
+        }
+      }
+    },
+    {
+      "eventKey": "patrimoine-commerce-new-buyback-20261211",
+      "publishedAtUtc": "2026-12-11T18:15:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:15",
+      "time": "11. 12. 2026, 19:15",
+      "source": "Patrimoine & Commerce / EQS",
+      "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr",
+      "sourceLinks": [
+        {
+          "label": "Patrimoine & Commerce / EQS",
+          "url": "https://www.eqs-news.com/news/fr-regulatory/patrimoine-et-commerce-descriptif-du-programme-de-rachat-dactions-autorise-par-lassemblee-generale-mixte-des-actionnaires-du-11-juin-2026-et-lancement-dun-programme-de-rac/4051b277-1e09-482f-a8f4-e3b0f4b4e254_fr"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+      "importanceScore": 52,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Patrimoine & Commerce / Francie | Realitní společnost pověřila Rothschild & Co odkupem až 90 000 vlastních akcií (0,55 % kapitálu) od 14. 12. 2026 do 10. 12. 2027. Až 60 000 akcií odkoupí a následně zruší; dalších 30 000 může nezávisle odkoupit pro nový plán bezplatného přidělení akcií podmíněný rozhodnutím vedení v červnu 2027. Valná hromada povolila maximálně 32 EUR za akcii a celkový rámec 51 mil. EUR. Předchozí mandát skončil 11. 12. nákupem 62 461 akcií. Relevantní pro kapitálovou strukturu francouzského emitenta na Euronext Paris.",
+          "en": "Patrimoine & Commerce / France | The property company mandated Rothschild & Co to repurchase up to 90,000 own shares (0.55% of capital) from December 14, 2026 to December 10, 2027. It will repurchase and subsequently cancel up to 60,000 shares; a further 30,000 may be repurchased independently for a new free-share award plan conditional on a management decision in June 2027. Shareholders authorised a maximum of EUR 32 per share and a total programme ceiling of EUR 51 million. The previous mandate ended on December 11 with 62,461 shares repurchased. Relevant to the capital structure of the French issuer listed on Euronext Paris."
         }
       }
     },
