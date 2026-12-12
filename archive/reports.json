@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 04:02 CET",
+      "reportAtUtc": "2026-12-12T03:02:02Z",
+      "summary": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) z 11. 12. znovu potvrzen, VXN 31,02 (−9,14 %). Nasdaq potvrdil pět přírůstků a pět vyřazení při rekonstituci 21. 12.; bez další zásadní ověřené novinky od předchozího reportu.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Cboe VXN",
+          "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+        },
+        {
+          "label": "Nasdaq (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: závěr cash NDX 26 312,85 (+1,28 %) z 11. 12. znovu potvrzen, VXN 31,02 (−9,14 %). Nasdaq potvrdil pět přírůstků a pět vyřazení při rekonstituci 21. 12.; bez další zásadní ověřené novinky od předchozího reportu.",
+          "en": "Weekend: the December 11 cash NDX close of 26,312.85 (+1.28%) was reconfirmed; VXN 31.02 (−9.14%). Nasdaq confirmed five additions and five removals in the December 21 reconstitution; no further major verified news since the preceding report."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 03:26 CET",
       "reportAtUtc": "2026-12-12T02:26:05Z",
       "summary": "Víkendová kontrola: Stock Analysis při kontrole 12. 12. uvádí QQQ forward P/E 18,36 oproti dříve uloženým 18,44. High Yield OAS 3,76 % k 10. 12. potvrzen; závěrečný souhrn Reuters z 11. 12. potvrzuje 80,4% tržní pravděpodobnost lednového zvýšení sazeb Fedu nejméně o 25 bb.",
