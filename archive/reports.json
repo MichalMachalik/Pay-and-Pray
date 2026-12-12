@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 02:57 CET",
+      "reportAtUtc": "2026-12-12T01:57:26Z",
+      "summary": "Víkend; Nasdaq potvrdil pět přidaných a pět vyřazených společností v roční rekonstituci NDX účinné 21. 12. 2026, včetně zařazení Anthropic a vyřazení CoreWeave. Cash NDX 26 312,85 b. (závěr 11. 12.) a VXN 31,02 potvrzeny. Dalším významným sektorem sledovaným katalyzátorem jsou výsledky Oracle 14. 12. po uzavření trhu.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq IR",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+        },
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Oracle IR",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend; Nasdaq potvrdil pět přidaných a pět vyřazených společností v roční rekonstituci NDX účinné 21. 12. 2026, včetně zařazení Anthropic a vyřazení CoreWeave. Cash NDX 26 312,85 b. (závěr 11. 12.) a VXN 31,02 potvrzeny. Dalším významným sektorem sledovaným katalyzátorem jsou výsledky Oracle 14. 12. po uzavření trhu.",
+          "en": "Weekend; Nasdaq confirmed five additions and five removals in the annual NDX reconstitution effective December 21, 2026, including the addition of Anthropic and removal of CoreWeave. Cash NDX 26,312.85 (December 11 close) and VXN 31.02 confirmed. The next major sector catalyst to watch is Oracle's earnings on December 14 after market close."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 02:21 CET",
       "reportAtUtc": "2026-12-12T01:21:41Z",
       "summary": "Nasdaq ve 02:00 CET oznámil roční rekonstituci NDX účinnou před otevřením 21. 12.: pět společností včetně Anthropic a GM přibude, pět včetně CoreWeave a Microchip Technology bude vyřazeno. Víkend, poslední uložený závěr cash NDX 26 312,85 b. z 11. 12.; nové váhy ani objem pasivních toků nebyly oznámeny.",

@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "12. 12. 2026 02:21 CET",
+  "updatedAtPrague": "12. 12. 2026 02:57 CET",
   "marketStatus": "Cash NDX uzavřen; víkend, závěr 11. 12. potvrzen.",
   "ndx": {
     "value": 26312.85,
@@ -27,6 +27,10 @@
       "source": "Nasdaq / GlobeNewswire",
       "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
       "sourceLinks": [
+        {
+          "label": "Nasdaq IR",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+        },
         {
           "label": "Nasdaq (GlobeNewswire)",
           "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
@@ -344,7 +348,7 @@
       "sourceUrl": "https://www.investing.com/equities/avago-technologies-historical-data"
     }
   ],
-  "macro": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 % (Eurostat 7. 12., ČSÚ 1. 12.); všech šest údajů ověřeno.",
+  "macro": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 % (Q2 +1,7 %); Eurostat 7. 12. a ČSÚ 1. 12., všech šest údajů ověřeno.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -367,16 +371,41 @@
     }
   },
   "catalyst": {
-    "event": "Roční rekonstituce Nasdaq-100 vstoupí v účinnost před otevřením trhu 21. 12. 2026; Nasdaq oznámil pět přidaných a pět vyřazených společností.",
-    "timePrague": "21. 12. 2026 před otevřením trhu (přesný čas neoznámen)",
+    "event": "Oracle oznámí výsledky Q2 FY2027 14. 12. po uzavření trhu; konferenční hovor ve 23:00 CET. Americký PPI 15. 12. ve 14:30 CET; rekonstituce NDX 21. 12. před otevřením.",
+    "timePrague": "14. 12. 2026 po uzavření trhu; hovor 23:00 CET",
     "translations": {
       "event": {
-        "cs": "Roční rekonstituce Nasdaq-100 vstoupí v účinnost před otevřením trhu 21. 12. 2026; Nasdaq oznámil pět přidaných a pět vyřazených společností.",
-        "en": "The annual Nasdaq-100 reconstitution will take effect before market open on December 21, 2026; Nasdaq announced five additions and five removals."
+        "cs": "Oracle oznámí výsledky Q2 FY2027 14. 12. po uzavření trhu; konferenční hovor ve 23:00 CET. Americký PPI 15. 12. ve 14:30 CET; rekonstituce NDX 21. 12. před otevřením.",
+        "en": "Oracle will report Q2 FY2027 results on December 14 after market close; conference call at 23:00 CET. US PPI on December 15 at 14:30 CET; NDX reconstitution on December 21 before market open."
       }
     }
   },
   "archive": [
+    {
+      "time": "12. 12. 2026 02:57 CET",
+      "reportAtUtc": "2026-12-12T01:57:26Z",
+      "summary": "Víkend; Nasdaq potvrdil pět přidaných a pět vyřazených společností v roční rekonstituci NDX účinné 21. 12. 2026, včetně zařazení Anthropic a vyřazení CoreWeave. Cash NDX 26 312,85 b. (závěr 11. 12.) a VXN 31,02 potvrzeny. Dalším významným sektorem sledovaným katalyzátorem jsou výsledky Oracle 14. 12. po uzavření trhu.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq IR",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+        },
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Oracle IR",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend; Nasdaq potvrdil pět přidaných a pět vyřazených společností v roční rekonstituci NDX účinné 21. 12. 2026, včetně zařazení Anthropic a vyřazení CoreWeave. Cash NDX 26 312,85 b. (závěr 11. 12.) a VXN 31,02 potvrzeny. Dalším významným sektorem sledovaným katalyzátorem jsou výsledky Oracle 14. 12. po uzavření trhu.",
+          "en": "Weekend; Nasdaq confirmed five additions and five removals in the annual NDX reconstitution effective December 21, 2026, including the addition of Anthropic and removal of CoreWeave. Cash NDX 26,312.85 (December 11 close) and VXN 31.02 confirmed. The next major sector catalyst to watch is Oracle's earnings on December 14 after market close."
+        }
+      }
+    },
     {
       "time": "12. 12. 2026 02:21 CET",
       "reportAtUtc": "2026-12-12T01:21:41Z",
@@ -716,31 +745,6 @@
         "summary": {
           "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. ověřeny u dostupných poskytovatelů. Reuters: před otevřením částečné zotavení čipů, riziko financování AI a vyšších sazeb trvá; původní čas zprávy nepotvrzen. Makro 6/6 ověřeno; EU částečně, futures a hodinové bloky mimo limit, Treasury a Pages nezávisle nepotvrzeny.",
           "en": "Dec 10 NDX close at 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% verified with available providers. Reuters: partial premarket chip recovery, AI financing and higher-rate risks persist; original publication time unconfirmed. All six macro figures verified; EU partial, futures and hourly blocks beyond limits, Treasury and Pages not independently confirmed."
-        }
-      }
-    },
-    {
-      "time": "11. 12. 2026 13:58 CET",
-      "reportAtUtc": "2026-12-11T12:58:36Z",
-      "summary": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters: částečné zotavení futures před otevřením; americké akciové fondy vykázaly odliv 20,92 mld. USD v týdnu do 9. 12. Makro 6/6 ověřeno, EU kontrola částečná, futures a hodinové bloky mimo časové limity; Treasury a Pages nezávisle nepotvrzeny.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "VXN / Investing.com",
-          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        },
-        {
-          "label": "Reuters / LSEG Lipper",
-          "url": "https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "NDX close 25 980,12 b. (−3,25 %), VXN 34,14 a MA50 breadth 34,65 % k 10. 12. potvrzeny. Reuters: částečné zotavení futures před otevřením; americké akciové fondy vykázaly odliv 20,92 mld. USD v týdnu do 9. 12. Makro 6/6 ověřeno, EU kontrola částečná, futures a hodinové bloky mimo časové limity; Treasury a Pages nezávisle nepotvrzeny.",
-          "en": "Dec 10 NDX close at 25,980.12 points (−3.25%), VXN 34.14 and MA50 breadth 34.65% confirmed. Reuters: partial recovery in futures before the open; US equity funds recorded outflows of USD 20.92bn in the week to Dec 9. All six macro figures verified, EU coverage partial, futures and hourly blocks beyond freshness limits; Treasury and Pages not independently confirmed."
         }
       }
     }
@@ -3687,17 +3691,29 @@
     {
       "name": "Nasdaq (GlobeNewswire)",
       "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+    },
+    {
+      "name": "Nasdaq IR – reconstitution",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+    },
+    {
+      "name": "Oracle IR",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+    },
+    {
+      "name": "ČNB",
+      "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     }
   ],
-  "reportAtUtc": "2026-12-12T01:21:41Z",
+  "reportAtUtc": "2026-12-12T01:57:26Z",
   "translations": {
     "driver": {
       "cs": "Polovodiče se 11. 12. zotavily (SOX +4,2 %), Brent zlevnil o 6 %; obavy z financování AI přetrvávají. Reuters v závěrečném souhrnu uvádí zvýšení tržní pravděpodobnosti lednového zvýšení sazeb Fedu nejméně o 25 bb na 80,4 % z 75,8 % předchozí seance.",
       "en": "Semiconductors recovered on Dec 11 (SOX +4.2%), Brent fell 6%; AI financing concerns persist. Reuters' closing wrap reports that the market-implied probability of a January Fed hike of at least 25 bp rose to 80.4% from 75.8% in the prior session."
     },
     "macro": {
-      "cs": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). HDP Q3 2026 y/y: USA +2,3 %, EU +1,5 %, ČR +1,7 % (Eurostat 7. 12., ČSÚ 1. 12.); všech šest údajů ověřeno.",
-      "en": "Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (unchanged Oct 29), CNB two-week repo 4.00% (+25 bp effective Nov 6). Q3 2026 GDP y/y: US +2.3%, EU +1.5%, Czechia +1.7% (Eurostat Dec 7, CZSO Dec 1); all six figures verified."
+      "cs": "Fed 4,00–4,25 % (+25 bb od 10. 12.), ECB depozitní sazba 2,50 % (beze změny 29. 10.), ČNB 2T repo 4,00 % (+25 bb od 6. 11.). Reálný HDP Q3 2026 y/y: USA +2,3 % (Q2 +2,2 %), EU +1,5 % (Q2 +1,4 %), ČR +1,7 % (Q2 +1,7 %); Eurostat 7. 12. a ČSÚ 1. 12., všech šest údajů ověřeno.",
+      "en": "Fed 4.00–4.25% (+25 bp effective Dec 10), ECB deposit rate 2.50% (unchanged Oct 29), CNB two-week repo 4.00% (+25 bp effective Nov 6). Real GDP Q3 2026 y/y: US +2.3% (Q2 +2.2%), EU +1.5% (Q2 +1.4%), Czechia +1.7% (Q2 +1.7%); Eurostat Dec 7 and CZSO Dec 1, all six figures verified."
     }
   },
   "riskEvidence": {
