@@ -141,7 +141,6 @@ def sync_risk_evidence(market, now):
     evidence = report.get("riskEvidence", {})
     for key, field, hosts in (
         ("highYieldOas", "highYieldOasPct", {"fred.stlouisfed.org"}),
-        ("qqqForwardPE", "qqqForwardPE", {"stockanalysis.com"}),
         ("nextFedMovePricing", "nextFedMoveMarketPricing", {"www.marketwatch.com", "www.cmegroup.com", "www.reuters.com"}),
     ):
         try:
@@ -158,8 +157,6 @@ def sync_risk_evidence(market, now):
                 raise ValueError("invalid date or source")
             if key == "highYieldOas" and url.path != "/series/BAMLH0A0HYM2":
                 raise ValueError("unexpected series")
-            if key == "qqqForwardPE" and url.path.rstrip("/") != "/etf/qqq":
-                raise ValueError("unexpected ETF")
             if key == "nextFedMovePricing":
                 if not isinstance(value, str) or not 1 <= len(value.strip()) <= 500 or "<" in value:
                     raise ValueError("invalid pricing description")

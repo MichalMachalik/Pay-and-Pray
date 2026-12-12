@@ -3779,7 +3779,8 @@
     "qqqForwardPE": {
       "asOf": "2026-12-12",
       "value": 18.36,
-      "source": "https://stockanalysis.com/etf/qqq/"
+      "source": "https://stockanalysis.com/etf/qqq/",
+      "verifiedAtUtc": "2026-12-12T04:19:07Z"
     },
     "nextFedMovePricing": {
       "asOf": "2026-12-11",

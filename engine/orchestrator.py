@@ -8,6 +8,7 @@ from pathlib import Path
 from engine.calendar import last_completed_session, futures_session_open
 from engine.core import ROOT, age_minutes, atomic_json, config, iso_utc, parse_utc, read_json, utc_now
 from engine.publisher import publish_reports
+from engine.qqq import reconcile_qqq
 from engine.validation import validate
 
 RULES = config("rules")
@@ -164,6 +165,7 @@ def run(force=False, project_only=False):
                                     else "attempted" if requested else "already attempted")
             print("Recheck", key, stamp, row["recheckResult"], row["status"], flush=True)
     publish_reports(ROOT, utc_now(), status)
+    reconcile_qqq(ROOT, utc_now(), status)
     eu = status.get("eu-news", {})
     if eu.get("status") in ("partial", "stale") and not eu.get("details"):
         eu["details"] = ["EU check incomplete or expired. Last full check: " + str(eu.get("lastSuccessAtUtc"))]
