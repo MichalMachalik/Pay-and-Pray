@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-12-12T04:59:23Z",
+  "checkedAtUtc": "2026-12-12T05:19:18Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -578,6 +578,31 @@
       }
     },
     {
+      "eventKey": "eu-critical-medicines-act-adopted-20261211",
+      "publishedAtUtc": "2026-12-11T09:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 10:00",
+      "time": "11. 12. 2026, 10:00",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+      "importanceScore": 72,
+      "category": "regulation",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
+          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
+        }
+      }
+    },
+    {
       "eventKey": "ryanair-payment-provider-data-breach-20261211",
       "publishedAtUtc": "2026-12-11T18:22:00Z",
       "publishedAtPrague": "11. 12. 2026, 19:22",
@@ -603,31 +628,6 @@
         "title": {
           "cs": "Ryanair / Irsko | Únik dat u platebního partnera APEXX zasáhl přibližně 500 000 zákazníků Ryanairu (jména, kontakty a rezervace; bez platebních údajů); Ryanair pozastavil zpracování plateb přes APEXX a informuje zákazníky i úřady. Podle FT stejný incident zasáhl asi 75 000 klientů Jet2, u 23 byly zpřístupněny platební údaje. Samostatný incident u Wizz Air odhalil e-mailové adresy, počet postižených nezveřejněn. Relevantní pro provozní a regulatorní rizika evropských aerolinek; finanční dopad nebyl vyčíslen.",
           "en": "Ryanair / Ireland | A breach at payment partner APEXX affected about 500,000 Ryanair customers (names, contact and booking details; no payment data); Ryanair suspended payment processing through APEXX and is notifying customers and authorities. According to the FT the same incident affected about 75,000 Jet2 customers, with payment details accessed for 23. A separate Wizz Air incident exposed email addresses; the number affected was not disclosed. Relevant to European airlines' operational and regulatory risks; financial impact has not been quantified."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-critical-medicines-act-adopted-20261211",
-      "publishedAtUtc": "2026-12-11T09:00:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:00",
-      "time": "11. 12. 2026, 10:00",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "title": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-      "importanceScore": 72,
-      "category": "regulation",
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / farmacie | Rada EU přijala nařízení o kritických léčivech, které má diverzifikovat dodavatelské řetězce, usnadnit společné nákupy členských států a posílit výrobní kapacity léčiv a účinných látek v EU. Cílem je omezit nedostatek klíčových léčiv včetně antibiotik, inzulinu a analgetik. Nařízení vstoupí v platnost po zveřejnění v Úředním věstníku EU; relevantní pro investice a dodavatelské řetězce evropské farmacie.",
-          "en": "EU / pharmaceuticals | The EU Council adopted a regulation on critical medicines intended to diversify supply chains, facilitate joint procurement by member states and strengthen EU manufacturing capacity for medicines and active ingredients. It aims to reduce shortages of essential medicines including antibiotics, insulin and painkillers. The regulation will enter into force following publication in the EU Official Journal; relevant to European pharmaceutical investment and supply chains."
         }
       }
     },
@@ -685,6 +685,35 @@
         }
       },
       "euRelevant": true
+    },
+    {
+      "eventKey": "novo-nordisk-foundation-chair-ceo-20261211",
+      "publishedAtUtc": "2026-12-11T08:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 09:00",
+      "time": "11. 12. 2026, 09:00",
+      "source": "Novo Nordisk Foundation / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html",
+      "sourceLinks": [
+        {
+          "label": "Novo Nordisk Foundation / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/novo-nordisk-foundation-appoints-new-board-chair-2026-12-11/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Novo Nordisk / Dánsko | Nadace Novo Nordisk oznámila, že od 1. 1. 2027 nahradí dosavadního předsedu své správní rady Larse Rebiena Sørensena její současný CEO Mads Krogsgaard Thomsen; novým CEO nadace bude Flemming Konradsen. Sørensen podle Reuters zůstává předsedou představenstva farmaceutické společnosti Novo Nordisk. Nadace podle Reuters kontroluje přibližně 77 % hlasovacích práv při podílu kolem 28 % na kapitálu společnosti. Oddělení funkcí reaguje na obavy o nezávislost správy společnosti; relevantní pro řízení a akcionářská rizika evropské farmaceutické skupiny. Finanční dopad nebyl vyčíslen.",
+      "importanceScore": 69,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Novo Nordisk / Dánsko | Nadace Novo Nordisk oznámila, že od 1. 1. 2027 nahradí dosavadního předsedu své správní rady Larse Rebiena Sørensena její současný CEO Mads Krogsgaard Thomsen; novým CEO nadace bude Flemming Konradsen. Sørensen podle Reuters zůstává předsedou představenstva farmaceutické společnosti Novo Nordisk. Nadace podle Reuters kontroluje přibližně 77 % hlasovacích práv při podílu kolem 28 % na kapitálu společnosti. Oddělení funkcí reaguje na obavy o nezávislost správy společnosti; relevantní pro řízení a akcionářská rizika evropské farmaceutické skupiny. Finanční dopad nebyl vyčíslen.",
+          "en": "Novo Nordisk / Denmark | The Novo Nordisk Foundation announced that its current CEO Mads Krogsgaard Thomsen will replace Lars Rebien Sørensen as chair of its board from January 1, 2027; Flemming Konradsen will become the foundation's CEO. According to Reuters, Sørensen will remain chair of the pharmaceutical company Novo Nordisk. Reuters reports that the foundation controls approximately 77% of voting rights while holding around 28% of the company's share capital. Separating the roles addresses concerns over independent governance; relevant to the European pharmaceutical group's governance and shareholder risks. The financial impact has not been quantified."
+        }
+      }
     },
     {
       "eventKey": "aareal-bank-second-srt-20261211",
@@ -1014,13 +1043,13 @@
   ],
   "checkStatus": "complete",
   "contentCommittedAtUtc": "2026-12-12T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-12T04:59:23Z",
+  "lastAttemptAtUtc": "2026-12-12T05:19:18Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/home/html/index.en.html",
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
-      "https://www.ecb.europa.eu/press/calendars/statscal/html/index.II.html",
-      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/?trk=article-ssr-frontend-pulse_little-text-block"
+      "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
+      "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/index.html"
     ],
     "statistics": [
       "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
@@ -1030,8 +1059,8 @@
     ],
     "policyTrade": [
       "https://commission.europa.eu/news-and-media/news_en",
-      "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
       "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/",
+      "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
       "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
       "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en"
     ],
@@ -1039,7 +1068,6 @@
       "https://live.euronext.com/en/financial-news",
       "https://live.euronext.com/en/financial-news?page=1",
       "https://live.euronext.com/en/financial-news?page=2",
-      "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
       "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
     ],
     "issuerDisclosures": [
@@ -1047,7 +1075,8 @@
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=1",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=2",
       "https://live.euronext.com/en/listview/company-press-releases-by-mkt?page=3",
-      "https://www.globenewswire.com/news-release/2026/12/11/3420157/0/en/capital-reduction-by-cancellation-of-treasury-shares.html"
+      "https://www.globenewswire.com/news-release/2026/12/11/3419752/0/en/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo.html",
+      "https://www.reuters.com/legal/transactional/novo-nordisk-foundation-appoints-new-board-chair-2026-12-11/"
     ]
   },
   "coverageGaps": []
