@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "12. 12. 2026 01:00 CET",
+      "reportAtUtc": "2026-12-12T00:00:27Z",
+      "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. potvrzen; VXN 31,02 (−9,14 %). USA oznámily šetření dovozu baterií podle Section 232, potenciální riziko cel. Lednové zvýšení sazeb Fedu nejméně o 25 bb trh podle závěrečného souhrnu Reuters oceňuje na 80,4 %.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – batteries",
+          "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/"
+        },
+        {
+          "label": "Reuters – market wrap",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. potvrzen; VXN 31,02 (−9,14 %). USA oznámily šetření dovozu baterií podle Section 232, potenciální riziko cel. Lednové zvýšení sazeb Fedu nejméně o 25 bb trh podle závěrečného souhrnu Reuters oceňuje na 80,4 %.",
+          "en": "Weekend: cash NDX 26,312.85 (+1.28%), Dec 11 close confirmed; VXN 31.02 (−9.14%). The US announced a Section 232 battery import investigation, a potential tariff risk. According to Reuters' closing wrap, markets price an 80.4% chance of a January Fed hike of at least 25 bp."
+        }
+      }
+    },
+    {
       "time": "12. 12. 2026 00:03 CET",
       "reportAtUtc": "2026-12-11T23:03:12Z",
       "summary": "Víkend: cash NDX 26 312,85 b. (+1,28 %), závěr 11. 12. znovu potvrzen. VXN klesl na 31,02 (−9,14 %), RSI14 42,93 a MA50 breadth 35,6 %. Úplná rekonstituce zatím nepotvrzena.",

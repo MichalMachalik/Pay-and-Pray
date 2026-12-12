@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T23:29:16.581589Z",
+  "generatedAtUtc": "2026-12-12T00:01:34.841331Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T23:28:03.341627Z",
-      "lastAttemptAtUtc": "2026-12-11T23:28:03.120577Z",
+      "lastSuccessAtUtc": "2026-12-12T00:01:33.137904Z",
+      "lastAttemptAtUtc": "2026-12-12T00:01:32.973244Z",
       "details": [],
       "recheckRequestedAtUtc": "2026-12-11T23:25:00Z",
       "recheckResult": "already attempted"
@@ -48,13 +48,13 @@
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T23:05:13.220508Z",
-      "lastAttemptAtUtc": "2026-12-11T23:05:13.130923Z",
+      "lastSuccessAtUtc": "2026-12-12T00:01:33.546158Z",
+      "lastAttemptAtUtc": "2026-12-12T00:01:33.416667Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T23:03:12Z",
+      "lastSuccessAtUtc": "2026-12-12T00:00:27Z",
       "details": []
     },
     "eu-news": {
@@ -63,11 +63,11 @@
       "details": [
         "EU check incomplete or expired. Last full check: 2026-12-11T21:27:49Z"
       ],
-      "lastAttemptAtUtc": "2026-12-11T23:25:00Z"
+      "lastAttemptAtUtc": "2026-12-12T00:00:27Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-11T23:03:12Z",
+      "lastSuccessAtUtc": "2026-12-12T00:00:27Z",
       "details": []
     }
   }
