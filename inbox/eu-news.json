@@ -445,6 +445,31 @@
       }
     },
     {
+      "eventKey": "latecoere-fy2026-outlook-cut-20261211",
+      "publishedAtUtc": "2026-12-11T18:00:00Z",
+      "publishedAtPrague": "11. 12. 2026, 19:00",
+      "time": "11. 12. 2026, 19:00",
+      "source": "Latecoere / Euronext",
+      "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher",
+      "sourceLinks": [
+        {
+          "label": "Euronext – oznámení emitenta",
+          "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-11-latecoere-revised-2026-outlook-impact-inflation-higher"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "title": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
+      "importanceScore": 66,
+      "category": "corporate",
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Latecoere / Francie | Dodavatel leteckého průmyslu snížil výhled na FY2026: navzdory rekordním objemům dodávek pro Airbus, Boeing, Dassault a Embraer očekává nižší celoroční podkladovou ziskovost než v roce 2025, ačkoli se má ve druhém pololetí proti prvnímu zlepšit. Důvodem jsou inflace a dodatečné náklady v napjatém dodavatelském řetězci. Vyšší potřeba pracovního kapitálu při růstu výroby a nižší ziskovost snížily provozní volný peněžní tok proti roku 2025; celoroční provozní cash flow má být záporné. Relevantní pro ziskovost evropských leteckých dodavatelů.",
+          "en": "Latecoere / France | The aerospace supplier lowered its FY2026 outlook: despite record delivery volumes to Airbus, Boeing, Dassault and Embraer, it expects lower full-year underlying profitability than in 2025, although profitability is forecast to improve in the second half versus the first. Inflation and additional costs in a constrained supply chain are the reasons. Higher working capital requirements as production ramps up and lower profitability have reduced operating free cash flow compared with 2025; full-year operating cash flow is expected to be negative. Relevant to the profitability of European aerospace suppliers."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-december-rate-outlook-20261211",
       "publishedAtUtc": "2026-12-11T05:02:51Z",
       "publishedAtPrague": "11. 12. 2026, 06:02",
@@ -1002,38 +1027,9 @@
           "en": "LHV Group / Estonia | According to the Dec 11 announcement, the group repurchased a total of 37,635 of its own shares on Nasdaq Tallinn over four trading days during Dec 4–10, at daily volume-weighted average prices of EUR 3.11–3.145. The buyback follows the March 26, 2025 general meeting resolution and supervisory board terms; the announcement does not state that the shares will subsequently be cancelled. Relevant to the Estonian financial group's capital policy."
         }
       }
-    },
-    {
-      "eventKey": "finexity-achtstein-loi-20261211",
-      "publishedAtUtc": "2026-12-11T09:59:00Z",
-      "publishedAtPrague": "11. 12. 2026, 10:59",
-      "source": "FINEXITY / EQS News",
-      "url": "https://www.eqs-news.com/news/ad-hoc/finexity-ag-finexity-group-signs-letter-of-intent-to-take-over-the-investor-base-distribution-network-and-issuances-of-achtstein-invest-ag/822125bb-e581-47da-a753-1ef2ffe2b678_en",
-      "title": "FINEXITY / Německo | FINEXITY podepsala předběžnou dohodu o převzetí investorské základny, distribučních vztahů, správy emisí, značky a domén Achtstein Invest formou asset dealu. Jde o správu sedmi probíhajících realitních financování se zůstatkem přibližně 1,7 mil. EUR a možnost registrace asi 600 investorů do VolksInvest. Dohoda je převážně nezávazná, definitivní smlouva se plánuje do poloviny ledna 2027; transakce není dokončena. Relevantní pro konsolidaci německých digitálních investičních platforem.",
-      "importanceScore": 51,
-      "category": "corporate",
-      "time": "11. 12. 2026, 10:59",
-      "sourceLinks": [
-        {
-          "label": "FINEXITY / EQS News",
-          "url": "https://www.eqs-news.com/news/ad-hoc/finexity-ag-finexity-group-signs-letter-of-intent-to-take-over-the-investor-base-distribution-network-and-issuances-of-achtstein-invest-ag/822125bb-e581-47da-a753-1ef2ffe2b678_en"
-        },
-        {
-          "label": "FINEXITY / EQS News – corporate release",
-          "url": "https://www.eqs-news.com/news/corporate/finexity-ag-finexity-group-signs-letter-of-intent-with-achtstein-invest-ag-takeover-of-investor-base-distribution-network-and-ongoing-issuances-planned/6ff645d0-dded-4bd3-8945-51cd9735ef62_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "FINEXITY / Německo | FINEXITY podepsala předběžnou dohodu o převzetí investorské základny, distribučních vztahů, správy emisí, značky a domén Achtstein Invest formou asset dealu. Jde o správu sedmi probíhajících realitních financování se zůstatkem přibližně 1,7 mil. EUR a možnost registrace asi 600 investorů do VolksInvest. Dohoda je převážně nezávazná, definitivní smlouva se plánuje do poloviny ledna 2027; transakce není dokončena. Relevantní pro konsolidaci německých digitálních investičních platforem.",
-          "en": "FINEXITY / Germany | FINEXITY signed a letter of intent for an asset deal to acquire Achtstein Invest's investor base, distribution relationships, administration of issuances, brand and domains. It covers administration of seven ongoing real estate financings with around EUR 1.7m outstanding and the option for approximately 600 investors to register with VolksInvest. The letter is largely non-binding, with a definitive agreement targeted for mid-January 2027; the transaction has not closed. Relevant to consolidation of German digital investment platforms."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-11T21:27:49Z",
-  "lastAttemptAtUtc": "2026-12-12T01:57:26Z"
+  "lastAttemptAtUtc": "2026-12-12T02:23:35Z"
 }
