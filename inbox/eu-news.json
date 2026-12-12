@@ -412,14 +412,14 @@
         }
       ],
       "publicationTimeVerified": true,
-      "title": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o pozici k reformě ETS. Podle kompromisního návrhu mělo 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouštěl rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravoval podmínky pro malé provozy, lodní dopravu a spalovny. Podle následného oficiálního souhrnu Rady EU ministři v časných ranních hodinách 12. 12. dohody nedosáhli a jednání budou pokračovat. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
+      "title": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
       "importanceScore": 78,
       "category": "regulation",
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o pozici k reformě ETS. Podle kompromisního návrhu mělo 40 % aukčních příjmů směřovat na zelené investice a 40 mil. ze 75 mil. dodatečných bezplatných povolenek do odvětví vystavených zahraniční konkurenci. Návrh vypouštěl rozšíření ETS na lety do vzdálenosti 5 000 km mimo Evropu a upravoval podmínky pro malé provozy, lodní dopravu a spalovny. Podle následného oficiálního souhrnu Rady EU ministři v časných ranních hodinách 12. 12. dohody nedosáhli a jednání budou pokračovat. Nejde o schválenou reformu; relevantní pro náklady evropského průmyslu a energetiky.",
-          "en": "EU / emissions allowances | Environment ministers discussed their position on ETS reform on December 11. Under the compromise proposal, 40% of auction revenues would support green investment and 40 million of 75 million additional free allowances would go to industries exposed to foreign competition. The proposal dropped the ETS expansion to flights up to 5,000 km beyond Europe and adjusted provisions for small installations, shipping and incinerators. According to the subsequent official Council of the EU summary, ministers failed to reach agreement in the early hours of December 12 and talks will continue. The reform has not been adopted; relevant to European industrial and energy costs."
+          "cs": "EU / emisní povolenky | Ministři životního prostředí jednali 11. 12. o revizi ETS, která má sladit trh s cílem snížit čisté emise do roku 2040 o 90 % proti roku 1990. Podle následného oficiálního výsledku Rady se v časných hodinách 12. 12. nedohodli; jednání budou pokračovat. Pro energeticky náročný průmysl přetrvává nejistota ohledně nákladů na povolenky, bez vyčísleného finančního dopadu.",
+          "en": "EU / emissions allowances | Environment ministers met on December 11 to discuss the ETS revision intended to align the market with the target of reducing net emissions by 90% by 2040 versus 1990. According to the subsequent official Council outcome, they failed to reach agreement in the early hours of December 12; talks will continue. Uncertainty over allowance costs persists for energy-intensive industry, with no quantified financial impact."
         }
       }
     },
@@ -1033,32 +1033,32 @@
       }
     }
   ],
-  "checkStatus": "complete",
+  "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-12T03:59:26Z",
-  "lastAttemptAtUtc": "2026-12-12T03:59:26Z",
+  "lastAttemptAtUtc": "2026-12-12T03:59:48Z",
   "coverageSources": {
     "centralBanks": [
       "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
-      "https://www.ecb.europa.eu/press/calendars/statscal/html/index.II.html",
-      "https://www.cnb.cz/cs/menova-politika/mp-nastroje/"
+      "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/index.html"
     ],
     "statistics": [
-      "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
-      "https://www.insee.fr/fr/statistiques/9161375"
+      "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
+      "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
     ],
-    "policy": [
+    "policyTrade": [
       "https://commission.europa.eu/news-and-media/news_en",
-      "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/"
+      "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
     ],
-    "marketsAndEnergy": [
-      "https://live.euronext.com/en/financial-news",
+    "marketsEnergy": [
       "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
-      "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+      "https://live.euronext.com/en/financial-news"
     ],
-    "issuers": [
-      "https://live.euronext.com/en/listview/company-press-releases-by-mkt/405/all",
-      "https://www.globenewswire.com/de/news-release/2026/12/11/3420158/0/en/new-managing-director-for-cera-and-kbc-ancora-dirk-vanderschrick-becomes-new-ceo-of-cera-group.html"
+    "issuerDisclosures": [
+      "https://live.euronext.com/en/financial-news"
     ]
   },
-  "coverageGaps": []
+  "coverageGaps": [
+    "Neúplně ověřený archiv tiskových zpráv ECB; týdenní kalendář a datované výsledky vyhledávání dostupné.",
+    "Neúplné pokrytí přímých burzovních oznámení emitentů (Euronext seznam finančních zpráv dostupný, úplný seznam issuer releases neověřen)."
+  ]
 }
