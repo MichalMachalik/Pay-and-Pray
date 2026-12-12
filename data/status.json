@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T01:59:46.217786Z",
+  "generatedAtUtc": "2026-12-12T02:25:52.083658Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-12T01:58:39.363269Z",
-      "lastAttemptAtUtc": "2026-12-12T01:58:39.261864Z",
+      "lastSuccessAtUtc": "2026-12-12T02:25:51.755300Z",
+      "lastAttemptAtUtc": "2026-12-12T02:25:51.646104Z",
       "details": []
     },
     "top10": {
@@ -55,7 +55,7 @@
       "details": [
         "EU check incomplete or expired. Last full check: 2026-12-11T21:27:49Z"
       ],
-      "lastAttemptAtUtc": "2026-12-12T01:57:26Z"
+      "lastAttemptAtUtc": "2026-12-12T02:23:35Z"
     },
     "economy": {
       "status": "ok",
