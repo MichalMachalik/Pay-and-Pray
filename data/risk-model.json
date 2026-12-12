@@ -28,7 +28,7 @@
     "highYieldOasAsOf": "2026-12-10",
     "highYieldOasPctAt20261006": 3.03,
     "highYieldOasSource": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "qqqForwardPE": 18.44,
+    "qqqForwardPE": 18.36,
     "qqqForwardPEAsOf": "2026-12-12",
     "qqqForwardPESource": "https://stockanalysis.com/etf/qqq/",
     "citadelNasdaqForwardPE": 19.1,
@@ -55,7 +55,9 @@
         "label": "FRED DGS30",
         "url": "https://fred.stlouisfed.org/series/DGS30"
       }
-    ]
+    ],
+    "qqqForwardPEReportAtUtc": "2026-12-12T03:59:48Z",
+    "qqqForwardPEVerifiedAtUtc": "2026-12-12T04:19:07Z"
   },
   "earnings": [
     {
