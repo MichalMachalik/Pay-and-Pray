@@ -114,7 +114,10 @@ def ingest_eu(root, now, status):
             if kind == "complete" and (not complete or abs((attempt - complete).total_seconds()) > 60):
                 raise ValueError("complete check must use actual successful check time")
             if kind != "complete" and complete != parse_utc(old.get("checkedAtUtc")):
-                raise ValueError("partial check cannot advance complete-check timestamp")
+                # The prior inbox may have been replaced before its publisher ran.
+                # Accept the verified items, never the uncommitted success timestamp.
+                candidate = {**candidate, "checkedAtUtc": old.get("checkedAtUtc")}
+                error.append("Partial EU check retained the last published complete-check timestamp")
             if kind == "complete" and candidate.get("coverageGaps"):
                 raise ValueError("EU coverage gaps remain")
             if kind == "complete":
